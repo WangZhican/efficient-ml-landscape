@@ -1,18 +1,20 @@
 # 11 · Video / Image Generation
 
-> **648 canonical papers** mapped here, plus a broader **136-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **650 canonical papers** mapped here, plus a broader **170-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 136 tracked
+## 🆕 Latest 30 Days · 170 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P0 · Strong** | **PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs** | arXiv 2026 | 3D Gaussian Splatting training acceleration | [Link](https://arxiv.org/abs/2611.27525) | — |
+| **P1 · Watch** | **PP-CFG: Polarity-Preserving Guidance for Controllable Few-Step Image and Video Generation** | arXiv 2026 | few-step image and video diffusion acceleration | [Link](https://arxiv.org/abs/2611.27266) | — |
+| **P1 · Watch** | **A High-Compression Transformer VAE for Efficient and Controllable 3D Medical Image Generation with Diffusion Transformers** | arXiv 2026 | 3D medical-image generation acceleration | [Link](https://arxiv.org/abs/2611.26907) | — |
 | **P1 · Watch** | **FlexVSR: Continuous-Scale Super-Resolution for Streaming Video Generation** | arXiv 2026 | streaming_video_generation | [Link](https://arxiv.org/abs/2611.26178) | — |
 | **P1 · Watch** | **StreamEgo: Streaming Exocentric-to-Egocentric Video Generation** | arXiv 2026 | streaming_video_generation | [Link](https://arxiv.org/abs/2611.26165) | — |
 | **P0 · Strong** | **Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency** | arXiv 2026 | streaming_video_generation | [Link](https://arxiv.org/abs/2611.26040) | — |
 | **P2 · Relevant** | **AGSR: Aperture-Guided Super-Resolution for Gaussian Splatting** | arXiv 2026 | out_of_scope_screened | [Link](https://arxiv.org/abs/2611.25934) | — |
-| **P2 · Relevant** | **ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.25838) | — |
 | **P2 · Relevant** | **World-delta: Continually Integrating Observations for Incremental 3D Scene Generation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.25802) | — |
 | **P0 · Strong** | **D3-Cache: Accelerating Diffusion Models with Dynamic Mode Decomposition** | arXiv 2026 | diffusion_cache | [Link](https://arxiv.org/abs/2611.25689) | — |
 | **P2 · Relevant** | **What One Sample Cannot See: Why Fewer Denoising Steps Can Score Higher on Physics Benchmarks** | arXiv 2026 | video world-model evaluation and generative sampling metrics | [Link](https://arxiv.org/abs/2611.25632) | — |
@@ -23,7 +25,6 @@
 | **P2 · Relevant** | **One Shot, Any View: High-Fidelity Video Reshooting with Geometry Guidance and Visual References** | arXiv 2026 | geometry-guided video reshooting generation | [Link](https://arxiv.org/abs/2611.24253) | — |
 | **P2 · Relevant** | **GTA: Generative Tower of Agents for Scalable Holonic Scene Generation** | arXiv 2026 | world modeling; scene generation | [Link](https://arxiv.org/abs/2611.23727) | — |
 | **P2 · Relevant** | **PhysDial: Adapting Pretrained Video Models for PDE Simulation under Changing Physical Conditions** | arXiv 2026 | Video diffusion models for physical simulation | [Link](https://arxiv.org/abs/2611.23498) | — |
-| **P2 · Relevant** | **Autoregressive View Model** | arXiv 2026 | autoregressive_view_generation | [Link](https://arxiv.org/abs/2611.23417) | — |
 | **P0 · Strong** | **FastFrames: Video Generation at Interactive Latency** | arXiv 2026 | llm_serving;kv;gen | [Link](https://arxiv.org/abs/2611.23226) | — |
 | **P1 · Watch** | **TextSphere: Efficient Text-to-Image Generation via Shared Hyperspherical Alignment and Uniformity** | arXiv 2026 | Efficient text-to-image generation and reduced-step generative inference | [Link](https://arxiv.org/abs/2611.23155) | — |
 | **P2 · Relevant** | **Code World Model 2.0: Towards Infinite Controllable Video Generation** | arXiv 2026 | llm_serving;gen;physical | [Link](https://arxiv.org/abs/2611.22925) | — |
@@ -44,108 +45,141 @@
 | **P1 · Watch** | **ReScene: Incremental Scene Chronology from Sparse Revisits** | arXiv 2026 | 3dgs_incremental_scene_memory | [Link](https://arxiv.org/abs/2611.20433) | — |
 | **P0 · Strong** | **BlockAlign: Preference Optimization for Trajectory-Distilled Video Generation** | arXiv 2026 | trajectory_distilled_video_generation_training | [Link](https://arxiv.org/abs/2611.20351) | — |
 | **P0 · Strong** | **PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation** | arXiv 2026 | Sparse attention for video diffusion | [Link](https://arxiv.org/abs/2611.20307) | — |
-| **P2 · Relevant** | **XM4D: 4D Reconstruction through Certifiable Geometric Optimization** | arXiv 2026 | GPU-accelerated 4D reconstruction and Gaussian splatting | [Link](https://arxiv.org/abs/2611.07902) | — |
-| **P2 · Relevant** | **X-World 1.6: Building Controllable Virtual Cities with World Models** | arXiv 2026 | Physical AI;world models;video generation | [Link](https://arxiv.org/abs/2611.00596) | — |
-| **P2 · Relevant** | **Wide View Synthesis from Overlapping Perspective Cameras in Autonomous Driving** | arXiv 2026 | 3DGS and autonomous-driving view synthesis | [Link](https://arxiv.org/abs/2611.07081) | — |
-| **P1 · Watch** | **WeLM-Image: A Unified Image Generation Model towards Visual Intelligence** | arXiv 2026 | 图像生成 / MoE与少步MeanFlow | [Link](https://arxiv.org/abs/2611.07392) | — |
-| **P2 · Relevant** | **WaveFlow-UIE: A Single-Pipeline Wavelet-Domain Flow Model for Efficient Underwater Image Restoration** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15457) | — |
-| **P0 · Strong** | **Wave Forcing: Towards Speed-of-Light Streaming Video Generation** | arXiv 2026 | video/image generation acceleration;distributed inference;KV cache | [Link](https://arxiv.org/abs/2611.00859) | — |
-| **P2 · Relevant** | **VideoEditor-MoE: Scaling Complex Video Editing with Mixture of Experts** | arXiv 2026 | video_generation | [Link](https://arxiv.org/abs/2611.03043) | — |
-| **P2 · Relevant** | **Video-Coder: Reinforcing Agentic Coding for Video Generation** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2611.09894) | — |
-| **P2 · Relevant** | **Vessel2Brain: Edge-Aware Multi-Scale Flow Matching for 3D Brain Image Generation from Vessel Masks** | arXiv 2026 | 3d-flow-matching-generation | [Link](https://arxiv.org/abs/2611.17919) | — |
-| **P2 · Relevant** | **VBot Exo2Ego Policy: Lightweight Data Collection and Exocentric-to-Egocentric Video Generation** | arXiv 2026 | video generation; Physical-AI data | [Link](https://arxiv.org/abs/2611.16417) | — |
-| **P2 · Relevant** | **VAComp: View-Aware Full Projector Compensation** | arXiv 2026 | single_pass_view_aware_projector_compensation | [Link](https://arxiv.org/abs/2611.10637) | — |
-| **P2 · Relevant** | **UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation** | arXiv | multimodal generation; hybrid attention; low-priority architecture work | [Link](https://arxiv.org/abs/2611.16517) | — |
-| **P2 · Relevant** | **UniCaMo: Unified Camera and Motion Control for Video Diffusion Models** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2611.00810) | — |
-| **P2 · Relevant** | **UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction** | arXiv 2026 | 3D_reconstruction;Gaussian_splatting;medical_imaging | [Link](https://arxiv.org/abs/2611.11951) | — |
-| **P2 · Relevant** | **TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics** | arXiv 2026 | physical_ai_runtime | [Link](https://arxiv.org/abs/2611.06442) | — |
-| **P0 · Strong** | **TRACE: Trajectory Synchronization for Training-Free Resolution Extension in Video Generation** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15983) | [Repo](https://github.com/libozhu03/TRACE) |
-| **P2 · Relevant** | **TokenStream: Multi-Subject Personalized Video Generation with Token-wise LoRA and Guided Attention** | arXiv 2026 | video generation / parameter-efficient adaptation | [Link](https://arxiv.org/abs/2611.16897) | — |
-| **P2 · Relevant** | **ThermalSplat: Generalizable Pose-Free Gaussian Splatting for Sparse-View Thermal 3D Reconstruction** | arXiv 2026 | quantization / sparsity / pruning | [Link](https://arxiv.org/abs/2611.15435) | — |
-| **P1 · Watch** | **TaoMate-HD: Progressive-Resolution Autoregressive Audio-Video Generation** | arXiv 2026 | streaming video generation / progressive resolution | [Link](https://arxiv.org/abs/2611.03394) | — |
-| **P2 · Relevant** | **Stage-wise Lineage-aware Dropout for Sparse-View 3D Gaussian Splatting** | arXiv 2026 | 3dgs-regularization | [Link](https://arxiv.org/abs/2611.17752) | — |
-| **P0 · Strong** | **SQuad: Sub-Quadratic Attention Distillation for Efficient Video Generation** | Fresh / preprint | video generation acceleration / efficient attention | [Link](https://arxiv.org/abs/2608.16585) | — |
-| **P2 · Relevant** | **SPSC: Zero-Shot Cross-Subject EEG-to-Image Reconstruction via Semantic Preservation and Subspace Calibration** | arXiv 2026 | multimodal/MLLM serving | [Link](https://arxiv.org/abs/2611.09380) | — |
-| **P2 · Relevant** | **Spaghetti Splatting: Differentiating Curvilinear Dirac Masses via Convolution** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.12716) | — |
-| **P2 · Relevant** | **SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables** | arXiv 2026 | physical_ai_text_to_3d_generation | [Link](https://arxiv.org/abs/2611.11087) | — |
-| **P2 · Relevant** | **SketchBloom: Training-Free Vector Sketch Outpainting with Stroke-Level Style Control** | arXiv 2026 | training_free_image_generation | [Link](https://arxiv.org/abs/2611.00245) | — |
-| **P1 · Watch** | **SHIN: Scalable Hierarchy for INcremental 3D Gaussian Splatting** | arXiv 2026 | 3dgs_scalable_hierarchical_representation | [Link](https://arxiv.org/abs/2611.10652) | — |
-| **P2 · Relevant** | **SHield: Watermarking 4D Gaussian Splatting via Spherical Harmonic Coefficient Perturbation** | arXiv 2026 | video/image generation acceleration;security | [Link](https://arxiv.org/abs/2611.01162) | — |
-| **P0 · Strong** | **SFA: A Statistical Physics-Inspired Diffusion Transformer for Efficient and High-Quality Image Generation** | arXiv 2026 | Diffusion acceleration / efficient attention | [Link](https://arxiv.org/abs/2611.00027) | — |
-| **P0 · Strong** | **Semantically Aligned KV Cache Compression for Efficient Agentic Autoregressive Video Generation** | arXiv 2026 | Autoregressive video generation / semantic KV-cache compression | [Link](https://arxiv.org/abs/2611.11452) | — |
-| **P2 · Relevant** | **SceneAgent: A Multi-Agent Framework for Portable Game Scene Generation** | arXiv 2026 | reusable_agent_scene_generation | [Link](https://arxiv.org/abs/2611.17821) | — |
-| **P0 · Strong** | **SCARF: A Scene-Adaptive Depth-Guided G-3DGS Encoder Accelerator with Semantic Reuse and Fused Dataflow** | arXiv 2026 | 3DGS acceleration / scene-adaptive dataflow | [Link](https://arxiv.org/abs/2611.02365) | — |
-| **P2 · Relevant** | **Running a 20B Video Diffusion Transformer on Consumer Hardware: A Deployment and Measurement Report for MiniMax H3 on Apple Silicon** | arXiv 2026 | video generation acceleration;edge deployment | [Link](https://arxiv.org/abs/2611.00843) | — |
-| **P0 · Strong** | **ReelCache: An Efficient KV Cache Compression and Management System for Multi-Round Video Generation** | arXiv 2026 | video generation acceleration / KV cache | [Link](https://arxiv.org/abs/2611.09973) | — |
-| **P2 · Relevant** | **ReactWorld: Structuring Interaction Responses for Embodied Video Generation** | arXiv 2026 | llm_serving;gen;physical | [Link](https://arxiv.org/abs/2611.06120) | — |
-| **P2 · Relevant** | **Quo Vadis, Driving Scene Reconstruction? Occlusion-Aware Gaussian Densification** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.06273) | — |
 | **P1 · Watch** | **Prepare Lighter and Faster for Open-Vocabulary Queries: A Query-Wise 3D Segmenter for Gaussian Splatting** | arXiv 2026 | efficient_open_vocabulary_3dgs_segmentation | [Link](https://arxiv.org/abs/2611.19429) | — |
-| **P2 · Relevant** | **Point Dynamics as Proxy for Robotic World Models** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.25946) | — |
-| **P2 · Relevant** | **Plant Orbiter: 3D Plant Reconstruction and Generation with Video Diffusion Orbit Cameras and 3D Gaussian Splatting** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.12739) | — |
-| **P2 · Relevant** | **PhysOPSD: Code as Privilege for Physically Plausible Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2611.12411) | — |
-| **P2 · Relevant** | **Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04493) | — |
-| **P0 · Strong** | **Phantom: Temporal Caching for Diffusion Models** | arXiv 2026 | quant;sparse;gen | [Link](https://arxiv.org/abs/2611.06019) | — |
-| **P2 · Relevant** | **PATTS: Parallel-Aware Test-Time Scaling for Thought-Image Generation in Multimodal Discrete Diffusion LLMs** | arXiv 2026 | multimodal_diffusion_test_time_scaling | [Link](https://arxiv.org/abs/2611.04948) | — |
-| **P0 · Strong** | **PAM-Mamba - Efficient Dense Action Detection using Mamba** | arXiv 2026 | video/image generation acceleration;efficient attention | [Link](https://arxiv.org/abs/2611.00423) | — |
-| **P0 · Strong** | **OneReel: Efficient Multi-Scene Video Generation with Scene-Structured Attention** | arXiv 2026 | Multi-scene video generation / scene-structured sparse attention | [Link](https://arxiv.org/abs/2611.10594) | — |
-| **P2 · Relevant** | **OmniOPD: Stable On-Policy Distillation for Joint Audio-Video Generation** | arXiv 2026 | multimodal/MLLM serving; video/image generation acceleration | [Link](https://arxiv.org/abs/2611.02803) | — |
-| **P2 · Relevant** | **Neural Render Proxies for Interactive and Differentiable Lighting** | arXiv 2026 | neural rendering | [Link](https://arxiv.org/abs/2611.17185) | — |
-| **P2 · Relevant** | **NatureFusion: Rethinking Infrared and Visible Image Fusion as Natural Complementary Enhancement** | Fresh / preprint | video and image generation acceleration | [Link](https://arxiv.org/abs/2611.01607) | — |
-| **P0 · Strong** | **NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation** | arXiv 2026 | kv;quant;gen | [Link](https://arxiv.org/abs/2611.06377) | — |
-| **P0 · Strong** | **MPEG-Diffusion: Mixed-Resolution Video Generation** | arXiv 2026 | video_diffusion_acceleration | [Link](https://arxiv.org/abs/2611.12069) | — |
-| **P1 · Watch** | **Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.12319) | — |
-| **P2 · Relevant** | **METRIC-GS: Selective Metric-Scale Estimation for 3D Gaussian Splatting** | arXiv 2026 | adjacent_ml_research:cs.CV | [Link](https://arxiv.org/abs/2611.06020) | — |
-| **P2 · Relevant** | **Mem2Fair: Online Fairness Control for Text-to-Video Generation via Fair Memory** | arXiv 2026 | Text-to-video runtime and memory | [Link](https://arxiv.org/abs/2611.19215) | — |
-| **P0 · Strong** | **MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs** | arXiv 2026 | GPU kernel / DSL / compilers | [Link](https://arxiv.org/abs/2611.15153) | — |
-| **P0 · Strong** | **Magnitude-Direction Decoupling for Fast Video Generation with Flow Matching Models** | Fresh / preprint | video generation acceleration / flow matching | [Link](https://arxiv.org/abs/2608.17695) | — |
-| **P2 · Relevant** | **LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis** | arXiv 2026 | kv;gen | [Link](https://arxiv.org/abs/2611.06856) | — |
-| **P0 · Strong** | **LinCa: Accelerating Diffusion Models via Learnable Decomposed Feature Caching** | Fresh / preprint | diffusion/video generation acceleration / feature caching | [Link](https://arxiv.org/abs/2608.17973) | — |
-| **P1 · Watch** | **Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation** | arXiv 2026 | Autoregressive video KV-cache management | [Link](https://arxiv.org/abs/2611.01858) | — |
-| **P0 · Strong** | **InstaGen: Group-Shared Importance Sampling for Fast Video Generation** | arXiv 2026 | video_generation_sparse_attention_acceleration | [Link](https://arxiv.org/abs/2611.08610) | — |
-| **P1 · Watch** | **Householder Motion Embedding: Noise Modulation for Motion-Controllable Video Generation** | arXiv 2026 | Video generation / efficient motion control | [Link](https://arxiv.org/abs/2611.07294) | — |
-| **P2 · Relevant** | **HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks** | arXiv 2026 | physical_ai_industrial_robot_simulation | [Link](https://arxiv.org/abs/2611.11789) | — |
-| **P2 · Relevant** | **HiVE-VQA: Hierarchical Interaction via Volumetric Embedding for Video Quality Assessment** | arXiv 2026 | video model efficiency | [Link](https://arxiv.org/abs/2611.17146) | — |
-| **P0 · Strong** | **GSPIM: A Temporal-Locality-Aware 4DGS Accelerator for PIM-Enabled Edge Devices** | arXiv 2026 | image_video_generation_acceleration | [Link](https://arxiv.org/abs/2611.04804) | — |
-| **P2 · Relevant** | **GSCV++: Lightweight 3D Gaussian Splatting Sequence Compression via Standard Video Codecs** | arXiv 2026 | 3dgs_sequence_compression | [Link](https://arxiv.org/abs/2611.05359) | — |
-| **P0 · Strong** | **GenRouter: Unified Workflow Routing for Agentic Image Generation** | Fresh / preprint | agentic image generation / workflow routing / inference efficiency | [Link](https://arxiv.org/abs/2608.16721) | — |
-| **P2 · Relevant** | **GEMOR-GS: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM** | arXiv 2026 | 3D Gaussian-splatting SLAM and robot relocalization | [Link](https://arxiv.org/abs/2611.13528) | — |
 | **P2 · Relevant** | **GameWM: Toward Next-Generation Video Games with Interaction-Centric World Models** | arXiv 2026 | interactive_video_world_model_system | [Link](https://arxiv.org/abs/2611.19247) | — |
-| **P0 · Strong** | **G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation** | arXiv 2026 | Compressed discrete autoregressive image generation | [Link](https://arxiv.org/abs/2611.13004) | — |
-| **P2 · Relevant** | **From Video to Digital Twin: An Exploratory Study of World Models and Gaussian Splatting on In-the-Wild Video** | arXiv 2026 | Physical AI / video-to-digital-twin and 3D Gaussian Splatting | [Link](https://arxiv.org/abs/2611.10013) | — |
-| **P2 · Relevant** | **From Tokens to Trajectories: Parameter-Efficient Continuous Adaptation of Unified Multimodal Models** | arXiv 2026 | Continuous rectified-flow generation for unified multimodal models | [Link](https://arxiv.org/abs/2611.05451) | — |
-| **P2 · Relevant** | **From Seeing to Remembering: Brain-Informed Agentic Text-to-Video Generation for Enhancing Memorability** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15107) | — |
-| **P0 · Strong** | **From Local Mismatch to Global Impact: Optimizing Cache Reuse Policy for Efficient Diffusion** | Fresh / preprint | diffusion cache policy / video-image generation acceleration | [Link](https://arxiv.org/abs/2608.13043) | — |
-| **P1 · Watch** | **Four-Step Text-Bearing Image Generation via Distillation with Local Response Regularization and Teacher-Guided Training** | arXiv 2026 | image_generation_acceleration;DiT;distillation | [Link](https://arxiv.org/abs/2611.12042) | — |
-| **P2 · Relevant** | **FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video** | arXiv 2026 | world_action_scene_flow | [Link](https://arxiv.org/abs/2611.05062) | — |
-| **P2 · Relevant** | **FilmTogether: Cinematic Video Generation from Low-Cost Inputs** | arXiv 2026 | cinematic video-generation dataset and dual-memory adapter | [Link](https://arxiv.org/abs/2611.00899) | — |
-| **P0 · Strong** | **FastGRT: Accelerating Training of 3D Gaussian Ray Tracing** | arXiv 2026 | 3d_gaussian_ray_tracing_acceleration | [Link](https://arxiv.org/abs/2611.11586) | — |
-| **P1 · Watch** | **EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL** | arXiv 2026 | video_generation_rl_reward_optimization | [Link](https://arxiv.org/abs/2611.06518) | — |
-| **P1 · Watch** | **Emo-LiveSync: Real-Time Universal Lip Synchronization with Explicit Emotion Control** | arXiv 2026 | real_time_video_generation_acceleration | [Link](https://arxiv.org/abs/2611.09074) | — |
-| **P2 · Relevant** | **DPGS-SLAM: Diffusion-Prior and Provenance-Aware Monocular Gaussian Splatting SLAM for Dynamic Visual Sensing** | arXiv 2026 | visual_SLAM;diffusion;3D_Gaussian_splatting | [Link](https://arxiv.org/abs/2611.12038) | — |
-| **P0 · Strong** | **dKV Forcing: Separating Generation and Memory Representations through a Differentiable KV Cache** | arXiv 2026 | video/image generation;KV cache;efficient training | [Link](https://arxiv.org/abs/2611.01648) | — |
-| **P2 · Relevant** | **Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion** | arXiv 2026 | autoregressive_video_diffusion | [Link](https://arxiv.org/abs/2611.02822) | — |
-| **P2 · Relevant** | **Deterministic, Reproducible Inference in Exact Integer Arithmetic, and Verifiable Distributed Inference as Its Consequence** | arXiv 2026 | Exact-integer model runtime and verifiable distributed inference | [Link](https://arxiv.org/abs/2611.13730) | — |
-| **P2 · Relevant** | **D\'ecoupage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation** | arXiv 2026 | long_form_audio_video_generation | [Link](https://arxiv.org/abs/2611.18866) | — |
-| **P2 · Relevant** | **Content-Preserving Principal Feature Blending for Training-Free Style Personalization** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2611.00683) | — |
-| **P2 · Relevant** | **CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models** | arXiv | video generation and 3D world representations; low-priority adjacent work | [Link](https://arxiv.org/abs/2611.15602) | — |
-| **P0 · Strong** | **CLiS: Plug-and-Play Attention Acceleration for Video Diffusion on TPUs via Certified Stabilization** | arXiv 2026 | video/image generation acceleration;efficient attention;TPU | [Link](https://arxiv.org/abs/2611.00444) | — |
-| **P2 · Relevant** | **Chronos: Sequential Identity-Preserving Video Generation by Temporal Anchoring** | arXiv 2026 | Video generation / temporal consistency | [Link](https://arxiv.org/abs/2611.05893) | — |
+| **P2 · Relevant** | **Mem2Fair: Online Fairness Control for Text-to-Video Generation via Fair Memory** | arXiv 2026 | Text-to-video runtime and memory | [Link](https://arxiv.org/abs/2611.19215) | — |
+| **P2 · Relevant** | **Vessel2Brain: Edge-Aware Multi-Scale Flow Matching for 3D Brain Image Generation from Vessel Masks** | arXiv 2026 | 3d-flow-matching-generation | [Link](https://arxiv.org/abs/2611.17919) | — |
 | **P2 · Relevant** | **CardioTrace: Motion-Aware Cine Synthesis via Coupled Tracing and Segmentation** | arXiv 2026 | motion-aware-cine-synthesis | [Link](https://arxiv.org/abs/2611.17909) | — |
+| **P2 · Relevant** | **SceneAgent: A Multi-Agent Framework for Portable Game Scene Generation** | arXiv 2026 | reusable_agent_scene_generation | [Link](https://arxiv.org/abs/2611.17821) | — |
+| **P2 · Relevant** | **Stage-wise Lineage-aware Dropout for Sparse-View 3D Gaussian Splatting** | arXiv 2026 | 3dgs-regularization | [Link](https://arxiv.org/abs/2611.17752) | — |
+| **P2 · Relevant** | **Neural Render Proxies for Interactive and Differentiable Lighting** | arXiv 2026 | neural rendering | [Link](https://arxiv.org/abs/2611.17185) | — |
+| **P2 · Relevant** | **HiVE-VQA: Hierarchical Interaction via Volumetric Embedding for Video Quality Assessment** | arXiv 2026 | video model efficiency | [Link](https://arxiv.org/abs/2611.17146) | — |
+| **P2 · Relevant** | **VBot Exo2Ego Policy: Lightweight Data Collection and Exocentric-to-Egocentric Video Generation** | arXiv 2026 | video generation; Physical-AI data | [Link](https://arxiv.org/abs/2611.16417) | — |
+| **P0 · Strong** | **TRACE: Trajectory Synchronization for Training-Free Resolution Extension in Video Generation** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15983) | [Repo](https://github.com/libozhu03/TRACE) |
+| **P2 · Relevant** | **WaveFlow-UIE: A Single-Pipeline Wavelet-Domain Flow Model for Efficient Underwater Image Restoration** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15457) | — |
+| **P2 · Relevant** | **ThermalSplat: Generalizable Pose-Free Gaussian Splatting for Sparse-View Thermal 3D Reconstruction** | arXiv 2026 | quantization / sparsity / pruning | [Link](https://arxiv.org/abs/2611.15435) | — |
+| **P0 · Strong** | **MatrixSplat: Matrix-Parallel and Feature-Scalable 3D Gaussian Splatting Rendering on GPUs** | arXiv 2026 | GPU kernel / DSL / compilers | [Link](https://arxiv.org/abs/2611.15153) | — |
+| **P2 · Relevant** | **From Seeing to Remembering: Brain-Informed Agentic Text-to-Video Generation for Enhancing Memorability** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15107) | — |
+| **P2 · Relevant** | **Deterministic, Reproducible Inference in Exact Integer Arithmetic, and Verifiable Distributed Inference as Its Consequence** | arXiv 2026 | Exact-integer model runtime and verifiable distributed inference | [Link](https://arxiv.org/abs/2611.13730) | — |
+| **P2 · Relevant** | **GEMOR-GS: Global Extrinsic-calibration-refined Mapping and Online Relocalization for 3D Gaussian-Splatting SLAM** | arXiv 2026 | 3D Gaussian-splatting SLAM and robot relocalization | [Link](https://arxiv.org/abs/2611.13528) | — |
+| **P1 · Watch** | **AdjointFlow: Accelerating Scientific Inverse Problems with Physics-Based Transport** | arXiv 2026 | Physics-informed flow transport for faster scientific inverse-problem inference | [Link](https://arxiv.org/abs/2611.13389) | — |
+| **P2 · Relevant** | **Plant Orbiter: 3D Plant Reconstruction and Generation with Video Diffusion Orbit Cameras and 3D Gaussian Splatting** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.12739) | — |
+| **P2 · Relevant** | **Spaghetti Splatting: Differentiating Curvilinear Dirac Masses via Convolution** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.12716) | — |
+| **P2 · Relevant** | **PhysOPSD: Code as Privilege for Physically Plausible Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2611.12411) | — |
+| **P1 · Watch** | **Mitigating SM-Level Load Imbalance in 3D Gaussian Splatting on GPUs** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.12319) | — |
+| **P1 · Watch** | **Four-Step Text-Bearing Image Generation via Distillation with Local Response Regularization and Teacher-Guided Training** | arXiv 2026 | image_generation_acceleration;DiT;distillation | [Link](https://arxiv.org/abs/2611.12042) | — |
+| **P2 · Relevant** | **DPGS-SLAM: Diffusion-Prior and Provenance-Aware Monocular Gaussian Splatting SLAM for Dynamic Visual Sensing** | arXiv 2026 | visual_SLAM;diffusion;3D_Gaussian_splatting | [Link](https://arxiv.org/abs/2611.12038) | — |
+| **P2 · Relevant** | **UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction** | arXiv 2026 | 3D_reconstruction;Gaussian_splatting;medical_imaging | [Link](https://arxiv.org/abs/2611.11951) | — |
+| **P1 · Watch** | **ACROSSVAM3.0: Resource-Bounded 4D Scene Construction and Adaptive Surface Association** | arXiv 2026 | resource_bounded_4d_scene_generation_pipeline | [Link](https://arxiv.org/abs/2611.11825) | — |
+| **P2 · Relevant** | **HolidayFactory 1.0: Simulating, Generating, and Evaluating Industrial Robot Tasks** | arXiv 2026 | physical_ai_industrial_robot_simulation | [Link](https://arxiv.org/abs/2611.11789) | — |
+| **P0 · Strong** | **FastGRT: Accelerating Training of 3D Gaussian Ray Tracing** | arXiv 2026 | 3d_gaussian_ray_tracing_acceleration | [Link](https://arxiv.org/abs/2611.11586) | — |
+| **P0 · Strong** | **G-STAR: Group-Scaled Token Capacity for Deeply Compressed Autoregressive Generation** | arXiv 2026 | Compressed discrete autoregressive image generation | [Link](https://arxiv.org/abs/2611.13004) | — |
+| **P0 · Strong** | **Semantically Aligned KV Cache Compression for Efficient Agentic Autoregressive Video Generation** | arXiv 2026 | Autoregressive video generation / semantic KV-cache compression | [Link](https://arxiv.org/abs/2611.11452) | — |
+| **P2 · Relevant** | **SoftPAT3D: Physics-Augmented Text-to-3D Scene Generation with Deformables** | arXiv 2026 | physical_ai_text_to_3d_generation | [Link](https://arxiv.org/abs/2611.11087) | — |
+| **P1 · Watch** | **SHIN: Scalable Hierarchy for INcremental 3D Gaussian Splatting** | arXiv 2026 | 3dgs_scalable_hierarchical_representation | [Link](https://arxiv.org/abs/2611.10652) | — |
+| **P2 · Relevant** | **VAComp: View-Aware Full Projector Compensation** | arXiv 2026 | single_pass_view_aware_projector_compensation | [Link](https://arxiv.org/abs/2611.10637) | — |
+| **P0 · Strong** | **OneReel: Efficient Multi-Scene Video Generation with Scene-Structured Attention** | arXiv 2026 | Multi-scene video generation / scene-structured sparse attention | [Link](https://arxiv.org/abs/2611.10594) | — |
+| **P2 · Relevant** | **Anatomy-Preserving Unpaired Medical Image Translation via Shared Latent Anchoring** | arXiv 2026 | conditional_flow_medical_image_translation | [Link](https://arxiv.org/abs/2611.10236) | — |
+| **P2 · Relevant** | **Video-Coder: Reinforcing Agentic Coding for Video Generation** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2611.09894) | — |
+| **P2 · Relevant** | **SPSC: Zero-Shot Cross-Subject EEG-to-Image Reconstruction via Semantic Preservation and Subspace Calibration** | arXiv 2026 | multimodal/MLLM serving | [Link](https://arxiv.org/abs/2611.09380) | — |
+| **P1 · Watch** | **Emo-LiveSync: Real-Time Universal Lip Synchronization with Explicit Emotion Control** | arXiv 2026 | real_time_video_generation_acceleration | [Link](https://arxiv.org/abs/2611.09074) | — |
+| **P2 · Relevant** | **Align3D: Image-Structure Co-Aligned 3D Scene Generation with Observability-Aware Fidelity-Preserving Guidance** | arXiv 2026 | 3d_scene_diffusion_generation | [Link](https://arxiv.org/abs/2611.08861) | — |
+| **P0 · Strong** | **InstaGen: Group-Shared Importance Sampling for Fast Video Generation** | arXiv 2026 | video_generation_sparse_attention_acceleration | [Link](https://arxiv.org/abs/2611.08610) | — |
+| **P2 · Relevant** | **XM4D: 4D Reconstruction through Certifiable Geometric Optimization** | arXiv 2026 | GPU-accelerated 4D reconstruction and Gaussian splatting | [Link](https://arxiv.org/abs/2611.07902) | — |
+| **P1 · Watch** | **WeLM-Image: A Unified Image Generation Model towards Visual Intelligence** | arXiv 2026 | 图像生成 / MoE与少步MeanFlow | [Link](https://arxiv.org/abs/2611.07392) | — |
+| **P1 · Watch** | **Householder Motion Embedding: Noise Modulation for Motion-Controllable Video Generation** | arXiv 2026 | Video generation / efficient motion control | [Link](https://arxiv.org/abs/2611.07294) | — |
+| **P2 · Relevant** | **Wide View Synthesis from Overlapping Perspective Cameras in Autonomous Driving** | arXiv 2026 | 3DGS and autonomous-driving view synthesis | [Link](https://arxiv.org/abs/2611.07081) | — |
+| **P2 · Relevant** | **LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis** | arXiv 2026 | kv;gen | [Link](https://arxiv.org/abs/2611.06856) | — |
+| **P1 · Watch** | **EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL** | arXiv 2026 | video_generation_rl_reward_optimization | [Link](https://arxiv.org/abs/2611.06518) | — |
+| **P2 · Relevant** | **TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics** | arXiv 2026 | physical_ai_runtime | [Link](https://arxiv.org/abs/2611.06442) | — |
+| **P0 · Strong** | **NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation** | arXiv 2026 | kv;quant;gen | [Link](https://arxiv.org/abs/2611.06377) | — |
+| **P2 · Relevant** | **Quo Vadis, Driving Scene Reconstruction? Occlusion-Aware Gaussian Densification** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.06273) | — |
+| **P2 · Relevant** | **METRIC-GS: Selective Metric-Scale Estimation for 3D Gaussian Splatting** | arXiv 2026 | adjacent_ml_research:cs.CV | [Link](https://arxiv.org/abs/2611.06020) | — |
+| **P0 · Strong** | **Phantom: Temporal Caching for Diffusion Models** | arXiv 2026 | quant;sparse;gen | [Link](https://arxiv.org/abs/2611.06019) | — |
+| **P2 · Relevant** | **Chronos: Sequential Identity-Preserving Video Generation by Temporal Anchoring** | arXiv 2026 | Video generation / temporal consistency | [Link](https://arxiv.org/abs/2611.05893) | — |
+| **P2 · Relevant** | **GSCV++: Lightweight 3D Gaussian Splatting Sequence Compression via Standard Video Codecs** | arXiv 2026 | 3dgs_sequence_compression | [Link](https://arxiv.org/abs/2611.05359) | — |
+| **P2 · Relevant** | **From Tokens to Trajectories: Parameter-Efficient Continuous Adaptation of Unified Multimodal Models** | arXiv 2026 | Continuous rectified-flow generation for unified multimodal models | [Link](https://arxiv.org/abs/2611.05451) | — |
+| **P2 · Relevant** | **FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video** | arXiv 2026 | world_action_scene_flow | [Link](https://arxiv.org/abs/2611.05062) | — |
+| **P2 · Relevant** | **PATTS: Parallel-Aware Test-Time Scaling for Thought-Image Generation in Multimodal Discrete Diffusion LLMs** | arXiv 2026 | multimodal_diffusion_test_time_scaling | [Link](https://arxiv.org/abs/2611.04948) | — |
+| **P2 · Relevant** | **Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling** | arXiv 2026 | video-generation multimodal understanding and control stack | [Link](https://arxiv.org/abs/2611.04916) | — |
+| **P0 · Strong** | **GSPIM: A Temporal-Locality-Aware 4DGS Accelerator for PIM-Enabled Edge Devices** | arXiv 2026 | image_video_generation_acceleration | [Link](https://arxiv.org/abs/2611.04804) | — |
+| **P2 · Relevant** | **Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04493) | — |
+| **P1 · Watch** | **TaoMate-HD: Progressive-Resolution Autoregressive Audio-Video Generation** | arXiv 2026 | streaming video generation / progressive resolution | [Link](https://arxiv.org/abs/2611.03394) | — |
+| **P2 · Relevant** | **VideoEditor-MoE: Scaling Complex Video Editing with Mixture of Experts** | arXiv 2026 | video_generation | [Link](https://arxiv.org/abs/2611.03043) | — |
+| **P2 · Relevant** | **Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion** | arXiv 2026 | autoregressive_video_diffusion | [Link](https://arxiv.org/abs/2611.02822) | — |
+| **P2 · Relevant** | **OmniOPD: Stable On-Policy Distillation for Joint Audio-Video Generation** | arXiv 2026 | multimodal/MLLM serving; video/image generation acceleration | [Link](https://arxiv.org/abs/2611.02803) | — |
+| **P0 · Strong** | **SCARF: A Scene-Adaptive Depth-Guided G-3DGS Encoder Accelerator with Semantic Reuse and Fused Dataflow** | arXiv 2026 | 3DGS acceleration / scene-adaptive dataflow | [Link](https://arxiv.org/abs/2611.02365) | — |
+| **P1 · Watch** | **Learning-to-Memorize: Dynamic Context Management for Long-Horizon Autoregressive Video Generation** | arXiv 2026 | Autoregressive video KV-cache management | [Link](https://arxiv.org/abs/2611.01858) | — |
+| **P0 · Strong** | **dKV Forcing: Separating Generation and Memory Representations through a Differentiable KV Cache** | arXiv 2026 | video/image generation;KV cache;efficient training | [Link](https://arxiv.org/abs/2611.01648) | — |
+| **P2 · Relevant** | **SHield: Watermarking 4D Gaussian Splatting via Spherical Harmonic Coefficient Perturbation** | arXiv 2026 | video/image generation acceleration;security | [Link](https://arxiv.org/abs/2611.01162) | — |
+| **P2 · Relevant** | **FilmTogether: Cinematic Video Generation from Low-Cost Inputs** | arXiv 2026 | cinematic video-generation dataset and dual-memory adapter | [Link](https://arxiv.org/abs/2611.00899) | — |
+| **P0 · Strong** | **Wave Forcing: Towards Speed-of-Light Streaming Video Generation** | arXiv 2026 | video/image generation acceleration;distributed inference;KV cache | [Link](https://arxiv.org/abs/2611.00859) | — |
+| **P2 · Relevant** | **Running a 20B Video Diffusion Transformer on Consumer Hardware: A Deployment and Measurement Report for MiniMax H3 on Apple Silicon** | arXiv 2026 | video generation acceleration;edge deployment | [Link](https://arxiv.org/abs/2611.00843) | — |
+| **P2 · Relevant** | **UniCaMo: Unified Camera and Motion Control for Video Diffusion Models** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2611.00810) | — |
+| **P2 · Relevant** | **Content-Preserving Principal Feature Blending for Training-Free Style Personalization** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2611.00683) | — |
+| **P0 · Strong** | **ReelCache: An Efficient KV Cache Compression and Management System for Multi-Round Video Generation** | arXiv 2026 | video generation acceleration / KV cache | [Link](https://arxiv.org/abs/2611.09973) | — |
+| **P2 · Relevant** | **3D Neural Rendering for Automated Ultrasonic Laser Scans** | arXiv 2026 | Physical AI;3D neural rendering | [Link](https://arxiv.org/abs/2611.00527) | — |
+| **P0 · Strong** | **CLiS: Plug-and-Play Attention Acceleration for Video Diffusion on TPUs via Certified Stabilization** | arXiv 2026 | video/image generation acceleration;efficient attention;TPU | [Link](https://arxiv.org/abs/2611.00444) | — |
+| **P0 · Strong** | **PAM-Mamba - Efficient Dense Action Detection using Mamba** | arXiv 2026 | video/image generation acceleration;efficient attention | [Link](https://arxiv.org/abs/2611.00423) | — |
+| **P2 · Relevant** | **SketchBloom: Training-Free Vector Sketch Outpainting with Stroke-Level Style Control** | arXiv 2026 | training_free_image_generation | [Link](https://arxiv.org/abs/2611.00245) | — |
+| **P0 · Strong** | **Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation** | arXiv 2026 | video/image generation acceleration; diffusion/flow acceleration | [Link](https://arxiv.org/abs/2610.42031) | — |
+| **P0 · Strong** | **Optimizing Stochastic Policy Geometry for Few-Step Flow Reinforcement Learning** | arXiv 2026 | diffusion/flow acceleration; image/video generation | [Link](https://arxiv.org/abs/2610.41949) | — |
+| **P2 · Relevant** | **Learning to Interact and Direct: Co-Evolving Video Director Agents** | arXiv 2026 | video/image generation; efficient agent systems | [Link](https://arxiv.org/abs/2610.41865) | — |
+| **P2 · Relevant** | **AuroraWorld: Structured 4D World Modeling for Exo-to-Ego Video Generation in Robot Manipulation** | arXiv 2026 | Physical AI;world models;video generation | [Link](https://arxiv.org/abs/2611.00177) | — |
+| **P2 · Relevant** | **TADP: Dual-Branch Temporally Adaptive Differential Privacy for Expression-Aware Video Anonymization** | arXiv 2026 | video/image generation; privacy-preserving inference | [Link](https://arxiv.org/abs/2610.41642) | — |
+| **P1 · Watch** | **DrawSplat: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction** | arXiv 2026 | 3DGS/SLAM; efficient perception; Physical AI | [Link](https://arxiv.org/abs/2610.41602) | — |
+| **P2 · Relevant** | **Scout-Refine-Correct: Teaching Flow Models to Refine Their Own Samples** | arXiv 2026 | diffusion/flow acceleration; image generation | [Link](https://arxiv.org/abs/2610.41598) | — |
+| **P2 · Relevant** | **TACO: Trajectory-Aware Curvature Observation for Memorization Localization and Mitigation in Diffusion Models** | arXiv 2026 | diffusion/image generation | [Link](https://arxiv.org/abs/2610.41520) | — |
+| **P0 · Strong** | **WorldBridge: Bridging Video and Action for Task Generalization in World Action Models** | arXiv 2026 | VLA/WAM/Physical AI; action-head/flow/diffusion | [Link](https://arxiv.org/abs/2610.40748) | — |
+| **P1 · Watch** | **Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement** | arXiv 2026 | llm_serving,gen,agent,physical | [Link](https://arxiv.org/abs/2610.40191) | — |
+| **P2 · Relevant** | **Greenscapes: Optimized Vegetation Configurations in Cities** | arXiv 2026 | multimodal generation; 3D scene generation | [Link](https://arxiv.org/abs/2610.40007) | — |
+| **P2 · Relevant** | **ACD-GS: Asymmetric Curvature-aware Densification for 3D Gaussian Splatting** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2610.39399) | — |
+| **P2 · Relevant** | **Efficient Covariance-Aware Vicinal Latent Diffusion for Continuous Conditional Image Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39277) | — |
+| **P2 · Relevant** | **Seeing and Imagining as One: Unified Video Generation and 4D Perception for Embodied World Modeling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39232) | — |
+| **P2 · Relevant** | **VEvo-Harness: Causally-Guarded Self-Evolving Harness for Agentic Image Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39158) | — |
+| **P2 · Relevant** | **Self-Consistency Geometry Injection for Multi-view Consistent Image Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38518) | — |
+| **P0 · Strong** | **Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction** | arXiv 2026 | 3dgs_rendering_acceleration | [Link](https://arxiv.org/abs/2610.37668) | — |
+| **P1 · Watch** | **MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices** | arXiv 2026 | gen,edge | [Link](https://arxiv.org/abs/2610.37599) | — |
+| **P1 · Watch** | **ReferStream: Interactive Subject Injection for Streaming Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.37566) | — |
+| **P0 · Strong** | **LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.36853) | — |
+| **P1 · Watch** | **TAPESTRY: A Single Backbone for Video Generation and Robot Control** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2610.36823) | — |
+| **P2 · Relevant** | **Confident First, Reflective Second: Reinforcement Learning of Confidence-Preserving Reflection for Video Understanding** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36467) | — |
+| **P1 · Watch** | **SG^2SLAM: Spatial Geometry-Informed 3D Gaussian Splatting SLAM for Monocular Outdoor Navigation** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36312) | — |
+| **P0 · Strong** | **Beyond the Estimate: Wiener-Informed Decoding for Easier Training of Pixel-Space Flow Models** | arXiv 2026 | diffusion/flow acceleration;video/image generation | [Link](https://arxiv.org/abs/2610.36192) | — |
+| **P2 · Relevant** | **PrinGS: Privacy Preservation in Gaussian Splatting** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36168) | — |
+| **P2 · Relevant** | **A four-view smartphone video dataset of a robot-held flexible strip, with camera poses and a 3D LaGSplat baseline** | arXiv 2026 | robotic_3dgs_world_model_adjacent | [Link](https://arxiv.org/abs/2611.09959) | — |
+| **P2 · Relevant** | **Robot-Aligned 3D Gaussian Splatting for Precise Reaching with Wrist-Camera VLA Policies** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35626) | — |
+| **P2 · Relevant** | **Temporal Slice Learning for AI-Generated Video Detection with 400$\times$ Fewer FLOPs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35148) | — |
+| **P2 · Relevant** | **DUET4D: Self-Corrective Coupled Guidance for Sparse-View 4D Reconstruction** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35002) | — |
+| **P1 · Watch** | **ToDoPro: Faster and Better Reference-Based Generation: Early Token Reduction via Downsampled Self-Probing** | arXiv 2026 | sparse,gen | [Link](https://arxiv.org/abs/2610.34782) | — |
+| **P2 · Relevant** | **ParetoGS: High-Quality Continuous-Budget 3D Gaussian Splatting with Sparse Adapted Anchors** | arXiv 2026 | 3DGS acceleration | [Link](https://arxiv.org/abs/2610.34235) | — |
+| **P1 · Watch** | **BoundedGS: Memory-Efficient High-Resolution Training for 3D Gaussian Splatting** | arXiv 2026 | 3DGS acceleration | [Link](https://arxiv.org/abs/2610.34233) | — |
+| **P2 · Relevant** | **TrackTok: Object-Centric Video Tokenization with Semantically Persistent Tokens** | arXiv 2026 | Video generation acceleration | [Link](https://arxiv.org/abs/2610.33857) | — |
+| **P2 · Relevant** | **X-World 1.6: Building Controllable Virtual Cities with World Models** | arXiv 2026 | Physical AI;world models;video generation | [Link](https://arxiv.org/abs/2611.00596) | — |
+| **P2 · Relevant** | **UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation** | arXiv | multimodal generation; hybrid attention; low-priority architecture work | [Link](https://arxiv.org/abs/2611.16517) | — |
+| **P2 · Relevant** | **TokenStream: Multi-Subject Personalized Video Generation with Token-wise LoRA and Guided Attention** | arXiv 2026 | video generation / parameter-efficient adaptation | [Link](https://arxiv.org/abs/2611.16897) | — |
+| **P0 · Strong** | **SQuad: Sub-Quadratic Attention Distillation for Efficient Video Generation** | Fresh / preprint | video generation acceleration / efficient attention | [Link](https://arxiv.org/abs/2608.16585) | — |
+| **P0 · Strong** | **SFA: A Statistical Physics-Inspired Diffusion Transformer for Efficient and High-Quality Image Generation** | arXiv 2026 | Diffusion acceleration / efficient attention | [Link](https://arxiv.org/abs/2611.00027) | — |
+| **P2 · Relevant** | **ReactWorld: Structuring Interaction Responses for Embodied Video Generation** | arXiv 2026 | llm_serving;gen;physical | [Link](https://arxiv.org/abs/2611.06120) | — |
+| **P2 · Relevant** | **Point Dynamics as Proxy for Robotic World Models** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.25946) | — |
+| **P2 · Relevant** | **NatureFusion: Rethinking Infrared and Visible Image Fusion as Natural Complementary Enhancement** | Fresh / preprint | video and image generation acceleration | [Link](https://arxiv.org/abs/2611.01607) | — |
+| **P0 · Strong** | **MPEG-Diffusion: Mixed-Resolution Video Generation** | arXiv 2026 | video_diffusion_acceleration | [Link](https://arxiv.org/abs/2611.12069) | — |
+| **P0 · Strong** | **Magnitude-Direction Decoupling for Fast Video Generation with Flow Matching Models** | Fresh / preprint | video generation acceleration / flow matching | [Link](https://arxiv.org/abs/2608.17695) | — |
+| **P0 · Strong** | **LinCa: Accelerating Diffusion Models via Learnable Decomposed Feature Caching** | Fresh / preprint | diffusion/video generation acceleration / feature caching | [Link](https://arxiv.org/abs/2608.17973) | — |
+| **P0 · Strong** | **GenRouter: Unified Workflow Routing for Agentic Image Generation** | Fresh / preprint | agentic image generation / workflow routing / inference efficiency | [Link](https://arxiv.org/abs/2608.16721) | — |
+| **P2 · Relevant** | **From Video to Digital Twin: An Exploratory Study of World Models and Gaussian Splatting on In-the-Wild Video** | arXiv 2026 | Physical AI / video-to-digital-twin and 3D Gaussian Splatting | [Link](https://arxiv.org/abs/2611.10013) | — |
+| **P0 · Strong** | **From Local Mismatch to Global Impact: Optimizing Cache Reuse Policy for Efficient Diffusion** | Fresh / preprint | diffusion cache policy / video-image generation acceleration | [Link](https://arxiv.org/abs/2608.13043) | — |
+| **P2 · Relevant** | **D\'ecoupage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation** | arXiv 2026 | long_form_audio_video_generation | [Link](https://arxiv.org/abs/2611.18866) | — |
+| **P2 · Relevant** | **ContextRenderer: Dynamic-Context Video Generation for Interactive Game Worlds** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.25838) | — |
+| **P2 · Relevant** | **CoCode-World: Shared 3D Proxy Representation for Multi-Player World Models** | arXiv | video generation and 3D world representations; low-priority adjacent work | [Link](https://arxiv.org/abs/2611.15602) | — |
 | **P2 · Relevant** | **Can a World Model Predict a Deepfake Video? A Consistency Margin Prior for Deepfake Detection** | arXiv 2026 | parameter_efficient_video_model_adaptation | [Link](https://arxiv.org/abs/2611.21846) | — |
 | **P2 · Relevant** | **BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model** | arXiv 26 | Physical AI / autonomous-driving world models / video diffusion | [Link](https://arxiv.org/abs/2611.14815) | — |
-| **P2 · Relevant** | **Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling** | arXiv 2026 | video-generation multimodal understanding and control stack | [Link](https://arxiv.org/abs/2611.04916) | — |
 | **P0 · Strong** | **AViTS: Adaptive Spatiotemporal Token Selection for Efficient Dynamic-Resolution Generation** | Fresh / preprint | diffusion/image generation acceleration / adaptive token selection | [Link](https://arxiv.org/abs/2608.17995) | — |
-| **P2 · Relevant** | **AuroraWorld: Structured 4D World Modeling for Exo-to-Ego Video Generation in Robot Manipulation** | arXiv 2026 | Physical AI;world models;video generation | [Link](https://arxiv.org/abs/2611.00177) | — |
-| **P2 · Relevant** | **Anatomy-Preserving Unpaired Medical Image Translation via Shared Latent Anchoring** | arXiv 2026 | conditional_flow_medical_image_translation | [Link](https://arxiv.org/abs/2611.10236) | — |
+| **P2 · Relevant** | **Autoregressive View Model** | arXiv 2026 | autoregressive_view_generation | [Link](https://arxiv.org/abs/2611.23417) | — |
 | **P0 · Strong** | **An Empirical Study of Training Pixel-Space Text-to-Image Diffusion Models** | Fresh / preprint | image generation acceleration | [Link](https://arxiv.org/abs/2608.16887) | — |
-| **P2 · Relevant** | **Align3D: Image-Structure Co-Aligned 3D Scene Generation with Observability-Aware Fidelity-Preserving Guidance** | arXiv 2026 | 3d_scene_diffusion_generation | [Link](https://arxiv.org/abs/2611.08861) | — |
 | **P2 · Relevant** | **AgiWorld: An Agentic Video World Model for Building Persistent Worlds** | arXiv 2026 | Agentic video world models | [Link](https://arxiv.org/abs/2611.02341) | — |
-| **P1 · Watch** | **AdjointFlow: Accelerating Scientific Inverse Problems with Physics-Based Transport** | arXiv 2026 | Physics-informed flow transport for faster scientific inverse-problem inference | [Link](https://arxiv.org/abs/2611.13389) | — |
-| **P1 · Watch** | **ACROSSVAM3.0: Resource-Bounded 4D Scene Construction and Adaptive Surface Association** | arXiv 2026 | resource_bounded_4d_scene_generation_pipeline | [Link](https://arxiv.org/abs/2611.11825) | — |
-| **P2 · Relevant** | **A four-view smartphone video dataset of a robot-held flexible strip, with camera poses and a 3D LaGSplat baseline** | arXiv 2026 | robotic_3dgs_world_model_adjacent | [Link](https://arxiv.org/abs/2611.09959) | — |
-| **P2 · Relevant** | **3D Neural Rendering for Automated Ultrasonic Laser Scans** | arXiv 2026 | Physical AI;3D neural rendering | [Link](https://arxiv.org/abs/2611.00527) | — |
 
-## 🏛️ Classical / Historical · 612 canonical
+## 🏛️ Classical / Historical · 607 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -178,14 +212,12 @@
 | **Canonical** | **GAN Compression: Efficient Architectures for Interactive Conditional GANs** | arXiv 20 | video/image generation acceleration,quantization/pruning,edge AI | [Link](https://arxiv.org/abs/2003.08936) | [Repo](https://hanlab.mit.edu/projects/gancompression) |
 | **Canonical** | **4LC: 4D Latent Cache for Efficient Conditioning in Dynamic World Modeling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17625) | — |
 | **Canonical** | **Aligned Delta-Triplane Transformers as Occupancy World Models** | arXiv 2026 | efficient world models; video/image generation; autonomous driving | [Link](https://arxiv.org/abs/2503.07338) | — |
-| **Canonical** | **Any Forcing: Any-Step Generality and One-Step Stability for Autoregressive Video Generation** | arXiv 2026 | video/image generation acceleration; diffusion/flow acceleration | [Link](https://arxiv.org/abs/2610.42031) | — |
 | **Canonical** | **AoiZora: Compiler-Agnostic, Placement-Aware Auto-Parallelization for Video Diffusion Transformers** | arXiv 2026 | video/image generation acceleration;distributed training;compiler | [Link](https://arxiv.org/abs/2606.17566) | — |
 | **Canonical** | **ArborSplat: Online Semantic Gaussian Splatting SLAM for Orchards** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.26315) | — |
 | **Canonical** | **Atlas: Algorithm-Hardware Co-Design for On-Device City-Scale 3D Gaussian Splatting in VR** | arXiv 2026 | edge/cloud/heterogeneous AI systems / 3D Gaussian splatting / on-device rendering | [Link](https://arxiv.org/abs/2609.02352) | — |
 | **Canonical** | **Attn-Forcing: Learning Full-Context Attention Proxies for Streaming Video Generation** | arXiv 2026 | attention,gen,kv | [Link](https://arxiv.org/abs/2610.30036) | — |
 | **Canonical** | **Autoregressive Image Generation with Linear Complexity: A Spatial-Aware Decay Perspective** | arXiv 2026 | Autoregressive image generation / linear attention | [Link](https://arxiv.org/abs/2507.01652) | — |
 | **Canonical** | **Backend-Agnostic Sparse Attention for Fast High-Resolution Visual Generation** | arXiv 2026 | efficient attention; video/image generation acceleration; diffusion/flow acceleration | [Link](https://arxiv.org/abs/2610.08772) | — |
-| **Canonical** | **Beyond the Estimate: Wiener-Informed Decoding for Easier Training of Pixel-Space Flow Models** | arXiv 2026 | diffusion/flow acceleration;video/image generation | [Link](https://arxiv.org/abs/2610.36192) | — |
 | **Canonical** | **BudgetPix: Compute-Adaptive Tokenization for Pixel-Space Image Diffusion** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2610.12307) | — |
 | **Canonical** | **ByteSplat: Efficient Distributed 3D Gaussian Splatting Training via Intra- and Inter-GPU communication reduction** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02851) | — |
 | **Canonical** | **Carnator: Fast Text-to-Video Generation with Generation-Native Compatibility-Guided Cross-Request Reuse** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32420) | — |
@@ -215,7 +247,6 @@
 | **Canonical** | **HDR-GS: Efficient High Dynamic Range Novel View Synthesis at 1000x Speed via Gaussian Splatting** | arXiv 2026 | 3DGS_HDR_acceleration | [Link](https://arxiv.org/abs/2405.15125) | — |
 | **Canonical** | **HiLo-Token: Input-Adaptive High-Low Frequency Token Compression for Efficient Image Editing** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2606.13898) | — |
 | **Canonical** | **HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2610.05739) | — |
-| **Canonical** | **Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction** | arXiv 2026 | 3dgs_rendering_acceleration | [Link](https://arxiv.org/abs/2610.37668) | — |
 | **Canonical** | **IB-Flow: Information Bottleneck-Guided CFG Distillation for Few-Step Text-to-Image Generation** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2607.09133) | — |
 | **Canonical** | **iCATS: Fast Video Generation via Interaction-Aware Sparse Attention and Timestep-Adaptive Sparsity** | arXiv 2026 | sparse,kernel,gen | [Link](https://arxiv.org/abs/2610.11302) | — |
 | **Canonical** | **Intern Lumina U2: A Multi-Codebook Diffusion Large Language Model for Omni-Visual Understanding and Image Generation** | arXiv 2026 | multimodal_image_generation_efficiency | [Link](https://arxiv.org/abs/2610.20818) | — |
@@ -223,7 +254,6 @@
 | **Canonical** | **Laplacian Frequency Hierarchies for Efficient 3D Gaussian Splatting Training** | arXiv 2026 | video/image generation acceleration / 3D Gaussian Splatting / efficient training | [Link](https://arxiv.org/abs/2609.03334) | — |
 | **Canonical** | **Let It Be Simple: One-Step Action Generation for Vision-Language-Action Models** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2606.05737) | — |
 | **Canonical** | **Level-of-Token Diffusion** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.05816) | — |
-| **Canonical** | **LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.36853) | — |
 | **Canonical** | **LIPAR: Training-free Latent Inter-Frame Pruning with Attention Recovery** | arXiv 2026 | video/image generation acceleration;diffusion/flow | [Link](https://arxiv.org/abs/2603.05811) | — |
 | **Canonical** | **LiveVVT: High-Fidelity Video Virtual Try-On in Real Time** | arXiv 2026 | video generation acceleration / streaming diffusion / rolling recurrent generation / few-step distillation | [Link](https://arxiv.org/abs/2608.26714) | — |
 | **Canonical** | **LoBE-GS: Load-Balanced and Efficient 3D Gaussian Splatting for Large-Scale Scene Reconstruction** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2510.01767) | — |
@@ -238,7 +268,6 @@
 | **Canonical** | **Octree-based Video Representation** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2609.33100) | — |
 | **Canonical** | **OneFixer: High-Quality and Consistent One-Step Autoregressive 3DGS Refinement for Driving Scenes** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.32175) | — |
 | **Canonical** | **Only What Was Seen: Observation-Gram Compaction of View-Dependent Appearance in 3D Gaussian Splatting** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28997) | — |
-| **Canonical** | **Optimizing Stochastic Policy Geometry for Few-Step Flow Reinforcement Learning** | arXiv 2026 | diffusion/flow acceleration; image/video generation | [Link](https://arxiv.org/abs/2610.41949) | — |
 | **Canonical** | **Parameterized Stripe Attention for Efficient Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37001) | — |
 | **Canonical** | **Parametric Trajectory Distillation for Few-Step Video Generation** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2610.11498) | — |
 | **Canonical** | **PLEDGE: Progressive Lossy Error-Bounded Compression of 3D Gaussian Splatting** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17605) | — |
@@ -274,6 +303,7 @@
 | **Canonical** | **Understanding and Exploiting Diagonal Attention Sparsity in Autoregressive Image Generation** | arXiv 2026 | image generation acceleration; sparse attention | [Link](https://arxiv.org/abs/2609.19702) | — |
 | **Canonical** | **UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation** | arXiv 2026 | Unified video-action models | [Link](https://arxiv.org/abs/2607.05133) | — |
 | **Canonical** | **VC-Attention: Value Smoothing and Softmax Casting for Low-bit Attention** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2609.15810) | — |
+| **Canonical** | **Verify Before You Generate: Sketch-Guided Efficient Motion-Planning for Video Generation** | arXiv 2026 | sketch-based verification before expensive video generation | [Link](https://arxiv.org/abs/2511.17450) | — |
 | **Canonical** | **Video DeltaNet: A Video-Native Hybrid Attention for Livestream Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.20744) | — |
 | **Canonical** | **ViRDM: Taming Representation Distribution Matching for Few-Step Causal Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28923) | — |
 | **Canonical** | **VoRTeC: Taming Foundation Flow for One-step Real time Video Compression** | arXiv 2026 | video/image generation acceleration / diffusion-flow / real-time decoding | [Link](https://arxiv.org/abs/2609.02291) | — |
@@ -281,7 +311,6 @@
 | **Canonical** | **What Should a Streaming Video Model Remember?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.16353) | — |
 | **Canonical** | **Which Tokens to Merge? Diffusion Dynamics for Efficient Image Generation** | arXiv 2026 | llm_serving,sparse,gen | [Link](https://arxiv.org/abs/2610.22370) | — |
 | **Canonical** | **World Action Modeling with Progressive Visual Planning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02508) | — |
-| **Canonical** | **WorldBridge: Bridging Video and Action for Task Generalization in World Action Models** | arXiv 2026 | VLA/WAM/Physical AI; action-head/flow/diffusion | [Link](https://arxiv.org/abs/2610.40748) | — |
 | **Canonical** | **Anycost GANs for Interactive Image Synthesis and Editing** | arXiv 21 | video/image generation acceleration,edge/cloud/heterogeneous AI | [Link](https://arxiv.org/abs/2103.03243) | [Repo](https://hanlab.mit.edu/projects/anycost-gan) |
 | **Canonical** | **Efficient Spatially Sparse Inference for Conditional GANs and Diffusion Models** | arXiv 22 | diffusion/flow acceleration,sparsity,video/image generation,GPU kernel | [Link](https://arxiv.org/abs/2211.02048) | [Repo](https://hanlab.mit.edu/projects/sige) |
 | **Canonical** | **Accelerating Auto-regressive Text-to-Image Generation with Training-free Speculative Jacobi Decoding** | arXiv 24 | speculative_visual_decoding | [Link](https://arxiv.org/abs/2410.01699) | — |
