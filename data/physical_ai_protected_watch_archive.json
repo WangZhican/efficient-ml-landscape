@@ -17613,6 +17613,29 @@
     ]
   },
   {
+    "title": "NeRF-XL: NeRF at Any Scale with Multi-GPU",
+    "venue": "ECCV 2024",
+    "topic": "distributed training/inference and 3D scene reconstruction",
+    "arxiv": "",
+    "doi": "10.1007/978-3-031-73195-2_6",
+    "official_id": "10.1007/978-3-031-73195-2_6",
+    "paper_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6424_ECCV_2024_paper.php",
+    "code_url": "https://research.nvidia.com/labs/toronto-ai/nerfxl/",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "P1 high-value distributed-ML systems paper: NeRF-XL provides a mathematically consistent multi-GPU training/rendering formulation, minimizes inter-GPU communication, enables arbitrarily large NeRF capacity, and reports scaling behavior as GPU count and model capacity grow. This directly informs distributed training/inference and large-scale 3D world reconstruction.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "GPU Kernel / DSL / Compiler",
+      "Distributed Training / Inference",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "NePTune: A Neuro-Pythonic Framework for Tunable Compositional Reasoning on Vision-Language",
     "venue": "ICLR 2026",
     "topic": "Efficient reasoning systems; training-free neuro-symbolic VLM inference",

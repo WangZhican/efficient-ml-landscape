@@ -1,6 +1,6 @@
 # 🛡️ Physical AI · Protected Historical Watch
 
-> **1860 older P1 papers** retained beyond the rolling 30-day window. This is a watchlist, not an expanded canonical/P0 claim.
+> **1861 older P1 papers** retained beyond the rolling 30-day window. This is a watchlist, not an expanded canonical/P0 claim.
 
 [← Physical AI direction](14-physical-ai-vla-wam.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [JSON](../data/physical_ai_protected_watch_archive.json)
 
@@ -790,6 +790,7 @@
 | **P1 · Watch** | **Neural-Primitive: An Efficient End-to-end Local Planner with Primitive-based Imitation Learning for Autonomous Flight** | Fresh / preprint | LLM serving / edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2608.20948) | — |
 | **P1 · Watch** | **Neural Field Ensembles for Aerodynamic Surface Prediction: Winning Solution to the ONERA CRM Wall Distribution 2025 Challenge** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.17160) | — |
 | **P1 · Watch** | **NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models** | arXiv 2026 | Physical AI / VLA model compression | [Link](https://arxiv.org/abs/2610.23271) | — |
+| **P1 · Watch** | **NeRF-XL: NeRF at Any Scale with Multi-GPU** | ECCV 2024 | distributed training/inference and 3D scene reconstruction | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6424_ECCV_2024_paper.php) | [Repo](https://research.nvidia.com/labs/toronto-ai/nerfxl/) |
 | **P1 · Watch** | **NePTune: A Neuro-Pythonic Framework for Tunable Compositional Reasoning on Vision-Language** | ICLR 2026 | Efficient reasoning systems; training-free neuro-symbolic VLM inference | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8aaae73117c9266b35eb977e70fcf95f-Abstract-Conference.html) | — |
 | **P1 · Watch** | **Neologism Learning for Controllability and Self-Verbalization** | ICLR 2026 | Parameter-efficient LLM control and adaptation | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/90463e84605a7ac8d45cdd334cd93316-Abstract-Conference.html) | — |
 | **P1 · Watch** | **NaVILA: Legged Robot Vision-Language-Action Model for Navigation** | RSS 2025 | VLA/WAM/Physical AI | [Link](https://www.roboticsproceedings.org/rss21/p018.html) | — |
