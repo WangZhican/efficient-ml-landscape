@@ -1,30 +1,218 @@
 # 04 · Quantization
 
-> **1297 canonical papers** mapped here, plus a broader **664-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1390 canonical papers** mapped here, plus a broader **734-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 664 tracked
+## 🆕 Latest 30 Days · 734 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P1 · Watch** | **Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2611.34942) | — |
+| **P0 · Strong** | **A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2611.34630) | — |
+| **P0 · Strong** | **PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving** | arXiv 2026 | llm_serving,kv,quant,moe,kernel,dist,edge | [Link](https://arxiv.org/abs/2611.34615) | — |
+| **P2 · Relevant** | **High-Throughput GPU Decoding of Quantum Bivariate Bicycle Codes under Circuit-Level Noise** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.34481) | — |
+| **P2 · Relevant** | **HoloBrain-0.5 Technical Report** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.34449) | — |
+| **P0 · Strong** | **Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2611.34402) | — |
+| **P2 · Relevant** | **A Calibration-Referenced Protocol for Measuring Decision Stability under Reference Bank Compression** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.34134) | — |
+| **P2 · Relevant** | **QK-Bench: Benchmarking Quantitative Kinematic Understanding for Dynamic Spatial Intelligence** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.33991) | — |
+| **P2 · Relevant** | **geo-eval-harness: An Evaluation Harness for Geospatial Foundation Models** | arXiv 2026 | foundation_model_deployment_compute | [Link](https://arxiv.org/abs/2611.33990) | — |
+| **P0 · Strong** | **FasterGRN: Reducing the Refinement Redundancy for Accelerating Generative Refinement Networks** | arXiv 2026 | quant,gen | [Link](https://arxiv.org/abs/2611.33982) | — |
+| **P0 · Strong** | **MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices** | arXiv 2026 | quant,moe,edge | [Link](https://arxiv.org/abs/2611.33981) | — |
+| **P0 · Strong** | **BReD: Block Replay Dithering for Stable Low-Bit EMA Optimizer States** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.33951) | — |
+| **P2 · Relevant** | **CondUQ: Calibrated Conditional Uncertainty Quantification Using Distribution Matching** | arXiv 2026 | world-model uncertainty / calibration | [Link](https://arxiv.org/abs/2611.33939) | — |
+| **P2 · Relevant** | **QPAT: A Universal Quantum Machine Learning Framework for Quantum-Assisted Training and Classical Inference** | arXiv 2026 | quantum_assisted_training_classical_inference | [Link](https://arxiv.org/abs/2611.33806) | — |
+| **P1 · Watch** | **FlashProve-Next: Verifiable Inference for Production LLM APIs** | arXiv 2026 | llm_serving,quant,attn | [Link](https://arxiv.org/abs/2611.33741) | — |
+| **P2 · Relevant** | **Verifiable but Not Predictable: What Sentence Embeddings Know About Propositional Decomposition** | arXiv 2026 | quantized_representation_robustness | [Link](https://arxiv.org/abs/2611.33668) | — |
+| **P2 · Relevant** | **The Geometry Is the Memory: Task-Density Routing for Continual LoRA** | arXiv 2026 | continual_lora_memory | [Link](https://arxiv.org/abs/2611.33487) | — |
+| **P2 · Relevant** | **A Realistic End-to-End Runtime Crossover Estimation for Quantum-Enhanced Training of Large-Scale Machine Learning Models** | arXiv 2026 | quantum_heterogeneous_ml_runtime | [Link](https://arxiv.org/abs/2611.33454) | — |
+| **P2 · Relevant** | **Federated Learning with Uncertainty Quantification on Pseudo Label Exchange** | arXiv 2026 | federated_scientific_ml | [Link](https://arxiv.org/abs/2611.33395) | — |
+| **P0 · Strong** | **VersionGS: Compact and Motion-Robust Dynamic Gaussian Splatting via Versioned Gaussians** | arXiv 2026 | compact_dynamic_3dgs | [Link](https://arxiv.org/abs/2611.33374) | — |
+| **P0 · Strong** | **iWAM: Efficient Action Prediction from World Models without Explicit Future Prediction** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.33141) | — |
+| **P0 · Strong** | **Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2611.33111) | — |
+| **P2 · Relevant** | **AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.33093) | — |
+| **P0 · Strong** | **Shifter Quantization: Compact Representations for Native Integer Computation** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2611.33080) | — |
+| **P2 · Relevant** | **Towards Realistic Evaluation of Uncertainty Quantification for LLM-Based Recommender Systems** | arXiv 2026 | LLM recommendation uncertainty | [Link](https://arxiv.org/abs/2611.33036) | — |
+| **P2 · Relevant** | **Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.33031) | — |
+| **P0 · Strong** | **RePix-VFI: Re-rendering Observed Pixels for Video Frame Interpolation with Generative Priors from One-Step Diffusion** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.33016) | — |
+| **P0 · Strong** | **Train What You Run: Probabilistic Convolutions for Learning Token Compaction in State Space Models** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2611.33009) | — |
+| **P0 · Strong** | **LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training** | arXiv 2026 | llm_serving,kv,spec | [Link](https://arxiv.org/abs/2611.33004) | — |
+| **P0 · Strong** | **AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training** | arXiv 2026 | quant,attn | [Link](https://arxiv.org/abs/2611.32989) | — |
+| **P0 · Strong** | **LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving** | arXiv 2026 | llm_serving,kv,attn | [Link](https://arxiv.org/abs/2611.32954) | — |
+| **P0 · Strong** | **Efficient Video Retrieval Augmented Generation via Token Allocation** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.32938) | — |
+| **P0 · Strong** | **Reading Decisions Before Spans: Efficient Generative Verification** | arXiv 2026 | agent_systems | [Link](https://arxiv.org/abs/2611.32931) | — |
+| **P0 · Strong** | **SOARS: System One Assisted Reranking for Agentic Search** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2611.32917) | — |
+| **P0 · Strong** | **Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge Fleets** | arXiv 2026 | llm_serving,sparse,edge | [Link](https://arxiv.org/abs/2611.32881) | — |
+| **P0 · Strong** | **Simultaneously Boosting Efficiency and Capability for Linear Attention via Adaptive Channel Compression and Activation Purification** | arXiv 2026 | attn | [Link](https://arxiv.org/abs/2611.32877) | — |
+| **P2 · Relevant** | **MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.32873) | — |
+| **P2 · Relevant** | **What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.32858) | — |
+| **P2 · Relevant** | **Measurement Artifacts in Trustworthiness Evaluations of Quantized Small Language Models** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.32848) | — |
+| **P0 · Strong** | **From Grammar Deltas to Token Masks: Incremental Constrained Decoding under Runtime Grammar Evolution** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.32807) | — |
+| **P2 · Relevant** | **ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.32755) | — |
+| **P1 · Watch** | **MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.32745) | — |
+| **P2 · Relevant** | **Diving Deeper into Dense Keypoint Localization in Object Pose Estimation** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.32728) | — |
+| **P1 · Watch** | **AG-WAM: Attention-Guided World Action Model for Accurate and Efficient Robot Manipulation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32722) | — |
+| **P0 · Strong** | **Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation** | arXiv 2026 | efficient_attention,physical_ai | [Link](https://arxiv.org/abs/2611.32718) | — |
+| **P1 · Watch** | **DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32654) | — |
+| **P1 · Watch** | **ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32639) | — |
+| **P0 · Strong** | **ModelLess: A Serverless System for Multi-Tier LLM Inference on Shared GPUs** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2611.32634) | — |
+| **P2 · Relevant** | **HiCal: Offline Calibration for Hierarchical Scale Encoding in Accurate HiF4 Quantization** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.32624) | — |
+| **P0 · Strong** | **Breaking Routing And Inter-device Dependencies in Mixture-of-Experts** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32572) | — |
+| **P1 · Watch** | **MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32564) | — |
+| **P0 · Strong** | **Sol$^{3}$: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing** | arXiv 2026 | sparse,gen,physical,edge | [Link](https://arxiv.org/abs/2611.32562) | — |
+| **P0 · Strong** | **RePrism: Joint Request and Representation Scheduling for LLM Agent Serving** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2611.32545) | — |
+| **P0 · Strong** | **Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32533) | — |
+| **P1 · Watch** | **DiffAnchor: Anchor-Space Diffusion for Monocular 3D Hand Pose Estimation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32513) | — |
+| **P0 · Strong** | **InducedTFMs: A Family of Sub-Quadratic Tabular Foundation Models Using Induced Attention** | arXiv 2026 | efficient_attention,training_efficiency | [Link](https://arxiv.org/abs/2611.32504) | — |
+| **P1 · Watch** | **CodeWAM: A Code World Action Model for End-to-End Autonomous Driving** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32483) | — |
+| **P1 · Watch** | **ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation** | arXiv 2026 | llm_serving,physical,edge | [Link](https://arxiv.org/abs/2611.32476) | — |
+| **P0 · Strong** | **ViDM: Efficient and Order-Robust Parallel Visual Decision Making** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.32461) | — |
+| **P0 · Strong** | **Joule is FLOP: Optimizing Tensor-Core Kernels Beyond Latency Hiding at the GPU Power Wall** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.32440) | — |
+| **P0 · Strong** | **Factorized Context Attention: From Emulated to Native Grid Probing** | arXiv 2026 | kv,sparse,multimodal | [Link](https://arxiv.org/abs/2611.32423) | — |
+| **P0 · Strong** | **Every Edit Its Own Budget: Per-Instruction Token Freezing for Training-Free Acceleration of Multi-Edit Image Editing** | arXiv 2026 | sparsity,efficient_attention,video_image_generation,training_efficiency | [Link](https://arxiv.org/abs/2611.32407) | — |
+| **P0 · Strong** | **The Control-Flow Tax: Specialized Decision Routing for LLM Agent Workflows** | arXiv 2026 | edge | [Link](https://arxiv.org/abs/2611.32365) | — |
+| **P0 · Strong** | **LRQ-Cache: Compressing Feature Caches in Video Diffusion via Low-Rank Approximation and Quantization** | arXiv 2026 | kv,quant,gen,physical | [Link](https://arxiv.org/abs/2611.32345) | — |
+| **P0 · Strong** | **Norn: Context-Length-Aware Optimization of Weight and KV Cache Placement for Offloaded LLM Inference** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2611.32295) | — |
+| **P0 · Strong** | **Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks** | arXiv 2026 | quantization,edge_hardware | [Link](https://arxiv.org/abs/2611.32288) | — |
+| **P0 · Strong** | **Pando: Noise-Coupled Parallel Draft Trees for Efficient Edge Speculative Decoding** | arXiv 2026 | llm_serving,spec,sparse | [Link](https://arxiv.org/abs/2611.32269) | — |
+| **P0 · Strong** | **Mayfly: Lifecycle-Aware High-Bandwidth Flash for Recursive Self-Improvement** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2611.32264) | — |
+| **P1 · Watch** | **Beyond Autoregression: Diffusion Language Model is All Analog In-Memory Computing Need** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2611.32223) | — |
+| **P0 · Strong** | **FlashSegmentator: High-Throughput TotalSegmentator Inference without Loss of Accuracy** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.32208) | — |
+| **P2 · Relevant** | **Monte Carlo Tree Search for Classifier Chains** | arXiv 2026 | classifier_chain_inference_algorithm | [Link](https://arxiv.org/abs/2611.32118) | — |
+| **P0 · Strong** | **GUI-PRISM: Efficient Action Decoding for GUI Agents** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.32097) | — |
+| **P0 · Strong** | **Rethinking Post-Training Quantization for Large Vision-Language Models** | arXiv 2026 | quant,multimodal | [Link](https://arxiv.org/abs/2611.32096) | — |
+| **P2 · Relevant** | **MARGIN: A Risk-Aware Agent for Robot Program Refinement** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.32093) | — |
+| **P0 · Strong** | **Inference-Aware Congestion Control for Distributed MoE Inference** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2611.32083) | — |
+| **P2 · Relevant** | **Fix How It Acts, Not How It Thinks: Surgical Fine-Tuning of Frontier LLMs** | arXiv 2026 | llm_serving,quant,agent | [Link](https://arxiv.org/abs/2611.32064) | — |
+| **P1 · Watch** | **Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration** | arXiv 2026 | llm_serving,kv,attn | [Link](https://arxiv.org/abs/2611.32063) | — |
+| **P0 · Strong** | **Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32057) | — |
+| **P0 · Strong** | **FlashQLA: Efficient Context Parallelism for Gated DeltaNet** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2611.32039) | — |
+| **P0 · Strong** | **DeCo-Attention: Decompose to Compensate for Low-Precision Attention** | arXiv 2026 | quant,gen,physical | [Link](https://arxiv.org/abs/2611.32035) | — |
+| **P0 · Strong** | **LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient LLM Training** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2611.32008) | — |
+| **P0 · Strong** | **Network-Guided Automated Synthesis of MAC Units for Neural Network Inference** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2611.31986) | — |
+| **P1 · Watch** | **On the Information Loss of Multi-Token Prediction: Origin and Solution** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.31966) | — |
+| **P0 · Strong** | **Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models** | arXiv 2026 | sparse,multimodal,physical | [Link](https://arxiv.org/abs/2611.31954) | — |
+| **P0 · Strong** | **DraftKV: Protecting Persistent Worlds through Hierarchical Streaming Retrieval** | arXiv 2026 | llm_serving,kv,gen,physical | [Link](https://arxiv.org/abs/2611.31944) | — |
+| **P0 · Strong** | **Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2611.31937) | — |
+| **P0 · Strong** | **Scoring What Matters: Exact Feedback Reduction for Language Model Comparison** | arXiv 2026 | llm_serving,kv_cache | [Link](https://arxiv.org/abs/2611.31931) | — |
+| **P2 · Relevant** | **Decompose, Verify, Evolve: Physically Grounded Shape Decomposition** | arXiv 2026 | physical_ai_3d_decomposition | [Link](https://arxiv.org/abs/2611.31924) | — |
+| **P2 · Relevant** | **Meta-Amortized Cognitive Modeling** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.31914) | — |
+| **P0 · Strong** | **Cheap Memory Costs Future Compute: Co-Designing Persistent KV and GPU Execution for Efficient Streaming Video Diffusion** | arXiv 2026 | llm_serving,kernel,gen,physical | [Link](https://arxiv.org/abs/2611.31892) | — |
+| **P0 · Strong** | **HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning** | arXiv 2026 | quantization,edge_hardware,training_efficiency | [Link](https://arxiv.org/abs/2611.31884) | — |
+| **P0 · Strong** | **RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2611.31869) | — |
+| **P2 · Relevant** | **Beyond the Benchmark: Localizing Released Autonomous Driving Models to Real Vehicles** | arXiv 2026 | physical_ai_autonomous_driving_deployment | [Link](https://arxiv.org/abs/2611.31814) | — |
+| **P2 · Relevant** | **HDMark: Holographic Multi-Bit Model Watermarking for Intellectual Property Protection in Hyperdimensional Computing** | arXiv 2026 | edge_ml;quantization_robustness;hyperdimensional_computing | [Link](https://arxiv.org/abs/2611.31781) | — |
+| **P0 · Strong** | **GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems** | arXiv 2026 | moe_systems;quantization;llm_serving | [Link](https://arxiv.org/abs/2611.31737) | — |
+| **P2 · Relevant** | **BRAG: Bayesian Retrieval Augmented Generation** | arXiv 2026 | agent_memory_retrieval | [Link](https://arxiv.org/abs/2611.31656) | — |
+| **P2 · Relevant** | **Stranded Compute in AI Inference Workloads: Recovering Value Through Demand Aggregation** | arXiv 2026 | llm_serving_infrastructure;goodput;multi_tenant_scheduling | [Link](https://arxiv.org/abs/2611.31654) | — |
+| **P2 · Relevant** | **Provably Near-Optimal PQ in the Extended Zador Model** | arXiv 2026 | embedding_product_quantization | [Link](https://arxiv.org/abs/2611.31579) | — |
+| **P2 · Relevant** | **PromptSMC: Enabling Particle Exploration in Flow Matching via LLM-Based Prompt Rejuvenation** | arXiv 2026 | flow_matching_sampling;diffusion_generation | [Link](https://arxiv.org/abs/2611.31471) | — |
+| **P2 · Relevant** | **Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models** | arXiv 2026 | vla_physical_ai;selective_model_routing | [Link](https://arxiv.org/abs/2611.31452) | [Repo](https://tom-zgt.github.io/MFM-VLA) |
+| **P2 · Relevant** | **Is 4 Bits Enough for EEG Sleep Staging? A Subject-Level Benchmark of MXFP4, NVFP4 and FP8** | arXiv 2026 | edge_quantization_application | [Link](https://arxiv.org/abs/2611.31436) | — |
+| **P2 · Relevant** | **The Recycler: In-Transit Machine Learning on High-Fidelity Data from Simulation Campaigns as an Optimized Approach for Building Frontier Models** | arXiv 2026 | distributed_training;in_transit_data_pipeline | [Link](https://arxiv.org/abs/2611.31434) | — |
+| **P2 · Relevant** | **Enhancing Sparse-View Gaussian Splatting with Feed-Forward Priors via Spectral Fusion and Distillation** | arXiv 2026 | 3dgs_rendering;image_generation_acceleration | [Link](https://arxiv.org/abs/2611.31428) | — |
+| **P1 · Watch** | **Orthogonally Mixed Sign Coding with Progressive Residual Refinement for Transformer Weight Compression** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.31089) | — |
+| **P0 · Strong** | **Decoupling Solving from Abstention: Single-Rollout Conformal Risk Control for Hard-Budget LLM Reasoning** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.31065) | — |
+| **P1 · Watch** | **Boltz-Flow: Generating High-Quality Robot Action from Boltzmann Machine** | arXiv 2026 | quant;physical | [Link](https://arxiv.org/abs/2611.31038) | — |
+| **P2 · Relevant** | **MUNDO: a multiresolution generative framework for temporal downscaling** | arXiv 2026 | diffusion_flow_acceleration;video_image_generation_acceleration | [Link](https://arxiv.org/abs/2611.30868) | — |
+| **P1 · Watch** | **Testing Quantized KV-Cache Maintenance: Encoding Layout and Historical Restoration** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.30720) | — |
+| **P2 · Relevant** | **Auxiliary Clues Aware's Geometry Problem Solving** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.30617) | — |
+| **P0 · Strong** | **Quantizing Diffusion LLMs under Parallel Decoding: Commitment Risk and the Parallelism Tax** | arXiv 2026 | quant,gen | [Link](https://arxiv.org/abs/2611.30587) | — |
+| **P2 · Relevant** | **Reproducible by Seed? Not on GPUs: Batch-Dependent Non-Determinism in Text-to-Image Models** | arXiv 2026 | llm_serving;quant | [Link](https://arxiv.org/abs/2611.30545) | — |
+| **P2 · Relevant** | **Pudding: A Retargetable Compiler for Processing-Using-DRAM Systems** | arXiv 2026 | gpu_kernel_dsl_compilers;edge_cloud_heterogeneous_ai;hardware_architecture | [Link](https://arxiv.org/abs/2611.30446) | — |
+| **P0 · Strong** | **A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.30277) | — |
+| **P0 · Strong** | **EdgeALM: An Efficient and Unified Edge Accelerator for Large Audio Language Models via Full-Stack Hardware-Software Co-Design and Agent-Driven Recursive Optimization** | arXiv 2026 | llm_serving,sparse,edge | [Link](https://arxiv.org/abs/2611.30216) | — |
+| **P0 · Strong** | **Quantization for Action, Execution for Deployment: Joint Precision and Execution Selection for World Action Models** | arXiv 2026 | llm_serving,quant,physical | [Link](https://arxiv.org/abs/2611.30195) | — |
+| **P0 · Strong** | **Calibrating World Action Models: From Adaptive System 2 Takeover to Self-Evolution** | arXiv 2026 | llm_serving,quant,physical | [Link](https://arxiv.org/abs/2611.30188) | — |
+| **P0 · Strong** | **Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.30178) | — |
+| **P2 · Relevant** | **Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.30173) | — |
+| **P0 · Strong** | **GUI-Q: Task-Sensitive Granularity and Relation-Preserving Quantization for GUI Agents** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.30170) | — |
+| **P0 · Strong** | **Preserve to Compress: Beyond Low-Dimensional Latents in One-Step Diffusion Codec** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.30154) | — |
+| **P2 · Relevant** | **Domain advantage in two-dimensional quantum-device design with multi-modal agentic harness** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.30043) | — |
+| **P1 · Watch** | **Spiking World-Action Models for Robotic Manipulation** | arXiv 2026 | physical_ai_vla_serving;world_action_model;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.30041) | — |
+| **P0 · Strong** | **Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow and How to Fix Them** | arXiv 2026 | kv_cache_long_context;quantization;gpu_kernel_dsl_compilers | [Link](https://arxiv.org/abs/2611.30027) | — |
+| **P2 · Relevant** | **3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets** | arXiv 2026 | video_image_generation_acceleration;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.30013) | — |
+| **P2 · Relevant** | **SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization** | arXiv 2026 | efficient_reasoning_agent_systems;distributed_training_inference;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29936) | — |
+| **P2 · Relevant** | **Autonomous Multireference Quantum Chemistry with Artificial Intelligence Agents** | arXiv 2026 | efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29902) | — |
+| **P2 · Relevant** | **MobileGrail: Learning Compact Guardrails for On-Device deployable Mobile GUI Agent Safety** | arXiv 2026 | edge_cloud_heterogeneous_ai;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.29847) | — |
+| **P1 · Watch** | **DREAM: Dual-Memory Reasoning for Anticipatory 3D Perception in Autonomous Driving** | arXiv 2026 | physical_ai_vla_serving;kv_cache_long_context;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29753) | — |
+| **P2 · Relevant** | **Reinforcement Learning from LLM-Generated (Suboptimal) Demonstrations** | arXiv 2026 | efficient_reasoning_agent_systems;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29732) | — |
+| **P1 · Watch** | **CrysLDM: Latent Diffusion Model for Crystal Material Generation** | arXiv 2026 | diffusion_flow_acceleration;video_image_generation_acceleration;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29675) | — |
+| **P0 · Strong** | **Position-Skipped Distillation of Sparse-Attention Indexers: Train Short, Serve Long** | arXiv 2026 | efficient_attention;kv_cache_long_context;quantization | [Link](https://arxiv.org/abs/2611.29664) | — |
+| **P2 · Relevant** | **Exact on Paper: Which LLM Serving Shortcuts Flip Graded Answers, Measured Against the Noise of Reordering the Same Requests** | arXiv 2026 | llm_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29663) | — |
+| **P2 · Relevant** | **One Checkpoint, Four Converters: Per Input Disagreement After On Device Conversion and a Probe Set That Catches It** | arXiv 2026 | quantization;edge_cloud_heterogeneous_ai;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29661) | — |
+| **P2 · Relevant** | **Non unitary and nonlinear quantum generative large model design and fast large-scale training without back propagation** | arXiv 2026 | efficient_ml_algorithms;hardware_architecture | [Link](https://arxiv.org/abs/2611.29571) | — |
+| **P2 · Relevant** | **Estimating Silenced Tokens in Quantized LLMs** | arXiv 2026 | quantization;llm_serving | [Link](https://arxiv.org/abs/2611.29536) | — |
+| **P0 · Strong** | **Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs** | arXiv 2026 | kv_cache_long_context;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.29497) | — |
+| **P1 · Watch** | **CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29489) | — |
+| **P1 · Watch** | **MoR4Rec: Mixture-of-Recursion for Sequential Recommendation** | arXiv 2026 | efficient_attention;kv_cache_long_context;llm_serving | [Link](https://arxiv.org/abs/2611.29462) | — |
+| **P2 · Relevant** | **BQDNA: Multi-Head Binary Spherical Quantization for Genomic Sequence Modeling** | arXiv 2026 | quantization;genomic_language_models | [Link](https://arxiv.org/abs/2611.29395) | — |
+| **P0 · Strong** | **LIELLA: Private Edge Adaptation with Photonic Weight Streams** | arXiv 2026 | edge_cloud_heterogeneous_ai;quantization;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29343) | — |
+| **P2 · Relevant** | **More Than Picturing the Future: Motion-Oriented Latent Reasoning for Generalizable Robot Manipulation** | arXiv 2026 | physical_ai_vla_serving;world_action_model;action_head | [Link](https://arxiv.org/abs/2611.29339) | — |
+| **P1 · Watch** | **FP-Prune: Rethinking Visual Token Pruning from an Information Gain Perspective** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29327) | — |
+| **P0 · Strong** | **SWIFT: A Handcrafted, Arithmetic-Minimal FPGA Engine for Real-Time Audio Deepfake Detection** | arXiv 2026 | edge_cloud_heterogeneous_ai;hardware_architecture;quantization | [Link](https://arxiv.org/abs/2611.29315) | — |
+| **P1 · Watch** | **Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall** | arXiv 2026 | efficient_reasoning_agent_systems;llm_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29290) | — |
+| **P2 · Relevant** | **RadioWorld: Transferring World Models to Radio-Frequency Radiance Fields** | arXiv 2026 | neural_world_model;edge_cloud_6g_sensing;measurement_free_inference | [Link](https://arxiv.org/abs/2611.29282) | — |
+| **P1 · Watch** | **QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens** | arXiv 2026 | efficient_attention;llm_serving | [Link](https://arxiv.org/abs/2611.29280) | — |
+| **P2 · Relevant** | **ContinuLoc: Continuous Pose Inference over Neural Fields for UAV Geo-Localization** | arXiv 2026 | physical_ai_vla_serving;world_model;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29276) | — |
+| **P1 · Watch** | **Neural Agent Compiler: Learning to Schedule Soft Dependencies** | arXiv 2026 | efficient_reasoning_agent_systems;runtime_infrastructure;distributed_inference | [Link](https://arxiv.org/abs/2611.29262) | — |
+| **P2 · Relevant** | **MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29254) | — |
+| **P2 · Relevant** | **InfoField3D: Differentiable Information Field for Embodied Task-Oriented View Planning** | arXiv 2026 | physical_ai_vla_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.29230) | — |
+| **P1 · Watch** | **On Adaptive Step Sizes for Eligibility Traces in Deep Reinforcement Learning** | arXiv 2026 | distributed_training_inference;efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29178) | — |
+| **P2 · Relevant** | **SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence** | arXiv 2026 | multimodal_mllm_serving;physical_ai_vla_serving | [Link](https://arxiv.org/abs/2611.29168) | — |
+| **P2 · Relevant** | **JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models** | arXiv 2026 | physical_ai_vla_serving;streaming_agent | [Link](https://arxiv.org/abs/2611.29096) | — |
+| **P2 · Relevant** | **HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation** | arXiv 2026 | moe_systems_accelerators;quantization | [Link](https://arxiv.org/abs/2611.29094) | — |
+| **P0 · Strong** | **One Million Tokens in 20GB: Calibration-Free 2-Bit SRFT KV-Cache Compression for Looped MoE Inference on Apple Silicon** | arXiv 2026 | quantization;kv_cache_long_context;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29092) | — |
+| **P1 · Watch** | **HiPerfCC-StateReuse: Ciphertext Reuse for Fast Confidential GPU Data Movement** | arXiv 2026 | llm_serving;kv_cache_long_context;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29067) | — |
+| **P2 · Relevant** | **Recurrent Point Transformer via Test-Time Training** | arXiv 2026 | physical_ai_vla_serving;kv_cache_long_context;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29059) | — |
+| **P1 · Watch** | **NoHairCache: Calibrate-Once KV Cache Eviction with One Power-Law Exponent** | arXiv 2026 | kv_cache_long_context;llm_serving | [Link](https://arxiv.org/abs/2611.29006) | — |
+| **P1 · Watch** | **NAT: Scaling Causal Neural Action Tokenizers Across Embodiments** | arXiv 2026 | physical_ai_vla_serving;action_head;streaming_agent | [Link](https://arxiv.org/abs/2611.28873) | — |
+| **P1 · Watch** | **KineState-SWAM: A Surgical World Action Model with Explicit Kinematics and Causal Interaction Dynamics** | arXiv 2026 | physical_ai_vla_serving;world_action_model;action_head;diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2611.28871) | — |
+| **P2 · Relevant** | **Thakaa at AlexandriaX-2026: Who Gets the Final Say? Assigning Output Authority in Dialectal Arabic Machine Translation and Error Detection** | arXiv 2026 | llm_serving;multilingual_mllm_serving;model_compression | [Link](https://arxiv.org/abs/2611.28857) | — |
+| **P1 · Watch** | **STAC++: Plug-and-Play Adaptive Spatio-Temporal Aware Cache Compression for Streaming 3D Reconstruction** | arXiv 2026 | physical_ai_vla_serving;kv_cache_long_context;world_model;3d_scene_computing | [Link](https://arxiv.org/abs/2611.28793) | — |
+| **P0 · Strong** | **ArrythML-II: An Optimized TinyML Framework for ECG Arrhythmia Detection and Multi-Class Beat Classification on Wearable Devices** | arXiv 2026 | edge_cloud_heterogeneous_ai;quantization;model_compression | [Link](https://arxiv.org/abs/2611.28791) | — |
+| **P2 · Relevant** | **Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts** | arXiv 2026 | physical_ai_vla_serving;world_action_model;action_head | [Link](https://arxiv.org/abs/2611.28732) | — |
+| **P2 · Relevant** | **Learning Continuous Scene Depth Representations via Cross-Modal Gaussian Rendering** | arXiv 2026 | 3d_scene_perception;gaussian_rendering | [Link](https://arxiv.org/abs/2611.28670) | — |
+| **P0 · Strong** | **BitShare: Sensitivity-Aware Binning and Bit Sharing for Compacting LLM Weight Storage** | arXiv 2026 | quantization;llm_serving;hardware_architecture | [Link](https://arxiv.org/abs/2611.28607) | — |
+| **P0 · Strong** | **DRAM: Memory-Efficient Muon via Rank Reallocation in Principal-Random Subspaces** | arXiv 2026 | distributed_training_inference;quantization | [Link](https://arxiv.org/abs/2611.28595) | — |
+| **P1 · Watch** | **Tool-to-Self: Internalizing Visual Tool Capabilities via Scaffolded Reinforcement Learning** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.28564) | — |
+| **P1 · Watch** | **AlpaSafe: Risk-Aware Trajectory Selection for Vision-Language-Action Models in Autonomous Driving** | arXiv 2026 | physical_ai_vla_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28509) | — |
+| **P0 · Strong** | **Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation** | arXiv 2026 | llm_serving;kv_cache_long_context;edge_cloud_heterogeneous_ai;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28502) | — |
+| **P0 · Strong** | **PAMS: Preconditioned Activation-Metric Subspace for Zeroth-Order LLM Fine-tuning** | arXiv 2026 | distributed_training_inference;quantization;llm_serving | [Link](https://arxiv.org/abs/2611.28476) | — |
+| **P2 · Relevant** | **Human-in-the-Loop Runbook Improvement with Agentic Support Automation** | arXiv 2026 | efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28441) | — |
+| **P2 · Relevant** | **LoKiTO: Local Kinodynamic Trajectory Optimization for UAVs based on Memory-Efficient Neural Distance Fields** | arXiv 2026 | physical_ai_vla_serving;edge_cloud_heterogeneous_ai;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28438) | — |
+| **P2 · Relevant** | **Real-time event-level zero-shot learning at 150 ns: towards a foundation model for particle physics experiment triggering** | arXiv 2026 | edge_cloud_heterogeneous_ai;hardware_architecture;quantization | [Link](https://arxiv.org/abs/2611.28355) | — |
+| **P1 · Watch** | **Selection Policies for Equal-Byte Mixed-Precision Quantization of Small Language Models** | arXiv 2026 | quantization;llm_serving;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.28318) | — |
+| **P2 · Relevant** | **Specialized Large Language Models for Markovian Reasoning: Structural Cache Compression, Transition Pretraining, and Dual-Loop Transformers** | arXiv 2026 | efficient_reasoning_agent_systems;kv_cache_long_context | [Link](https://arxiv.org/abs/2611.28285) | — |
+| **P2 · Relevant** | **DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models** | arXiv 2026 | diffusion_flow_acceleration;video_image_generation_acceleration;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28265) | — |
+| **P0 · Strong** | **Video-as-Weights: Compiling a Video Once into Parametric and Token Memory** | arXiv 2026 | multimodal_mllm_serving;kv_cache_long_context;quantization | [Link](https://arxiv.org/abs/2611.28221) | — |
 | **P0 · Strong** | **QuantStream3D: Geometry-Aligned Low-Bit KV Cache Quantization for Streaming Visual Geometry Transformers** | arXiv 2026 | low-bit KV-cache compression for streaming geometry transformers | [Link](https://arxiv.org/abs/2611.27901) | — |
+| **P2 · Relevant** | **QuASAR: Toward an LLM-Assisted Framework for Screening, Prototyping, and Assessing Quantum-Advantage Opportunities in Scientific Computing** | arXiv 2026 | efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.27778) | — |
 | **P2 · Relevant** | **Can Vision-Language Models Synthesize Executable Game-Playing Programs?** | arXiv 2026 | efficient multimodal agent interaction | [Link](https://arxiv.org/abs/2611.27741) | — |
+| **P2 · Relevant** | **Quantitative Measurement of Pavement Distress based on Vehicle Camera and Perspective Correction** | arXiv 2026 | vehicle-camera infrastructure perception | [Link](https://arxiv.org/abs/2611.27728) | — |
+| **P2 · Relevant** | **A Switching Mechanism for Selecting Environment-Adaptive Personalized Gains in Hearing Aids** | arXiv 2026 | edge_cloud_heterogeneous_ai;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.27726) | — |
 | **P2 · Relevant** | **Learning in Symbiosis: Heterogeneous Federated Learning with ANNs and SNNs** | arXiv 2026 | heterogeneous neuromorphic edge training | [Link](https://arxiv.org/abs/2611.27686) | — |
+| **P2 · Relevant** | **Quantum-Informed Regularized Poisson Learning for Graph-Based Semi-Supervised Classification** | arXiv 2026 | efficient_ml_algorithms;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.27609) | — |
 | **P2 · Relevant** | **Adapting AI Weather Foundation Models to a Changing Climate** | arXiv 2026 | weather foundation-model adaptation | [Link](https://arxiv.org/abs/2611.27605) | — |
 | **P0 · Strong** | **Exploring the Potential of Ultra-Low-Bit Inference on LLM Accelerators** | arXiv 2026 | ultra-low-bit vector-quantized LLM accelerator | [Link](https://arxiv.org/abs/2611.27561) | — |
 | **P2 · Relevant** | **Vega-Fafnir: Is Greedy Decoding the Same Decoding? Where Rounding Noise in Speculative Verification Comes From and What Removing It Costs** | arXiv 2026 | numerical reproducibility of speculative decoding | [Link](https://arxiv.org/abs/2611.27554) | — |
 | **P0 · Strong** | **PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs** | arXiv 2026 | 3D Gaussian Splatting training acceleration | [Link](https://arxiv.org/abs/2611.27525) | — |
 | **P1 · Watch** | **Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization** | arXiv 2026 | quantization_pruning_capability_preservation | [Link](https://arxiv.org/abs/2611.27445) | — |
 | **P2 · Relevant** | **Jagged Robustness: Uneven Safety Transfer and Emerging Vulnerabilities under LLM Quantization** | arXiv 2026 | quantization robustness and safety evaluation | [Link](https://arxiv.org/abs/2611.27424) | — |
+| **P2 · Relevant** | **BladeR: Scalable, Shape-Guided 3D Reconstruction of Wind Turbine Blades from UAV Imagery** | arXiv 2026 | uav_visual_perception;gaussian_splatting | [Link](https://arxiv.org/abs/2611.27407) | — |
+| **P2 · Relevant** | **ReSA: Preserving Reference-Specified Foreground in In-Context Segmentation** | arXiv 2026 | multimodal_mllm_serving;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.27341) | — |
 | **P0 · Strong** | **Cruella: A Unified Microscaling and Floating-Point Dot-Product Unit for LLM Inference on FPGAs** | arXiv 2026 | FPGA microscaling arithmetic for LLM inference | [Link](https://arxiv.org/abs/2611.27323) | — |
 | **P1 · Watch** | **Spiking Neural Networks Incrementally Track Firing-Rate Networks** | arXiv 2026 | streaming and event-driven efficient inference | [Link](https://arxiv.org/abs/2611.27322) | — |
+| **P2 · Relevant** | **BioCL-POS: Biological Completer-aware Learning with Predictive Observation Selection - A Wild Ginseng Study** | arXiv 2026 | sparsity_pruning;physical_world_perception | [Link](https://arxiv.org/abs/2611.27316) | — |
 | **P2 · Relevant** | **LiDAR Signals for Robot Locomotion: Spherical Range Images Enable Robust Sim-to-Real Transfer** | arXiv 2026 | Physical AI LiDAR perception and locomotion | [Link](https://arxiv.org/abs/2611.27223) | — |
+| **P2 · Relevant** | **PACE-WM: Parallel World Modeling with Action History for Visual Planning** | arXiv 2026 | parallel action-history world modeling for visual planning | [Link](https://arxiv.org/abs/2611.27173) | — |
 | **P2 · Relevant** | **The Vulnerability Window: Decision Instability in Quantized Reward Models** | arXiv 2026 | quantization quality and reward-model reliability | [Link](https://arxiv.org/abs/2611.27155) | — |
+| **P2 · Relevant** | **GaLF-ST: Gaussian Latent Fields for Spatial Transcriptomics Reconstruction** | arXiv 2026 | efficient_ml_algorithms;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.27143) | — |
 | **P2 · Relevant** | **Reasoning in Two Dimensions: Quantifying Chain-of-Thought Faithfulness and Efficiency** | arXiv 2026 | efficient reasoning evaluation | [Link](https://arxiv.org/abs/2611.27100) | — |
 | **P2 · Relevant** | **Epistemic Guard: Out-of-Process MCP Receipt Proxying, Post-Turn Prose Supervision, and Provenance-Gated Memory for Tool-Using Autonomous Agents** | arXiv 2026 | agent_runtime_infrastructure | [Link](https://arxiv.org/abs/2611.27095) | — |
 | **P0 · Strong** | **PLoQ: A Prompt-Specific Low-Rank Basis for 4-bit Quantization of LLM Activations** | arXiv 2026 | prompt-adaptive low-rank activation quantization | [Link](https://arxiv.org/abs/2611.27092) | — |
 | **P0 · Strong** | **A Continuous Relaxation of Quantization-Aware Training** | arXiv 2026 | continuous relaxation for low-bit quantization-aware training | [Link](https://arxiv.org/abs/2611.27056) | — |
+| **P1 · Watch** | **VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;kv_cache_long_context | [Link](https://arxiv.org/abs/2611.28167) | — |
 | **P2 · Relevant** | **SceneRuler: Measuring Physical Quantities in Video via Minimal Sufficient Reconstruction** | arXiv 2026 | multimodal_video_reasoning | [Link](https://arxiv.org/abs/2611.26994) | — |
 | **P2 · Relevant** | **Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers** | arXiv 2026 | budget-aware efficient reasoning | [Link](https://arxiv.org/abs/2611.26906) | — |
 | **P0 · Strong** | **CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache** | arXiv 2026 | edge LLM KV-cache quantization and accelerator datapath | [Link](https://arxiv.org/abs/2611.26857) | — |
@@ -51,6 +239,7 @@
 | **P0 · Strong** | **Don't Lose the Future: Latent-Aware 4-Bit Quantization of World Action Models** | arXiv 2026 | wam_w4a4kv4_quantization | [Link](https://arxiv.org/abs/2611.25614) | — |
 | **P2 · Relevant** | **PSTO: A PDE-structured transport operator with shared implicit updates for multiscale CDR systems** | arXiv 2026 | shared neural operator for scientific simulation | [Link](https://arxiv.org/abs/2611.25607) | — |
 | **P2 · Relevant** | **QFT-Based Hybrid PointNet-Quantum Neural Networks for LiDAR Point-Cloud Classification** | arXiv 2026 | hybrid PointNet-quantum LiDAR classification | [Link](https://arxiv.org/abs/2611.25578) | — |
+| **P2 · Relevant** | **ENGRAM: Reliability-Weighted Latent Fusion and Occlusion-Aware Layered Readout for Video World Models** | arXiv 2026 | video_image_generation_acceleration;world_model | [Link](https://arxiv.org/abs/2611.28136) | — |
 | **P2 · Relevant** | **Interference Bounds and Merge-Aware Training Dynamics for Composable Fine-Tuned Models** | arXiv 2026 | merge-aware fine-tuning and model composition | [Link](https://arxiv.org/abs/2611.25430) | — |
 | **P2 · Relevant** | **HOPD: Historical On-Policy Distillation for SAR MLLM Continual Learning** | arXiv 2026 | continual SAR MLLM learning with LoRA replay | [Link](https://arxiv.org/abs/2611.25391) | — |
 | **P2 · Relevant** | **SceneAnything: Agentic Reconstruction of Large-Scale Mesh Scenes from a Single Video** | arXiv 2026 | agentic 3D scene reconstruction from video | [Link](https://arxiv.org/abs/2611.25340) | — |
@@ -60,6 +249,7 @@
 | **P2 · Relevant** | **VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions** | arXiv 2026 | Physical AI policy adaptation at inference time | [Link](https://arxiv.org/abs/2611.25199) | — |
 | **P2 · Relevant** | **Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents** | arXiv 2026 | long_horizon_agent_memory | [Link](https://arxiv.org/abs/2611.25123) | — |
 | **P2 · Relevant** | **Long-Range Video Presentation Attack Detection: A Three-Class Benchmark Across 1-100 m and Two Sensor Types** | arXiv 2026 | long-range video presentation-attack detection benchmark | [Link](https://arxiv.org/abs/2611.25108) | — |
+| **P2 · Relevant** | **MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation** | Fresh / preprint | VLA/WAM / multi-agent action generation architecture | [Link](https://arxiv.org/abs/2611.25105) | — |
 | **P2 · Relevant** | **Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback** | arXiv 2026 | Physical AI long-horizon human-scene interaction | [Link](https://arxiv.org/abs/2611.25005) | — |
 | **P0 · Strong** | **BitPrefill: W1.58A4 Tensor-Core Acceleration for Compute-Bound LLM Prefill** | arXiv 2026 | low-bit tensor-core acceleration for LLM prefill | [Link](https://arxiv.org/abs/2611.26657) | — |
 | **P2 · Relevant** | **A Model of Diverse Sampling from Language Models** | arXiv 2026 | diverse LLM sampling with determinantal point processes | [Link](https://arxiv.org/abs/2611.25003) | — |
@@ -70,11 +260,13 @@
 | **P1 · Watch** | **GateWatch: Low-Overhead LLM Monitoring with Boolean Circuits** | arXiv 2026 | llm_serving;quant | [Link](https://arxiv.org/abs/2611.24619) | — |
 | **P0 · Strong** | **Dissecting an Unexplored SASS Control-Code Field: Barrier Exemption and Programmable Warp Priority** | arXiv 2026 | llm_serving;quant;kernel | [Link](https://arxiv.org/abs/2611.24437) | — |
 | **P0 · Strong** | **Hardware Acceleration of Vision-Language-Action Models with Weight Precision Rising over the Flow Steps** | arXiv 2026 | llm_serving;quant;kernel;multimodal;physical | [Link](https://arxiv.org/abs/2611.24234) | — |
+| **P2 · Relevant** | **The Comprehension Gap in LLM-Assisted Software Development: An Experiment** | arXiv 2026 | efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.24216) | — |
 | **P2 · Relevant** | **Fast Bayesian Methods for Uncertainty Quantification in Sparse AI Evaluation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2611.24159) | — |
 | **P2 · Relevant** | **BEV-Diffusion: Camera-Only Traversability Navigation with BEV Memory and Efficient Cross-Robot Adaptation** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.24155) | — |
 | **P2 · Relevant** | **QuantAtlas-OM: Taming Neural Spectral Bias in Long-Horizon Spatiotemporal Ocean Dynamics** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2611.24124) | — |
 | **P2 · Relevant** | **Compression Effects on Low-Resource Multilingual Translation** | arXiv 2026 | llm_serving;quant | [Link](https://arxiv.org/abs/2611.24043) | — |
 | **P2 · Relevant** | **Freeforward4d: Annotation-free feed-forward 4d reconstruction of driving scenes** | arXiv 2026 | feed-forward 4D driving-scene reconstruction | [Link](https://arxiv.org/abs/2611.24007) | — |
+| **P2 · Relevant** | **Seeing Beyond Pixels: Radar Feature Generation from Images and Sparse Returns** | arXiv 2026 | physical_ai_vla_serving;sparsity_pruning;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.28119) | — |
 | **P2 · Relevant** | **OMNIS+: Semantic RAN Slicing and Quantization for Dynamic Split Neural Networks** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.23977) | — |
 | **P2 · Relevant** | **Quantifying the Intrusiveness of Retrofitting Retrieval-Augmented Generation onto Legacy Software Systems** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.23931) | — |
 | **P0 · Strong** | **NarrowSpec: Draft Hidden Width Need Not Match the Target in Speculative Decoding** | arXiv 2026 | spec;quant | [Link](https://arxiv.org/abs/2611.23835) | — |
@@ -83,7 +275,9 @@
 | **P2 · Relevant** | **Same Model, Different People: Numerical Execution Contracts and the Reproducibility of Fairness Audits** | arXiv 2026 | LLM serving and reduced-precision execution | [Link](https://arxiv.org/abs/2611.23657) | — |
 | **P2 · Relevant** | **GRAFT: Graph-Regularized Prototype Fields for Realistic Test-Time Adaptation of VLMs** | arXiv 2026 | Multimodal inference and test-time adaptation | [Link](https://arxiv.org/abs/2611.23591) | — |
 | **P2 · Relevant** | **GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance** | arXiv 2026 | Efficient agent harnesses and continual runtime adaptation | [Link](https://arxiv.org/abs/2611.23476) | — |
+| **P2 · Relevant** | **AllotNet: an Interpretable Mixture-of-Experts Choice Model for Moral Judgement in Humanitarian Aid Allocation, Validated against a Planted Synthetic Population** | arXiv 2026 | moe_systems_accelerators;quantization;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.23474) | — |
 | **P1 · Watch** | **Why Sub-4-Bit Vision CNNs Collapse and Where Mixed-Precision Recovery Stops** | arXiv 2026 | quantization; edge inference | [Link](https://arxiv.org/abs/2611.23445) | — |
+| **P2 · Relevant** | **Autoregressive View Model** | arXiv 2026 | autoregressive_view_generation | [Link](https://arxiv.org/abs/2611.23417) | — |
 | **P0 · Strong** | **QDA: Closed-Loop LLM Quantization Design with Agents** | arXiv 2026 | LLM quantization; MoE inference | [Link](https://arxiv.org/abs/2611.23388) | — |
 | **P1 · Watch** | **Runtime Verification of Multiple Natural Language Criteria for Agent Governance** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.23074) | — |
 | **P1 · Watch** | **SpikWM: Efficient End-to-End Spiking World Modeling for Visual Planning** | arXiv 2026 | quant;physical | [Link](https://arxiv.org/abs/2611.22981) | — |
@@ -100,6 +294,7 @@
 | **P2 · Relevant** | **From Constraints to Causality: Petri net Encodings for Explaining Binary Neural Network Inference** | arXiv 2026 | quant;edge | [Link](https://arxiv.org/abs/2611.22396) | — |
 | **P2 · Relevant** | **HiGAI-Net: Hierarchical Encrypted Traffic Classification for Generative AI Services** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.22373) | — |
 | **P2 · Relevant** | **BQ-LoRA: Binary-Quantized Low-Rank Adapters as Implicit Regularizers for Parameter-Efficient Fine-Tuning** | arXiv 2026 | llm_serving;quant | [Link](https://arxiv.org/abs/2611.22334) | — |
+| **P0 · Strong** | **VTree: Question-Driven Growth of Hierarchical Memory for Agentic Long-Video Understanding** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;kv_cache_long_context;video_inference;hierarchical_memory | [Link](https://arxiv.org/abs/2611.28093) | — |
 | **P2 · Relevant** | **Streaming On-Policy Distillation: Decoupling Three Clocks for Stage-Wise Supervision Consumption** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.22298) | — |
 | **P2 · Relevant** | **OAK-Mind: Zero-Training Mental Health Change Inference from Passive Sensing via Knowledge-Grounded Multi-Agent LLMs** | arXiv 2026 | efficient reasoning and agent systems | [Link](https://arxiv.org/abs/2611.22248) | — |
 | **P2 · Relevant** | **Is 4-Bit Quantization More Than Noise to a Chat Model's Safety Behaviour? Attributing Behavioural Shifts with Matched Perturbations** | arXiv 2026 | Quantization; low-bit LLM deployment | [Link](https://arxiv.org/abs/2611.22186) | — |
@@ -108,6 +303,7 @@
 | **P0 · Strong** | **Beyond Bitwidth: Deployment-Constrained Mixed-Precision Quantization for Multilingual LLM Inference on NVIDIA Blackwell** | arXiv 2026 | Quantization; mixed precision; LLM inference deployment | [Link](https://arxiv.org/abs/2611.21974) | — |
 | **P2 · Relevant** | **Higher-Order Interaction Reconstruction via Integral Physics-Informed Neural Networks** | arXiv 2026 | physics-informed neural networks for interaction reconstruction | [Link](https://arxiv.org/abs/2611.21935) | — |
 | **P1 · Watch** | **WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models** | arXiv 2026 | Physical AI; world models; quantization; action planning | [Link](https://arxiv.org/abs/2611.21882) | — |
+| **P0 · Strong** | **Shallow may be better: Physics-Constrained Lightweight Networks for High-Throughput Particle Image Velocimetry** | arXiv 2026 | efficient_ml_algorithms;edge_cloud_heterogeneous_ai;computer_vision_inference;lightweight_architecture | [Link](https://arxiv.org/abs/2611.28088) | — |
 | **P0 · Strong** | **The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler** | arXiv 2026 | Diffusion acceleration; MoE systems; quantized decoding; edge inference | [Link](https://arxiv.org/abs/2611.21852) | — |
 | **P0 · Strong** | **CertiSum: Bitwise-Identical MXFP4 Training Across Platforms and Parallelism Layouts** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2611.21584) | — |
 | **P1 · Watch** | **Balanced Twin Weight Factorization for Efficient MLLMs** | arXiv 2026 | mllm_weight_factorization_shared_execution | [Link](https://arxiv.org/abs/2611.21459) | — |
@@ -146,6 +342,7 @@
 | **P2 · Relevant** | **MARLIN: Multiscale And Directional Sparse Representation Learning for Imbalanced SAR Ship Classification** | arXiv 2026 | edge_ai_sparse_perception | [Link](https://arxiv.org/abs/2611.20065) | — |
 | **P2 · Relevant** | **Communication-Efficient Distributionally Robust Federated Averaging with Multi-Source Data** | arXiv 2026 | distributed_training_federated_learning | [Link](https://arxiv.org/abs/2611.20060) | — |
 | **P2 · Relevant** | **acuSimNet: Multi-View Self-Occlusion-Awared Visibility Learning for Cranio-Cervical Acupuncture Points** | arXiv 2026 | edge_ai_training_efficiency | [Link](https://arxiv.org/abs/2611.20025) | — |
+| **P2 · Relevant** | **VerifiQuant: Governance-by-Execution for Financial LLM Workflows** | arXiv 2026 | llm_workflow_runtime | [Link](https://arxiv.org/abs/2611.26649) | — |
 | **P2 · Relevant** | **Offline-First Quantized AI: Design and Evaluation of an On-Device Maternal-Health Assistant for Low-Connectivity Environments** | arXiv 2026 | edge_quantized_llm_deployment | [Link](https://arxiv.org/abs/2611.20012) | — |
 | **P2 · Relevant** | **Exhaustive Evaluation of Fixed-Point Reciprocal Architectures for FPGAs** | arXiv 2026 | Fixed-point reciprocal arithmetic for FPGA datapaths | [Link](https://arxiv.org/abs/2611.19944) | — |
 | **P2 · Relevant** | **SAGE-VQA: A Training-Free, Self-Evolving Agentic Framework with Grounded Evidence for Knowledge-Based Visual Question Answering** | arXiv 2026 | training_free_multimodal_agent_memory | [Link](https://arxiv.org/abs/2611.19933) | — |
@@ -158,6 +355,7 @@
 | **P2 · Relevant** | **Zero-Shot Weight-Space Programming for Prediction and Classification of Target Variables in Structured Datasets** | arXiv 2026 | Training-free weight-space programming | [Link](https://arxiv.org/abs/2611.19292) | — |
 | **P0 · Strong** | **Rethinking KV Caching for LLM Decode: Free-Space Optical KV Regeneration for Reduction of Memory Traffic** | arXiv 2026 | Decode-attention accelerator architecture | [Link](https://arxiv.org/abs/2611.19279) | — |
 | **P2 · Relevant** | **STaSBO: LLM-Guided Strategy Planning and Configuration Selection for Bayesian Optimization** | arXiv 2026 | efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.19214) | — |
+| **P1 · Watch** | **WA-JEPA: Goal-Aware Predictive Feedback Action Refinement for a World-Action Model** | arXiv 2026 | wam_action_generation_without_candidate_search | [Link](https://arxiv.org/abs/2611.19183) | — |
 | **P1 · Watch** | **Isolating Perception for Multi-View Planning under Occlusion-Induced Partial Observability** | arXiv 2026 | modular_vlm_agent_planning | [Link](https://arxiv.org/abs/2611.19179) | — |
 | **P2 · Relevant** | **From Sensors to Silicon: Causal Cross-Layer Self-Healing Edge AI for Secure and Energy-Adaptive IoT Systems** | arXiv 2026 | edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.19165) | — |
 | **P0 · Strong** | **A predictive, per-engine energy roofline of the Apple Neural Engine** | arXiv 2026 | edge_ai_accelerator_quantization | [Link](https://arxiv.org/abs/2611.19101) | — |
@@ -166,13 +364,17 @@
 | **P2 · Relevant** | **Lasso: Towards Sustainable AI-Generated Media Detection with Intel QAT On-Chip Compression** | arXiv 2026 | qat_accelerator_side_channel_edge_detection | [Link](https://arxiv.org/abs/2611.18895) | — |
 | **P0 · Strong** | **Mutable Inference: Architecting LLM Accelerators for Inference-Time Learning** | arXiv 2026 | llm-accelerator | [Link](https://arxiv.org/abs/2611.18523) | — |
 | **P2 · Relevant** | **OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking** | arXiv 2026 | agentic-vlsi-physical-design | [Link](https://arxiv.org/abs/2611.18517) | — |
+| **P2 · Relevant** | **Agentic AI for Discovering Fault-Tolerant Quantum Circuits** | arXiv 2026 | agentic quantum-circuit design | [Link](https://arxiv.org/abs/2611.18504) | — |
 | **P2 · Relevant** | **ARCHER: From Rationale Imitation to Executable Reasoning in Small Language Models** | arXiv 2026 | compact-executable-reasoning-models | [Link](https://arxiv.org/abs/2611.18494) | — |
 | **P2 · Relevant** | **Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles** | arXiv 2026 | black-box-llm-uncertainty-estimation | [Link](https://arxiv.org/abs/2611.18453) | — |
 | **P2 · Relevant** | **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent** | arXiv 2026 | vla-workload | [Link](https://arxiv.org/abs/2611.18397) | — |
+| **P2 · Relevant** | **Structure makes quantum circuits trainable** | arXiv 2026 | quantum_ml_training_efficiency;trainability_screening | [Link](https://arxiv.org/abs/2611.18378) | — |
+| **P2 · Relevant** | **AI for Parameter Selection in Sample-based Quantum Diagonalization** | arXiv 2026 | ML-assisted quantum-HPC parameter selection | [Link](https://arxiv.org/abs/2611.18307) | — |
 | **P2 · Relevant** | **Pose-based Neural Clothing for Animated Characters** | arXiv 2026 | real-time-neural-clothing-animation | [Link](https://arxiv.org/abs/2611.18253) | — |
 | **P2 · Relevant** | **Neural Classifiers as Error-Correcting Codes** | arXiv 2026 | lossless-neural-quantization-theory | [Link](https://arxiv.org/abs/2611.18239) | — |
 | **P2 · Relevant** | **Conflict, Feasibility, Faithfulness, Displacement: Four Quantities That Come Apart in Federated Dual-Cone Aggregation** | arXiv 2026 | federated_gradient_aggregation | [Link](https://arxiv.org/abs/2611.18014) | — |
 | **P2 · Relevant** | **Disentangling Forgetting from Utility: Lightweight LLM Unlearning via Orthogonal Null-Space Projection** | arXiv 2026 | lightweight-llm-unlearning | [Link](https://arxiv.org/abs/2611.17864) | — |
+| **P2 · Relevant** | **Quantum Shock and Train-Time Constrained Quantization: A Geometric Study of Finite-Resolution Variational Quantum Circuits** | arXiv 2026 | quantization;quantum_machine_learning | [Link](https://arxiv.org/abs/2611.17817) | — |
 | **P2 · Relevant** | **Vision-as-a-Tool: Visual Harness for Multimodal Agentic Coding** | arXiv 2026 | multimodal-agent-architecture | [Link](https://arxiv.org/abs/2611.17797) | — |
 | **P0 · Strong** | **Towards Seconds-level Video Representation: Quadratically Gated Feature Grid with Adaptive, Prediction-free Sampling** | arXiv 2026 | fast-neural-video-representation | [Link](https://arxiv.org/abs/2611.17786) | — |
 | **P1 · Watch** | **Choosing Quantized Code LLMs by File Size and Energy per Solved Task** | arXiv 2026 | quantized-code-llm-energy | [Link](https://arxiv.org/abs/2611.17605) | — |
@@ -197,7 +399,10 @@
 | **P1 · Watch** | **Discovering Effective Agent Memory Designs through Program Evolution** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.17068) | — |
 | **P1 · Watch** | **From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2611.17041) | — |
 | **P2 · Relevant** | **Non-Functional Requirements to Hyperparameter Translation for Quantum Software via LLMs** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2611.16902) | — |
+| **P2 · Relevant** | **ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience** | arXiv 2026 | physical_ai_streaming_agent | [Link](https://arxiv.org/abs/2611.16872) | — |
+| **P2 · Relevant** | **MusicRWKV: A Multimodal RWKV Framework for Music Representation Learning** | Fresh / preprint | multimodal music representation; long-sequence modeling; sequence compression; RWKV; efficient reasoning/retrieval | [Link](https://arxiv.org/abs/2611.16718) | [Repo](https://github.com/tanjiarui/music-rwkv) |
 | **P2 · Relevant** | **Quantum-inspired orthogonal adapters for certifiably robust medical image classification** | arXiv 2026 | structured_parameter_efficient_adapters_adjacent | [Link](https://arxiv.org/abs/2611.18775) | — |
+| **P2 · Relevant** | **ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving** | arXiv 2026 | Physical AI; world-model planning | [Link](https://arxiv.org/abs/2611.16579) | — |
 | **P0 · Strong** | **SPARC: Accurate Photonic Matrix Multiplication via Representative Vectors** | arXiv 2026 | photonic accelerator; matrix multiplication | [Link](https://arxiv.org/abs/2611.16561) | — |
 | **P0 · Strong** | **SignRot: LLM Quantization with Massive Outlier-Aware Sign-Adjusted Rotation** | arXiv 2026 | LLM quantization; outlier-aware rotation | [Link](https://arxiv.org/abs/2611.16502) | — |
 | **P2 · Relevant** | **One Model, Two Precisions: Does Disagreement Between Quantized Copies Tell You When a Small Model Is Wrong?** | arXiv 2026 | quantized inference; uncertainty estimation | [Link](https://arxiv.org/abs/2611.16478) | — |
@@ -236,6 +441,7 @@
 | **P2 · Relevant** | **The energetic cost of loading classical data in quantum computers** | arXiv 2026 | quantum memory and data movement energy | [Link](https://arxiv.org/abs/2611.14422) | — |
 | **P0 · Strong** | **Joint Quantization and Dynamic Partitioning for Context-Aware Edge Vision Transformers** | arXiv 2026 | core efficient-ML mechanism | [Link](https://arxiv.org/abs/2611.14196) | — |
 | **P0 · Strong** | **Can KV Cache Be Reused Across Model Updates? A DeepSeek-V4-Flash Case Study** | arXiv 2026 | core efficient-ML mechanism | [Link](https://arxiv.org/abs/2611.14051) | — |
+| **P2 · Relevant** | **Normalizing Flows for Classical Simulation of Quantum Circuits in Phase Space** | arXiv 2026 | normalizing flows for quantum simulation | [Link](https://arxiv.org/abs/2611.14006) | — |
 | **P2 · Relevant** | **Adaptive Policy-Guided Error Mitigation (APGEM): A Unified Learning-Based Framework for Noise Resilience in Quantum Machine Learning** | arXiv 2026 | adaptive QML runtime control | [Link](https://arxiv.org/abs/2611.13815) | — |
 | **P1 · Watch** | **Swanada: Split-Encoder Capability-Routed Conformer CTC and Sub-30 MB On-Device Speech Recognition Across Twelve Scripts** | arXiv 2026 | high-value efficient-ML systems adjacency | [Link](https://arxiv.org/abs/2611.13814) | — |
 | **P2 · Relevant** | **A Hardware-Trained Generative Quantum Eigensolver for Sample-Based Quantum Diagonalization of Organotin Hydroxides up to 70 Qubits** | arXiv 2026 | quantum_ml_hardware_generation | [Link](https://arxiv.org/abs/2611.13755) | — |
@@ -300,6 +506,7 @@
 | **P2 · Relevant** | **GARP: Real-Time Generative Agents on Local Hardware in a Game Engine** | arXiv 2026 | Local LLM agents / game-engine runtime optimization | [Link](https://arxiv.org/abs/2611.11064) | — |
 | **P1 · Watch** | **PRISM: Preference-based Reward and Uncertainty-Integrated Synthesis Minimization for RTL PPA Optimization** | arXiv 2026 | llm_rtl_ppa_design_automation | [Link](https://arxiv.org/abs/2611.11051) | — |
 | **P2 · Relevant** | **Sensitivity-Gated Accumulator Caching for On-Device Learning of Low-Bit Hand Networks** | arXiv 2026 | edge_quantization_on_device_learning | [Link](https://arxiv.org/abs/2611.10991) | — |
+| **P1 · Watch** | **BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands** | arXiv 2026 | physical_ai_dexterous_bat_wam | [Link](https://arxiv.org/abs/2611.10967) | — |
 | **P2 · Relevant** | **Beyond Host-Side Control: HBM Controller Partitioning Across Host and HBM Base Dies** | arXiv 2026 | HBM4 host/base-die controller placement and memory-system trade-offs | [Link](https://arxiv.org/abs/2611.10930) | — |
 | **P2 · Relevant** | **AutoC2V: Synthesis-Guided LLM Training for QoR-Optimized C++-to-Verilog Generation** | arXiv 2026 | LLM-assisted HLS / accelerator design automation | [Link](https://arxiv.org/abs/2611.10824) | — |
 | **P2 · Relevant** | **Adapting Large Language Models via Multi-Task Learning for Mental Health Problem, Emotion, and Sentiment Detection** | arXiv 2026 | LLM quantization / PEFT | [Link](https://arxiv.org/abs/2611.10797) | — |
@@ -323,6 +530,7 @@
 | **P0 · Strong** | **CodeQuant2: Enhanced Outlier Mitigation and Adaptive Clustering for Low-Precision LRMs** | arXiv 2026 | low_precision_reasoning_model_inference | [Link](https://arxiv.org/abs/2611.09868) | — |
 | **P0 · Strong** | **BitDecoding-FP4: Native FP4 KV Cache Decoding via Algorithm-System Co-Design** | arXiv 2026 | kv_cache_quantized_decode | [Link](https://arxiv.org/abs/2611.09825) | — |
 | **P2 · Relevant** | **Discovering formally verified quantum programs with AI** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2611.09822) | — |
+| **P1 · Watch** | **AR-Edit: Training-Free Autoregressive Video Editing without Inversion** | arXiv 2026 | streaming_video_cache_reuse | [Link](https://arxiv.org/abs/2611.09795) | — |
 | **P0 · Strong** | **Coordinated Mixed-Precision KV Cache Quantization for Efficient LLM-based Multi-agent Systems** | arXiv 2026 | KV-cache quantization / multi-agent LLM serving | [Link](https://arxiv.org/abs/2611.10096) | — |
 | **P0 · Strong** | **FOSCAR: Accelerating Decode Attention over 2- and 4-Bit KV Caches through Affine Folding** | arXiv 2026 | kv_cache_low_bit_decode_attention | [Link](https://arxiv.org/abs/2611.09722) | — |
 | **P2 · Relevant** | **Concurrent Use of FP32 and FP64 Computing Units on GPUs and Mixed-Precision Placement in WENO Reconstruction** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2611.09651) | — |
@@ -337,6 +545,7 @@
 | **P0 · Strong** | **Fused-Softmax for efficient quantized attention** | arXiv 2026 | quantized_attention_gpu_kernels | [Link](https://arxiv.org/abs/2611.09225) | — |
 | **P2 · Relevant** | **Circuit Theory-Informed AI for Condition Monitoring in Power Electronics** | arXiv 2026 | neuromorphic_low_power_ai | [Link](https://arxiv.org/abs/2611.09141) | — |
 | **P1 · Watch** | **Two-Layer Evolutionary Scheduling for Machine Learning Jobs in Multi-Cluster Environments** | arXiv 2026 | distributed_ml_cluster_scheduling | [Link](https://arxiv.org/abs/2611.09093) | — |
+| **P2 · Relevant** | **Capacity of Multi-Layer Manhattan-Grid UAV Corridors Served by Terrestrial 5G NR Networks** | arXiv 2026 | uav_network_transport_adjacent | [Link](https://arxiv.org/abs/2611.09019) | — |
 | **P2 · Relevant** | **LEF-JEPA: Denoising-Trained Latent Energy Fields for Spatial Representation Learning** | arXiv 2026 | physical_ai_visual_representation_pretraining | [Link](https://arxiv.org/abs/2611.08989) | — |
 | **P0 · Strong** | **ResQAdam: Residual-Preserving Adaptive Optimization for Memory-Efficient Quantization Aware Training** | arXiv 2026 | quantization_aware_training_memory_efficiency | [Link](https://arxiv.org/abs/2611.08924) | — |
 | **P2 · Relevant** | **FATHOM: World-Model-Guided Diffusion Action-Trajectory Selection for Sparse-Marker AUV Tracking** | arXiv 2026 | physical_ai_diffusion_action_runtime | [Link](https://arxiv.org/abs/2611.08898) | — |
@@ -347,6 +556,7 @@
 | **P2 · Relevant** | **CPU Micro-Architectural Characteristic Sensitivity Study on CPU-Side Agentic Task Latency** | arXiv 2026 | edge_agent_runtime_hardware | [Link](https://arxiv.org/abs/2611.08697) | — |
 | **P0 · Strong** | **Cancellation Is Not Enough: What Retries Leave Behind in an Overloaded LLM Engine** | arXiv 2026 | llm_serving_runtime_overload | [Link](https://arxiv.org/abs/2611.08684) | — |
 | **P0 · Strong** | **ChainFlow: Few-Step Latent Flow Matching for Speculative Decoding** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2611.08669) | — |
+| **P2 · Relevant** | **Conformal Prediction for Time-Dependent PDEs** | arXiv 2026 | scientific-ML uncertainty quantification | [Link](https://arxiv.org/abs/2611.08409) | — |
 | **P2 · Relevant** | **When Less is More: Emerging Network-Wide Use Cases for Hollow-Core Fibers in Optical Networks [Invited]** | arXiv 2026 | datacenter_network_energy_efficiency | [Link](https://arxiv.org/abs/2611.08389) | — |
 | **P0 · Strong** | **StrataFlux: Memory-Hierarchy-Native Low-Bit LLM Inference** | arXiv 2026 | llm_low_bit_quantization | [Link](https://arxiv.org/abs/2611.08363) | — |
 | **P1 · Watch** | **Enhancing Local and Global Structure in Compressed AI Agent Memory** | arXiv 2026 | agent_memory_quantization | [Link](https://arxiv.org/abs/2611.08341) | — |
@@ -365,6 +575,7 @@
 | **P1 · Watch** | **NINJA: A Navigator-Inspector Joint Architecture for Context-Efficient Issue Localization** | arXiv 2026 | efficient_agent_context_management | [Link](https://arxiv.org/abs/2611.10027) | — |
 | **P0 · Strong** | **Characterizing CUDA Locality Domains on Blackwell GPUs** | arXiv 2026 | gpu_memory_locality_communication | [Link](https://arxiv.org/abs/2611.07535) | — |
 | **P2 · Relevant** | **Asymptotic-Preserving Tensor Neural Networks for 3D High-Field Kinetic Equations with Applications to Uncertainty Quantification** | arXiv 2026 | 科学机器学习 / 张量网络数值求解 | [Link](https://arxiv.org/abs/2611.07364) | — |
+| **P2 · Relevant** | **Executable Specifications as First-Class Independent Verification and Validation Artifacts for Quantum Information and Machine Learning** | arXiv 2026 | ml_software_verification_adjacent | [Link](https://arxiv.org/abs/2611.10023) | — |
 | **P1 · Watch** | **TileQuant: Tile as the Precision-Allocation Unit for LLM Mixed-Precision Post-Training Quantization** | arXiv 2026 | Quantization / mixed precision | [Link](https://arxiv.org/abs/2611.07217) | — |
 | **P2 · Relevant** | **Structural Conditional Independence Test via Neural Quantile Resolution** | arXiv 2026 | neural_quantile_flow_statistical_testing | [Link](https://arxiv.org/abs/2611.07165) | — |
 | **P2 · Relevant** | **Wide View Synthesis from Overlapping Perspective Cameras in Autonomous Driving** | arXiv 2026 | 3DGS and autonomous-driving view synthesis | [Link](https://arxiv.org/abs/2611.07081) | — |
@@ -385,6 +596,7 @@
 | **P2 · Relevant** | **METRIC-GS: Selective Metric-Scale Estimation for 3D Gaussian Splatting** | arXiv 2026 | adjacent_ml_research:cs.CV | [Link](https://arxiv.org/abs/2611.06020) | — |
 | **P0 · Strong** | **Phantom: Temporal Caching for Diffusion Models** | arXiv 2026 | quant;sparse;gen | [Link](https://arxiv.org/abs/2611.06019) | — |
 | **P2 · Relevant** | **Local information processing capacity: anatomy of computation in neuromorphic systems** | arXiv 2026 | neuromorphic computing; task-adaptive pruning; edge hardware | [Link](https://arxiv.org/abs/2611.05959) | — |
+| **P2 · Relevant** | **Reliability-Aware and Anatomy-Preserving Replay for Continual Echocardiographic Segmentation** | arXiv 2026 | continual_learning_memory | [Link](https://arxiv.org/abs/2611.31270) | — |
 | **P2 · Relevant** | **Quantifying Trait-State Hierarchy in EEG Foundation Model and Signal Processing Embeddings** | arXiv 2026 | EEG foundation-model representations | [Link](https://arxiv.org/abs/2611.05652) | — |
 | **P2 · Relevant** | **Classical training of conditional instantaneous quantum polynomial-time Born machines** | arXiv 2026 | conditional_quantum_generative_model | [Link](https://arxiv.org/abs/2611.05483) | — |
 | **P0 · Strong** | **LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers** | arXiv 2026 | kv_cache_quantization | [Link](https://arxiv.org/abs/2611.05304) | — |
@@ -426,7 +638,9 @@
 | **P2 · Relevant** | **A Universal Policy Wrapper With Guarantees** | arXiv 2026 | safe_rl_runtime_wrapper | [Link](https://arxiv.org/abs/2611.02888) | — |
 | **P2 · Relevant** | **Reimagining computational quantum research with AI scientists** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2611.02833) | — |
 | **P1 · Watch** | **POD-CNF: reduced order modeling of parametrized stochastic PDEs via normalizing flows and proper orthogonal decomposition** | arXiv 2026 | sciml_reduced_order_modeling | [Link](https://arxiv.org/abs/2611.02787) | — |
+| **P2 · Relevant** | **History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models** | arXiv 2026 | video_generation_distillation | [Link](https://arxiv.org/abs/2611.02782) | — |
 | **P2 · Relevant** | **Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies** | arXiv 2026 | vla_distillation | [Link](https://arxiv.org/abs/2611.02777) | — |
+| **P2 · Relevant** | **INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving** | arXiv 2026 | physical_ai_action_conditioned_world_model | [Link](https://arxiv.org/abs/2611.02526) | — |
 | **P1 · Watch** | **Architecture-Aware Mixed Precision for Replica-Exchange Training of Geometry-Aware Neural Operators with Uncertainty Quantification** | arXiv 2026 | mixed_precision_training | [Link](https://arxiv.org/abs/2611.02427) | — |
 | **P2 · Relevant** | **Beyond Accuracy: How Quantization Affects Coding Agents** | arXiv 2026 | Quantization / coding-agent behavior | [Link](https://arxiv.org/abs/2611.02368) | — |
 | **P2 · Relevant** | **Do Visual RL Gains Scale at Test Time? A Quantile View of Post-Training** | arXiv 2026 | Visual generation / test-time compute scaling | [Link](https://arxiv.org/abs/2611.02366) | — |
@@ -437,6 +651,7 @@
 | **P2 · Relevant** | **Spade-SLAM: Sparse Correspondence Anchors for Dense Self-Supervised Visual SLAM** | arXiv 2026 | Visual SLAM / self-supervised training | [Link](https://arxiv.org/abs/2611.01937) | — |
 | **P1 · Watch** | **QCVS: Question-Contrastive Visual Steering for Multimodal Reasoning** | arXiv 2026 | multimodal inference-time steering | [Link](https://arxiv.org/abs/2611.09982) | — |
 | **P0 · Strong** | **Quantizing Recurrent Language Models Is Easier Than You Think** | arXiv 2026 | Recurrent LM state quantization | [Link](https://arxiv.org/abs/2611.01864) | — |
+| **P1 · Watch** | **OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining** | arXiv 2026 | Physical AI / navigation world models | [Link](https://arxiv.org/abs/2611.01844) | — |
 | **P2 · Relevant** | **Detection Instead of Inversion: T1-T2 Microstructure Quantification With Detection Transformers** | arXiv 2026 | Fast DETR-based MRI inference | [Link](https://arxiv.org/abs/2611.01790) | — |
 | **P0 · Strong** | **SMART-AIMC: Sensitivity-Aware Mixed ADC Resolution with Fine-Grained Tunability for Analog In-Memory Computing** | arXiv 2026 | hardware accelerators;quantization;memory systems | [Link](https://arxiv.org/abs/2611.01707) | — |
 | **P0 · Strong** | **MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference** | arXiv 2026 | MoE;quantization;LLM inference | [Link](https://arxiv.org/abs/2611.01704) | — |
@@ -451,6 +666,7 @@
 | **P2 · Relevant** | **SIDRec: End-to-End Semantic ID Representation and Modeling for Recommendation** | arXiv 2026 | Quantized semantic-ID recommendation | [Link](https://arxiv.org/abs/2611.01136) | — |
 | **P0 · Strong** | **Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention** | arXiv 2026 | KV cache;quantization;sparse attention | [Link](https://arxiv.org/abs/2611.01022) | — |
 | **P1 · Watch** | **4K Image Super-Resolution on Mobile NPUs: Mobile AI 2026 Challenge Report** | arXiv 2026 | edge/cloud;heterogeneous AI;hardware accelerators | [Link](https://arxiv.org/abs/2611.00963) | — |
+| **P1 · Watch** | **What Helps Denoising Can Hurt Memory: Rethinking History in Long Video Generation** | arXiv 2026 | kv_cache_long_context;video_image_generation_acceleration;autoregressive_video_generation;inference_runtime | [Link](https://arxiv.org/abs/2611.00937) | — |
 | **P0 · Strong** | **Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference** | arXiv 2026 | quantization;KV cache;long-context inference | [Link](https://arxiv.org/abs/2611.00915) | — |
 | **P2 · Relevant** | **Agent4FreeFem: A Verification-Guided Framework for Autonomous Topology Optimization** | arXiv 2026 | efficient agent systems;runtime | [Link](https://arxiv.org/abs/2611.00803) | — |
 | **P2 · Relevant** | **Density-Aware Calibration for Resource-Efficient Medical Vision-Language Models** | arXiv 2026 | quantization;multimodal deployment | [Link](https://arxiv.org/abs/2611.00684) | — |
@@ -495,185 +711,39 @@
 | **P2 · Relevant** | **Machine Learning-Based Detection of Mobile Money Scan Messages in Ghana: A Comparative Evaluation of Naive Bayes, Support Vector Machine, and Randon Forest Classifiers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40544) | — |
 | **P2 · Relevant** | **Fast and accurate neural triage decoding of ultra-high-rate quantum LDPC codes** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.40490) | — |
 | **P2 · Relevant** | **Accurate MRI-free PET Quantification and Reliability Assessment via CT-to-MRI Synthesis and Conformal Prediction** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40478) | — |
-| **P2 · Relevant** | **Application-Oriented Evaluation of CPU/GPU Quantum Simulators: From Foundational Circuits to Quantum Chemistry** | arXiv 2026 | CPU/GPU simulator performance | [Link](https://arxiv.org/abs/2611.18676) | — |
-| **P0 · Strong** | **A Unified Hessian-Guided Framework for Post-Training Quantization** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.40345) | — |
-| **P0 · Strong** | **Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2610.40305) | — |
-| **P0 · Strong** | **DolphinRouting: Cluster-Level Binary Routing for Disaggregated LLM Inference Serving** | arXiv 2026 | llm_serving,kv,quant | [Link](https://arxiv.org/abs/2610.40292) | — |
-| **P1 · Watch** | **Only Accepted Tokens Count: An Energy Accounting of Speculative Decoding Under Latency Targets** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2610.40287) | — |
-| **P2 · Relevant** | **Neighborhood Elites: Quality-Diversity Search for Uncertainty Quantification in Question Answering** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.40278) | — |
-| **P2 · Relevant** | **Confidence-Aware Speed-over-Ground Estimation from Doppler Spectra via Reconstruction-Based Representation Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40253) | — |
-| **P2 · Relevant** | **Integer-Quantized Hierarchical Matrices with Adaptive Bit Allocation** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.40134) | — |
-| **P2 · Relevant** | **Does System Size Matter in Uncertainty Quantification for Machine Learning Interatomic Potentials?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40126) | — |
-| **P1 · Watch** | **SelfThinker: Self-Evolving Reasoning via Reliability-Verified Intrinsic Visual Thoughts** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.40115) | — |
-| **P2 · Relevant** | **Learning Safe Flow Matching Robot Policies from Binary Feasibility Oracles** | arXiv 2026 | quant,gen,physical | [Link](https://arxiv.org/abs/2610.40075) | — |
-| **P2 · Relevant** | **One Vector or Many? Clustered Optimal-Transport Steering under Quantization** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.40055) | — |
-| **P1 · Watch** | **How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs** | arXiv 2026 | llm_serving,attn,multimodal,edge | [Link](https://arxiv.org/abs/2610.40039) | — |
-| **P2 · Relevant** | **Cheap Retrieval and Observation Credit Assignment from One Quantity: The Value of Information** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.40030) | — |
-| **P1 · Watch** | **RoboSeed: Multidimensional Evaluation of Vision-Language-Action and World-Action Models: Capability, Resource Affordability, and Research Evidence** | arXiv 2026 | llm_serving,multimodal,physical,edge | [Link](https://arxiv.org/abs/2610.40026) | — |
-| **P1 · Watch** | **NORmal: Architecting 3D Ferroelectric NOR Flash as Main Memory -- From Co-Fabricated BEOL Arrays to 200B-Class Multi-Agent LLMs in a Smartphone** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.40000) | — |
-| **P0 · Strong** | **PhOSv1: Efficient Scaling of Model Sleeping on a Single Server for Autoscaling with GPU-Context Deduplication** | arXiv 2026 | llm_serving,kernel | [Link](https://arxiv.org/abs/2610.39999) | — |
-| **P1 · Watch** | **UniRA: Unified Representation Alignment and Auto-Encoding for Efficient Diffusion Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.39948) | — |
-| **P0 · Strong** | **Low-Bit GDN Recurrent-State Quantization: Global Gradient-aware Allocation and Pure-Write Sliding Windows** | arXiv 2026 | kv,quant,attn | [Link](https://arxiv.org/abs/2610.39931) | — |
-| **P2 · Relevant** | **All Paths All at Once: A Quantum Monte Carlo and Neural Committor Approach to Reaction Pathway Search** | arXiv 2026 | Neural committor learning for molecular reaction-path search | [Link](https://arxiv.org/abs/2611.03699) | — |
-| **P1 · Watch** | **Turing LLM Post-Training: Calibrated Distillation and Efficient Dynamic-MoE Execution** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2610.39876) | — |
-| **P1 · Watch** | **Attention, Dynamic Wave and Hybrid Sequence Mixers in Language Models** | arXiv 2026 | llm_serving,kv,attn | [Link](https://arxiv.org/abs/2610.39854) | — |
-| **P0 · Strong** | **KV Cache Quantization for Diffusion Language Models** | arXiv 2026 | kv,quant,gen | [Link](https://arxiv.org/abs/2610.39853) | — |
-| **P0 · Strong** | **DWISE: Denoising Workload-Informed Scheduling Engine** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.39852) | — |
-| **P2 · Relevant** | **Enabling Dynamic Resource Scaling in Quantum Circuit Simulations** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39824) | — |
-| **P2 · Relevant** | **Possibility-based Inference: A Deterministic Framework for Robust and Reliable Uncertainty Quantification in Decision-Making** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39821) | — |
-| **P2 · Relevant** | **Quantum-Inspired Convolutional Networks for High-Resolution Pseudo-Label Generation from Multimodal Earth Observation Data** | arXiv 2026 | edge | [Link](https://arxiv.org/abs/2610.39773) | — |
-| **P0 · Strong** | **AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39663) | — |
-| **P2 · Relevant** | **Operator-Aware Posterior Sampling for Multivariate Weather Downscaling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39592) | — |
-| **P0 · Strong** | **Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2610.39562) | — |
-| **P2 · Relevant** | **TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39558) | — |
-| **P2 · Relevant** | **Distilling Large-Scale Machine Learning Interatomic Potentials to Predict Long-Timescale Electrolyte Transport Properties** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.39513) | — |
-| **P2 · Relevant** | **Regional Anchor Routing for Multi-Object Motion Transfer** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39478) | — |
-| **P2 · Relevant** | **SeQUeNCe.DQC: Full-stack Simulation of Distributed Quantum Computing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39476) | — |
-| **P1 · Watch** | **Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning** | arXiv 2026 | llm_serving,multimodal,gen,physical | [Link](https://arxiv.org/abs/2610.39451) | — |
-| **P2 · Relevant** | **Verifiable LLM-Guided Focal SMT Solving for Quantified Arrays** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39435) | — |
-| **P0 · Strong** | **LinQuant: Functional Invariances for Low-Precision Linear Recurrences** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.39418) | — |
-| **P1 · Watch** | **Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2610.39416) | — |
-| **P2 · Relevant** | **ACD-GS: Asymmetric Curvature-aware Densification for 3D Gaussian Splatting** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2610.39399) | — |
-| **P1 · Watch** | **Cord: Confidence-Anchored Order Residual Decoding for Masked Diffusion Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39372) | — |
-| **P1 · Watch** | **Utility-WAM: Correcting Future-Induced Action Changes** | arXiv 2026 | WAM inference efficiency / video-generation gate | [Link](https://arxiv.org/abs/2610.39367) | — |
-| **P2 · Relevant** | **From Local Recovery to Unified Generation: Discovering Triple Set in Knowledge Graphs via Observation-Anchored Latent Diffusion** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39114) | — |
-| **P2 · Relevant** | **HERA: Assessing an Autonomous Agent for Quantum Device Measurement** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39074) | — |
-| **P1 · Watch** | **Efficient Agentic Audio-Visual Question Answering through Toolset Pruning and Modality Consolidation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38960) | — |
-| **P2 · Relevant** | **Autonomous Quantum Measurement with Agentic AI** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38850) | — |
-| **P0 · Strong** | **CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading** | arXiv 2026 | quantization/model compression; heterogeneous edge AI | [Link](https://arxiv.org/abs/2610.40699) | — |
-| **P2 · Relevant** | **Quantum-Inspired Pairwise Ranking Aggregation via Active LLM Feedback** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38683) | — |
-| **P1 · Watch** | **Weaken to Strengthen: Weakening-Induced On-Policy Self-Distillation for Large Reasoning Models** | Fresh / preprint | quantization and sparsity/pruning; efficient reasoning-model training; self-distillation | [Link](https://arxiv.org/abs/2610.38681) | — |
-| **P0 · Strong** | **Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models** | arXiv 2026 | VLA quantization / mixed precision | [Link](https://arxiv.org/abs/2610.38661) | — |
-| **P2 · Relevant** | **How Many Demonstrations Does a VLA Need? On the Sample Efficiency of VLA Finetuning** | arXiv 2026 | VLA adaptation efficiency | [Link](https://arxiv.org/abs/2611.09964) | — |
-| **P1 · Watch** | **REVBRAIN: Real-time Probabilistic EEG Forecasting Using Residual Vector Quantization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38558) | — |
-| **P1 · Watch** | **Multi-Token Prediction Done Right** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38331) | — |
-| **P2 · Relevant** | **The Role of Quantization in Loss Spikes** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38277) | — |
-| **P0 · Strong** | **HERON: Real-Time Obstacle-Aware Reachability Maps for Mobile Manipulators** | arXiv 2026 | Embedded neural reachability / robot runtime | [Link](https://arxiv.org/abs/2610.38233) | — |
-| **P2 · Relevant** | **Barren Plateaus in Quantum Linear Combinations: Interference and Lie-Algebraic Control** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38193) | — |
-| **P0 · Strong** | **Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38095) | — |
-| **P2 · Relevant** | **Perspective on AI and quantum open-source software** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38049) | — |
-| **P2 · Relevant** | **Are Seismic Foundation Models More Than Glorified Feature Extractors?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38003) | — |
-| **P1 · Watch** | **Merge and Branch: Efficient Tree-Structured Supervised Fine-Tuning of LLMs for Recommendation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37973) | — |
-| **P2 · Relevant** | **Sparse tensor networks for individual tree diameter estimation in mixed forests** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37784) | — |
-| **P1 · Watch** | **Can Discrete Tokens Serve as Semantically Lossless Representations of Visual Signals?** | arXiv 2026 | multimodal_visual_quantization | [Link](https://arxiv.org/abs/2610.37662) | — |
-| **P0 · Strong** | **Metacognitive Decoding: Efficient Inference for Diffusion Language Agents** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37642) | — |
-| **P0 · Strong** | **EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2610.37609) | — |
-| **P0 · Strong** | **SLICE-CiM: Selective Layer-wise Inference Control Engine with Confidence-Based Early Exit for SRAM based Digital Compute-in-Memory** | arXiv 2026 | sparse,edge | [Link](https://arxiv.org/abs/2610.37601) | — |
-| **P1 · Watch** | **MoI-Bench: A Benchmark for Image Generation and Editing on Mobile Devices** | arXiv 2026 | gen,edge | [Link](https://arxiv.org/abs/2610.37599) | — |
-| **P2 · Relevant** | **REGER: Modeling inter-item Relations with Semantic IDs for Generative Recommendation** | arXiv 2026 | efficient_generative_recommendation | [Link](https://arxiv.org/abs/2610.37584) | — |
-| **P1 · Watch** | **Gym-Anything-RT: Scaling Real-Time Environments for Vision-Language Agents** | arXiv 2026 | multimodal,agent | [Link](https://arxiv.org/abs/2610.37567) | — |
-| **P1 · Watch** | **ReferStream: Interactive Subject Injection for Streaming Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.37566) | — |
-| **P1 · Watch** | **Rendering-Free Event Frame Simulation for Fast Reinforcement Learning of Autonomous Robot Navigation** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.37543) | — |
-| **P1 · Watch** | **GTFormer: A Syntax-Free Graph Network Alternative to Transformers for 8192$\times$ Length Extrapolation in Linear Time** | arXiv 2026 | kv,quant | [Link](https://arxiv.org/abs/2610.37524) | — |
-| **P1 · Watch** | **Keeping Inference in the Radio: Design and Measurement of a Spiking Accelerator for mmWave ISAC Activity Recognition** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.37480) | — |
-| **P0 · Strong** | **Kernel Performance Engineering under Physical Non-Idealities** | arXiv 2026 | llm_serving,attn | [Link](https://arxiv.org/abs/2610.37466) | — |
-| **P0 · Strong** | **CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers** | arXiv 2026 | llm_serving,sparse,moe,edge | [Link](https://arxiv.org/abs/2610.37442) | — |
-| **P0 · Strong** | **Request-Adaptive Execution for Efficient Hybrid LLM Inference** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.37432) | — |
-| **P1 · Watch** | **Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.37393) | — |
-| **P0 · Strong** | **CoS-VQ: Coordinated Shared-Scale Vector Quantization for Large Language Models** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37336) | — |
-| **P2 · Relevant** | **Watermark Basins: Black-Box Detection of Distilled LLMs** | arXiv 2026 | black-box LLM distillation detection | [Link](https://arxiv.org/abs/2610.37266) | — |
-| **P2 · Relevant** | **Predicate Neuron: Differentiable Quantization of Predicate Relations in Gradient-based Learning** | arXiv | quant | [Link](https://arxiv.org/abs/2610.37727) | — |
-| **P1 · Watch** | **Quantized Edge Inference of a Self-Supervised SAR-Optical Encoder on Commodity x86 Hardware** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37056) | — |
-| **P2 · Relevant** | **AI-Assisted Discovery of CNOT Decompositions for Quantum Permutations on Constrained Topologies** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37045) | — |
-| **P0 · Strong** | **metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs** | arXiv 2026 | Sparsity and quantization | [Link](https://arxiv.org/abs/2611.14545) | — |
-| **P0 · Strong** | **GPA-VGGT: Geometry-Preserving Acceleration of VGGT** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.37000) | — |
-| **P2 · Relevant** | **Online gas classification at the edge** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.36999) | — |
-| **P1 · Watch** | **SpectRAG: Weighted Chunk Graphs for Token-Budgeted Context Selection in Multi-Hop Retrieval-Augmented Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36991) | — |
-| **P2 · Relevant** | **Quantum Evolution Kernel for Node-Attributed Graphs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36984) | — |
-| **P0 · Strong** | **DCKV: Learned Transform Coding of the Prompt KV Cache in Hybrid Language Models** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2610.36950) | — |
-| **P1 · Watch** | **TrawMem: Reframing Agent Memory as Task-Oriented Role-Adaptive Workspaces** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36918) | — |
-| **P1 · Watch** | **A lightweight C Code Generator for Heterogeneous TinyML Systems** | arXiv 2026 | llm_serving,quant,edge | [Link](https://arxiv.org/abs/2610.36907) | — |
-| **P2 · Relevant** | **RangeRectQuant: Compressing Scientific Fields for Every Future Rectangular Sum** | arXiv 2026 | data compression and query-efficient storage | [Link](https://arxiv.org/abs/2610.36873) | — |
-| **P0 · Strong** | **LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.36853) | — |
-| **P1 · Watch** | **Evolving Agent Teams** | arXiv 2026 | llm_serving,kernel | [Link](https://arxiv.org/abs/2610.36848) | — |
-| **P2 · Relevant** | **AxisQ: Depth-Adaptive Channel--Frequency Quantization for Camouflaged Object Detection** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.36844) | — |
-| **P1 · Watch** | **Trace-WAM: Learning to Act via 3D Motion Prediction for World Action Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2610.36840) | — |
-| **P1 · Watch** | **HC2Robot: Hyper-Connection Transformers with Predicted Foresight for Multi-Terrain Humanoid Parkour** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36825) | — |
-| **P1 · Watch** | **TAPESTRY: A Single Backbone for Video Generation and Robot Control** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2610.36823) | — |
-| **P0 · Strong** | **Taming Multi-Dimensional Skew in Sparse Matrix Multiplication with Contention-Aware Scheduling [Technical Report]** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.36822) | — |
-| **P1 · Watch** | **DFIP: Decision-Focused Inference Path for System One Models** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.36804) | — |
-| **P1 · Watch** | **TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.36694) | — |
-| **P2 · Relevant** | **Quantifying and Prioritizing Stealthy Source-Manipulation Threats Against Multi-Source Anomaly Detectors** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36693) | — |
-| **P0 · Strong** | **Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs** | arXiv 2026 | sparse,multimodal | [Link](https://arxiv.org/abs/2610.36671) | — |
-| **P2 · Relevant** | **A Quantitative Approach to Asch Conformity in Frontier Large Language Models** | arXiv 2026 | llm_behavioral_conformity_evaluation | [Link](https://arxiv.org/abs/2610.36668) | — |
-| **P1 · Watch** | **God Does Not Play Dice: Enforcing Batch Invariance in Agentic Kernel Generation** | arXiv 2026 | llm_serving,kernel,agent | [Link](https://arxiv.org/abs/2610.36623) | — |
-| **P0 · Strong** | **Balanced State Subspaces for Mamba-2 State Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36617) | — |
-| **P1 · Watch** | **Martingale-Based Resource Partitioning Bounds for URLLC and eMBB Network Slicing in 5G** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.36602) | — |
-| **P1 · Watch** | **OpenJaws: An Open Hardware UMI Framework with Stereo Localization for Generalist Manipulation** | arXiv 2026 | edge | [Link](https://arxiv.org/abs/2610.36598) | — |
-| **P1 · Watch** | **InfraDev: Can Coding Agents Develop AI Infrastructure, and How Can We Tell?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36589) | — |
-| **P0 · Strong** | **Efficient Quantization Training with Stochastic Rounding via Structured Subspace Randomness** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.36587) | — |
-| **P0 · Strong** | **Less is more: learning what to profile for GPU kernel optimization** | arXiv 2026 | kernel,edge | [Link](https://arxiv.org/abs/2610.36576) | — |
-| **P1 · Watch** | **ADTGuard: Adaptive Depth-Time Safeguard for Streaming Inference in Large Language Models** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.36574) | — |
-| **P0 · Strong** | **DeepInfer-Mac: Running a 750B-Class MoE on a 24 GB Laptop** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.36564) | — |
-| **P2 · Relevant** | **From Ripple to Boundary: Deterministic Impact Boundaries for LLM-Based Software Evolution** | arXiv 2026 | deterministic impact boundaries for coding agents | [Link](https://arxiv.org/abs/2610.36549) | — |
-| **P0 · Strong** | **Folding Attention Biases into Keys Makes Compacted KV Caches Run on Standard Kernels** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2610.36520) | — |
-| **P2 · Relevant** | **ARISE: Authentic Reference-Informed Stability Enhancement for Continual Multimodal Forgery Detection** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.36509) | — |
-| **P1 · Watch** | **ProCerDCL: Query-Efficient Black-Box Probabilistic Verification of Deep Learning Compiler Optimization** | arXiv 2026 | quant,kernel | [Link](https://arxiv.org/abs/2610.36499) | — |
-| **P2 · Relevant** | **CrowdCC: Jointly Benchmarking Corruption Robustness and Deployment Quantization in Crowd Counting** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36340) | — |
-| **P2 · Relevant** | **Are Spiking Neural Networks Harder to Steal? The Role of Stochastic Encoding in Model Extraction** | arXiv 2026 | Energy-efficient edge SNN context | [Link](https://arxiv.org/abs/2610.36298) | — |
-| **P1 · Watch** | **cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving;GPU kernel | [Link](https://arxiv.org/abs/2610.36250) | — |
-| **P2 · Relevant** | **BehaveRec: When Does Long-Term Behavioral History Help Sequential Recommendation? A Study with Session, History, and Community Signals** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36239) | — |
-| **P2 · Relevant** | **Learning Human Sports Motion Feasibility via Quantile Regression on Tracking Data** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36183) | — |
-| **P1 · Watch** | **Rollback: Experience Backtracking in World Models for Policy Improvement** | arXiv 2026 | VLA/WAM/Physical AI serving;distributed training | [Link](https://arxiv.org/abs/2610.36068) | — |
-| **P2 · Relevant** | **Information-Theoretic Secure Aggregation With Heterogeneous Client Quantization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35833) | — |
-| **P2 · Relevant** | **Quantifying Claim Smoothing by LLM Research Agents** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35793) | — |
-| **P1 · Watch** | **OmniBrain-0: A Unified Agentic Model for Embodied Intelligence** | arXiv 2026 | VLA/WAM/Physical AI serving;efficient agents | [Link](https://arxiv.org/abs/2610.36013) | — |
-| **P2 · Relevant** | **Quantifying the failure of symmetry learning in linear diffusion models due to initialization and finite-sample effects** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.35720) | — |
-| **P2 · Relevant** | **Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35715) | — |
-| **P2 · Relevant** | **ArchiveLens: A Generative Spatial Knowledge Framework for Semantic Reconstruction of Historical Maps** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.35606) | — |
-| **P2 · Relevant** | **Benchmarking uncertainty quantification for engineering regression under graded distribution shift** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.35356) | — |
-| **P1 · Watch** | **InterQ-RL: Interaction-Aware Correction of Execution Mismatch in Quantized Agentic RL** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35303) | — |
-| **P0 · Strong** | **Let the Gate Decide: Per-Lookup Precision for Quantized Conditional Memory in LLMs** | arXiv 2026 | quantization;LLM serving;KV/conditional memory | [Link](https://arxiv.org/abs/2610.35985) | — |
-| **P2 · Relevant** | **Quality over Quantity: Rethinking Data and Model Assumptions for Bengali Coreference Resolution** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35114) | — |
-| **P2 · Relevant** | **Reason or Recite: Complementary Specialists with an LLM Judge for Traffic Anomaly Reasoning** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.34993) | — |
-| **P1 · Watch** | **End-to-End MXFP8 Reinforcement Learning on Blackwell: What Matching Buys, When It Pays Off, and How It Fails** | arXiv 2026 | kv,quant | [Link](https://arxiv.org/abs/2610.34915) | — |
-| **P2 · Relevant** | **Quantile-Based Command-Reserve MPC for Current-Command Gimbal Pointing** | arXiv 2026 | embedded gimbal predictive control | [Link](https://arxiv.org/abs/2610.34913) | — |
-| **P1 · Watch** | **AIPC: Evidence-Guided Agent Workflows for PyTorch Project Deployment** | arXiv 2026 | llm_serving,quant,edge | [Link](https://arxiv.org/abs/2610.34890) | — |
-| **P1 · Watch** | **ThinkBit: Search Codewords, Recalibrate Scales, Select by Reasoning** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.34886) | — |
-| **P2 · Relevant** | **Large Language Models for Quantum Code Translation: An Exploratory Study** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.34841) | — |
-| **P2 · Relevant** | **Transporting Quantiles to Codebook: Scalable Vector Quantization without Codebook Collapse** | arXiv 2026 | quant,gen | [Link](https://arxiv.org/abs/2610.34828) | — |
-| **P0 · Strong** | **SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference** | arXiv 2026 | llm_serving,kv,quant,sparse,edge | [Link](https://arxiv.org/abs/2610.34824) | — |
-| **P0 · Strong** | **VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware** | arXiv 2026 | llm_serving,quant,kernel,physical | [Link](https://arxiv.org/abs/2610.34717) | — |
-| **P2 · Relevant** | **Benchmarking Obstacle-Conditioned Safety in Household Robot Navigation** | arXiv 2026 | VLA/Physical AI evaluation | [Link](https://arxiv.org/abs/2610.34674) | — |
-| **P1 · Watch** | **Error Diffusion Replaces Latent Weights: Training Binary-Weight Language Models on a Few Bits of Dithered State** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.34566) | — |
-| **P1 · Watch** | **VTC-AUDIT: An Interventional Reliability Audit for Visual-Token Compression under Paired Image Shifts** | arXiv 2026 | quant,sparse,multimodal | [Link](https://arxiv.org/abs/2610.34545) | — |
-| **P2 · Relevant** | **Wave Is All You Need: A Quantum Language Model Based on Fully Connected Quantum Boltzmann Machine** | arXiv 2026 | quantum_language_model_attention_architecture | [Link](https://arxiv.org/abs/2610.34492) | — |
-| **P1 · Watch** | **h1: A Taste of the Bitter Lesson in Automated Theorem Proving** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2610.35962) | — |
-| **P1 · Watch** | **Distributed LLM Inference via Communication-Efficient Speculative Decoding** | arXiv 2026 | speculative decoding;distributed inference | [Link](https://arxiv.org/abs/2610.35957) | — |
-| **P1 · Watch** | **ResCom: Activation Residual Compensation for Large Language Model Quantization** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2610.35955) | — |
-| **P2 · Relevant** | **Securing Edge & Physical AI: Post-Quantum IoT Blockchain for Mission-Critical Cyber-Physical Agents** | arXiv 2026 | edge-physical-ai-runtime-security | [Link](https://arxiv.org/abs/2610.33862) | — |
-| **P2 · Relevant** | **Real-Time Recurrent Qubit-State Discrimination on a Heterogeneous AI-Engine-FPGA Accelerator** | arXiv | edge | [Link](https://arxiv.org/abs/2610.33843) | — |
-| **P1 · Watch** | **Adapting DNNs to Embrace Voltage Scaling Induced Errors via Accumulation-Aware Quantization** | arXiv 2026 | Quantization / edge hardware | [Link](https://arxiv.org/abs/2610.33824) | — |
 | **P2 · Relevant** | **ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain** | Fresh / preprint | VLA/WAM and Physical AI | [Link](https://arxiv.org/abs/2611.26414) | — |
 | **P0 · Strong** | **When Should Diffusion Language Models Reconsider Their Commitments?** | arXiv 2026 | Diffusion language models / parallel decoding with selective token revision | [Link](https://arxiv.org/abs/2611.11551) | — |
+| **P2 · Relevant** | **When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning** | arXiv 2026 | world_model_action_selection | [Link](https://arxiv.org/abs/2611.28919) | — |
 | **P2 · Relevant** | **Waveform-based pulse timing enhanced by self-supervised neural regression models for digital nuclear instrumentation** | arXiv 2026 | edge-neural-regression | [Link](https://arxiv.org/abs/2611.17356) | — |
-| **P1 · Watch** | **WA-JEPA: Goal-Aware Predictive Feedback Action Refinement for a World-Action Model** | arXiv 2026 | wam_action_generation_without_candidate_search | [Link](https://arxiv.org/abs/2611.19183) | — |
 | **P0 · Strong** | **TileMix: Tile-Centric Mixed-Precision Attention for LLM Inference Acceleration** | Fresh / preprint | mixed-precision attention kernel / long-context inference | [Link](https://arxiv.org/abs/2608.17336) | — |
+| **P2 · Relevant** | **Surrogate Modeling and Reduced-Order Methods in Gravitational-Wave Physics and Numerical Relativity: From Spectral Representations to Adaptive Compression** | arXiv 2026 | scientific_ml_compression | [Link](https://arxiv.org/abs/2611.24727) | — |
+| **P1 · Watch** | **Simulator-as-Proxy World Model for Robot Manipulation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32786) | — |
 | **P0 · Strong** | **SCRAMJet: An Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger** | arXiv 2026 | FPGA transformer / low-latency inference | [Link](https://arxiv.org/abs/2611.00086) | — |
+| **P1 · Watch** | **Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World Model Approach** | arXiv 2026 | physical,edge | [Link](https://arxiv.org/abs/2611.32520) | — |
 | **P0 · Strong** | **Real-Time Obstacle Detection and Distance Estimation on Smartphones for Visually Impaired and Distracted Pedestrians** | arXiv 2026 | Edge AI / smartphone inference acceleration | [Link](https://arxiv.org/abs/2611.00040) | — |
 | **P0 · Strong** | **Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets** | Fresh / preprint | distributed LLM inference / edge AI PC fleet / speculative decoding | [Link](https://arxiv.org/abs/2608.19147) | [Repo](https://github.com/labscommunity/pipeline-sharded-inference-paper) |
 | **P2 · Relevant** | **PhysForce: Physics-aware Force Control for Interactive Video World Model** | arXiv 2026 | Physical AI interactive world models | [Link](https://arxiv.org/abs/2611.27164) | — |
 | **P0 · Strong** | **PanDWM: Panoramic 4D Driving World Models** | arXiv 2026 | fast_4d_driving_world_model_generation | [Link](https://arxiv.org/abs/2611.19857) | — |
-| **P2 · Relevant** | **PACE-WM: Parallel World Modeling with Action History for Visual Planning** | arXiv 2026 | parallel action-history world modeling for visual planning | [Link](https://arxiv.org/abs/2611.27173) | — |
-| **P1 · Watch** | **OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining** | arXiv 2026 | Physical AI / navigation world models | [Link](https://arxiv.org/abs/2611.01844) | — |
 | **P2 · Relevant** | **Non-penetrating World Models** | arXiv 2026 | Physical AI world-model safety runtime | [Link](https://arxiv.org/abs/2611.27963) | — |
-| **P2 · Relevant** | **MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation** | Fresh / preprint | VLA/WAM / multi-agent action generation architecture | [Link](https://arxiv.org/abs/2611.25105) | — |
-| **P2 · Relevant** | **INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving** | arXiv 2026 | physical_ai_action_conditioned_world_model | [Link](https://arxiv.org/abs/2611.02526) | — |
-| **P2 · Relevant** | **History Forcing: Distilling History-Dependent Continuations for Long-Horizon Video World Models** | arXiv 2026 | video_generation_distillation | [Link](https://arxiv.org/abs/2611.02782) | — |
+| **P1 · Watch** | **Motion Conditioned World Modeling for Embodied Visual Tracking** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32900) | — |
+| **P0 · Strong** | **metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs** | arXiv 2026 | Sparsity and quantization | [Link](https://arxiv.org/abs/2611.14545) | — |
+| **P1 · Watch** | **Learning World Models through Contrastive Identification of Actions** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32776) | — |
+| **P0 · Strong** | **Identity World Model: Recognizing People in an Imagined Latent World** | arXiv 2026 | efficient_vision_inference | [Link](https://arxiv.org/abs/2611.25204) | — |
+| **P2 · Relevant** | **How Many Demonstrations Does a VLA Need? On the Sample Efficiency of VLA Finetuning** | arXiv 2026 | VLA adaptation efficiency | [Link](https://arxiv.org/abs/2611.09964) | — |
 | **P2 · Relevant** | **Fresh Enough to Decide: Age of Intelligence for Cost-Aware Model Synchronization in Dynamic IoT Systems** | arXiv 2026 | edge-cloud model synchronization | [Link](https://arxiv.org/abs/2611.09935) | — |
 | **P0 · Strong** | **FluxBin: Flexible LUT-based Ultra-low-bit LLM Inference by Algorithm-Kernel Synergy** | Fresh / preprint | LLM quantization / CUDA kernel co-design | [Link](https://arxiv.org/abs/2608.15602) | — |
 | **P0 · Strong** | **FlashAttention for Scalable Vector Architectures** | Fresh / preprint | efficient attention / CPU vector architecture / llama.cpp | [Link](https://arxiv.org/abs/2608.18656) | — |
 | **P0 · Strong** | **Every Expert Counts: ExactMoE for Memory-Efficient W4A16 Inference** | Fresh / preprint | MoE memory-efficient W4A16 inference / GPU slot cache | [Link](https://arxiv.org/abs/2608.15383) | — |
+| **P1 · Watch** | **EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data** | arXiv 2026 | embodied-AI multimodal analytics runtime | [Link](https://arxiv.org/abs/2611.33765) | — |
+| **P0 · Strong** | **Eliciting the Recall Capacity of Linear Attention** | arXiv 2026 | efficient_attention;linear_attention;long_context;associative_recall | [Link](https://arxiv.org/abs/2611.32969) | — |
 | **P0 · Strong** | **Efficient INT8 Inference of Small NLP Models on Server CPUs with PyTorch Native Stack** | Fresh / preprint | CPU INT8 inference / PyTorch-TorchAO / TorchInductor | [Link](https://arxiv.org/abs/2608.18182) | — |
+| **P1 · Watch** | **DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.32944) | — |
 | **P2 · Relevant** | **Driving World Models Move the Camera, Not the Scene** | arXiv 2026 | Physical-AI driving world models | [Link](https://arxiv.org/abs/2611.15260) | — |
-| **P1 · Watch** | **BAT-WAM: Bridging Action and Touch in World-Action Models for Dexterous Hands** | arXiv 2026 | physical_ai_dexterous_bat_wam | [Link](https://arxiv.org/abs/2611.10967) | — |
-| **P2 · Relevant** | **Autoregressive View Model** | arXiv 2026 | autoregressive_view_generation | [Link](https://arxiv.org/abs/2611.23417) | — |
-| **P1 · Watch** | **AR-Edit: Training-Free Autoregressive Video Editing without Inversion** | arXiv 2026 | streaming_video_cache_reuse | [Link](https://arxiv.org/abs/2611.09795) | — |
+| **P2 · Relevant** | **Application-Oriented Evaluation of CPU/GPU Quantum Simulators: From Foundational Circuits to Quantum Chemistry** | arXiv 2026 | CPU/GPU simulator performance | [Link](https://arxiv.org/abs/2611.18676) | — |
+| **P2 · Relevant** | **All Paths All at Once: A Quantum Monte Carlo and Neural Committor Approach to Reaction Pathway Search** | arXiv 2026 | Neural committor learning for molecular reaction-path search | [Link](https://arxiv.org/abs/2611.03699) | — |
 | **P0 · Strong** | **Algorithm-Architecture Co-Design for Efficient VLA Inference via Speculative Inference and Verification** | Fresh / preprint | VLA speculative inference / algorithm-architecture co-design | [Link](https://arxiv.org/abs/2608.15636) | — |
-| **P2 · Relevant** | **ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving** | arXiv 2026 | Physical AI; world-model planning | [Link](https://arxiv.org/abs/2611.16579) | — |
-| **P2 · Relevant** | **ACE-CaP-0: Real-World Code-as-Policies in the Era of Experience** | arXiv 2026 | physical_ai_streaming_agent | [Link](https://arxiv.org/abs/2611.16872) | — |
 
-## 🏛️ Classical / Historical · 1144 canonical
+## 🏛️ Classical / Historical · 1191 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -920,10 +990,13 @@
 | **Canonical** | **A Self-Pruning Transformer: Extreme KV-Cache Compression with Universal Attention** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09051) | — |
 | **Canonical** | **A Shape-Adaptive Architecture with Disaggregated Quantization for Efficient LLM Serving** | arXiv 2026 | LLM serving; quantization; accelerator architecture | [Link](https://arxiv.org/abs/2610.07443) | — |
 | **Canonical** | **A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.39277) | — |
+| **Canonical** | **A Unified Hessian-Guided Framework for Post-Training Quantization** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.40345) | — |
+| **Canonical** | **AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39663) | — |
 | **Canonical** | **Accelerating CPU Speculative Decoding via Unified Graph Execution and Transactional KV Isolation** | arXiv 2026 | speculative decoding; CPU LLM serving | [Link](https://arxiv.org/abs/2610.28671) | — |
 | **Canonical** | **ActQuant: Sub-4-bit Action-Guided Backbone Weight-Only Quantization for Vision-Language-Action Models** | arXiv 2026 | VLA权重量化 / Physical AI端侧推理 | [Link](https://arxiv.org/abs/2605.24011) | — |
 | **Canonical** | **ActTune: Action-Aware Precision and GPU Operating-Point Adaptation for Energy-Efficient Vision-Language-Action Inference** | arXiv 2026 | VLA/WAM/Physical AI serving; quantization; heterogeneous AI | [Link](https://arxiv.org/abs/2610.08444) | — |
 | **Canonical** | **Adaptive Visual Token Reduction for Accelerated Image Understanding** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09252) | — |
+| **Canonical** | **AdapTS: Lightweight Teacher-Student Approach for Multi-Class and Continual Visual Anomaly Detection** | arXiv 2026 | edge | [Link](https://arxiv.org/abs/2603.17530) | — |
 | **Canonical** | **Algebraic Integer Quantization for Machine Learning Applications** | arXiv 2026 | quantization_hardware_co_design | [Link](https://arxiv.org/abs/2610.12494) | — |
 | **Canonical** | **Align, Then Correct: Training-Free Two-Stage Low-Rank Compensation for Extremely Quantized Large Language Models** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.08164) | — |
 | **Canonical** | **Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation** | arXiv 2026 | KV cache量化 / LLM serving安全 | [Link](https://arxiv.org/abs/2606.09864) | — |
@@ -939,6 +1012,7 @@
 | **Canonical** | **Attention Quantization for Tabular Foundation Models** | arXiv 2026 | quantization / efficient attention / GPU kernels | [Link](https://arxiv.org/abs/2609.13031) | — |
 | **Canonical** | **Attention Sinks and Outliers in Attention Residuals** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.17887) | — |
 | **Canonical** | **AWE: Adaptive Weight Encoding for Exact Integer Matrix Products with Fewer GEMMs on FP4 Tensor Cores** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.24519) | — |
+| **Canonical** | **Balanced State Subspaces for Mamba-2 State Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36617) | — |
 | **Canonical** | **BaseRT: Best-in-Class LLM Inference on Apple Silicon via Native Metal** | arXiv 2026 | edge/on-device LLM inference runtime; Apple Silicon; Metal kernels; quantization | [Link](https://arxiv.org/abs/2607.00501) | [Repo](https://github.com/basecompute/baseRT) |
 | **Canonical** | **Batch-of-Thought: Cross-Instance Learning for Enhanced LLM Reasoning** | arXiv 2026 | LLM inference / cross-instance batch reasoning | [Link](https://arxiv.org/abs/2601.02950) | — |
 | **Canonical** | **BeNice! Closing Looping's Inference-Memory Gap via KV-Sharing** | arXiv 2026 | llm_serving,kv,quant | [Link](https://arxiv.org/abs/2610.31633) | — |
@@ -951,7 +1025,9 @@
 | **Canonical** | **BitSparse: Compact Activation Storage for ReLU Feed-Forward Networks** | arXiv 2026 | kernel,gen | [Link](https://arxiv.org/abs/2610.22256) | — |
 | **Canonical** | **Block-GTQ: RoPE-Block Rate Allocation for KV-Cache Quantization** | arXiv 2026 | llm_serving,kv,quant | [Link](https://arxiv.org/abs/2606.24033) | — |
 | **Canonical** | **Breaking the Space Barrier and its Application to Language Model Inference** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09139) | — |
+| **Canonical** | **CAB: Accelerating Flow and Diffusion Sampling via Rectification and Corrected Adams-Bashforth** | arXiv 2026 | diffusion_flow,training_efficiency | [Link](https://arxiv.org/abs/2605.16736) | — |
 | **Canonical** | **Cache Engineering for Agents** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2610.28577) | — |
+| **Canonical** | **CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading** | arXiv 2026 | quantization/model compression; heterogeneous edge AI | [Link](https://arxiv.org/abs/2610.40699) | — |
 | **Canonical** | **Calibrate the Decisions That Change the Future: On-Policy Post-Training Quantization for Multimodal Large Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36828) | — |
 | **Canonical** | **CARE: Certifying Acceleration for Vision-Language-Action Inference** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.08917) | — |
 | **Canonical** | **CentriQ: Calibration-Free Quantization of Diffusion Transformers via Exact Mean Centering** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06260) | — |
@@ -959,16 +1035,21 @@
 | **Canonical** | **Channel-Wise and Token-Aware Post-Training Quantization for Visual State Space Duality** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2609.16656) | — |
 | **Canonical** | **CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02666) | — |
 | **Canonical** | **Closed-Form Linear-Probe Dataset Distillation for Pre-trained Vision Models** | arXiv 2026 | closed_form_dataset_distillation | [Link](https://arxiv.org/abs/2605.07194) | — |
+| **Canonical** | **CoDeQ: Compression with a Dead-Zone Quantizer for Differentiable Joint Pruning--Quantization** | arXiv 2026 | joint_pruning_quantization | [Link](https://arxiv.org/abs/2512.12981) | — |
 | **Canonical** | **Compiling Multi-Threshold Operators for Quantized Non-Monotonic and Fine-Granular Activations in Custom-Tailored DNN Accelerators** | arXiv 2026 | quant,kernel | [Link](https://arxiv.org/abs/2610.21825) | — |
 | **Canonical** | **ConQuR: Corner Aligned Activation Quantization via Optimized Rotations for LLMs** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2605.10793) | — |
 | **Canonical** | **CoreQ: Mismatch-Corrected Successive Rounding for LLM Quantization** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2602.05902) | — |
+| **Canonical** | **CoS-VQ: Coordinated Shared-Scale Vector Quantization for Large Language Models** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37336) | — |
 | **Canonical** | **CQDC-Warp: GPU-Accelerated Differentiable Quasi-Dynamic Simulation for Contact-Rich Manipulation** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.21349) | — |
+| **Canonical** | **CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers** | arXiv 2026 | llm_serving,sparse,moe,edge | [Link](https://arxiv.org/abs/2610.37442) | — |
 | **Canonical** | **CurveTQ: Rotation-Free Trellis Quantization of LLM Weights via Curvature-Weighted Search** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09212) | — |
 | **Canonical** | **DAMP: Decay-Aware Mixed-Precision Recurrent-State Quantization** | arXiv 2026 | quantization / recurrent-state memory / LLM inference | [Link](https://arxiv.org/abs/2608.27513) | — |
+| **Canonical** | **DCKV: Learned Transform Coding of the Prompt KV Cache in Hybrid Language Models** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2610.36950) | — |
 | **Canonical** | **De-Diffusing WAMs: Action-Sufficient Direct Prediction for Robot Control** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.28122) | — |
 | **Canonical** | **Deciding Scale Placement in MXFP4 Dot Products with Integer Arithmetic** | arXiv 2026 | quant,kernel | [Link](https://arxiv.org/abs/2610.29445) | — |
 | **Canonical** | **Decoder-Agnostic Token Merging for Vision Transformers: A Systematic Study of G2TM** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.18279) | — |
 | **Canonical** | **Deconstructing Off-Policy Ratios: Entropy-Normalized Trust Regions for Asynchronous Reinforcement Learning** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2607.22186) | — |
+| **Canonical** | **DeepInfer-Mac: Running a 750B-Class MoE on a 24 GB Laptop** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.36564) | — |
 | **Canonical** | **Deflating the Hessian: Rank-4 W4A4 Quantization for Multimodal Diffusion Transformers** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.11315) | — |
 | **Canonical** | **Demystifying Numerical Instability in LLM Inference: Achieving Reproducible Inference for Mission-Critical Tasks with HEAL** | arXiv 2026 | LLM inference numerics / mixed-precision execution | [Link](https://arxiv.org/abs/2606.21023) | — |
 | **Canonical** | **DEX: Digit-Level Early Exit for Energy-Efficient MSDF Neural Network Inference** | arXiv 2026 | llm_serving,quant,sparse,edge | [Link](https://arxiv.org/abs/2610.11748) | — |
@@ -978,6 +1059,7 @@
 | **Canonical** | **Disaggregated Quantization: Specializing LLM Prefill and Decode** | arXiv 2026 | quantization; disaggregated serving | [Link](https://arxiv.org/abs/2609.26333) | — |
 | **Canonical** | **Distance Prediction for Quantum Codes** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.18130) | — |
 | **Canonical** | **Does On-Policy Distillation Need to Complete Every Rollout?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.21337) | — |
+| **Canonical** | **DolphinRouting: Cluster-Level Binary Routing for Disaggregated LLM Inference Serving** | arXiv 2026 | llm_serving,kv,quant | [Link](https://arxiv.org/abs/2610.40292) | — |
 | **Canonical** | **DRLM: Deep Reinforcement Learning-Based LLM Query Orchestration in Edge Environments** | arXiv 2026 | edge/cloud heterogeneous AI systems / LLM serving / query orchestration / model-device-quantization routing | [Link](https://arxiv.org/abs/2609.00442) | — |
 | **Canonical** | **DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction** | arXiv 2026 | llm_serving,kv,kernel,gen | [Link](https://arxiv.org/abs/2610.22130) | — |
 | **Canonical** | **DU-NO: A Parameter-Efficient Double U-Shaped Neural Operator for Phase-Resolving Wave Modeling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.12115) | — |
@@ -985,6 +1067,7 @@
 | **Canonical** | **Dual-Rate Diffusion: Accelerating diffusion models with an interleaved heavy-light network** | arXiv 2026 | Diffusion inference acceleration / heavy-light network reuse | [Link](https://arxiv.org/abs/2605.18190) | — |
 | **Canonical** | **DualQuant: Dual-scale Calibration-free Weight-and-Activation Quantization for LLMs** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2610.13767) | — |
 | **Canonical** | **DuoRate: Two-Rate Per-Expert Precision Allocation for Mixture-of-Experts Serving** | arXiv 2026 | moe_systems_accelerators | [Link](https://arxiv.org/abs/2610.13328) | — |
+| **Canonical** | **DWISE: Denoising Workload-Informed Scheduling Engine** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.39852) | — |
 | **Canonical** | **Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference** | arXiv 2026 | MoE systems/accelerators / quantization / LLM serving / runtime | [Link](https://arxiv.org/abs/2511.15015) | — |
 | **Canonical** | **DynaTE: Accelerating Diffusion LLMs via Dynamic Token Execution** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.11284) | — |
 | **Canonical** | **DyQ-VLA: Temporal-Dynamic-Aware Quantization for Embodied Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.07904) | — |
@@ -993,9 +1076,12 @@
 | **Canonical** | **EdgeVLN: Runtime-Aware Deployment Ready Quantized Vision Language Navigation Model** | arXiv 2026 | llm_serving,quant,sparse,multimodal,gen | [Link](https://arxiv.org/abs/2609.35570) | — |
 | **Canonical** | **Efficient KV Cache Migration for Geo-Distributed LLM Inference in Collaborative Edge Computing** | arXiv 2026 | llm_serving,kv,dist,edge | [Link](https://arxiv.org/abs/2610.22172) | — |
 | **Canonical** | **Efficient Multimodal Inference through Adaptive Acquisition and Sequential Fusion** | arXiv 2026 | multimodal/MLLM serving; edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2610.07466) | — |
+| **Canonical** | **Efficient Quantization Training with Stochastic Rounding via Structured Subspace Randomness** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.36587) | — |
 | **Canonical** | **Efficiently Distributed Federated Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19972) | — |
 | **Canonical** | **EFQ-Softmax: Exp-Free Quantization for Softmax** | arXiv 2026 | quantization / efficient attention / low-bit inference kernels | [Link](https://arxiv.org/abs/2609.09721) | — |
 | **Canonical** | **Emulating DGEMM and ZGEMM with INT8 Matrix Engines on Intel Arc GPUs: Ozaki Scheme II on the Xe2 Architecture** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.26945) | — |
+| **Canonical** | **Enabling Fully Integer-Only Inference for Lightweight Detection Transformers** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2607.24981) | — |
+| **Canonical** | **EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2610.37609) | — |
 | **Canonical** | **ERASE: Eliminating Redundant Visual Tokens via Adaptive Two-Stage Token Pruning** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2605.09982) | — |
 | **Canonical** | **ETAS: An Effect-Typed Language for Agent Systems** | arXiv 2026 | efficient_agent_compiler_harness | [Link](https://arxiv.org/abs/2607.17780) | — |
 | **Canonical** | **ETH: Data-Balanced Heterogeneous Pipeline Parallelism for Training Large Models** | arXiv 2026 | dist,edge | [Link](https://arxiv.org/abs/2610.22035) | — |
@@ -1017,6 +1103,7 @@
 | **Canonical** | **FIGFLEX: A Mixed-Precision FP-INT GEMM Accelerator Co-Designed with Low-Bit LLM Quantization** | arXiv 2026 | quantization,hardware_accelerator | [Link](https://arxiv.org/abs/2610.30480) | — |
 | **Canonical** | **FinDialogLens: Event Extraction over Multi-Party Dialogue for Missed-Trade Identification in Financial Chatrooms** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02455) | — |
 | **Canonical** | **Fine-tuning Multi-modal LLMs with ART: Art-based Reinforcement Training** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2606.11854) | — |
+| **Canonical** | **Folding Attention Biases into Keys Makes Compacted KV Caches Run on Standard Kernels** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2610.36520) | — |
 | **Canonical** | **FoldQuantVLA: Native Low-Bit Quantization of Vision-Language-Action Models via Consistent Folding** | arXiv 2026 | VLA quantization/Physical AI | [Link](https://arxiv.org/abs/2609.24433) | — |
 | **Canonical** | **Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.21257) | — |
 | **Canonical** | **From Attention Sensitivity to Layer Role: Revisiting Mixed-Precision Quantization of Transformers** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2609.34866) | — |
@@ -1024,6 +1111,7 @@
 | **Canonical** | **FuRA: Full-Rank Parameter-Efficient Fine-Tuning with Spectral Preconditioning** | arXiv 2026 | quantization;distributed training;PEFT | [Link](https://arxiv.org/abs/2605.22869) | — |
 | **Canonical** | **G$^2$PTQ: Improving LLM Post-Training Quantization with Generalized Gradient Compensation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.31009) | — |
 | **Canonical** | **Gefen: Optimized Stochastic Optimizer** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.13894) | — |
+| **Canonical** | **GPA-VGGT: Geometry-Preserving Acceleration of VGGT** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.37000) | — |
 | **Canonical** | **GPLQ: A General, Practical, and Lightning QAT Method for Vision Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2506.11784) | — |
 | **Canonical** | **GRAU: A Generic Runtime-Reconfigurable Activation-Requantization Unit for Quantized Neural Network Accelerators** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2602.22352) | — |
 | **Canonical** | **Grid Games: The Power of Multiple Grids for Quantizing Large Language Models** | arXiv 2026 | LLM quantization; microscaled FP4; adaptive grids; hardware data formats | [Link](https://arxiv.org/abs/2605.12327) | [Repo](https://github.com/IST-DASLab/GridGames) |
@@ -1031,6 +1119,7 @@
 | **Canonical** | **Hardware-Accelerated Instance Segmentation for Resource-Constrained Space Robotics with Criticality Analysis** | arXiv 2026 | VLA/WAM/Physical AI serving / edge accelerator / quantization / reliable robotics inference | [Link](https://arxiv.org/abs/2609.02219) | — |
 | **Canonical** | **Hardware-aware Calibrated Clustered Attention for Efficient Visual Geometric Transformers** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09274) | — |
 | **Canonical** | **Hardware-Native Joint Sparse-Quantization for Trillion-Scale Mixture-of-Experts** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02241) | — |
+| **Canonical** | **HERON: Real-Time Obstacle-Aware Reachability Maps for Mobile Manipulators** | arXiv 2026 | Embedded neural reachability / robot runtime | [Link](https://arxiv.org/abs/2610.38233) | — |
 | **Canonical** | **HI3D 3.0 (Twinkle3D): Object-specific 3D Asset Generation with High Resolution** | arXiv 2026 | dist,gen,edge | [Link](https://arxiv.org/abs/2610.11685) | — |
 | **Canonical** | **HoliBench: A Cross-Platform Benchmarking and Deployment Toolkit for Foundation Models in CPS-IoT Applications** | arXiv 2026 | edge/cloud/heterogeneous AI systems / benchmarking / deployment | [Link](https://arxiv.org/abs/2609.12412) | — |
 | **Canonical** | **How Much Can Language Models Gain from Test-Time Computation?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.01110) | — |
@@ -1044,19 +1133,27 @@
 | **Canonical** | **JARQ: Joint Alternating Refinement for Quantization** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2609.38599) | — |
 | **Canonical** | **Joint Branch-Space Transform Coding for Diffusion Activation Quantization with Classifier-Free Guidance** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.00930) | — |
 | **Canonical** | **JustQuant: You Don't Need Smoothing, SVD, or Rotation for 4-Bit Activation Quantization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33601) | — |
+| **Canonical** | **Kernel Performance Engineering under Physical Non-Idealities** | arXiv 2026 | llm_serving,attn | [Link](https://arxiv.org/abs/2610.37466) | — |
 | **Canonical** | **KPage: Cross-Block Page Compaction for Hardware-Efficient Sparse Attention** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.28096) | — |
+| **Canonical** | **KV Cache Quantization for Diffusion Language Models** | arXiv 2026 | kv,quant,gen | [Link](https://arxiv.org/abs/2610.39853) | — |
 | **Canonical** | **KV4-RL: Unlocking Faster Asynchronous Rollouts for RLVR with INT4 KV Cache Quantization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.14448) | — |
 | **Canonical** | **LampAttention: Look-Ahead Mixed-Precision FlashAttention for Dedicated Accelerators** | arXiv 2026 | efficient_attention,quantization,accelerator | [Link](https://arxiv.org/abs/2609.39361) | — |
 | **Canonical** | **LatentQuant: Preserving the Policy-Facing Latent Contract under NVFP4 VAE Quantization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.03959) | — |
 | **Canonical** | **LCT: Losslessly Compressed Tensors with GPU friendly execution for Training** | arXiv 2026 | kernel | [Link](https://arxiv.org/abs/2610.22179) | — |
 | **Canonical** | **LEAP-NBV: Lightweight Edge Active-Perception for Foundation-Model Next-Best-View Planning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.23974) | — |
 | **Canonical** | **LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models** | arXiv 2026 | sparse,multimodal,edge | [Link](https://arxiv.org/abs/2604.23950) | — |
+| **Canonical** | **Less is more: learning what to profile for GPU kernel optimization** | arXiv 2026 | kernel,edge | [Link](https://arxiv.org/abs/2610.36576) | — |
+| **Canonical** | **Let the Gate Decide: Per-Lookup Precision for Quantized Conditional Memory in LLMs** | arXiv 2026 | quantization;LLM serving;KV/conditional memory | [Link](https://arxiv.org/abs/2610.35985) | — |
 | **Canonical** | **Lightweight Vision Transformer Compression for On-Device Plant Disease Detection in Resource-Constrained Agricultural Field Conditions** | arXiv 2026 | quantization / sparsity-pruning / edge AI deployment | [Link](https://arxiv.org/abs/2609.05334) | — |
 | **Canonical** | **Linger and Lose: Knowledge Collapse in Low-Bit Language Models** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2609.32902) | — |
+| **Canonical** | **LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.36853) | — |
+| **Canonical** | **LinQuant: Functional Invariances for Low-Precision Linear Recurrences** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.39418) | — |
 | **Canonical** | **LIRQuant: An Efficient Locally Isolated Rotation Quantization Method for Large Language Models** | arXiv 2026 | LLM quantization / fused inference kernels | [Link](https://arxiv.org/abs/2610.25675) | — |
 | **Canonical** | **LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention** | arXiv 2026 | llm_serving,kv,sparse | [Link](https://arxiv.org/abs/2607.11976) | — |
 | **Canonical** | **LocalNav: Distilling Frontier VLMs and Embodied RL for On-Device Object Goal Navigation** | arXiv 2026 | Physical AI;edge inference;model compression | [Link](https://arxiv.org/abs/2606.27871) | — |
+| **Canonical** | **Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs** | arXiv 2026 | sparse,multimodal | [Link](https://arxiv.org/abs/2610.36671) | — |
 | **Canonical** | **LoopAhead: Speculating Ahead for Faster Decoding in Looped Language Models** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2610.21594) | — |
+| **Canonical** | **Low-Bit GDN Recurrent-State Quantization: Global Gradient-aware Allocation and Pure-Write Sliding Windows** | arXiv 2026 | kv,quant,attn | [Link](https://arxiv.org/abs/2610.39931) | — |
 | **Canonical** | **Low-Bit N-Gram Embeddings for Language Models** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.31646) | — |
 | **Canonical** | **Low-Bit Recurrent States in Hybrid Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30950) | — |
 | **Canonical** | **Low-Rank Friction for Memory-Efficient Transformer Pretraining** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30342) | — |
@@ -1064,11 +1161,13 @@
 | **Canonical** | **LRCC: Generalizing Low-Rank Compression with Conditional Computation** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.08858) | — |
 | **Canonical** | **Lynx: Progressive Speculative Quantization for accelerating KV Transfer in Long-Context Inference** | arXiv 2026 | LLM serving / disaggregated inference / KV cache transfer / progressive quantization / speculative decoding | [Link](https://arxiv.org/abs/2607.01831) | — |
 | **Canonical** | **MatGPTQ: Accurate and Efficient Post-Training Matryoshka Quantization** | arXiv 2026 | LLM quantization; Matryoshka precision; PTQ; mixed-precision kernels | [Link](https://arxiv.org/abs/2602.03537) | [Repo](https://github.com/IST-DASLab/MatGPTQ) |
+| **Canonical** | **Metacognitive Decoding: Efficient Inference for Diffusion Language Agents** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37642) | — |
 | **Canonical** | **MiCoPro: End-to-End Mixed Precision HW/SW Co-design with HW-aware Proxy Model** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2608.06916) | — |
 | **Canonical** | **Mind the Delay: Latency-aware Query Routing for Heterogeneous LLM pools** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2607.18253) | — |
 | **Canonical** | **miniTE: Diagnosing and Bridging the Execution Gap in Native NVFP4 Reinforcement Learning** | arXiv 2026 | low-bit RL training systems | [Link](https://arxiv.org/abs/2610.23928) | — |
 | **Canonical** | **Mix-Quant: Quantized Prefilling, Precise Decoding for Agentic LLMs** | arXiv 2026 | agentic LLM inference; quantized prefill; NVFP4; prefill-decode disaggregation | [Link](https://arxiv.org/abs/2605.20315) | [Repo](https://github.com/haiquanlu/Mix-Quant) |
 | **Canonical** | **MiX: Micro-Inverted-Scaling for End-to-End Low-Bit Vision-Language Model Acceleration** | arXiv 2026 | quantization; accelerator | [Link](https://arxiv.org/abs/2609.19683) | — |
+| **Canonical** | **MobileMoE: Scaling On-Device Mixture of Experts** | arXiv 2026 | quant,sparse,moe,edge | [Link](https://arxiv.org/abs/2605.27358) | — |
 | **Canonical** | **Model Compression with Exact Budget Constraints via Riemannian Manifolds** | arXiv 2026 | LLM compression; mixed-precision quantization; MoE expert pruning; exact-budget optimization | [Link](https://arxiv.org/abs/2605.00649) | [Repo](https://github.com/IST-DASLab/RCO) |
 | **Canonical** | **Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving** | arXiv 2026 | llm_serving,kv,gen | [Link](https://arxiv.org/abs/2407.00079) | — |
 | **Canonical** | **MpFA: Hardware-Efficient Train-Free QK4V8 FlashAttention Kernels on Blackwell GPUs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33135) | — |
@@ -1077,6 +1176,7 @@
 | **Canonical** | **MX-Like Tensor Core for LLM Inference with NPU Integration via Hardware-Software Co-Design Exploration** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2610.26083) | — |
 | **Canonical** | **N-Gram Memories at Two Bits: Quantizing Lookup Tables in Large Language Models** | arXiv 2026 | gen,edge | [Link](https://arxiv.org/abs/2610.21810) | — |
 | **Canonical** | **NCCLZ: Compression-Enabled GPU Collectives with Decoupled Quantization and Entropy Coding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.12396) | — |
+| **Canonical** | **Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38095) | — |
 | **Canonical** | **OCGQuant: Outlier-Companion Grouping for NVFP4 Quantization** | arXiv 2026 | quantization / NVFP4 / LLM inference / activation outliers | [Link](https://arxiv.org/abs/2609.00066) | [Repo](https://github.com/Eshamont/OCGQuant) |
 | **Canonical** | **OmniKVQuant: KV Cache Quantization for Omni-LLMs** | arXiv 2026 | KV cache/long-context / quantization / multimodal serving | [Link](https://arxiv.org/abs/2609.11582) | — |
 | **Canonical** | **On-Device Commercial Intent Retrieval Under Size, Latency, and Privacy Constraints: A 3 MiB Retrieval System with Typed Egress Boundaries** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2610.00170) | — |
@@ -1090,8 +1190,11 @@
 | **Canonical** | **Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.22880) | — |
 | **Canonical** | **Perplexity Cost Understates What Activation Quantisation Breaks** | arXiv 2026 | Efficient ML systems / cross-domain | [Link](https://arxiv.org/abs/2609.23125) | — |
 | **Canonical** | **Phase-HDC: Replacing Optimizer History with Gradient Thresholds in Discrete Phase Learning** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2610.10630) | — |
+| **Canonical** | **PhOSv1: Efficient Scaling of Model Sleeping on a Single Server for Autoscaling with GPU-Context Deduplication** | arXiv 2026 | llm_serving,kernel | [Link](https://arxiv.org/abs/2610.39999) | — |
+| **Canonical** | **PLANING: A Loosely Coupled Triangle-Gaussian Framework for Streaming 3D Reconstruction** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2601.22046) | — |
 | **Canonical** | **PN-Mix: Pair-Norm Guided Mixed-Precision Key Cache Quantization for Efficient Long-Output LLM Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.19605) | — |
 | **Canonical** | **Pooling Representation Autoencoders for Efficient Diffusion** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09242) | — |
+| **Canonical** | **Practical activation sparsity for quantized LLMs on personal devices** | arXiv 2026 | edge_llm_quantization_sparsity | [Link](https://arxiv.org/abs/2511.04477) | — |
 | **Canonical** | **Predict Before You Deploy: Offline Prediction of Quantization-Induced Task Degradation for World Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19441) | — |
 | **Canonical** | **Predicting Quantization Price for Selecting PTQ Configurations Before Deployment** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28270) | — |
 | **Canonical** | **PrefixFlow: Training-Time KV Caching for Schedule-Level Prefix Reuse in LLM RL Training** | arXiv 2026 | kv,moe,dist | [Link](https://arxiv.org/abs/2606.01143) | — |
@@ -1115,12 +1218,14 @@
 | **Canonical** | **Quantization Error Is Spectrally Flat: A Single Random Probe Is a Calibrated, Data-Free Sensitivity Estimator, with Application to Budget-Targeted Mixed-Precision Quantization** | arXiv 2026 | quantization,mixed_precision | [Link](https://arxiv.org/abs/2609.33923) | — |
 | **Canonical** | **Quantization-Aware Kalman Estimation for Diffusion Sampling** | arXiv 2026 | diffusion/flow acceleration / quantization | [Link](https://arxiv.org/abs/2609.21407) | — |
 | **Canonical** | **Quantization-Aware Pre-Training with Constrained Empirical Weight Distribution** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32659) | — |
+| **Canonical** | **Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models** | arXiv 2026 | VLA quantization / mixed precision | [Link](https://arxiv.org/abs/2610.38661) | — |
 | **Canonical** | **Quantizing Looped Transformers: Feedback Exposure and Calibration Blindness** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30820) | — |
 | **Canonical** | **QuantMLA: Function-Aligned Dual-Path Quantization for Low-Bit MLA KV Caching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36760) | — |
 | **Canonical** | **QuantWM: Temporally Consistent 2-Bit KV Cache Quantization for World Models and Video Generation** | arXiv 2026 | WAM/video generation; KV quantization | [Link](https://arxiv.org/abs/2609.26425) | — |
 | **Canonical** | **QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction** | arXiv 2026 | quantization / quantization-aware training / low-bit LLM deployment / NVFP4 | [Link](https://arxiv.org/abs/2608.13966) | [Repo](https://vincentcounathe.github.io/) |
 | **Canonical** | **QUILT: Rethinking Sparse-Attention Prefill through Shared Query Execution** | arXiv 2026 | llm_serving,kv,sparse,attn | [Link](https://arxiv.org/abs/2610.11134) | — |
 | **Canonical** | **R2CC: Reliable and Resilient Collective Communication for Distributed Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2512.25059) | — |
+| **Canonical** | **Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2610.39562) | — |
 | **Canonical** | **RAMP: Recurrent Adaptive Mixed Precision for Efficient Prefill in Recurrent-Depth Language Models** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2610.13041) | — |
 | **Canonical** | **RaReCache: Bridging the Gap in Cross-Model KV Cache Reuse via Rank disagreement-based Selective Recomputation** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2610.11358) | — |
 | **Canonical** | **RATIO: Reasoning Analysis and Token-level Inference Optimization for Quantized Reasoning Models** | arXiv 2026 | quantization,efficient_reasoning | [Link](https://arxiv.org/abs/2609.39801) | — |
@@ -1129,9 +1234,11 @@
 | **Canonical** | **Real-Time Joint Audio-Video Generation by Parallel Adapter Composition** | arXiv 2026 | video_generation,multimodal_serving,diffusion | [Link](https://arxiv.org/abs/2610.10343) | — |
 | **Canonical** | **ReFlow: Replay-Driven Decoupling for Efficient RL Post-Training** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2610.21640) | — |
 | **Canonical** | **Replay the Curvature: Accurate and Scalable NVFP4 Quantization for Large Language Model Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36654) | — |
+| **Canonical** | **Request-Adaptive Execution for Efficient Hybrid LLM Inference** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.37432) | — |
 | **Canonical** | **ResidualKV: Residual-Based KV Cache Compression for Efficient Long-Context Inference** | arXiv 2026 | kv,long_context,quant,sparse | [Link](https://arxiv.org/abs/2602.08005) | — |
 | **Canonical** | **ResidualQuant: KV Cache Quantization for Looped Transformers with 2-Bit Residuals** | arXiv 2026 | kv_cache,quantization,llm_serving | [Link](https://arxiv.org/abs/2610.10381) | — |
 | **Canonical** | **RGSQ: Riemannian Geometry-Sensitive Quantization for Large Vision-Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.25492) | — |
+| **Canonical** | **Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2610.40305) | — |
 | **Canonical** | **Rocks, Pebbles and Sand: Modality-aware Scheduling for Multimodal Large Language Model Inference** | arXiv 2026 | llm_serving,multimodal,edge | [Link](https://arxiv.org/abs/2603.26498) | — |
 | **Canonical** | **RoleQ: Role-Aligned Scales for Converting Language Models to Ternary** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2610.21808) | — |
 | **Canonical** | **RTP-LLM: High-Performance Alibaba LLM Inference Engine** | arXiv 2026 | LLM serving / KV cache / speculative decoding / quantization / multimodal serving | [Link](https://arxiv.org/abs/2605.29639) | [Repo](https://github.com/alibaba/rtp-llm) |
@@ -1150,12 +1257,15 @@
 | **Canonical** | **Shift-Accumulate Attention: Multiplier-Free Query--Key Products for Transformer Decoding** | arXiv 2026 | quantization / efficient attention / KV cache / GPU kernels | [Link](https://arxiv.org/abs/2609.09208) | — |
 | **Canonical** | **Simthesizer: An Agent-Driven Simulation Framework for LLM Serving Systems** | arXiv 2026 | LLM serving / serving simulator / agentic workloads / disaggregated serving / speculative decoding / KV cache | [Link](https://arxiv.org/abs/2608.24650) | [Repo](https://github.com/casys-kaist/Simthesizer) |
 | **Canonical** | **SkipCat: Rank-Maximized Low-Rank Compression of Large Language Models via Shared Projection and Block Skipping** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2512.13494) | — |
+| **Canonical** | **SLICE-CiM: Selective Layer-wise Inference Control Engine with Confidence-Based Early Exit for SRAM based Digital Compute-in-Memory** | arXiv 2026 | sparse,edge | [Link](https://arxiv.org/abs/2610.37601) | — |
 | **Canonical** | **SoftCache: Adaptive Step Size Caching for Diffusion Transformers** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2610.22369) | — |
 | **Canonical** | **Softmax Reparameterization for Output-Head Quantization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.31291) | — |
 | **Canonical** | **SoloQ: Calibration-Free Quantization for Diffusion Language Models** | arXiv 2026 | quantization; diffusion language model inference; KV cache | [Link](https://arxiv.org/abs/2610.07121) | — |
 | **Canonical** | **SparkDiffusion: Mitigating the High-Sparsity Trap --- A Unified Framework for up to $265\times$ Single-GPU Acceleration of Visual Generation** | arXiv 2026 | video/image generation acceleration; sparse attention; quantization | [Link](https://arxiv.org/abs/2609.23153) | — |
 | **Canonical** | **SparKV: Overhead-Aware KV Cache Loading for Efficient On-Device LLM Inference** | arXiv 2026 | llm_serving,kv,edge | [Link](https://arxiv.org/abs/2604.21231) | — |
 | **Canonical** | **Sparse Attention for Video Generation Acceleration via Growing Sparsity and Reduced Search** | arXiv 2026 | sparse,attn,gen | [Link](https://arxiv.org/abs/2610.21129) | — |
+| **Canonical** | **SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference** | arXiv 2026 | llm_serving,kv,quant,sparse,edge | [Link](https://arxiv.org/abs/2610.34824) | — |
+| **Canonical** | **SparVAR: Exploring Sparsity in Visual AutoRegressive Modeling for Training-Free Acceleration** | arXiv 2026 | llm_serving,sparse,attn | [Link](https://arxiv.org/abs/2602.04361) | — |
 | **Canonical** | **Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading** | arXiv 2026 | llm_serving,spec,quant,moe,edge | [Link](https://arxiv.org/abs/2511.14102) | — |
 | **Canonical** | **Speculative Forcing for Efficient Autoregressive Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.22347) | — |
 | **Canonical** | **SPIN: Shadow Predictive Indexer for Sparse Attention** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09025) | — |
@@ -1167,6 +1277,7 @@
 | **Canonical** | **Streaming Communication in Multi-Agent Reasoning** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2606.05158) | — |
 | **Canonical** | **Structured Transforms for Low-Overhead Quantization of Language Models** | arXiv 2026 | quantization / low-overhead LLM compression | [Link](https://arxiv.org/abs/2609.11687) | — |
 | **Canonical** | **Tailoring the Quantization Space for 1-Bit KV Cache Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.03027) | — |
+| **Canonical** | **Taming Multi-Dimensional Skew in Sparse Matrix Multiplication with Contention-Aware Scheduling [Technical Report]** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.36822) | — |
 | **Canonical** | **TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09074) | — |
 | **Canonical** | **Task-Oriented Visual Feature Compression via Residual Vector Quantization for Device-Edge Multimodal Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37090) | — |
 | **Canonical** | **TempoKV: Predictive KV Cache Quantization for Autoregressive Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.15324) | — |
@@ -1187,6 +1298,7 @@
 | **Canonical** | **Trajectory-Level Speculation with Semantic Verification for Tool-Using Agents** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.21463) | — |
 | **Canonical** | **TRIAGE: Direction-Aware Mismatch Stabilization of Native NVFP4 Reinforcement Learning** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2610.07043) | — |
 | **Canonical** | **TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks** | arXiv 2026 | agentic_kv_quantization | [Link](https://arxiv.org/abs/2605.17170) | — |
+| **Canonical** | **TRIM: Achieving Extreme Sparsity with Targeted Row-wise Iterative Metric-driven Pruning** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2505.16743) | — |
 | **Canonical** | **TS-DP: Reinforcement Speculative Decoding For Temporal Adaptive Diffusion Policy Acceleration** | arXiv 2026 | llm_serving,spec,gen,physical | [Link](https://arxiv.org/abs/2512.15773) | — |
 | **Canonical** | **TTS-Q: Perception-Guided Post-Training Quantization of Text-to-Speech Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.12474) | — |
 | **Canonical** | **UE5M3 FP4 Block Scaling for Stable Language Model Pretraining** | arXiv 2026 | quantization / efficient training / low-precision systems | [Link](https://arxiv.org/abs/2609.02846) | — |
@@ -1194,6 +1306,7 @@
 | **Canonical** | **Understanding Quantization of Optimizer States in LLM Pre-training: Dynamics of State Staleness and Effectiveness of State Resets** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.16731) | — |
 | **Canonical** | **Unfolding the Leech Lattice: Fused Multi-Shell Decoding and VRAM Layouts for 2-Bit LLM Weights** | arXiv 2026 | LLM quantization / 2-bit serving / fused dequantize-GEMV kernel / VRAM layout | [Link](https://arxiv.org/abs/2609.02652) | — |
 | **Canonical** | **UniDoc: Towards Unified Thinking in Documents** | arXiv 2026 | Multimodal LLM inference / adaptive-resolution long-document serving | [Link](https://arxiv.org/abs/2512.12658) | — |
+| **Canonical** | **UniVer: A Unified Perspective for Multi-step and Multi-draft Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2605.04543) | — |
 | **Canonical** | **UnO-NeSy: Optimizing Neuro-Symbolic Computing with Unified FeFET Based In-Memory System** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2610.26530) | — |
 | **Canonical** | **V-CoLA: Vision Token Compression with Linear Attention** | arXiv 2026 | sparse,attn,multimodal,edge | [Link](https://arxiv.org/abs/2610.11251) | — |
 | **Canonical** | **VC-Attention: Value Smoothing and Softmax Casting for Low-bit Attention** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2609.15810) | — |
@@ -1201,6 +1314,7 @@
 | **Canonical** | **Velox: Spatial Memory Makes World Models Efficient** | arXiv 2026 | kv,attn,physical | [Link](https://arxiv.org/abs/2610.22311) | — |
 | **Canonical** | **Verify Less, Evolve More: Training Idea-Level Critics for Verification-Efficient ML Evolving Agents** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.08993) | — |
 | **Canonical** | **VisionMX: Unlocking Microscaling Post-Training Quantization for Vision Models** | arXiv 2026 | quantization / microscaling / vision | [Link](https://arxiv.org/abs/2610.03218) | — |
+| **Canonical** | **VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware** | arXiv 2026 | llm_serving,quant,kernel,physical | [Link](https://arxiv.org/abs/2610.34717) | — |
 | **Canonical** | **vla.cpp: A Unified Inference Runtime for Vision-Language-Action Models** | arXiv 2026 | VLA/WAM/Physical AI serving / portable runtime / edge deployment / quantized inference | [Link](https://arxiv.org/abs/2606.08094) | [Repo](https://github.com/VinRobotics/vla.cpp) |
 | **Canonical** | **VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models** | arXiv 2026 | VLA quantization/Physical AI | [Link](https://arxiv.org/abs/2609.25376) | — |
 | **Canonical** | **VMonarch: Efficient Video Diffusion Transformers with Structured Attention** | arXiv 2026 | llm_serving,sparse,attn | [Link](https://arxiv.org/abs/2601.22275) | — |
@@ -1468,6 +1582,7 @@
 | **Canonical** | **VQ-VLA: Improving Vision-Language-Action Models via Scaling Vector-Quantized Action Tokenizers** | ICCV 2025 | multimodal/MLLM serving and efficient vision inference | [Link](https://openaccess.thecvf.com/content/ICCV2025/html/Wang_VQ-VLA_Improving_Vision-Language-Action_Models_via_Scaling_Vector-Quantized_Action_Tokenizers_ICCV_2025_paper.html) | — |
 | **Canonical** | **3DSMT: A Hybrid Spiking Mamba-Transformer for Point Cloud Analysis** | ICLR 2026 | Low-energy, linear-complexity spiking architecture for point-cloud analysis | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/27c8b849acba6793f0b73f7ee7ea7397-Abstract-Conference.html) | — |
 | **Canonical** | **A Memory-Efficient Hierarchical Algorithm for Large-scale Optimal Transport Problems** | ICLR 2026 | Memory-efficient optimal transport; hierarchical pruning for image and 3D point-cloud workloads | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/aeae2c860cbe283ef73344c4ecd52567-Abstract-Conference.html) | — |
+| **Canonical** | **A Stitch in Time Saves Nine: Proactive Self-Refinement for Language Models** | ICLR 2026 | token-efficient LLM generation and online self-refinement | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/f501955a5d98997ea4cc622089cba7ca-Abstract-Conference.html) | — |
 | **Canonical** | **Achieving low-bit Muon through subspace preservation and grid quantization** | ICLR 2026 | LLM training optimizer-state quantization and memory efficiency | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e1af74bc0a8ab547b27e507d71be506a-Abstract-Conference.html) | — |
 | **Canonical** | **Adaptive Social Learning via Mode Policy Optimization for Language Agents** | ICLR 2026 | Adaptive token-efficient reasoning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/063d1fadbde557466bf5bcffe814a64e-Abstract-Conference.html) | — |
 | **Canonical** | **AgentMath: Empowering Mathematical Reasoning for Large Language Models via Tool-Augmented Agent** | ICLR 2026 | Asynchronous and partial-rollout RL training for tool-using reasoning agents | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5c38f580f7040711b2ccf773e137b539-Abstract-Conference.html) | — |
@@ -1507,6 +1622,7 @@
 | **Canonical** | **Improving and Accelerating Offline RL in Large Discrete Action Spaces with Structured Policy Initialization** | ICLR 2026 | accelerating offline RL in combinatorial action spaces | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/90fecf45eff4afdce8b7cf2b67d7aa6e-Abstract-Conference.html) | — |
 | **Canonical** | **Improving Block-Wise LLM Quantization by 4-bit Block-Wise Optimal Float (BOF4): Analysis and Variations** | ICLR 2026 | Four-bit block-wise LLM quantization | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/0bb9b8b55b0fd61c7788a8a4ddbd3ddd-Abstract-Conference.html) | — |
 | **Canonical** | **In-Context Multi-Objective Optimization** | ICLR 2026 | amortized transformer optimization for expensive black-box objectives | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/901b378426e1816eabb776a786c02f41-Abstract-Conference.html) | — |
+| **Canonical** | **INSTANT: Compressing Gradients and Activations for Resource-Efficient Training** | ICLR 2026 | low-rank gradient and activation compression for resource-efficient training | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d368aba36f74776cc7a1079332a31973-Abstract-Conference.html) | — |
 | **Canonical** | **Is Finer Better? The Limits of Microscaling Formats in Large Language Models** | ICLR 2026 | Hardware-friendly FP4 microscaling quantization | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/97ca7168c2c333df5ea61ece3b3276e1-Abstract-Conference.html) | — |
 | **Canonical** | **KBVQ-MoE: KLT-guided SVD with Bias-Corrected Vector Quantization for MoE Large Language Models** | ICLR 2026 | low-bit vector quantization for MoE LLM deployment | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5f868c3e0050f13ec82d3694df531de1-Abstract-Conference.html) | — |
 | **Canonical** | **KV-Cache Transform Coding for Compact Storage in LLM Inference** | ICLR 2026 | KV cache compression / LLM serving storage | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3fb6f10bd2784f6cfb6a6ed6280df40c-Abstract-Conference.html) | — |
@@ -1591,6 +1707,7 @@
 | **Canonical** | **The Markovian Thinker: Architecture-Agnostic Linear Scaling of Reasoning** | ICLR 2026 | Linear-compute, constant-memory long-context reasoning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/4dd0cfda282c778a21b38fd1d637f37b-Abstract-Conference.html) | — |
 | **Canonical** | **ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models** | ICLR 2026 | KV cache compression / efficient reasoning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2b502c3629beadda06311386d2c6f73-Abstract-Conference.html) | — |
 | **Canonical** | **Tina: Tiny Reasoning Models via LoRA** | ICLR 2026 | Compute-efficient reasoning model training | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/91be140e1524bb21531508c2a6a85c5e-Abstract-Conference.html) | — |
+| **Canonical** | **TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching** | ICLR 2026 | instance-aware token pruning for activation-memory-efficient fine-tuning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html) | — |
 | **Canonical** | **Towards Efficient Constraint Handling in Neural Solvers for Routing Problems** | ICLR 2026 | Constraint-efficient neural routing | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/1413fbda783a5bad7947c2f7396ba64b-Abstract-Conference.html) | — |
 | **Canonical** | **Towards Greater Leverage: Scaling Laws for Efficient Mixture-of-Experts Language Models** | ICLR 2026 | MoE compute-efficiency scaling laws | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/32b640528f5b67975562210f00c131ed-Abstract-Conference.html) | — |
 | **Canonical** | **Towards Quantization-Aware Training for Ultra-Low-Bit Reasoning LLMs** | ICLR 2026 | Two-bit reasoning-LLM quantization-aware training | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/209423f076b6479ab3a4f45886e30306-Abstract-Conference.html) | — |

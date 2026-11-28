@@ -1,25 +1,133 @@
 # 05 · Sparsity / Pruning
 
-> **1281 canonical papers** mapped here, plus a broader **401-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1340 canonical papers** mapped here, plus a broader **453-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 401 tracked
+## 🆕 Latest 30 Days · 453 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P2 · Relevant** | **DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34936) | — |
+| **P2 · Relevant** | **MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34932) | — |
+| **P0 · Strong** | **Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2611.34863) | — |
+| **P1 · Watch** | **WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34810) | — |
+| **P0 · Strong** | **DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity** | arXiv 2026 | llm_serving,kv,spec,sparse,agent | [Link](https://arxiv.org/abs/2611.34776) | — |
+| **P0 · Strong** | **SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34750) | — |
+| **P2 · Relevant** | **Hierarchical Graph Metanetworks** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34726) | — |
+| **P2 · Relevant** | **Carrying Feature Ablations Across Sparse Autoencoder Seeds** | arXiv 2026 | sparsity / sparse autoencoders | [Link](https://arxiv.org/abs/2611.34637) | — |
+| **P0 · Strong** | **A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2611.34630) | — |
+| **P0 · Strong** | **DuCo: Exploiting Dual Cross-Layer Consistency for Sparse Geometric Attention** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34608) | — |
+| **P2 · Relevant** | **Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34568) | — |
+| **P0 · Strong** | **PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34521) | — |
+| **P2 · Relevant** | **Autonomous Vineyard Exploration using LiDAR Sensing: A Field Evaluation on Legged-Wheeled Quadruped Robot** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34246) | — |
+| **P2 · Relevant** | **OceanFix: Reference-Guided Diffusion for Sparse-View Underwater 3D Reconstruction** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34155) | — |
+| **P2 · Relevant** | **An Image Detectability Field as a Viewpoint Utility for 2D-3D Localization in Sparse Maps** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34139) | — |
+| **P2 · Relevant** | **Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2611.34112) | — |
+| **P0 · Strong** | **SPARC: Geometry-Guided Attention Pruning for Long-Horizon Camera-Controlled Video Generation** | arXiv 2026 | sparse,gen,physical | [Link](https://arxiv.org/abs/2611.34064) | — |
+| **P2 · Relevant** | **MolGPAO: Molecular Generative Pre-trained Autoregressive Octree with Speculative Decoding and Sub-Millisecond Seam Healing for 3D Molecules** | arXiv 2026 | spec,sparse,attn | [Link](https://arxiv.org/abs/2611.33985) | — |
+| **P0 · Strong** | **MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices** | arXiv 2026 | quant,moe,edge | [Link](https://arxiv.org/abs/2611.33981) | — |
+| **P2 · Relevant** | **Random Voronoi Networks** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.33875) | — |
+| **P0 · Strong** | **When Rerankers Work Together: Better and Faster Reranking without Joint Training** | arXiv 2026 | sparse,edge | [Link](https://arxiv.org/abs/2611.33844) | — |
+| **P0 · Strong** | **Dynamic Forcing: Learning Action-Grounded Sparse Dynamic Representations with Dense Future Guidance for World Action Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.33799) | — |
+| **P0 · Strong** | **SprintGS: Eliminating Redundancy for Fast 3D Gaussian Splatting Training** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.33796) | — |
+| **P0 · Strong** | **VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.33751) | — |
+| **P0 · Strong** | **L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention** | arXiv 2026 | long_context_llm_inference_chiplets | [Link](https://arxiv.org/abs/2611.33691) | — |
+| **P1 · Watch** | **Linear-Time Online Visual Geometry Transformer with Hybrid Architecture** | arXiv 2026 | streaming_3d_visual_inference | [Link](https://arxiv.org/abs/2611.33650) | — |
+| **P2 · Relevant** | **Scalpel and Brush: Pruning and Targeted Weight Editing of a Small Language Model by a Single LLM Agent** | arXiv 2026 | llm_structured_pruning | [Link](https://arxiv.org/abs/2611.33426) | — |
+| **P0 · Strong** | **VersionGS: Compact and Motion-Robust Dynamic Gaussian Splatting via Versioned Gaussians** | arXiv 2026 | compact_dynamic_3dgs | [Link](https://arxiv.org/abs/2611.33374) | — |
+| **P1 · Watch** | **Sparse Adaptation for In-Context Learning on Data Streams** | arXiv 2026 | streaming_context_kv_cache | [Link](https://arxiv.org/abs/2611.33325) | — |
+| **P0 · Strong** | **JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention** | arXiv 2026 | video_generation_acceleration | [Link](https://arxiv.org/abs/2611.33268) | — |
+| **P2 · Relevant** | **E-MAPS: Event-Based Promptable Video Segmentation with Memory-as-Prompt** | arXiv 2026 | sparsity,training_efficiency | [Link](https://arxiv.org/abs/2611.33017) | — |
+| **P0 · Strong** | **RePix-VFI: Re-rendering Observed Pixels for Video Frame Interpolation with Generative Priors from One-Step Diffusion** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.33016) | — |
+| **P0 · Strong** | **Train What You Run: Probabilistic Convolutions for Learning Token Compaction in State Space Models** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2611.33009) | — |
+| **P0 · Strong** | **Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge Fleets** | arXiv 2026 | llm_serving,sparse,edge | [Link](https://arxiv.org/abs/2611.32881) | — |
+| **P2 · Relevant** | **SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse** | arXiv 2026 | llm_serving,sparsity,efficient_attention | [Link](https://arxiv.org/abs/2611.32828) | — |
+| **P1 · Watch** | **MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.32745) | — |
+| **P1 · Watch** | **ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32639) | — |
+| **P2 · Relevant** | **VenusOCR2.0: Towards Efficient and Effective Document Parsing** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2611.32617) | — |
+| **P0 · Strong** | **Sol$^{3}$: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing** | arXiv 2026 | sparse,gen,physical,edge | [Link](https://arxiv.org/abs/2611.32562) | — |
+| **P2 · Relevant** | **CalibTrack: Exploring Learned Heteroscedastic Covariance for Robust Multi-Camera Pedestrian Tracking** | arXiv 2026 | sparsity,diffusion_flow | [Link](https://arxiv.org/abs/2611.32500) | — |
+| **P2 · Relevant** | **COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction** | arXiv 2026 | sparsity,training_efficiency | [Link](https://arxiv.org/abs/2611.32482) | — |
+| **P0 · Strong** | **Factorized Context Attention: From Emulated to Native Grid Probing** | arXiv 2026 | kv,sparse,multimodal | [Link](https://arxiv.org/abs/2611.32423) | — |
+| **P0 · Strong** | **Every Edit Its Own Budget: Per-Instruction Token Freezing for Training-Free Acceleration of Multi-Edit Image Editing** | arXiv 2026 | sparsity,efficient_attention,video_image_generation,training_efficiency | [Link](https://arxiv.org/abs/2611.32407) | — |
+| **P2 · Relevant** | **GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.32335) | — |
+| **P2 · Relevant** | **When Exact Token Importance Is Not Enough: Limits of Top-K Selection in LLM Attention** | arXiv 2026 | kv,sparse | [Link](https://arxiv.org/abs/2611.32324) | — |
+| **P1 · Watch** | **Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning** | arXiv 2026 | VLA reliability and trajectory-level backdoor security | [Link](https://arxiv.org/abs/2611.32304) | — |
+| **P0 · Strong** | **Pando: Noise-Coupled Parallel Draft Trees for Efficient Edge Speculative Decoding** | arXiv 2026 | llm_serving,spec,sparse | [Link](https://arxiv.org/abs/2611.32269) | — |
+| **P2 · Relevant** | **CSC-Mamba: Bridging multimodal convolutional sparse coding and state space models for multi-contrast MRI super-resolution** | arXiv 2026 | mamba_multimodal_image_models | [Link](https://arxiv.org/abs/2611.32144) | — |
+| **P2 · Relevant** | **Do Occupancy World Models Really Follow Actions?** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.32029) | — |
+| **P0 · Strong** | **LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient LLM Training** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2611.32008) | — |
+| **P0 · Strong** | **Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models** | arXiv 2026 | sparse,multimodal,physical | [Link](https://arxiv.org/abs/2611.31954) | — |
+| **P2 · Relevant** | **TANDEM: Temporal Anchor Densification With Reliability-Aware Memory for Lightweight Sparse Depth Completion in Endoscopic Robotic Navigation** | arXiv 2026 | sparsity,physical_ai | [Link](https://arxiv.org/abs/2611.31922) | — |
+| **P0 · Strong** | **RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2611.31869) | — |
+| **P0 · Strong** | **FN-Prune: Training-Free Expert Pruning with Finite RMSNorm Perturbations** | arXiv 2026 | moe_systems;sparsity_pruning;llm_compression | [Link](https://arxiv.org/abs/2611.31747) | — |
+| **P0 · Strong** | **FoveaWAM: Role-Aware 4D World-Action Modeling for Dynamic Manipulation** | arXiv 2026 | vla_wam_physical_ai;action_generation;efficient_world_model | [Link](https://arxiv.org/abs/2611.31705) | [Repo](https://foveawam.github.io/) |
+| **P2 · Relevant** | **Collision Rendering: GPU-Accelerated Trajectory Planning on Sparse Voxel Radiance Fields with Risk-Bounded Collision Checking** | arXiv 2026 | physical_ai_robot_planning;gpu_acceleration | [Link](https://arxiv.org/abs/2611.31658) | — |
+| **P2 · Relevant** | **Near-Zero Forgetting Is Not Enough: Out-of-Distribution Robustness in Continual Learning of Pretrained VLAs** | arXiv 2026 | vla_physical_ai;continual_learning;robustness | [Link](https://arxiv.org/abs/2611.31511) | — |
+| **P2 · Relevant** | **Tornado4D: Physics-Guided 4D Gaussian Reconstruction of a Laboratory Tornado from Sparse One-Sided Videos** | arXiv 2026 | 4D Gaussian scene reconstruction | [Link](https://arxiv.org/abs/2611.31435) | — |
+| **P2 · Relevant** | **Enhancing Sparse-View Gaussian Splatting with Feed-Forward Priors via Spectral Fusion and Distillation** | arXiv 2026 | 3dgs_rendering;image_generation_acceleration | [Link](https://arxiv.org/abs/2611.31428) | — |
+| **P0 · Strong** | **Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action** | arXiv 2026 | sparse;multimodal;physical | [Link](https://arxiv.org/abs/2611.31240) | — |
+| **P0 · Strong** | **On-Policy Codec Distillation for Efficient All-in-One Video Generation** | arXiv 2026 | kv;sparse;gen;physical | [Link](https://arxiv.org/abs/2611.31184) | — |
+| **P0 · Strong** | **HoloSplat: Real-Time Token Streaming for Feed-Forward Human Reconstruction** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.31140) | — |
+| **P0 · Strong** | **NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly** | arXiv 2026 | sparse;multimodal;physical | [Link](https://arxiv.org/abs/2611.31099) | — |
+| **P2 · Relevant** | **From Head to Tail: LLM-Augmented Sequential Recommendation and Trade-off Optimization** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.31052) | — |
+| **P2 · Relevant** | **Token Pruning Needs a Protected Sink Token: Coherent Spatial Aggregation in Vision Transformers** | arXiv 2026 | llm_serving;sparse | [Link](https://arxiv.org/abs/2611.31025) | — |
+| **P0 · Strong** | **DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers** | arXiv 2026 | moe,gen | [Link](https://arxiv.org/abs/2611.30844) | — |
+| **P2 · Relevant** | **Go Far, Look Less: Active Multi-Room Reconstruction with Persistent Goals and Selective Views** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.30802) | — |
+| **P0 · Strong** | **Object-Centric Differentiable Logic Networks for Abstract Visual Reasoning** | arXiv 2026 | sparsity_pruning;model_compression;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.30736) | — |
+| **P0 · Strong** | **Near-Far Attention: Region-Aware Sparse Retrieval for Long-Context LLM Decoding** | arXiv 2026 | kv;sparse | [Link](https://arxiv.org/abs/2611.30554) | — |
+| **P0 · Strong** | **ANOR: Scaling Sparse Attention with a GPU-PNM Computing Hierarchy** | arXiv 2026 | llm_serving;kv;sparse;agent | [Link](https://arxiv.org/abs/2611.30417) | — |
+| **P0 · Strong** | **EdgeALM: An Efficient and Unified Edge Accelerator for Large Audio Language Models via Full-Stack Hardware-Software Co-Design and Agent-Driven Recursive Optimization** | arXiv 2026 | llm_serving,sparse,edge | [Link](https://arxiv.org/abs/2611.30216) | — |
+| **P2 · Relevant** | **One Structure Is Enough: Record-Native Tiles for Evolving Sparse Matrices on GPUs** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.30159) | — |
+| **P2 · Relevant** | **Sparse Hodge Preference Optimization: Fine-Tuning Language Models toward Alignment beyond Transitive Preferences** | arXiv 2026 | llm_alignment_finetuning;preference_optimization | [Link](https://arxiv.org/abs/2611.30135) | — |
+| **P1 · Watch** | **HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration** | arXiv 2026 | physical_ai_vla_serving;runtime_infrastructure;sparsity_pruning | [Link](https://arxiv.org/abs/2611.30072) | — |
+| **P1 · Watch** | **Spiking World-Action Models for Robotic Manipulation** | arXiv 2026 | physical_ai_vla_serving;world_action_model;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.30041) | — |
+| **P0 · Strong** | **One UWB Radar, Many Views: Comparing and Fusing Signal Representations for Human Activity Recognition** | arXiv 2026 | edge_cloud_heterogeneous_ai;multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.30033) | — |
+| **P0 · Strong** | **QSRadar: Query-Conditioned Sparse Radar-Camera Fusion for Efficient 3D Object Detection** | arXiv 2026 | physical_ai_vla_serving;edge_cloud_heterogeneous_ai;sparsity_pruning | [Link](https://arxiv.org/abs/2611.30023) | — |
+| **P0 · Strong** | **KGLP-Net: Kalman-Reliable Global--Local Learning With Group Fisher Pruning for Hyperspectral Image Classification** | arXiv 2026 | sparsity_pruning;model_compression;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29944) | — |
+| **P2 · Relevant** | **SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization** | arXiv 2026 | efficient_reasoning_agent_systems;distributed_training_inference;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29936) | — |
+| **P2 · Relevant** | **SparQ4D: Learning to Act through Sparse 4D Queries** | arXiv 2026 | physical_ai_vla_serving;world_model;efficient_attention | [Link](https://arxiv.org/abs/2611.29682) | — |
+| **P0 · Strong** | **DeclareViT: Decoupling Early Classification from Feature Refinement with Exit Query for Efficient ViTs** | arXiv 2026 | sparsity_pruning;edge_cloud_heterogeneous_ai;efficient_ml_algorithms | [Link](https://arxiv.org/abs/2611.29674) | — |
+| **P0 · Strong** | **Position-Skipped Distillation of Sparse-Attention Indexers: Train Short, Serve Long** | arXiv 2026 | efficient_attention;kv_cache_long_context;quantization | [Link](https://arxiv.org/abs/2611.29664) | — |
+| **P1 · Watch** | **CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29489) | — |
+| **P2 · Relevant** | **SAE-Audit: Clinical-Trial Prediction via Inference-Time Optimization of Black-Box LLMs Audited by Sparse Autoencoder Evidence** | arXiv 2026 | efficient_reasoning_agent_systems;llm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29368) | — |
+| **P2 · Relevant** | **Specification-Aware Sparse Differentiation: Planning under Signal Temporal Logic with Sparsemax Robustness** | arXiv 2026 | physical_ai_vla_serving;runtime_infrastructure;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29346) | — |
+| **P1 · Watch** | **FP-Prune: Rethinking Visual Token Pruning from an Information Gain Perspective** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29327) | — |
+| **P1 · Watch** | **QASparse: Query-Adaptive Sparse Attention with Tailored Budgets and Tokens** | arXiv 2026 | efficient_attention;llm_serving | [Link](https://arxiv.org/abs/2611.29280) | — |
+| **P2 · Relevant** | **OAT3D: A Generative Model for 3D Shape- and Resolution-Free Structural Topology Optimization** | arXiv 2026 | diffusion_flow_acceleration;video_image_generation_acceleration | [Link](https://arxiv.org/abs/2611.29253) | — |
+| **P0 · Strong** | **Zarc: Exact Nearest Neighbors over a Billion Vectors in Seconds** | arXiv 2026 | efficient_attention;kv_cache_long_context;gpu_kernel_dsl_compilers | [Link](https://arxiv.org/abs/2611.29252) | — |
+| **P0 · Strong** | **RVLM: Fewer Tokens, Better Resolution Scaling, Fine-Grained Spatial Grounding** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29146) | — |
+| **P0 · Strong** | **3D-EMCAD: Efficient Multi-scale Convolutional Attention Decoding for Volumetric Brain Tumor Segmentation** | arXiv 2026 | sparsity_pruning;edge_cloud_heterogeneous_ai;model_compression | [Link](https://arxiv.org/abs/2611.29027) | — |
+| **P2 · Relevant** | **World Models for Ocean Engineering: A Critical Review of Maritime Autonomy, Adaptive Latent Prediction, Digital Twins, and Biodiversity Monitoring** | arXiv 2026 | physical_ai_marine_world_models | [Link](https://arxiv.org/abs/2611.28978) | — |
+| **P0 · Strong** | **PruneNAS: Constraint Aware Neural Architecture Search based Pruning** | arXiv 2026 | sparsity_pruning;model_compression;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28964) | — |
+| **P2 · Relevant** | **From Dense to Sparse: Morton-Ordered Sparse Mapping for Efficient 3D Mesh Generation** | arXiv 2026 | multimodal_mllm_serving;video_image_generation_acceleration | [Link](https://arxiv.org/abs/2611.28913) | — |
+| **P2 · Relevant** | **Not All Directions Are Flat: Decomposed-Gradient Flatness for Sparse-View 3D Gaussian Splatting** | arXiv 2026 | video_image_generation_acceleration;3d_scene_computing | [Link](https://arxiv.org/abs/2611.28802) | — |
+| **P0 · Strong** | **UACR: Uncertainty-Aware Collaborative Routing for Explainable Industrial Anomaly Inspection** | arXiv 2026 | sparsity_pruning;edge_cloud_heterogeneous_ai;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28655) | — |
+| **P1 · Watch** | **IndexerStage: Staging Indexer-K across Memory Tiers for Sparse-Attention LLM Serving** | arXiv 2026 | llm_serving;kv_cache_long_context;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28625) | — |
+| **P2 · Relevant** | **OKB-CFM: Observation-Keyed Barycentric Conditional Flow Matching for Unpaired Sparse-to-Dense Cardiac Shape Completion** | arXiv 2026 | conditional flow matching / cardiac shapes | [Link](https://arxiv.org/abs/2611.28600) | — |
+| **P1 · Watch** | **Coupled Dynamical System for Sparsemax Attention** | arXiv 2026 | efficient_attention;moe_systems_accelerators;hardware_architecture | [Link](https://arxiv.org/abs/2611.28534) | — |
+| **P0 · Strong** | **DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving** | arXiv 2026 | llm_serving;sparsity_pruning;efficient_attention | [Link](https://arxiv.org/abs/2611.28522) | — |
+| **P2 · Relevant** | **SONATI: Spatio-temporal ocean neighbourhood asymmetric transformer for imputation of sparse, tabular data with uncertainty** | arXiv 2026 | efficient_attention;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28270) | — |
+| **P0 · Strong** | **FlowPAC: Flow-Guided Visual Pruning and Action Caching for Efficient VLA Inference** | arXiv 2026 | physical_ai_vla_serving | [Link](https://arxiv.org/abs/2611.28256) | — |
 | **P0 · Strong** | **Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash Speed** | arXiv 2026 | linear-size optimal-transport attention for long contexts | [Link](https://arxiv.org/abs/2611.27951) | — |
 | **P0 · Strong** | **ESSI: Computationally Efficient Semantic Search for Sparse Autoencoder Concepts** | arXiv 2026 | efficient semantic feature identification for diffusion models | [Link](https://arxiv.org/abs/2611.27921) | — |
 | **P1 · Watch** | **DPMA: Learning to Compress Mixture-of-Experts Models** | arXiv 2026 | MoE compression and deployment | [Link](https://arxiv.org/abs/2611.27759) | — |
+| **P0 · Strong** | **FastD4RT: Training-Free Acceleration of Dynamic 4D Reconstruction and Tracking** | arXiv 2026 | video_image_generation_acceleration;efficient_attention;3d_scene_computing | [Link](https://arxiv.org/abs/2611.28193) | — |
 | **P2 · Relevant** | **Learning in Symbiosis: Heterogeneous Federated Learning with ANNs and SNNs** | arXiv 2026 | heterogeneous neuromorphic edge training | [Link](https://arxiv.org/abs/2611.27686) | — |
+| **P2 · Relevant** | **Auditing Post-Training Unlearning in Diffusion Language Models using Sparse Autoencoders** | arXiv 2026 | diffusion language model unlearning | [Link](https://arxiv.org/abs/2611.27652) | — |
 | **P2 · Relevant** | **S-BFM: A Behavioral Foundation Model for Humanoid Control from Sparse Spatiotemporal Goals** | arXiv 2026 | Physical AI humanoid action generation | [Link](https://arxiv.org/abs/2611.27552) | — |
 | **P1 · Watch** | **Structurally Different, Functionally Persistent: Capability Regions Under Model Optimization** | arXiv 2026 | quantization_pruning_capability_preservation | [Link](https://arxiv.org/abs/2611.27445) | — |
+| **P2 · Relevant** | **BladeR: Scalable, Shape-Guided 3D Reconstruction of Wind Turbine Blades from UAV Imagery** | arXiv 2026 | uav_visual_perception;gaussian_splatting | [Link](https://arxiv.org/abs/2611.27407) | — |
+| **P2 · Relevant** | **GGDriver: Glance at What Is Shared, Gaze at What Differs for Perception-Free Planning** | arXiv 2026 | Physical AI driving token selection | [Link](https://arxiv.org/abs/2611.27330) | — |
 | **P2 · Relevant** | **H-MSAE: Hierarchical Sparse Concept Coverage for Efficient and Diverse Instruction Data Selection** | arXiv 2026 | sparse-concept instruction-data selection | [Link](https://arxiv.org/abs/2611.27329) | — |
+| **P2 · Relevant** | **BioCL-POS: Biological Completer-aware Learning with Predictive Observation Selection - A Wild Ginseng Study** | arXiv 2026 | sparsity_pruning;physical_world_perception | [Link](https://arxiv.org/abs/2611.27316) | — |
 | **P0 · Strong** | **LongCat Recall Sparse Attention: Co-Designing Key Organization and Retrieval for Long-Context Inference** | arXiv 2026 | retrieval indexing for sparse long-context attention | [Link](https://arxiv.org/abs/2611.27233) | — |
 | **P1 · Watch** | **Distillation with Errors: Sparse Unbiased Backpropagation for Knowledge Distillation** | arXiv 2026 | efficient ML training and distillation | [Link](https://arxiv.org/abs/2611.27131) | — |
 | **P2 · Relevant** | **Highly Efficient Vertical Federated Clustering with Triangle-Inequality-based Pruning** | arXiv 2026 | triangle-inequality pruning for federated clustering | [Link](https://arxiv.org/abs/2611.27117) | — |
 | **P2 · Relevant** | **Mind the Delta: Early Pruning of RTL Variants for Agentic Hardware Optimization** | arXiv 2026 | early pruning for agentic RTL synthesis | [Link](https://arxiv.org/abs/2611.27035) | — |
 | **P2 · Relevant** | **Acceleration of Sparse and Irregular Workloads through Energy-Efficient Stream Extensions** | arXiv 2026 | general sparse and irregular hardware streams | [Link](https://arxiv.org/abs/2611.26939) | — |
+| **P2 · Relevant** | **A Sparsity Analysis of Traffic Forecasting Architectures: How Much Missing Data is Too Much?** | arXiv 2026 | sparse traffic forecasting | [Link](https://arxiv.org/abs/2611.26847) | — |
 | **P2 · Relevant** | **SparseHPS: A Unified Model for Human Pose and Shape across Depth Cameras and LiDARs** | arXiv 2026 | physical AI perception and streaming point-cloud models | [Link](https://arxiv.org/abs/2611.26730) | — |
 | **P2 · Relevant** | **Deterministic Temporal Embedding for Calcium Imaging Trace Extraction** | arXiv 2026 | scientific_embedding | [Link](https://arxiv.org/abs/2611.26522) | — |
 | **P0 · Strong** | **SGAR: Feed-Forward 3D Reconstruction via Sparse Geometry-Guided Attention** | arXiv 2026 | sparse_3d_attention | [Link](https://arxiv.org/abs/2611.26493) | — |
@@ -39,20 +147,28 @@
 | **P2 · Relevant** | **Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs** | arXiv 2026 | kv,sparse | [Link](https://arxiv.org/abs/2611.25537) | — |
 | **P2 · Relevant** | **Bilateral Evidence Selection and Reasoning for Mammography Vision--Language Models** | arXiv 2026 | MLLM_visual_evidence_selection | [Link](https://arxiv.org/abs/2611.25418) | — |
 | **P2 · Relevant** | **Intelligent Embedding Pruning for Large-Scale Recommendation Models** | arXiv 2026 | embedding_pruning | [Link](https://arxiv.org/abs/2611.25288) | — |
+| **P2 · Relevant** | **Separating Interpretability and Reconstruction in Sparse Autoencoders** | arXiv 2026 | sparsity_pruning;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.25165) | — |
+| **P2 · Relevant** | **Auditing Learned Dynamics in Weather Models** | arXiv 2026 | world_model;sparsity_pruning;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.25119) | — |
+| **P2 · Relevant** | **MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation** | Fresh / preprint | VLA/WAM / multi-agent action generation architecture | [Link](https://arxiv.org/abs/2611.25105) | — |
 | **P0 · Strong** | **Twindex: Index Cache Offloading with Coarse-to-Fine Selection for Long-Context Sparse-Attention Serving** | arXiv 2026 | long_context_sparse_attention | [Link](https://arxiv.org/abs/2611.25078) | — |
 | **P2 · Relevant** | **TangentPDE: Learning Local Operator Responses with Sparse Finite-Difference Supervision** | arXiv 2026 | neural_operator_learning | [Link](https://arxiv.org/abs/2611.24873) | — |
 | **P2 · Relevant** | **Synthesizing hyperspectral Data using generative Models to train spectral Unmixing Methods for low-cost Crop Residue Cover Mapping** | arXiv 2026 | hyperspectral_generation | [Link](https://arxiv.org/abs/2611.24827) | — |
 | **P2 · Relevant** | **Diffusion Models are Provably Efficient Priors for Sparse Recovery** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2611.24602) | — |
 | **P0 · Strong** | **Every Query Routes Itself: Accelerating Video Diffusion Transformers with Per-Query Routed Sparse Attention** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.24479) | — |
+| **P2 · Relevant** | **Transferable Named Sparse Features for Morphology-based Gleason Grading** | arXiv 2026 | sparse foundation-model features | [Link](https://arxiv.org/abs/2611.24363) | — |
+| **P0 · Strong** | **ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering** | arXiv 2026 | multimodal_mllm_serving;3d_scene_computing | [Link](https://arxiv.org/abs/2611.28124) | — |
 | **P0 · Strong** | **Spark-H3: Adaptive Block Sparse Attention for Video Diffusion Models** | arXiv 2026 | sparse;gen | [Link](https://arxiv.org/abs/2611.24256) | — |
 | **P2 · Relevant** | **TapTacTouch: Shape Completion from Sparse Tactile Contacts with Geometric Priors** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2611.24207) | — |
 | **P2 · Relevant** | **SoU-RHS: Bayesian Structured Sparsity for Compact Architecture Recovery in CNNs** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.24166) | — |
 | **P2 · Relevant** | **Fast Bayesian Methods for Uncertainty Quantification in Sparse AI Evaluation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2611.24159) | — |
+| **P2 · Relevant** | **Seeing Beyond Pixels: Radar Feature Generation from Images and Sparse Returns** | arXiv 2026 | physical_ai_vla_serving;sparsity_pruning;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.28119) | — |
 | **P2 · Relevant** | **SIRAZ: Sparse Inter-Layer Residual Aggregation for Zero-Shot Visual Neural Decoding** | arXiv 2026 | sparse neural visual decoding | [Link](https://arxiv.org/abs/2611.23991) | — |
+| **P0 · Strong** | **NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers** | arXiv 2026 | video_image_generation_acceleration;diffusion_flow_acceleration;efficient_attention | [Link](https://arxiv.org/abs/2611.28115) | — |
 | **P2 · Relevant** | **Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity** | arXiv 2026 | sparse;kernel;agent | [Link](https://arxiv.org/abs/2611.23905) | — |
 | **P0 · Strong** | **MoMoVL: Modality-Aware Adaptive Compression for On-Device Sparsely-Activated Vision-Language Models** | arXiv 2026 | multimodal serving; MoE quantization; edge AI | [Link](https://arxiv.org/abs/2611.23695) | — |
 | **P1 · Watch** | **Layer-Matched Sparse Attention for Low-Redundancy 3D Reconstruction** | arXiv 2026 | efficient attention; 3D reconstruction | [Link](https://arxiv.org/abs/2611.23554) | — |
 | **P0 · Strong** | **DexAttention: Distributed Sparse Attention through Rapid Online Planning and Persistent GPU Execution** | arXiv 2026 | efficient attention; distributed GPU execution | [Link](https://arxiv.org/abs/2611.23512) | — |
+| **P2 · Relevant** | **Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D** | arXiv 2026 | sparse;physical | [Link](https://arxiv.org/abs/2611.23118) | — |
 | **P2 · Relevant** | **Large-scale Neuron Community Discovery Reveals Neuron-Sparse Behaviors in Language Models** | arXiv 2026 | adjacent_ml_research:cs.CL,cs.LG | [Link](https://arxiv.org/abs/2611.23112) | — |
 | **P0 · Strong** | **Transfer Once, Ask Locally: Compact Audio-Visual Memory for On-Device Question Answering** | arXiv 2026 | llm_serving;sparse;edge | [Link](https://arxiv.org/abs/2611.23085) | — |
 | **P0 · Strong** | **SPICE: Sparse Parameter Gossip for LLM Pretraining** | arXiv 2026 | llm_serving;dist | [Link](https://arxiv.org/abs/2611.23053) | — |
@@ -138,6 +254,7 @@
 | **P0 · Strong** | **SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs** | arXiv 2026 | core efficient-ML mechanism | [Link](https://arxiv.org/abs/2611.14495) | — |
 | **P2 · Relevant** | **Two Communities, One Problem: Branch-and-Bound vs. A* for Resource-Constrained Project Scheduling** | arXiv 2026 | efficient symbolic search and reasoning | [Link](https://arxiv.org/abs/2611.14426) | — |
 | **P2 · Relevant** | **Uncertainty-Aware Hybrid Offline Reinforcement Learning with Online Action Selection Enabled by Sparse Gaussian-Process Critics** | arXiv 2026 | efficient-ML technical adjacency | [Link](https://arxiv.org/abs/2611.14374) | — |
+| **P2 · Relevant** | **Location Matters: Sparse Latent-Variance Attacks for Face Privacy against Diffusion Personalization** | arXiv 2026 | diffusion personalization privacy | [Link](https://arxiv.org/abs/2611.14254) | — |
 | **P2 · Relevant** | **PARDIG: Global Precipitation Estimates Learned from Sparse Satellite Observations** | arXiv 2026 | large-scale Transformer inference workload | [Link](https://arxiv.org/abs/2611.13941) | — |
 | **P2 · Relevant** | **An Asynchronous Federated Learning Platform for Lung Adenocarcinoma Grading via Foundation Models and Structural Pruning** | arXiv 2026 | quantization / sparsity / pruning | [Link](https://arxiv.org/abs/2611.14590) | — |
 | **P0 · Strong** | **POEM: Output-Relative Block-Sparse Attention for Long-Context Prefilling** | arXiv 2026 | efficient attention / long-context prefill | [Link](https://arxiv.org/abs/2611.13578) | — |
@@ -192,12 +309,14 @@
 | **P0 · Strong** | **Attend at the Right Resolution: Head-Adaptive Sparse Attention via Query-Key Interaction Structure** | arXiv 2026 | efficient_sparse_attention | [Link](https://arxiv.org/abs/2611.09700) | — |
 | **P2 · Relevant** | **HiMEM: Hippocampus-Inspired Memory Consolidation, Pruning, and Composition for Vision-Language-Action Models in 3D Scenes** | arXiv 2026 | physical_ai_vla_memory_management | [Link](https://arxiv.org/abs/2611.09355) | — |
 | **P1 · Watch** | **Train on prefill, monitor at decode: Using sparse autoencoders for topic monitoring** | arXiv 2026 | LLM runtime monitoring | [Link](https://arxiv.org/abs/2611.12935) | — |
+| **P2 · Relevant** | **Model-based learning for DoA estimation and array calibration via continuous sparse recovery** | arXiv 2026 | sparse signal estimation | [Link](https://arxiv.org/abs/2611.09263) | — |
 | **P0 · Strong** | **DUET: Dual-Sparse Inference for Block Diffusion Language Models** | arXiv 2026 | diffusion_language_model_sparse_inference | [Link](https://arxiv.org/abs/2611.09239) | — |
 | **P2 · Relevant** | **Controllable Molecule Generation via Sparse Representation Editing: An Interpretability-Driven Perspective** | arXiv 2026 | sparse_generative_representation | [Link](https://arxiv.org/abs/2611.09235) | — |
 | **P2 · Relevant** | **Cross-Layer TopK: Dynamically Allocating Sparsity Across Layers in Transcoders** | arXiv 2026 | sparse_transcoder_training | [Link](https://arxiv.org/abs/2611.09233) | — |
 | **P2 · Relevant** | **Beyond the Grid: Continuous Dictionary Pursuit for Interpretable Signal Decomposition** | arXiv 2026 | continuous_sparse_dictionary_pursuit | [Link](https://arxiv.org/abs/2611.09163) | — |
 | **P2 · Relevant** | **BayesCrop: Real-Time Probabilistic Multi-Crop Video Reframing** | arXiv 2026 | video_sparse_inference | [Link](https://arxiv.org/abs/2611.09100) | — |
 | **P2 · Relevant** | **Rethinking Optimization Methods for Hierarchical Feature Selection** | arXiv 2026 | structured_feature_selection_runtime | [Link](https://arxiv.org/abs/2611.08991) | — |
+| **P2 · Relevant** | **Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data** | arXiv 2026 | foundation_model_interpretability_adjacent | [Link](https://arxiv.org/abs/2611.08922) | — |
 | **P2 · Relevant** | **FATHOM: World-Model-Guided Diffusion Action-Trajectory Selection for Sparse-Marker AUV Tracking** | arXiv 2026 | physical_ai_diffusion_action_runtime | [Link](https://arxiv.org/abs/2611.08898) | — |
 | **P0 · Strong** | **ActPrune: Action-Grounded Visual Token Pruning for Efficient Vision-Language-Action Models** | arXiv 2026 | physical_ai_vla_visual_token_pruning | [Link](https://arxiv.org/abs/2611.08827) | — |
 | **P2 · Relevant** | **On the Few-Shot Adaptation of Vision-Language Models: A Few Gradient Signs Are All You Need** | arXiv 2026 | vlm_parameter_efficient_adaptation | [Link](https://arxiv.org/abs/2611.08800) | — |
@@ -328,89 +447,22 @@
 | **P0 · Strong** | **Let LiDAR Decide Where to Look: Geometry-Measured Token Selection for Efficient Sparse Latent World Models** | arXiv | sparse world models / autonomous driving | [Link](https://arxiv.org/abs/2610.40935) | — |
 | **P2 · Relevant** | **Sparse Autoencoders for Expert-Assisted Interpretation of Histopathology Foundation Model Embeddings** | arXiv 2026 | sparsity; representation analysis | [Link](https://arxiv.org/abs/2610.40905) | — |
 | **P2 · Relevant** | **CrossWeave: Cross-Modal Scene and Instance Retrieval from Sparse 2D-3D Alignment** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.40525) | — |
-| **P2 · Relevant** | **TRACEs: Fine-Grained Embedded Provenance for Distributed Scientific Workflows** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39981) | — |
-| **P2 · Relevant** | **BiHashFormer: Hash-Driven Dual-Branch Transformer for Efficient Object Detection in HRW Shots** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39937) | — |
-| **P2 · Relevant** | **Multi-output LSTM soft sensors for industrial anaerobic co-digestion using LSTM-beta-VAE generative data augmentation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39768) | — |
-| **P0 · Strong** | **AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39663) | — |
-| **P2 · Relevant** | **DOSE: Dominance-Guided Ordinal Severity Estimation from Sparse Relative Annotations** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39584) | — |
-| **P0 · Strong** | **Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2610.39562) | — |
-| **P2 · Relevant** | **Calibrating Attention-Based Token Pruning for Efficient Multi-Image Synthesis in UMMs** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39467) | — |
-| **P2 · Relevant** | **Sparse Fine-Tuning for Parameter-Efficient Adversarial Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39455) | — |
-| **P2 · Relevant** | **ACD-GS: Asymmetric Curvature-aware Densification for 3D Gaussian Splatting** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2610.39399) | — |
-| **P2 · Relevant** | **Sparse Autoencoders as Implicit Diversification Regularisers for Cross-Sectional Cryptocurrency Returns** | arXiv 2026 | sparse autoencoders and financial representations | [Link](https://arxiv.org/abs/2610.39205) | — |
-| **P2 · Relevant** | **Agentic AI Reasoning and Learned Sampling for Task-Aware Projection Selection in Sparse-View CT: Predicting Hemodynamics** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39003) | — |
-| **P0 · Strong** | **Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38981) | — |
-| **P1 · Watch** | **Efficient Agentic Audio-Visual Question Answering through Toolset Pruning and Modality Consolidation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38960) | — |
-| **P1 · Watch** | **Weaken to Strengthen: Weakening-Induced On-Policy Self-Distillation for Large Reasoning Models** | Fresh / preprint | quantization and sparsity/pruning; efficient reasoning-model training; self-distillation | [Link](https://arxiv.org/abs/2610.38681) | — |
-| **P0 · Strong** | **AnchorKV: Lossless Key-Value Cache Reconstruction from Layer-Sparse Residual Anchors** | arXiv 2026 | KV cache;long-context inference;memory optimization | [Link](https://arxiv.org/abs/2611.00117) | — |
-| **P2 · Relevant** | **SparseTokenGS: Gaussian-based Sparse-View CBCT Reconstruction via Reusable Token Pool** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38360) | — |
-| **P2 · Relevant** | **Statutory Article Retrieval from Arabic Judicial Narratives: Family Law and Law of Evidence in Saudi Arabia** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38336) | — |
-| **P2 · Relevant** | **Predicting Cognitive Profiles from Structural MRI using Spatial Graph Representation Learning** | arXiv 2026 | sparsity/pruning | [Link](https://arxiv.org/abs/2611.00113) | — |
-| **P2 · Relevant** | **SSQA: Sibling-Selective Quadtree Attention for Hierarchical Modeling in Perception Tasks** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38320) | — |
-| **P2 · Relevant** | **Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38319) | — |
-| **P0 · Strong** | **Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38303) | — |
-| **P2 · Relevant** | **ETA-Motion: Efficient Topology-Agnostic Motion Diffusion via Sparse Joint Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38259) | — |
-| **P2 · Relevant** | **SPARSEBLEED: Bypassing Attribute-Inference Defenses via Sparsity Optimizations** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38110) | — |
-| **P1 · Watch** | **Predicting Sparse Observables in Parameterized Unsteady Flows Using Coarse-Mesh Graph Neural Networks** | arXiv |  | [Link](https://arxiv.org/abs/2610.37986) | — |
-| **P1 · Watch** | **SAG-Sep: Sparse Augmented Graphs and Onion-Guided Search for Rounded Capacity Cut Separation** | arXiv |  | [Link](https://arxiv.org/abs/2610.37952) | — |
-| **P2 · Relevant** | **Interpretable neural equation learning for high-dimensional materials data** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37880) | — |
-| **P2 · Relevant** | **Sparse tensor networks for individual tree diameter estimation in mixed forests** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37784) | — |
-| **P2 · Relevant** | **KPPax: preprocess differentiable kinetic ODE for machine learning in atmospheric chemistry** | arXiv 2026 | scientific_ml_compiler | [Link](https://arxiv.org/abs/2610.37655) | — |
-| **P0 · Strong** | **SLICE-CiM: Selective Layer-wise Inference Control Engine with Confidence-Based Early Exit for SRAM based Digital Compute-in-Memory** | arXiv 2026 | sparse,edge | [Link](https://arxiv.org/abs/2610.37601) | — |
-| **P0 · Strong** | **CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers** | arXiv 2026 | llm_serving,sparse,moe,edge | [Link](https://arxiv.org/abs/2610.37442) | — |
-| **P2 · Relevant** | **JEPA-Inspired Latent Field Prediction for Sparse-Pilot MIMO-OFDM Channel Reconstruction** | arXiv | predictive-model-edge | [Link](https://arxiv.org/abs/2610.37391) | — |
-| **P1 · Watch** | **Agent-Conditioned Routing: Diverse Reasoning Paths Within One Frozen Model** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37375) | — |
-| **P2 · Relevant** | **Hierarchical Sparse Graph for Multi-dimensional Assignment in Event-based Tracking** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37321) | — |
-| **P2 · Relevant** | **Watermark Basins: Black-Box Detection of Distilled LLMs** | arXiv 2026 | black-box LLM distillation detection | [Link](https://arxiv.org/abs/2610.37266) | — |
-| **P1 · Watch** | **On the Sparsity of Direct Preference Optimization: Weight Disentanglement in the NTK Regime** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37085) | — |
-| **P1 · Watch** | **EnergyCal: Taming Loss Spikes in Muon-Family Optimizers for Sparse MoE Training** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37062) | — |
-| **P0 · Strong** | **metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs** | arXiv 2026 | Sparsity and quantization | [Link](https://arxiv.org/abs/2611.14545) | — |
-| **P0 · Strong** | **GPA-VGGT: Geometry-Preserving Acceleration of VGGT** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.37000) | — |
-| **P0 · Strong** | **Taming Multi-Dimensional Skew in Sparse Matrix Multiplication with Contention-Aware Scheduling [Technical Report]** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.36822) | — |
-| **P0 · Strong** | **Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs** | arXiv 2026 | sparse,multimodal | [Link](https://arxiv.org/abs/2610.36671) | — |
-| **P2 · Relevant** | **Polarity--Time Interaction and Multi-Level Reliability for Event-Based Spacecraft Pose Estimation** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36625) | — |
-| **P0 · Strong** | **Balanced State Subspaces for Mamba-2 State Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36617) | — |
-| **P2 · Relevant** | **SpecLST: Spectral-Enhanced Long-Short Term Spatio-Temporal Multimodal Modeling for Traffic Forecasting** | arXiv 2026 | efficient-long-context-moe | [Link](https://arxiv.org/abs/2610.36393) | — |
-| **P2 · Relevant** | **Structure, Not Sequence: Tracking and Validating Folding Mechanisms in ESMFold's Trunk with Sparse Autoencoders** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36226) | — |
-| **P2 · Relevant** | **SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers** | arXiv 2026 | Neuromorphic / FPGA inference | [Link](https://arxiv.org/abs/2611.00104) | — |
-| **P1 · Watch** | **MatAnyone-E: Sparse Memory Propagation for Efficient High-Resolution Video Matting** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35724) | — |
-| **P0 · Strong** | **TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35489) | — |
-| **P0 · Strong** | **A knowledge-driven nonconvex square-root regularization framework for joint group sparsity and structured smoothness** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35428) | — |
-| **P1 · Watch** | **Realizing Low-Precision Storage and Sparse Execution in a Folded FPGA Speech Enhancer** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.35144) | — |
-| **P2 · Relevant** | **STeP-TS: Shared Temporal Filters with Pruning for Time Series** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.35128) | — |
-| **P2 · Relevant** | **DUET4D: Self-Corrective Coupled Guidance for Sparse-View 4D Reconstruction** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35002) | — |
-| **P2 · Relevant** | **Sparse Recovery Bird's-Eye View Model Soup for Robust Camera-Based 3D Object Detection** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.34976) | — |
-| **P1 · Watch** | **SVD-Attention: Efficiently Analyzing Attention Blocks in Transformers** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.34971) | — |
-| **P2 · Relevant** | **SemWeaver: Refining LLM-Generated Static Vulnerability Checkers with Analyzer-Internal Evidence** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.34928) | — |
-| **P0 · Strong** | **SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference** | arXiv 2026 | llm_serving,kv,quant,sparse,edge | [Link](https://arxiv.org/abs/2610.34824) | — |
-| **P1 · Watch** | **ToDoPro: Faster and Better Reference-Based Generation: Early Token Reduction via Downsampled Self-Probing** | arXiv 2026 | sparse,gen | [Link](https://arxiv.org/abs/2610.34782) | — |
-| **P2 · Relevant** | **Mechanistic Insights into LoRA: Layer Sparsity for Adaptive Fine-Tuning via Path Patching** | arXiv 2026 | sparse,edge | [Link](https://arxiv.org/abs/2610.34756) | — |
-| **P2 · Relevant** | **Sparse Reconstruction by Direct Measurement-to-Field Generation in Function Space** | arXiv 2026 | rectified-flow-physical-field-generation | [Link](https://arxiv.org/abs/2610.34709) | — |
-| **P1 · Watch** | **Sparse Sum-of-Squares Layers for Certified Learning** | arXiv |  | [Link](https://arxiv.org/abs/2610.34590) | — |
-| **P2 · Relevant** | **HobbyLM: A Sparse Mixture-of-Experts Model Family on a Hobby Budget** | arXiv 2026 | llm_serving,moe,gen,edge | [Link](https://arxiv.org/abs/2610.34582) | — |
-| **P1 · Watch** | **VTC-AUDIT: An Interventional Reliability Audit for Visual-Token Compression under Paired Image Shifts** | arXiv 2026 | quant,sparse,multimodal | [Link](https://arxiv.org/abs/2610.34545) | — |
-| **P0 · Strong** | **TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning** | arXiv 2026 | llm_serving,sparse,multimodal,physical | [Link](https://arxiv.org/abs/2610.34519) | — |
-| **P2 · Relevant** | **ParetoGS: High-Quality Continuous-Budget 3D Gaussian Splatting with Sparse Adapted Anchors** | arXiv 2026 | 3DGS acceleration | [Link](https://arxiv.org/abs/2610.34235) | — |
-| **P1 · Watch** | **Write What Matters: Disentangling Token Selection from Slot Allocation in Recurrent Memory** | arXiv 2026 | Efficient attention / long context | [Link](https://arxiv.org/abs/2610.34180) | — |
-| **P1 · Watch** | **Decoupled Prune-and-Reconstruct: Training on a Compact Core with Double-Layer Sparsification** | arXiv 2026 | Sparsity / graph inference | [Link](https://arxiv.org/abs/2610.34140) | — |
-| **P1 · Watch** | **T2D: Target-to-Draft Model Pruning & Adaptation for Efficient Speculative Decoding** | arXiv 2026 | Speculative decoding | [Link](https://arxiv.org/abs/2610.34103) | — |
-| **P1 · Watch** | **INTRA: Interleaved Non-contiguous Token spaRse Attention** | arXiv 2026 | Efficient attention | [Link](https://arxiv.org/abs/2610.34056) | — |
-| **P2 · Relevant** | **A Nonconvex Framework for Joint Sparse Sample Weighting and Parameter Estimation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.33957) | — |
 | **P2 · Relevant** | **ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain** | Fresh / preprint | VLA/WAM and Physical AI | [Link](https://arxiv.org/abs/2611.26414) | — |
+| **P2 · Relevant** | **SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers** | arXiv 2026 | Neuromorphic / FPGA inference | [Link](https://arxiv.org/abs/2611.00104) | — |
 | **P0 · Strong** | **SparseWAM: Driving World-Action Models are Worth 16 Register Tokens** | arXiv 2026 | Physical AI / sparse world-action models | [Link](https://arxiv.org/abs/2611.00044) | — |
 | **P0 · Strong** | **SCOPE: Subspace Clustering with Online Per-Head Top-K Estimation for Sparse Video Attention** | Fresh / preprint | sparse video attention / DiT inference | [Link](https://arxiv.org/abs/2608.12780) | — |
 | **P0 · Strong** | **ReCache: Efficient KV Cache Reuse and Compression for Tool-Augmented LLM Agents** | Fresh / preprint | agent serving / KV cache reuse / compression | [Link](https://arxiv.org/abs/2608.19662) | [Repo](https://github.com/EIT-NLP/ReCache) |
 | **P0 · Strong** | **Real-Time Obstacle Detection and Distance Estimation on Smartphones for Visually Impaired and Distracted Pedestrians** | arXiv 2026 | Edge AI / smartphone inference acceleration | [Link](https://arxiv.org/abs/2611.00040) | — |
+| **P2 · Relevant** | **Predicting Cognitive Profiles from Structural MRI using Spatial Graph Representation Learning** | arXiv 2026 | sparsity/pruning | [Link](https://arxiv.org/abs/2611.00113) | — |
 | **P2 · Relevant** | **Mixture of Wide Experts: Sparse Routing for Interpretable Native Coordinates** | arXiv | sparse_moe_architecture | [Link](https://arxiv.org/abs/2611.03655) | — |
-| **P2 · Relevant** | **MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation** | Fresh / preprint | VLA/WAM / multi-agent action generation architecture | [Link](https://arxiv.org/abs/2611.25105) | — |
-| **P2 · Relevant** | **GGDriver: Glance at What Is Shared, Gaze at What Differs for Perception-Free Planning** | arXiv 2026 | Physical AI driving token selection | [Link](https://arxiv.org/abs/2611.27330) | — |
+| **P0 · Strong** | **metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs** | arXiv 2026 | Sparsity and quantization | [Link](https://arxiv.org/abs/2611.14545) | — |
 | **P0 · Strong** | **FlashPrefill V2: Block-Sparse Prefill Attention for Long-Context LLM Serving** | Fresh / preprint | long-context LLM serving / block-sparse prefill attention / GPU kernel | [Link](https://arxiv.org/abs/2608.19758) | — |
 | **P0 · Strong** | **Every Expert Counts: ExactMoE for Memory-Efficient W4A16 Inference** | Fresh / preprint | MoE memory-efficient W4A16 inference / GPU slot cache | [Link](https://arxiv.org/abs/2608.15383) | — |
 | **P0 · Strong** | **CausalPrune: Counterfactual Causal Token Pruning for Efficient Large Vision-Language Models** | arXiv 2026 | Multimodal / LVLM token pruning | [Link](https://arxiv.org/abs/2611.00058) | — |
 | **P0 · Strong** | **AViTS: Adaptive Spatiotemporal Token Selection for Efficient Dynamic-Resolution Generation** | Fresh / preprint | diffusion/image generation acceleration / adaptive token selection | [Link](https://arxiv.org/abs/2608.17995) | — |
-| **P2 · Relevant** | **Auditing a Learned Simulator for Legged Robots: The Robotic World Model on ANYmal D** | arXiv 2026 | sparse;physical | [Link](https://arxiv.org/abs/2611.23118) | — |
+| **P0 · Strong** | **AnchorKV: Lossless Key-Value Cache Reconstruction from Layer-Sparse Residual Anchors** | arXiv 2026 | KV cache;long-context inference;memory optimization | [Link](https://arxiv.org/abs/2611.00117) | — |
 
-## 🏛️ Classical / Historical · 1166 canonical
+## 🏛️ Classical / Historical · 1188 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -618,7 +670,9 @@
 | **Canonical** | **2D or 3D? Rethinking Token Pruning in 3D VLAs with Cross-Modal Correlation Awareness** | arXiv 2026 | cross-modal token pruning for VLA inference | [Link](https://arxiv.org/abs/2604.09244) | — |
 | **Canonical** | **3BASiL: An Algorithmic Framework for Sparse plus Low-Rank Compression of LLMs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.01376) | — |
 | **Canonical** | **3D-MoE: Towards Spatial Intelligence with Mixture-of-Experts for 3D Reasoning and Action Generation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2501.16698) | — |
+| **Canonical** | **A knowledge-driven nonconvex square-root regularization framework for joint group sparsity and structured smoothness** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35428) | — |
 | **Canonical** | **A Self-Pruning Transformer: Extreme KV-Cache Compression with Universal Attention** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09051) | — |
+| **Canonical** | **AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39663) | — |
 | **Canonical** | **ACPruner: Visual Token Pruning as Biased Attention Coverage Maximization in LVLMs** | arXiv 2026 | multimodal,token_pruning | [Link](https://arxiv.org/abs/2609.34558) | — |
 | **Canonical** | **Activation Sparsity with Weight Approximation for Faster LLM Decoding on Offloaded Weights** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02598) | — |
 | **Canonical** | **Adamas: Hadamard Sparse Attention for Efficient Long-Context Inference** | arXiv 2026 | Sparse attention / KV compression / long-context inference | [Link](https://arxiv.org/abs/2510.18413) | — |
@@ -636,6 +690,7 @@
 | **Canonical** | **AutoPruner: Agentic Depth Pruning for Vision-Language-Action Models** | arXiv 2026 | VLA model pruning | [Link](https://arxiv.org/abs/2610.23880) | — |
 | **Canonical** | **AutoTailor: Automatic, User-Aligned Capability Selection and Adaptation for Web Agents** | arXiv 2026 | core Efficient-ML acceleration | [Link](https://arxiv.org/abs/2609.13548) | — |
 | **Canonical** | **Backend-Agnostic Sparse Attention for Fast High-Resolution Visual Generation** | arXiv 2026 | efficient attention; video/image generation acceleration; diffusion/flow acceleration | [Link](https://arxiv.org/abs/2610.08772) | — |
+| **Canonical** | **Balanced State Subspaces for Mamba-2 State Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36617) | — |
 | **Canonical** | **BARTER: Compact Dynamic Sparse Training with Standard Dense Kernels** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.16147) | — |
 | **Canonical** | **Beyond Masked Sparsity: SNACK Enables Truly Sparse Neural Networks on GPU** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.04093) | — |
 | **Canonical** | **BitSparse: Compact Activation Storage for ReLU Feed-Forward Networks** | arXiv 2026 | kernel,gen | [Link](https://arxiv.org/abs/2610.22256) | — |
@@ -647,6 +702,7 @@
 | **Canonical** | **CEDAR: Error-Bounded Residual Routing for Efficient Long-Context Attention** | arXiv 2026 | efficient attention / long context / sparse routing / kernel acceleration | [Link](https://arxiv.org/abs/2609.07237) | — |
 | **Canonical** | **Certified Sparse Attention via Perturbed Retrieval** | arXiv 2026 | Sparse attention / certified approximation | [Link](https://arxiv.org/abs/2610.24991) | — |
 | **Canonical** | **CoCurve: Cross-Module Co-Pruning Curvature for Structured LLM Pruning** | arXiv 2026 | sparsity_pruning,llm_serving | [Link](https://arxiv.org/abs/2607.17568) | — |
+| **Canonical** | **CoDeQ: Compression with a Dead-Zone Quantizer for Differentiable Joint Pruning--Quantization** | arXiv 2026 | joint_pruning_quantization | [Link](https://arxiv.org/abs/2512.12981) | — |
 | **Canonical** | **CoFiE: Coarse-to-Fine Evidence Selection for Efficient Streaming Video Understanding** | arXiv 2026 | multimodal/MLLM serving / sparsity / streaming video | [Link](https://arxiv.org/abs/2609.03675) | — |
 | **Canonical** | **Commutator Memory: Sparse, Path-Local Reading and Steering in Language Models** | arXiv 2026 | kv_long_context | [Link](https://arxiv.org/abs/2609.34348) | — |
 | **Canonical** | **Compact Attention: Exploiting Structured Spatio-Temporal Sparsity for Fast Video Generation** | arXiv 2026 | image_video_generation_acceleration | [Link](https://arxiv.org/abs/2508.12969) | — |
@@ -655,6 +711,7 @@
 | **Canonical** | **Complementary Future Token Pruning for World Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.19957) | — |
 | **Canonical** | **CONCAT: Consensus- and Confidence-Driven Ad Hoc Teaming for Efficient LLM-Based Multi-Agent Systems** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2605.29612) | — |
 | **Canonical** | **Context Pruning for Coding Agents via Multi-Rubric Latent Reasoning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.15315) | — |
+| **Canonical** | **CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers** | arXiv 2026 | llm_serving,sparse,moe,edge | [Link](https://arxiv.org/abs/2610.37442) | — |
 | **Canonical** | **Data-Free Pruning of Self-Attention Layers in LLMs** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2512.20636) | — |
 | **Canonical** | **DAWN: Dependency-Aware Fast Inference for Diffusion LLMs** | arXiv 2026 | Diffusion LLM serving / dependency-aware parallel decoding | [Link](https://arxiv.org/abs/2602.06953) | — |
 | **Canonical** | **DeCoPrune: Efficient KV-Cache Pruning for Autoregressive Video Diffusion via Denoising Consistency** | arXiv 2026 | video_generation,kv,diffusion,physical | [Link](https://arxiv.org/abs/2609.39096) | — |
@@ -666,6 +723,7 @@
 | **Canonical** | **DIET: Deletion-response Expert Trimming for Video Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37829) | — |
 | **Canonical** | **Differentiable Bit-Widths: Co-optimizing Pruning and Quantization via SVD for Ultra-Efficient LLM Compression** | arXiv 2026 | quantization / sparsity-pruning | [Link](https://arxiv.org/abs/2610.06026) | — |
 | **Canonical** | **Distributed Linear Programming on GPU Clusters at Extreme Scale** | arXiv 2026 | distributed training/inference / GPU clusters / sparse optimization / communication | [Link](https://arxiv.org/abs/2609.09108) | — |
+| **Canonical** | **Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38303) | — |
 | **Canonical** | **DORA: Dynamic Online Reinforcement Agent for Token Pruning in Vision Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34325) | — |
 | **Canonical** | **DoSA: Dots Sparse Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.13990) | — |
 | **Canonical** | **Dual-QK: Sharp Queries and Flat Keys for Prunable 2-bit KV Caches** | arXiv 2026 | llm_serving,kv,quant,sparse,edge | [Link](https://arxiv.org/abs/2610.09827) | — |
@@ -696,6 +754,7 @@
 | **Canonical** | **Following a Unique Path: A Fast Certifier Applied to Outlier-Robust Pose Registration** | arXiv 2026 | VLA/WAM/Physical AI serving / robotic perception / optimization runtime | [Link](https://arxiv.org/abs/2609.03222) | — |
 | **Canonical** | **FoveaTree: Information-Density Trees for Query-Guided Visual Token Pruning in Video Large Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.16744) | — |
 | **Canonical** | **FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17191) | — |
+| **Canonical** | **Frequency-Guided Adaptive Computation for Efficient Single-Image Super-Resolution** | arXiv 2026 | adaptive_sparse_vision_inference | [Link](https://arxiv.org/abs/2505.06975) | — |
 | **Canonical** | **From 80x to 385x: A Best-Matching-Unit Search at the L2 Roof, Measured Against a Symmetrically Tuned Baseline** | arXiv 2026 | GPU kernel/DSL/compilers / memory-bandwidth optimization / sparse search | [Link](https://arxiv.org/abs/2609.05138) | — |
 | **Canonical** | **From Label Priors to Task Evidence: Efficient Long-Video Frame Selection via Bayesian GRPO** | arXiv 2026 | Long-video / visual-token selection | [Link](https://arxiv.org/abs/2610.25418) | — |
 | **Canonical** | **From Token Importance to Conditional Removability: Rethinking Visual Token Pruning in Multimodal Large Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.26484) | — |
@@ -703,6 +762,7 @@
 | **Canonical** | **GGraph: A GPU-Accelerated Library for Graph-Based Robot Deployment and Learning** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.28953) | — |
 | **Canonical** | **GleanVID: Complementary Token Selection for Efficient Video Large Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37042) | — |
 | **Canonical** | **Goldilocks RL: Tuning Task Difficulty to Escape Sparse Rewards for Reasoning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2602.14868) | — |
+| **Canonical** | **GPA-VGGT: Geometry-Preserving Acceleration of VGGT** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.37000) | — |
 | **Canonical** | **H3DNAS: Hardware-Aware ONNX-Native 3D Point Cloud Model Compression** | arXiv 2026 | edge/cloud/heterogeneous AI systems / sparsity-pruning / deployment compiler | [Link](https://arxiv.org/abs/2609.02684) | [Repo](https://github.com/ClarityLab-Org/h3dnas) |
 | **Canonical** | **Hardware-Native Joint Sparse-Quantization for Trillion-Scale Mixture-of-Experts** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02241) | — |
 | **Canonical** | **Heterogeneous Structured Pruning Under Resource Constraints for Hardware-Efficient Large Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.15781) | — |
@@ -738,6 +798,7 @@
 | **Canonical** | **Local Epistemic Uncertainty Guided Active Sampling for Plug-and-play Diffusive Image Restoration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2608.06981) | — |
 | **Canonical** | **Look Back, Think Ahead: Visual Memory on Demand for Efficient Multimodal Reasoning** | arXiv 2026 | llm_serving,sparse,multimodal,gen | [Link](https://arxiv.org/abs/2610.12060) | — |
 | **Canonical** | **Look Before You Select: Rethinking Vocabulary Sparsification in On-Policy Distillation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34386) | — |
+| **Canonical** | **Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs** | arXiv 2026 | sparse,multimodal | [Link](https://arxiv.org/abs/2610.36671) | — |
 | **Canonical** | **LoSA: Near-Lossless Sparse Attention for Training-Free Video Diffusion Acceleration** | arXiv 2026 | video/image generation acceleration / sparse attention / video diffusion | [Link](https://arxiv.org/abs/2608.12032) | — |
 | **Canonical** | **LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding** | arXiv 2026 | KV cache/long-context / efficient attention / LLM decoding | [Link](https://arxiv.org/abs/2602.04541) | [Repo](https://lg9077.github.io/lycheedecode/) |
 | **Canonical** | **Macro-Operator Generation and Predicate Selection for TAMP Operator Learning** | arXiv 2026 | efficient reasoning/agent systems;Physical AI | [Link](https://arxiv.org/abs/2608.23629) | — |
@@ -745,6 +806,7 @@
 | **Canonical** | **MemoryLACE: Memory Lifecycle-Aware Consolidation and Evidence Retrieval** | arXiv 2026 | efficient reasoning/agent systems / long-term agent memory / runtime efficiency | [Link](https://arxiv.org/abs/2609.03201) | — |
 | **Canonical** | **MI-Pruner: Crossmodal Mutual Information-guided Token Pruner for Efficient MLLMs** | arXiv 2026 | mllm_visual_token_pruning | [Link](https://arxiv.org/abs/2604.03072) | — |
 | **Canonical** | **MLIPS: Multi-Layer Indexer Pool Sharing** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.27438) | — |
+| **Canonical** | **MobileMoE: Scaling On-Device Mixture of Experts** | arXiv 2026 | quant,sparse,moe,edge | [Link](https://arxiv.org/abs/2605.27358) | — |
 | **Canonical** | **Model Casting and Low-Parameter Gating: Towards More Sparsely Activated FFNs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.31975) | — |
 | **Canonical** | **Model Compression with Exact Budget Constraints via Riemannian Manifolds** | arXiv 2026 | LLM compression; mixed-precision quantization; MoE expert pruning; exact-budget optimization | [Link](https://arxiv.org/abs/2605.00649) | [Repo](https://github.com/IST-DASLab/RCO) |
 | **Canonical** | **MOIRA: Mass-Oriented Indexing with Ragged Attention for Long-Context Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.04313) | — |
@@ -770,6 +832,7 @@
 | **Canonical** | **Patch Rebirth: Fast and Transferable Model Inversion of Vision Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2509.23235) | — |
 | **Canonical** | **PATCH: Learnable Tile-level Hybrid Sparsity for LLMs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2509.23410) | — |
 | **Canonical** | **Poseidon: DAG-Guided Parallelism Search for LLM Pre-Training on Heterogeneous Clusters** | arXiv 2026 | distributed training/inference / heterogeneous clusters / parallelism search | [Link](https://arxiv.org/abs/2609.06086) | — |
+| **Canonical** | **Practical activation sparsity for quantized LLMs on personal devices** | arXiv 2026 | edge_llm_quantization_sparsity | [Link](https://arxiv.org/abs/2511.04477) | — |
 | **Canonical** | **PrePARE: Pre-AA Token Pruning for Frozen Multi-View Geometry Transformers** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2605.08371) | — |
 | **Canonical** | **PRIME: Frequency-Aware Unified Pruning and Merging for MoE Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.13982) | — |
 | **Canonical** | **Principal-timestep Restricted Init via Sparse Matrix-decomposition in Flow-matching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.15643) | — |
@@ -781,6 +844,7 @@
 | **Canonical** | **PulseInfer: I/O-Centric Sparse KV Cache Offloading for Efficient Long-Context LLM Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34555) | — |
 | **Canonical** | **QCATS: Query Context-Aware Transformer Slicing for Efficient Predictive Query Processing** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.09894) | — |
 | **Canonical** | **QUILT: Rethinking Sparse-Attention Prefill through Shared Query Execution** | arXiv 2026 | llm_serving,kv,sparse,attn | [Link](https://arxiv.org/abs/2610.11134) | — |
+| **Canonical** | **Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2610.39562) | — |
 | **Canonical** | **RAM-Net: Linear-Time Sequence Modeling with Sparsely Addressable State** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2602.11958) | — |
 | **Canonical** | **Rationally Linearized MLPs** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2610.13568) | — |
 | **Canonical** | **RBS-Attention: Radius-Bounded Sparse Prefill for Long-Context Large Language Models** | arXiv 2026 | efficient attention / KV cache/long-context | [Link](https://arxiv.org/abs/2609.20971) | — |
@@ -809,6 +873,7 @@
 | **Canonical** | **SharQ: Bridging Activation Sparsity and FP4 Quantization for LLM Inference** | arXiv 2026 | llm_serving;quant;sparse;multimodal;gen | [Link](https://arxiv.org/abs/2606.26587) | — |
 | **Canonical** | **SheafPrune: Sheaf-Guided Graph Propagation for Visual Token Pruning** | arXiv 2026 | multimodal_mllm_serving | [Link](https://arxiv.org/abs/2610.13263) | — |
 | **Canonical** | **SkillLift: Learning Dense Rubrics from Sparse Oracles for Efficient Skill Evolution** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.15396) | — |
+| **Canonical** | **SLICE-CiM: Selective Layer-wise Inference Control Engine with Confidence-Based Early Exit for SRAM based Digital Compute-in-Memory** | arXiv 2026 | sparse,edge | [Link](https://arxiv.org/abs/2610.37601) | — |
 | **Canonical** | **SLICEChat: Progressive In-Encoder Token Pruning for Whole-Slide Pathology Language Models** | arXiv 2026 | Efficient ML | [Link](https://arxiv.org/abs/2609.24894) | — |
 | **Canonical** | **SlimWise: Decoupling Expert Pruning Across Prefill and Decode for Efficient MoE Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34117) | — |
 | **Canonical** | **SMADE-IE: Sparse Multi-Agent Framework with Evidence-Driven Debate for Zero-Shot Information Extraction** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.04691) | — |
@@ -827,6 +892,8 @@
 | **Canonical** | **SparseEngine: Sparse-First Inference Engine** | arXiv 2026 | llm_serving,kv,sparse | [Link](https://arxiv.org/abs/2609.39068) | — |
 | **Canonical** | **Sparsity Should Be ALLOTted by Output: Training-Free Allocation of Block-Sparse Attention for Video Diffusion Transformers** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.29441) | — |
 | **Canonical** | **SparSP: Exploiting Communication Sparsity for Sequence-Parallel Video DiTs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32197) | — |
+| **Canonical** | **SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference** | arXiv 2026 | llm_serving,kv,quant,sparse,edge | [Link](https://arxiv.org/abs/2610.34824) | — |
+| **Canonical** | **SparVAR: Exploring Sparsity in Visual AutoRegressive Modeling for Training-Free Acceleration** | arXiv 2026 | llm_serving,sparse,attn | [Link](https://arxiv.org/abs/2602.04361) | — |
 | **Canonical** | **SpCCL: A Sparsity-Aware Collective Communication Library for GPU Platforms** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2607.04676) | — |
 | **Canonical** | **SPIMOE: Exploiting Hybrid Sparsity for Reasoning MoE Inference on Heterogeneous PIM Architectures** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34612) | — |
 | **Canonical** | **SPIN: Shadow Predictive Indexer for Sparse Attention** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09025) | — |
@@ -843,7 +910,9 @@
 | **Canonical** | **STP-GUI: Spatially-Aware Token Pruning for Efficient Web-GUI Agents** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.20390) | — |
 | **Canonical** | **Stratified Sparse Attention: Reducing the Sparse-to-Dense Gap at Extreme Sparsity** | arXiv 2026 | kv,sparse,kernel | [Link](https://arxiv.org/abs/2610.28441) | — |
 | **Canonical** | **StreamPhy: Streaming Inference of High-Dimensional Physical Dynamics via State Space Models** | arXiv 2026 | edge/cloud;heterogeneous AI;streaming inference | [Link](https://arxiv.org/abs/2605.07384) | — |
+| **Canonical** | **SVDP: Training-Free Contextual Sparsity Predictors for Fast LLM Inference** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2603.14110) | — |
 | **Canonical** | **Tabular Foundation Models Are Effectively Shallow** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2610.13253) | — |
+| **Canonical** | **Taming Multi-Dimensional Skew in Sparse Matrix Multiplication with Contention-Aware Scheduling [Technical Report]** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.36822) | — |
 | **Canonical** | **TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09074) | — |
 | **Canonical** | **TempoMoE: Identifying and Steering Fast-Slow Thinking Experts for Efficient Multimodal Reasoning** | arXiv 2026 | llm_serving,sparse,moe | [Link](https://arxiv.org/abs/2610.25999) | — |
 | **Canonical** | **Thought-Level Beam Search for Reasoning** | arXiv 2026 | efficient reasoning / inference-time compute / LLM serving / vLLM runtime | [Link](https://arxiv.org/abs/2608.08020) | [Repo](https://github.com/Dao-AILab/gambit-parallel-reasoning) |
@@ -853,7 +922,10 @@
 | **Canonical** | **TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2606.27161) | — |
 | **Canonical** | **Towards Efficient Robotic Manipulation Models with Self-Recursive Pruning** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.08555) | — |
 | **Canonical** | **Towards Enabling Distance-Based Memory Addressing** | arXiv 2026 | edge/cloud/heterogeneous AI systems / memory-centric acceleration / vector search / ANNS | [Link](https://arxiv.org/abs/2609.06270) | — |
+| **Canonical** | **TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35489) | — |
 | **Canonical** | **TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37581) | — |
+| **Canonical** | **TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning** | arXiv 2026 | llm_serving,sparse,multimodal,physical | [Link](https://arxiv.org/abs/2610.34519) | — |
+| **Canonical** | **TRIM: Achieving Extreme Sparsity with Targeted Row-wise Iterative Metric-driven Pruning** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2505.16743) | — |
 | **Canonical** | **Turbo4DGen: Ultra-Fast Acceleration for 4D Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.29572) | — |
 | **Canonical** | **TwinPrune: Density-Aware Two-Phase Token Pruning for Vision-Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17530) | — |
 | **Canonical** | **UlaCache: Unified Logical Addressing for Sparse LLM Serving** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.29820) | — |
@@ -873,6 +945,7 @@
 | **Canonical** | **When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34861) | — |
 | **Canonical** | **Where Activation Sparsity and KV-Cache Sparsity Cross in LLM Decoding** | arXiv 2026 | LLM sparsity / KV cache | [Link](https://arxiv.org/abs/2609.33889) | — |
 | **Canonical** | **Which Tokens to Merge? Diffusion Dynamics for Efficient Image Generation** | arXiv 2026 | llm_serving,sparse,gen | [Link](https://arxiv.org/abs/2610.22370) | — |
+| **Canonical** | **Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38981) | — |
 | **Canonical** | **Window-Diffusion: Accelerating Diffusion Language Model Inference with Windowed Token Pruning and Caching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2601.20332) | — |
 | **Canonical** | **World Action Modeling with Progressive Visual Planning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02508) | — |
 | **Canonical** | **X-MoD: Practical Scaling Laws for Sparse-Depth Routing Beyond Mixture-of-Depths** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2609.34212) | — |
@@ -1312,6 +1385,7 @@
 | **Canonical** | **SURGE: Surprise-Guided Token Reduction for Efficient Video Understanding with VLMs** | ICLR 2026 | Novelty-guided video token pruning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/07b92344686c19cf3ffc335a0f565406-Abstract-Conference.html) | — |
 | **Canonical** | **Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs** | ICLR 2026 | sparse attention / long-context inference | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/33f94d79acf71051d6a27f4d8889e20e-Abstract-Conference.html) | — |
 | **Canonical** | **THE PATH OF LEAST RESISTANCE: GUIDING LLM REASONING TRAJECTORIES WITH PREFIX CONSENSUS** | ICLR 2026 | Prefix-consensus pruning for efficient LLM reasoning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5a0ce3abb720b740419e193c87afd080-Abstract-Conference.html) | — |
+| **Canonical** | **TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching** | ICLR 2026 | instance-aware token pruning for activation-memory-efficient fine-tuning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html) | — |
 | **Canonical** | **ToolTree: Efficient LLM Tool Planning via Dual-Feedback Monte Carlo Tree Search and Bidirectional Pruning** | ICLR 2026 | efficient LLM agent tool planning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/3428db291b383208dce69ed572f2b437-Abstract-Conference.html) | — |
 | **Canonical** | **ToProVAR: Efficient Visual Autoregressive Modeling via Tri-Dimensional Entropy-Aware Semantic Analysis and Sparsity Optimization** | ICLR 2026 | token/layer/scale sparsity for visual autoregressive generation | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8edb116d5b288b6a9bba4c16ab647702-Abstract-Conference.html) | — |
 | **Canonical** | **Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders** | ICLR 2026 | LLM serving; efficient RAG inference; sparsity/pruning | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b6f6bfbd260fbf2f5acb0a1d6439ca0e-Abstract-Conference.html) | — |

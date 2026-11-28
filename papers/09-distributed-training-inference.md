@@ -1,22 +1,109 @@
 # 09 · Distributed Training / Inference
 
-> **1156 canonical papers** mapped here, plus a broader **399-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1193 canonical papers** mapped here, plus a broader **431-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 399 tracked
+## 🆕 Latest 30 Days · 431 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P1 · Watch** | **Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2611.34942) | — |
+| **P2 · Relevant** | **Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss** | arXiv 2026 | agent_runtime | [Link](https://arxiv.org/abs/2611.34818) | — |
+| **P0 · Strong** | **Minimizing Optical Circuit Reconfigurations for Concurrent Collectives** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.34759) | — |
+| **P0 · Strong** | **PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving** | arXiv 2026 | llm_serving,kv,quant,moe,kernel,dist,edge | [Link](https://arxiv.org/abs/2611.34615) | — |
+| **P0 · Strong** | **DuCo: Exploiting Dual Cross-Layer Consistency for Sparse Geometric Attention** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34608) | — |
+| **P2 · Relevant** | **Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.34545) | — |
+| **P2 · Relevant** | **Global Convergence of Second-Order Methods for Physics-Informed Neural Networks in the Overparameterized Limit** | arXiv 2026 | out_of_scope_screened | [Link](https://arxiv.org/abs/2611.34452) | — |
+| **P0 · Strong** | **MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.34327) | — |
+| **P1 · Watch** | **Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems** | arXiv 2026 | kv,edge | [Link](https://arxiv.org/abs/2611.34278) | — |
+| **P2 · Relevant** | **Strategic and Robust Task Allocation for Combat Objectives in Adversarial Multi-Agent Environments** | arXiv 2026 | real-time multi-agent task allocation | [Link](https://arxiv.org/abs/2611.34158) | — |
+| **P2 · Relevant** | **MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC** | arXiv 2026 | out_of_scope_screened | [Link](https://arxiv.org/abs/2611.34122) | — |
+| **P0 · Strong** | **BReD: Block Replay Dithering for Stable Low-Bit EMA Optimizer States** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.33951) | — |
+| **P2 · Relevant** | **Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control** | arXiv 2026 | out_of_scope_screened | [Link](https://arxiv.org/abs/2611.33946) | — |
+| **P0 · Strong** | **L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention** | arXiv 2026 | long_context_llm_inference_chiplets | [Link](https://arxiv.org/abs/2611.33691) | — |
+| **P2 · Relevant** | **Federated Learning with Uncertainty Quantification on Pseudo Label Exchange** | arXiv 2026 | federated_scientific_ml | [Link](https://arxiv.org/abs/2611.33395) | — |
+| **P0 · Strong** | **AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training** | arXiv 2026 | quant,attn | [Link](https://arxiv.org/abs/2611.32989) | — |
+| **P2 · Relevant** | **From Safety-Driven Redundancy to Value-Driven Architecture: An ODD-Based Rationalization Framework for Level 4 Autonomous Vehicles** | arXiv 2026 | Level-4 autonomous-vehicle architecture | [Link](https://arxiv.org/abs/2611.32960) | — |
+| **P2 · Relevant** | **NABLA: A Noise-Adaptive Blockwise Left-Right Preconditioning Algorithm for Stochastic Optimization** | arXiv 2026 | efficient_training;optimizer_memory | [Link](https://arxiv.org/abs/2611.32781) | — |
+| **P0 · Strong** | **Breaking Routing And Inter-device Dependencies in Mixture-of-Experts** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32572) | — |
+| **P2 · Relevant** | **BCP: A Lightweight Boundary-Controlled Framework for Online Sign Language Recognition and Translation** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.32471) | — |
+| **P0 · Strong** | **Inference-Aware Congestion Control for Distributed MoE Inference** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2611.32083) | — |
+| **P0 · Strong** | **Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32057) | — |
+| **P0 · Strong** | **FlashQLA: Efficient Context Parallelism for Gated DeltaNet** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2611.32039) | — |
+| **P0 · Strong** | **LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient LLM Training** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2611.32008) | — |
+| **P0 · Strong** | **fork() for Agents: Agent Kernel for Non-blocking LLM Orchestration** | arXiv 2026 | efficient_agent_systems;agent_runtime;llm_orchestration | [Link](https://arxiv.org/abs/2611.31727) | — |
+| **P2 · Relevant** | **A Self-Organizing Swarm Control Model for Underwater Robots Based on Turing-Type Reaction-Diffusion Principles** | arXiv 2026 | underwater robot swarms | [Link](https://arxiv.org/abs/2611.31637) | — |
+| **P0 · Strong** | **TokenJoule: Energy Modeling for Distributed Training and Inference of LLMs** | arXiv 2026 | distributed_training_inference;llm_serving;energy_modeling | [Link](https://arxiv.org/abs/2611.31509) | — |
+| **P2 · Relevant** | **Taxi: Analyzing Agents at (Real) Scale** | arXiv 2026 | agent_observability;agent_runtime_infrastructure | [Link](https://arxiv.org/abs/2611.31457) | — |
+| **P2 · Relevant** | **The Recycler: In-Transit Machine Learning on High-Fidelity Data from Simulation Campaigns as an Optimized Approach for Building Frontier Models** | arXiv 2026 | distributed_training;in_transit_data_pipeline | [Link](https://arxiv.org/abs/2611.31434) | — |
+| **P2 · Relevant** | **Self-Supervised Learning for Soft-Constrained AC-OPF in Multiphase Distribution Systems** | arXiv 2026 | distributed_ml_systems | [Link](https://arxiv.org/abs/2611.31026) | — |
+| **P2 · Relevant** | **Torcalia.jl: An MPI-based Runtime System for Asynchronous Task Parallelism in Julia** | arXiv 2026 | distributed_hpc_runtime;parallel_task_scheduling | [Link](https://arxiv.org/abs/2611.30776) | — |
+| **P0 · Strong** | **Quantizing Diffusion LLMs under Parallel Decoding: Commitment Risk and the Parallelism Tax** | arXiv 2026 | quant,gen | [Link](https://arxiv.org/abs/2611.30587) | — |
+| **P0 · Strong** | **A Pipeline-Parallel System for Depth-Recurrent Models** | arXiv 2026 | llm_serving;dist | [Link](https://arxiv.org/abs/2611.30581) | — |
+| **P1 · Watch** | **A CPU-Only Framework for Mining Collectively-Behaving Bots in MMORPGs** | arXiv 2026 | gpu_kernel_compiler_accelerator | [Link](https://arxiv.org/abs/2611.30502) | — |
+| **P0 · Strong** | **CGSpec: Consistency-Guided Speculative Decoding with Overlap-Aware Verification Scheduling for Edge-Cloud Inference** | arXiv 2026 | llm_serving;spec;edge | [Link](https://arxiv.org/abs/2611.30455) | — |
+| **P2 · Relevant** | **Implicit Neural Representation for 3D Radio Map Compression in Low-Altitude Environments** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.30445) | — |
+| **P2 · Relevant** | **A Reactive Cross-Layer QoS Adaptation Framework for SDN-Enabled DDS Communications in IoD** | arXiv 2026 | physical_ai_network_runtime;cloud_edge_qos | [Link](https://arxiv.org/abs/2611.30223) | — |
+| **P2 · Relevant** | **Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2611.30191) | — |
+| **P0 · Strong** | **MotionServe: Efficient Multi-Robot Serving by Exploiting Robot Execution Slack** | arXiv 2026 | physical_ai_vla_serving;edge_cloud_heterogeneous_ai;distributed_inference | [Link](https://arxiv.org/abs/2611.30083) | — |
+| **P2 · Relevant** | **Automated Neural Network Auditing (ANNA) for Energy Market Settlements: A Machine and Reinforcement Learning-Based Approach** | arXiv 2026 | edge_cloud_heterogeneous_ai;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.30020) | — |
+| **P2 · Relevant** | **SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization** | arXiv 2026 | efficient_reasoning_agent_systems;distributed_training_inference;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29936) | — |
+| **P0 · Strong** | **ProMix: Efficient Data Mixture Optimization for Robotic Imitation via Proxy-Reference DRO** | arXiv 2026 | physical_ai_vla_serving;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29873) | — |
+| **P2 · Relevant** | **Reinforcement Learning from LLM-Generated (Suboptimal) Demonstrations** | arXiv 2026 | efficient_reasoning_agent_systems;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29732) | — |
+| **P2 · Relevant** | **Reasoning Beyond Imitation: Observation Conditioned Distillation for Video LLMs** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29728) | — |
+| **P0 · Strong** | **Randomized Weighted Distance Nearest Neighbor Classification** | arXiv 2026 | efficient_ml_algorithms;model_compression;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29720) | — |
+| **P2 · Relevant** | **SparQ4D: Learning to Act through Sparse 4D Queries** | arXiv 2026 | physical_ai_vla_serving;world_model;efficient_attention | [Link](https://arxiv.org/abs/2611.29682) | — |
+| **P0 · Strong** | **Weight Coding: Evolving Web-Scale Recommenders through Direct Weight Edits with LLM Agents** | arXiv 2026 | distributed_training_inference;efficient_reasoning_agent_systems;gpu_kernel_dsl_compilers | [Link](https://arxiv.org/abs/2611.29613) | — |
+| **P2 · Relevant** | **MAWAM: Joint Imagination for Collaborative Robot Manipulation with a Multi-Agent World Action Model** | arXiv 2026 | physical_ai_vla_serving;world_action_model;distributed_inference | [Link](https://arxiv.org/abs/2611.29501) | — |
+| **P0 · Strong** | **Representation Alignment Is Only as Good as the Teacher's Behavioral Structure** | arXiv 2026 | physical_ai_vla_serving;distributed_training_inference;world_action_model | [Link](https://arxiv.org/abs/2611.29483) | — |
+| **P2 · Relevant** | **Specification-Aware Sparse Differentiation: Planning under Signal Temporal Logic with Sparsemax Robustness** | arXiv 2026 | physical_ai_vla_serving;runtime_infrastructure;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29346) | — |
+| **P0 · Strong** | **LIELLA: Private Edge Adaptation with Photonic Weight Streams** | arXiv 2026 | edge_cloud_heterogeneous_ai;quantization;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29343) | — |
+| **P0 · Strong** | **Probe Before You Learn: Allocating Prompts from Initial Gradients under Label Noise** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference;efficient_attention | [Link](https://arxiv.org/abs/2611.29336) | — |
+| **P2 · Relevant** | **Hybrid state-space and attention neural operators for nonlinear structural dynamics under environmental loading** | arXiv 2026 | efficient_attention;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29334) | — |
+| **P0 · Strong** | **AscendFHE: Efficient Fully Homomorphic Encryption on Ascend NPUs** | arXiv 2026 | edge_cloud_heterogeneous_ai;hardware_architecture;llm_serving;distributed_inference | [Link](https://arxiv.org/abs/2611.29301) | — |
+| **P2 · Relevant** | **A comparison of knot point screening algorithms for highly adaptive lasso** | arXiv 2026 | efficient_ml_algorithms;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29270) | — |
+| **P1 · Watch** | **Neural Agent Compiler: Learning to Schedule Soft Dependencies** | arXiv 2026 | efficient_reasoning_agent_systems;runtime_infrastructure;distributed_inference | [Link](https://arxiv.org/abs/2611.29262) | — |
+| **P0 · Strong** | **NoeVera: Can Knowledge Guide Experiments and Experiments Refine Knowledge?** | arXiv 2026 | efficient_reasoning_agent_systems;llm_serving;distributed_inference | [Link](https://arxiv.org/abs/2611.29255) | — |
+| **P2 · Relevant** | **MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29254) | — |
+| **P2 · Relevant** | **Why Adaptive Optimizers Struggle with Large Convolution Kernels** | arXiv 2026 | distributed_training_inference;gpu_kernel_dsl_compilers | [Link](https://arxiv.org/abs/2611.29232) | — |
+| **P1 · Watch** | **On Adaptive Step Sizes for Eligibility Traces in Deep Reinforcement Learning** | arXiv 2026 | distributed_training_inference;efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29178) | — |
+| **P2 · Relevant** | **Ossim: OS-Driven Live Simulation for Cluster-Scale Full-Stack Evaluation (Extended Version)** | arXiv 2026 | distributed_systems_simulation;heterogeneous_hardware | [Link](https://arxiv.org/abs/2611.29173) | — |
+| **P0 · Strong** | **ARC: Adaptive Rollout Control for Efficient Synchronous LLM Reinforcement Learning** | arXiv 2026 | distributed_training_inference;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.29156) | — |
+| **P2 · Relevant** | **Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication** | arXiv 2026 | physical_ai_vla_serving;multimodal_mllm_serving;distributed_inference | [Link](https://arxiv.org/abs/2611.29112) | — |
+| **P2 · Relevant** | **When Does Decomposition Help? Empirical Study on Workload-Architecture Affinity in LLM Inference Serving** | arXiv 2026 | llm_serving;distributed_inference | [Link](https://arxiv.org/abs/2611.29104) | — |
+| **P2 · Relevant** | **DMPT-Swarm: A Directional Mass-Preserving Transform for Decentralized Swarm Navigation in Obstacle Environments** | arXiv 2026 | physical_ai_swarm_navigation;decentralized_control | [Link](https://arxiv.org/abs/2611.28999) | — |
+| **P2 · Relevant** | **World Models for Ocean Engineering: A Critical Review of Maritime Autonomy, Adaptive Latent Prediction, Digital Twins, and Biodiversity Monitoring** | arXiv 2026 | physical_ai_marine_world_models | [Link](https://arxiv.org/abs/2611.28978) | — |
+| **P0 · Strong** | **PruneNAS: Constraint Aware Neural Architecture Search based Pruning** | arXiv 2026 | sparsity_pruning;model_compression;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28964) | — |
+| **P0 · Strong** | **Joint Client Scheduling and Resource Allocation for Optimal Federated Learning over Wireless Networks** | arXiv 2026 | distributed_training_inference;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.28782) | — |
+| **P0 · Strong** | **AdapToC: A Unified Framework for Multi-Task Visual Token Communication** | arXiv 2026 | multimodal_mllm_serving;edge_cloud_heterogeneous_ai;video_image_generation_acceleration | [Link](https://arxiv.org/abs/2611.28775) | — |
+| **P1 · Watch** | **Analytical Modeling and Optimal GPU Provisioning for Disaggregated LLM Inference** | arXiv 2026 | llm_serving;distributed_inference;gpu_provisioning | [Link](https://arxiv.org/abs/2611.28760) | — |
+| **P0 · Strong** | **UNIFY: Unified Learning with One Model via Batch Norm Switching** | arXiv 2026 | model_compression;edge_cloud_heterogeneous_ai;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28746) | — |
+| **P0 · Strong** | **DRAM: Memory-Efficient Muon via Rank Reallocation in Principal-Random Subspaces** | arXiv 2026 | distributed_training_inference;quantization | [Link](https://arxiv.org/abs/2611.28595) | — |
+| **P2 · Relevant** | **From Reward Engineering to Data-Centric Reinforcement Learning for Effective Agentic Visual Tool Use** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28558) | — |
+| **P2 · Relevant** | **Lifted Multiple Shooting for Parallel-in-Time Contact-Rich Trajectory Optimization** | arXiv 2026 | physical_ai_vla_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28512) | — |
+| **P0 · Strong** | **PAMS: Preconditioned Activation-Metric Subspace for Zeroth-Order LLM Fine-tuning** | arXiv 2026 | distributed_training_inference;quantization;llm_serving | [Link](https://arxiv.org/abs/2611.28476) | — |
+| **P0 · Strong** | **Muted Distillation: Sealing Reasoning from Teacher Unlocks Token-Efficient Agents** | arXiv 2026 | efficient_reasoning_agent_systems;llm_serving;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28445) | — |
+| **P2 · Relevant** | **Beyond Gaussian Calibration: Local Inference in Decentralized SGD** | arXiv 2026 | decentralized SGD inference | [Link](https://arxiv.org/abs/2611.28370) | — |
+| **P0 · Strong** | **Engram: Multi-Stage Memory for Agentic Tuning of Heterogeneous Models** | arXiv 2026 | efficient_reasoning_agent_systems;distributed_training_inference;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28356) | — |
+| **P2 · Relevant** | **Intelligence as a Founding Principle: The O-RAN Architecture for Artificial Intelligence and Its Reference Implementations** | arXiv 2026 | edge_cloud_heterogeneous_ai;distributed_training_inference;hardware_architecture | [Link](https://arxiv.org/abs/2611.28282) | — |
+| **P2 · Relevant** | **SONATI: Spatio-temporal ocean neighbourhood asymmetric transformer for imputation of sparse, tabular data with uncertainty** | arXiv 2026 | efficient_attention;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28270) | — |
+| **P2 · Relevant** | **Failure Modes and Data-Efficient Remedies for Transformer-Based Prediction of Viscoplastic Flows** | arXiv 2026 | distributed_training_inference;efficient_ml_algorithms | [Link](https://arxiv.org/abs/2611.28267) | — |
+| **P2 · Relevant** | **DeFlowCritic: Dense Latent Reward Alignment for Text-to-Image Flow Matching Models** | arXiv 2026 | diffusion_flow_acceleration;video_image_generation_acceleration;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28265) | — |
 | **P2 · Relevant** | **Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs** | arXiv 2026 | communication-efficient federated learning | [Link](https://arxiv.org/abs/2611.27900) | — |
 | **P0 · Strong** | **Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels** | arXiv 2026 | routing-adaptive warp scheduling for MoE megakernels | [Link](https://arxiv.org/abs/2611.27765) | — |
+| **P2 · Relevant** | **Solving the pre-image problem in kernel PCA: The reproducing property is all you need** | arXiv 2026 | efficient_ml_algorithms;distributed_training_inference | [Link](https://arxiv.org/abs/2611.27718) | — |
+| **P1 · Watch** | **Deep Cross-Division Network for Product-and-Ratio Feature Interactions in Industrial Ranking** | arXiv 2026 | llm_serving;distributed_training_inference;model_compression | [Link](https://arxiv.org/abs/2611.27514) | — |
 | **P2 · Relevant** | **CoGITAtion: Collaborative Gaze-based Interpretable Task-adaptive Representation for Privacy-sensitive Applications** | arXiv 2026 | communication-efficient privacy-preserving inference | [Link](https://arxiv.org/abs/2611.27340) | — |
+| **P2 · Relevant** | **SAVIOR: Sample-efficient Adaptation of Vision-Language Models for OCR Representation** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference | [Link](https://arxiv.org/abs/2611.27319) | — |
 | **P0 · Strong** | **AceVLN: Asynchronous Cloud Edge Deployment of VLNs via Latent Scheduling and Compensation** | arXiv 2026 | asynchronous cloud-edge VLN with latent refresh | [Link](https://arxiv.org/abs/2611.27255) | — |
 | **P2 · Relevant** | **Highly Efficient Vertical Federated Clustering with Triangle-Inequality-based Pruning** | arXiv 2026 | triangle-inequality pruning for federated clustering | [Link](https://arxiv.org/abs/2611.27117) | — |
 | **P1 · Watch** | **How Long Will My Language Model Run? A Benchmark for Pre-Execution Runtime Prediction** | arXiv 2026 | runtime prediction for shared GPU clusters | [Link](https://arxiv.org/abs/2611.26875) | — |
 | **P2 · Relevant** | **AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher** | arXiv 2026 | agentic_posttraining | [Link](https://arxiv.org/abs/2611.26510) | — |
 | **P2 · Relevant** | **StarMPI-SVD: Distributed-Memory Parallel Star-M Tensor SVD** | arXiv 2026 | distributed_tensor_svd | [Link](https://arxiv.org/abs/2611.26451) | — |
+| **P2 · Relevant** | **Close the Loop on the Retrievability Gap** | arXiv 2026 | video_image_generation_acceleration;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28146) | — |
 | **P2 · Relevant** | **Towards Scale-Up Networking: Challenges and Open Questions** | arXiv 2026 | distributed_inference_interconnects | [Link](https://arxiv.org/abs/2611.26156) | — |
+| **P0 · Strong** | **GDNShift: Live Migration and Joint State Scheduling for Gated DeltaNet Inference** | arXiv 2026 | llm_serving;kv_cache_long_context;distributed_inference;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.26153) | — |
 | **P1 · Watch** | **ScaleWire: An End-to-End Scale-Up Ethernet Simulation Framework for LLM Systems** | arXiv 2026 | LLM_scale_up_network_simulation | [Link](https://arxiv.org/abs/2611.26086) | — |
 | **P0 · Strong** | **Efficient and Robust Drafting with Multi-Token Prediction** | arXiv 2026 | speculative_decoding_mtp | [Link](https://arxiv.org/abs/2611.25813) | — |
 | **P2 · Relevant** | **GPU-Accelerated Secure Inference for Drug--Target Interaction Prediction** | arXiv 2026 | kernel | [Link](https://arxiv.org/abs/2611.25664) | — |
@@ -27,9 +114,16 @@
 | **P2 · Relevant** | **TangentPDE: Learning Local Operator Responses with Sparse Finite-Difference Supervision** | arXiv 2026 | neural_operator_learning | [Link](https://arxiv.org/abs/2611.24873) | — |
 | **P2 · Relevant** | **Gaspard: Expressive unified speech and gesture synthesis with continuous autoregressive flow-matching and decoupled classifier-free guidance** | arXiv 2026 | multimodal_generation | [Link](https://arxiv.org/abs/2611.24862) | — |
 | **P2 · Relevant** | **Synthesizing hyperspectral Data using generative Models to train spectral Unmixing Methods for low-cost Crop Residue Cover Mapping** | arXiv 2026 | hyperspectral_generation | [Link](https://arxiv.org/abs/2611.24827) | — |
+| **P2 · Relevant** | **Can Bandits Learn to Share a Channel? Distributed Multi-Armed Bandits for Slotted ALOHA** | arXiv 2026 | distributed_online_bandits | [Link](https://arxiv.org/abs/2611.24676) | — |
+| **P0 · Strong** | **ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering** | arXiv 2026 | multimodal_mllm_serving;3d_scene_computing | [Link](https://arxiv.org/abs/2611.28124) | — |
+| **P2 · Relevant** | **Multilevel Graph Partitioning on GPU Supercomputers** | arXiv 2026 | multi_gpu_compute_adjacent | [Link](https://arxiv.org/abs/2611.24264) | — |
 | **P1 · Watch** | **LEDGE: An Efficient Simulator for Distributed LLM Serving on Heterogeneous Edge Devices** | arXiv 2026 | llm_serving;dist;edge | [Link](https://arxiv.org/abs/2611.24085) | — |
 | **P2 · Relevant** | **Accelerating Distributed Digital Ising Machines** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.23883) | — |
+| **P2 · Relevant** | **Locality-Aware Scheduling for Stream Processing Applications in Serverless Environments** | arXiv 2026 | serverless_stream_processing_adjacent | [Link](https://arxiv.org/abs/2611.23879) | — |
+| **P2 · Relevant** | **Infinity-Wasserstein Distributionally Robust Principal Component Analysis: Exact Reformulation, Finite-Sample Guarantee, and Efficient Algorithm** | arXiv 2026 | efficient_ml_algorithms;distributed_training_inference | [Link](https://arxiv.org/abs/2611.23877) | — |
 | **P1 · Watch** | **A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication** | arXiv 2026 | llm_serving;moe;kernel;edge | [Link](https://arxiv.org/abs/2611.23848) | — |
+| **P2 · Relevant** | **Toward Out-of-Distribution Generalization in Neural AC Power Flow** | arXiv 2026 | edge_cloud_heterogeneous_ai;distributed_training_inference | [Link](https://arxiv.org/abs/2611.23729) | — |
+| **P1 · Watch** | **JEPA as a Transferable Optimizer: Learning and Understanding Black-Box Optimization from Reward-Agnostic Pretraining** | arXiv 2026 | efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.23608) | — |
 | **P0 · Strong** | **DexAttention: Distributed Sparse Attention through Rapid Online Planning and Persistent GPU Execution** | arXiv 2026 | efficient attention; distributed GPU execution | [Link](https://arxiv.org/abs/2611.23512) | — |
 | **P0 · Strong** | **Chorus: Shared N-gram Embeddings with Layer-wise Adaptation** | arXiv 2026 | LLM memory efficiency and training optimization | [Link](https://arxiv.org/abs/2611.23386) | — |
 | **P2 · Relevant** | **Learned versus Kinematic Trajectory Prediction under Reduced Observation Frequency** | arXiv 2026 | efficient_agent_systems | [Link](https://arxiv.org/abs/2611.23198) | — |
@@ -43,6 +137,7 @@
 | **P2 · Relevant** | **Simplicity Goes Far: Auditing Prompt Optimizers with Demonstration-Conditioned Prompt Search** | arXiv 2026 | adjacent_ml_research:cs.AI | [Link](https://arxiv.org/abs/2611.22605) | — |
 | **P2 · Relevant** | **Efficient Machine Learning Interatomic Potentials** | arXiv 2026 | adjacent_ml_research:cond-mat.mtrl-sci,cs.LG | [Link](https://arxiv.org/abs/2611.22444) | — |
 | **P1 · Watch** | **Where Demand Meets Supply: Spatial Elastic Consensus for Low-Bandwidth Collaborative Perception** | arXiv 2026 | efficient_agent_systems | [Link](https://arxiv.org/abs/2611.22439) | — |
+| **P2 · Relevant** | **HealthCLBench:Evaluating Context Learning in Health Conversations through Controlled Case Clusters** | arXiv 2026 | long_context_and_context_learning | [Link](https://arxiv.org/abs/2611.22362) | — |
 | **P1 · Watch** | **Cross-Modal StateKV Injection for Communication in Multi-LLM Systems across Temporal Segments** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.22304) | — |
 | **P1 · Watch** | **Cross3DGS: Unified Vulkan-Based 3D Gaussian Splatting Training from Workstations to Mobile Devices** | arXiv 2026 | Edge/cloud heterogeneous systems; 3DGS training; GPU portability | [Link](https://arxiv.org/abs/2611.22240) | — |
 | **P0 · Strong** | **Communicate the Change: Efficient Expert Parallelism via Activation Compression** | arXiv 2026 | MoE systems; distributed training and inference; communication compression | [Link](https://arxiv.org/abs/2611.22215) | — |
@@ -75,6 +170,7 @@
 | **P2 · Relevant** | **Communication-Efficient Distributionally Robust Federated Averaging with Multi-Source Data** | arXiv 2026 | distributed_training_federated_learning | [Link](https://arxiv.org/abs/2611.20060) | — |
 | **P2 · Relevant** | **Large Language Model-based Optimization for Wireless Communication: A Survey** | arXiv 2026 | LLM 驱动的无线资源优化与边云系统 | [Link](https://arxiv.org/abs/2611.19876) | — |
 | **P2 · Relevant** | **IANN: A Unified Framework for Equivariant InterAtomic Neural Networks with User-Friendly Implementation** | arXiv 2026 | distributed_ml_training_inference | [Link](https://arxiv.org/abs/2611.19793) | — |
+| **P2 · Relevant** | **Cooperative Transport of Unknown Objects by Distributed Effort Regulation in Multi-agent Systems** | arXiv 2026 | multi-robot cooperative transport | [Link](https://arxiv.org/abs/2611.19731) | — |
 | **P2 · Relevant** | **Over-the-Air Semantic Alignment via Dual Stacked Intelligent Metasurfaces** | arXiv 2026 | wave_domain_semantic_alignment_hardware | [Link](https://arxiv.org/abs/2611.19515) | — |
 | **P2 · Relevant** | **Semantics First, Pixels Later: Mission-Driven Event Streams for Drone Video over Bandwidth-Starved Links** | arXiv 2026 | semantic_event_streams_for_drone_edge_cloud | [Link](https://arxiv.org/abs/2611.19463) | — |
 | **P2 · Relevant** | **Detecting Small Space Objects for Space Situational Awareness with Collaborative Edge AI** | arXiv 2026 | edge_cloud_multiview_inference | [Link](https://arxiv.org/abs/2611.19394) | — |
@@ -90,6 +186,7 @@
 | **P1 · Watch** | **ESI: An Embodied Self-Improvement Flywheel for LLM-VLA Agents** | arXiv 2026 | embodied-agent-learning | [Link](https://arxiv.org/abs/2611.18176) | — |
 | **P0 · Strong** | **Compiling Specialized GPU-Initiated Networking** | arXiv 2026 | gpu-initiated-networking | [Link](https://arxiv.org/abs/2611.18145) | — |
 | **P2 · Relevant** | **Muon Attains $\mathcal{O}(\varepsilon^{-3})$ Iteration Complexity under Shuffling** | arXiv 2026 | muon-training-optimization-theory | [Link](https://arxiv.org/abs/2611.18124) | — |
+| **P2 · Relevant** | **Multi-GPU Tridiagonal Partition Algorithm** | arXiv 2026 | multi_gpu_linear_algebra_adjacent | [Link](https://arxiv.org/abs/2611.18111) | — |
 | **P0 · Strong** | **Zero-SM NCCL: A Systematic Guide to Designing and Deploying SM-Free GPU Communication** | arXiv 2026 | gpu-communication | [Link](https://arxiv.org/abs/2611.18075) | — |
 | **P2 · Relevant** | **Conflict, Feasibility, Faithfulness, Displacement: Four Quantities That Come Apart in Federated Dual-Cone Aggregation** | arXiv 2026 | federated_gradient_aggregation | [Link](https://arxiv.org/abs/2611.18014) | — |
 | **P0 · Strong** | **LACCO: Local Accumulation with Computation--Communication Overlap** | arXiv 2026 | communication-overlapped-llm-training | [Link](https://arxiv.org/abs/2611.17991) | — |
@@ -108,8 +205,10 @@
 | **P0 · Strong** | **Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination** | arXiv 2026 | LLM-agent serving; KV cache; scheduling | [Link](https://arxiv.org/abs/2611.16661) | — |
 | **P2 · Relevant** | **Machine Learning for Scalable Multi-AP Coordination in IEEE 802.11bn Networks** | arXiv 2026 | ML-based network coordination | [Link](https://arxiv.org/abs/2611.16634) | — |
 | **P2 · Relevant** | **AstroMemBench: A Benchmark for Memory Systems in Embodied Spacecraft Agents** | arXiv 2026 | Physical AI; agent-memory benchmark | [Link](https://arxiv.org/abs/2611.16590) | — |
+| **P2 · Relevant** | **ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving** | arXiv 2026 | Physical AI; world-model planning | [Link](https://arxiv.org/abs/2611.16579) | — |
 | **P2 · Relevant** | **HALight: Heterogeneous Multi-Agent Reinforcement Learning for Traffic Signal Control under Lane-Level Missing Observations** | arXiv 2026 | multi-agent RL; traffic control | [Link](https://arxiv.org/abs/2611.16574) | — |
 | **P0 · Strong** | **SS-HSDP: Efficient and Flexible Sharded Data Parallelism via Runtime-Update Decoupling** | arXiv 2026 | distributed training; sharded data parallelism | [Link](https://arxiv.org/abs/2611.16467) | — |
+| **P1 · Watch** | **BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU** | arXiv 2026 | Physical AI; humanoid policy-training efficiency | [Link](https://arxiv.org/abs/2611.16422) | — |
 | **P2 · Relevant** | **LoCoJAX: Host-Local Coordination for Small-Model RL on TPUs** | arXiv 2026 | edge / cloud / heterogeneous AI systems | [Link](https://arxiv.org/abs/2611.16301) | — |
 | **P2 · Relevant** | **Scaling Pêlagos: Multi-GPU Orchestration for Relay Belief-Propagation Decoding** | arXiv 2026 | multi-GPU orchestration | [Link](https://arxiv.org/abs/2611.16285) | — |
 | **P2 · Relevant** | **One Fuzzer, Many Reasoners: Adaptive Neuro-Symbolic Fuzzing with Reliability-Calibrated and Context-Gated Guidance** | arXiv 2026 | Neural-symbolic testing efficiency | [Link](https://arxiv.org/abs/2611.16211) | — |
@@ -127,6 +226,7 @@
 | **P2 · Relevant** | **Energy-Proportional Serverless Computing on SBC Clusters** | arXiv 2026 | efficient-ML technical adjacency | [Link](https://arxiv.org/abs/2611.14026) | — |
 | **P2 · Relevant** | **Deterministic, Reproducible Inference in Exact Integer Arithmetic, and Verifiable Distributed Inference as Its Consequence** | arXiv 2026 | Exact-integer model runtime and verifiable distributed inference | [Link](https://arxiv.org/abs/2611.13730) | — |
 | **P2 · Relevant** | **Broad-Persistent Advising in Interactive Reinforcement Learning via Latent State Encoding** | arXiv 2026 | Latent-state advice reuse for reinforcement-learning efficiency | [Link](https://arxiv.org/abs/2611.13712) | — |
+| **P2 · Relevant** | **Advancing Mass-Conserving Deep Learning for Distributed Hydrologic Modeling: A Case Study in a Snow-Dominated Watershed** | arXiv 2026 | mass-conserving deep learning | [Link](https://arxiv.org/abs/2611.13346) | — |
 | **P0 · Strong** | **Train High, Ship Low: Efficient LoRA Synchronization for Distributed On-Policy Post-Training** | arXiv 2026 | Communication-efficient synchronization for distributed on-policy LLM post-training | [Link](https://arxiv.org/abs/2611.13306) | — |
 | **P0 · Strong** | **Decode Token Parallelism: Memory-Efficient Distributed Attention Parallelism for Scalable LLM Decoding** | arXiv 2026 | Distributed LLM decoding and request-local attention/KV placement | [Link](https://arxiv.org/abs/2611.13293) | — |
 | **P1 · Watch** | **Network-Co-Designed Dynamic Sparsification for Dependable Distributed Robot Learning over 3GPP Networks** | arXiv 2026 | Network-co-designed dynamic sparsification for distributed robot learning | [Link](https://arxiv.org/abs/2611.13282) | — |
@@ -194,6 +294,7 @@
 | **P0 · Strong** | **AutoParallel: Composable, PyTorch-Native Automatic Parallelism for Production Training** | arXiv 2026 | distributed_training_automatic_parallelism | [Link](https://arxiv.org/abs/2611.08660) | — |
 | **P0 · Strong** | **s$^3$: Simple Scaling of Swarms via Cooperative Multi-agent RL** | arXiv 2026 | efficient_multi_agent_reasoning | [Link](https://arxiv.org/abs/2611.08615) | — |
 | **P1 · Watch** | **SCALE: Real-Time Latent Communication for Cyber-Physical Agents** | arXiv 2026 | cyber_physical_agent_communication | [Link](https://arxiv.org/abs/2611.08390) | — |
+| **P2 · Relevant** | **Personalized health coaching via coachable health age and counterfactual wearable trajectories** | arXiv 2026 | Wearable world models / health coaching agents | [Link](https://arxiv.org/abs/2611.08568) | — |
 | **P2 · Relevant** | **Accelerating Safe Reinforcement Learning with Massive Parallelism** | arXiv 2026 | parallel_safe_rl | [Link](https://arxiv.org/abs/2611.08273) | — |
 | **P2 · Relevant** | **AI-Native Task-Oriented Semantic Communications over a Relay: Benefits and Vulnerabilities** | arXiv 2026 | semantic_communications | [Link](https://arxiv.org/abs/2611.08155) | — |
 | **P2 · Relevant** | **GTAFL: Addressing Test-Agnostic Long-Tailed Federated Learning in Medical Image** | arXiv 2026 | federated learning; distributed training | [Link](https://arxiv.org/abs/2611.08021) | — |
@@ -221,6 +322,7 @@
 | **P2 · Relevant** | **SWEOps-Bench: Evaluating Agents for End-to-End Resolution of Software-Induced Cloud Incidents** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.06099) | — |
 | **P0 · Strong** | **vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference** | arXiv 2026 | llm_serving;moe;dist | [Link](https://arxiv.org/abs/2611.06057) | — |
 | **P2 · Relevant** | **Alleviating Limited Effectiveness and Multi-Class Collapse in Deep Graph-level Clustering** | arXiv 2026 | graph_clustering_algorithmic_efficiency | [Link](https://arxiv.org/abs/2611.06052) | — |
+| **P2 · Relevant** | **5G NR Sensing of Robotic Arm Motion in Indoor Factory Environments** | arXiv 2026 | robotic-arm sensing | [Link](https://arxiv.org/abs/2611.28053) | — |
 | **P2 · Relevant** | **Ray-Tracing-Based Dynamic Channel Sounding With Autoregressive Wi-Fi CSI Prediction** | arXiv 2026 | Physical AI / wireless sensing | [Link](https://arxiv.org/abs/2611.05970) | — |
 | **P1 · Watch** | **Split-KV: Efficient Context Parallelism for Training Diffusion Drafters** | arXiv 2026 | speculative decoding; diffusion drafters; context parallelism | [Link](https://arxiv.org/abs/2611.05926) | — |
 | **P1 · Watch** | **CHARM+: Cross-Hardware Attention with Re-Merge Multistream Mechanism** | arXiv 2026 | distributed training; efficient attention; cross-hardware communication | [Link](https://arxiv.org/abs/2611.05906) | — |
@@ -319,96 +421,26 @@
 | **P1 · Watch** | **Communication-Efficient Private Federated Reinforcement Learning with Post-Quantum Authentication for Vehicular Networks** | arXiv | communication-efficient federated RL / edge | [Link](https://arxiv.org/abs/2610.41055) | — |
 | **P0 · Strong** | **CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control** | arXiv 2026 | GPU kernel/DSL/compilers; distributed/heterogeneous AI; Physical AI | [Link](https://arxiv.org/abs/2610.41021) | — |
 | **P1 · Watch** | **LLM Fine-Tuning Workloads: Characterization, Challenges, and Opportunities for Serverless AI** | arXiv 2026 | LLM serving; distributed training/inference | [Link](https://arxiv.org/abs/2610.40983) | — |
-| **P2 · Relevant** | **Radiology Guideline-derived Decision Graph for Efficient Clinical Decision Support** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.40327) | — |
-| **P2 · Relevant** | **True 3D Holography: A Communication Service of Tomorrow and Its Requirements for a New Converged Cloud and Network Architecture on the Path to 6G** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40306) | — |
-| **P0 · Strong** | **DolphinRouting: Cluster-Level Binary Routing for Disaggregated LLM Inference Serving** | arXiv 2026 | llm_serving,kv,quant | [Link](https://arxiv.org/abs/2610.40292) | — |
-| **P2 · Relevant** | **One Vector or Many? Clustered Optimal-Transport Steering under Quantization** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.40055) | — |
-| **P2 · Relevant** | **TRACEs: Fine-Grained Embedded Provenance for Distributed Scientific Workflows** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39981) | — |
-| **P0 · Strong** | **Sandman: A Sandbox Service for Production Agentic Reinforcement Learning** | arXiv 2026 | efficient agent systems;distributed training;runtime infrastructure | [Link](https://arxiv.org/abs/2610.39711) | — |
-| **P2 · Relevant** | **Federated Agentic AI for Interference-Aware Adaptive Spectrum Coordination** | arXiv 2026 | llm_serving,agent,edge | [Link](https://arxiv.org/abs/2610.39680) | — |
-| **P2 · Relevant** | **Early Prediction of Cross-Service Implementation Scope: Evidence and Limits from Multiple Microservice Projects** | arXiv 2026 | cross-service software architecture | [Link](https://arxiv.org/abs/2610.39640) | — |
-| **P2 · Relevant** | **SeQUeNCe.DQC: Full-stack Simulation of Distributed Quantum Computing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39476) | — |
-| **P2 · Relevant** | **Dobb: Shard-Local Preconditioning in Block-Diagonal Eigenbases** | arXiv 2026 | dist | [Link](https://arxiv.org/abs/2610.39412) | — |
-| **P1 · Watch** | **Agentic LinkDreamer: Adaptive Neuro-Fuzzy World-Model Decision Making for Intermittent V2X Cooperative Perception** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39258) | — |
-| **P2 · Relevant** | **DICE: Decentralized Incentive-driven Federated Learning for Efficient & Scalable Customization of Pretrained Models in Web3** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39132) | — |
-| **P2 · Relevant** | **When Does Closed-Loop Curriculum Adaptation Help GRPO? An Analysis on Countdown** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39056) | — |
-| **P2 · Relevant** | **Reinforcement Learning for the Game of Balatro: A Fast Simulator and Two-Policy Training Approach** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39049) | — |
-| **P1 · Watch** | **MCCL: Training Pytorch models across a fleet of Macs at Skywalker Sound** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39029) | — |
-| **P2 · Relevant** | **DistOptimize: Automatic Optimization of Distributed Protocols** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39017) | — |
-| **P2 · Relevant** | **Communication-Efficient Clustered Federated Learning in Non-IID Wireless Networks** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38970) | — |
-| **P2 · Relevant** | **Trustworthy Distributed Machine Learning in Cloud-Edge-IoT Systems: A Heterogeneity-Aware Survey of Security, Privacy, and Robustness** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38793) | — |
-| **P2 · Relevant** | **Hardwired Distributed Processing Units at the Sensor: Truly Parallel Vision Pre-Processing that Frees the Host CPU** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38752) | — |
-| **P2 · Relevant** | **SatOps-Decision: Low-Latency Discriminative Decisions for Onboard Satellite Communication Operations** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38697) | — |
-| **P2 · Relevant** | **Robust Active Learning for More Efficient and Reliable Paths to Optimal Design** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38582) | — |
-| **P2 · Relevant** | **Governance-Aware Federated Learning for Multi-Agent AI Systems: A Policy-Driven Framework for Trustworthy Collaborative AI** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38411) | — |
-| **P2 · Relevant** | **Agent Transfer Protocol: Server-Mediated Agent-to-Agent Communication Architecture for the Agentic Web** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38398) | — |
-| **P2 · Relevant** | **Optimal Regret for Communication-Efficient Decentralized Online Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38334) | — |
-| **P0 · Strong** | **The Endgame of FSDP Communication: Layout-Aware Collectives on Copy Engines, RDMA, and NVSwitch** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38228) | — |
-| **P2 · Relevant** | **SKiD-SLAM: Resource-Aware Distributed Multi-Robot LiDAR SLAM for Planetary Missions with Field Deployments at Analog Sites** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38141) | — |
-| **P2 · Relevant** | **A Comparative Study of Parallel Implementations of Short-Time Fourier Transform** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38069) | — |
-| **P2 · Relevant** | **Efficient Deep Gaussian Process Surrogates via Mini-Batch Latent MAP Estimation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38038) | — |
-| **P2 · Relevant** | **Opportunistic Optical Link Scheduling in the Scalable Matching Model** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38004) | — |
-| **P2 · Relevant** | **Federated Learning for Semantic Communications over Multiple Access Channels** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37951) | — |
-| **P2 · Relevant** | **NLP-based Message Prioritisation for Opportunistic Routing: A Case Study of Nepal Earthquake Emergency Communication** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37933) | — |
-| **P0 · Strong** | **ConfluxServe: Reconciling Resource Utilization and Parallelism Efficiency across Prefill and Decode in LLM Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37810) | — |
-| **P0 · Strong** | **Selective and Hybrid-State Communication for Latent Multi-Agent Systems** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37779) | — |
-| **P1 · Watch** | **Keeping Inference in the Radio: Design and Measurement of a Spiking Accelerator for mmWave ISAC Activity Recognition** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.37480) | — |
-| **P0 · Strong** | **Kernel Performance Engineering under Physical Non-Idealities** | arXiv 2026 | llm_serving,attn | [Link](https://arxiv.org/abs/2610.37466) | — |
-| **P2 · Relevant** | **TRIDENT-Seq: Profile-Matched Prefix-Future Contrast for Label-Efficient Payment Risk Modeling** | arXiv | foundation-model-pretraining | [Link](https://arxiv.org/abs/2610.37365) | — |
-| **P0 · Strong** | **TAO: Tool-Aware Joint Scheduling for LLM-Based Agentic Serving** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37230) | — |
-| **P0 · Strong** | **PipeLink: Contract-Guided Linking of GPU Kernel Components** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37200) | — |
-| **P1 · Watch** | **EnergyCal: Taming Loss Spikes in Muon-Family Optimizers for Sparse MoE Training** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37062) | — |
-| **P2 · Relevant** | **Algorithmic Monoculture in Machine Learning-based Site-Specific Fertilizer Recommendation** | arXiv 2026 | distributed ML systems; model diversity | [Link](https://arxiv.org/abs/2610.36941) | — |
-| **P0 · Strong** | **LRMoE: Demand-Side Load Re-Calibration for Efficient MoE Training on Memory-Constrained Nodes** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37720) | — |
-| **P0 · Strong** | **Batching the Reflective Optimization Loop: Parallel Proposals Make GEPA Faster and Better** | arXiv 2026 | efficient-agent-optimization | [Link](https://arxiv.org/abs/2610.36774) | — |
-| **P2 · Relevant** | **Atom as an Agent: Emergent Order by Collective Predictive Coding** | arXiv 2026 | predictive_coding_scientific_ml | [Link](https://arxiv.org/abs/2610.36673) | — |
-| **P1 · Watch** | **Martingale-Based Resource Partitioning Bounds for URLLC and eMBB Network Slicing in 5G** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.36602) | — |
-| **P2 · Relevant** | **LM-DSB: A Lightweight Multi-agent System for Automated Daily Safety Bulletin Generation in Construction** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36433) | — |
-| **P0 · Strong** | **INC-MoE: Overlapping In-Network Collectives and Expert Computation for Expert-Parallel Mixture-of-Experts Inference** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36339) | — |
-| **P0 · Strong** | **Plenty of Room in the Middle: Revealing Opportunities on a GPU Cluster via Fine-Grained Monitoring** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36329) | — |
-| **P1 · Watch** | **cuArms: GPU-Accelerated Conflict-Based Planning for Multi-Arm Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving;GPU kernel | [Link](https://arxiv.org/abs/2610.36250) | — |
-| **P2 · Relevant** | **SpatialPC: Deep Computation with Sublinear Local Credit Propagation** | arXiv 2026 | distributed training/inference | [Link](https://arxiv.org/abs/2610.36139) | — |
-| **P2 · Relevant** | **SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers** | arXiv 2026 | Neuromorphic / FPGA inference | [Link](https://arxiv.org/abs/2611.00104) | — |
-| **P1 · Watch** | **Rollback: Experience Backtracking in World Models for Policy Improvement** | arXiv 2026 | VLA/WAM/Physical AI serving;distributed training | [Link](https://arxiv.org/abs/2610.36068) | — |
-| **P2 · Relevant** | **CLOSURE: Cross-Channel Closure for Multivariate Time Series Anomaly Detection** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35753) | — |
-| **P0 · Strong** | **DuplexTune: Coupled-State Replay for Memory-Efficient Mixture-of-Experts Adaptation** | arXiv 2026 | MoE systems;memory-efficient training | [Link](https://arxiv.org/abs/2610.36009) | — |
-| **P2 · Relevant** | **Active Learning of Conditional Generative Models via the Transport Neural Tangent Kernel** | arXiv 2026 | generative-model-active-learning | [Link](https://arxiv.org/abs/2610.35652) | — |
-| **P2 · Relevant** | **GEAR: Feature-Based Configuration and Code Generation for Agentic Systems** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35592) | — |
-| **P2 · Relevant** | **XL MIMO Extreme Learning Machines: Wave-Domain Inference with Stacked Metasurfaces** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35469) | — |
-| **P2 · Relevant** | **Beyond Federated Learning: Decentralized Agentic Systems for Self-Evolving Clinical Intelligence** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2610.35453) | — |
-| **P2 · Relevant** | **Satellite Intelligence: Distributed Training, Collaborative Inference,and LLM Adaptation in LEO Constellation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35282) | — |
-| **P1 · Watch** | **Context Is Not Free: Carbon-Aware LLM Routing for Multi-Turn LLM Web Services across Geo-Distributed Data Centers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35230) | — |
-| **P2 · Relevant** | **Efficient Exact Unlearning for Federated Zeroth-Order Optimization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35211) | — |
-| **P2 · Relevant** | **From Belief Inference to Task Action: A Multi-Level Evaluation of Theory of Mind on Verifiable Tasks** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.34759) | — |
-| **P2 · Relevant** | **Networked Humanoid Intelligence: Communication, Coordination, Collaboration, and Social Interaction** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2610.34740) | — |
-| **P0 · Strong** | **MCF: A Memory- and Communication-Aware Co-Designed Framework for Long-Context LLM Inference** | arXiv 2026 | llm_serving,kv,dist | [Link](https://arxiv.org/abs/2610.34731) | — |
-| **P1 · Watch** | **Failure-Resilient and Verifiable Distributed Approximate Nearest-Neighbor Retrieval** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.34608) | — |
-| **P1 · Watch** | **Cross-Modal Data Co-Locality for Heterogeneous Storage Systems** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.34595) | — |
-| **P2 · Relevant** | **IntNet: A Communication-Driven Multi-Agent Reinforcement Learning Framework for Cooperative Autonomous Driving** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.34466) | — |
-| **P1 · Watch** | **Distributed LLM Inference via Communication-Efficient Speculative Decoding** | arXiv 2026 | speculative decoding;distributed inference | [Link](https://arxiv.org/abs/2610.35957) | — |
-| **P1 · Watch** | **InferScale: Kubernetes-Native Predictive Autoscaling for SLO-Aware AI Inference** | arXiv 2026 | LLM serving | [Link](https://arxiv.org/abs/2610.34006) | — |
-| **P2 · Relevant** | **Securing Edge & Physical AI: Post-Quantum IoT Blockchain for Mission-Critical Cyber-Physical Agents** | arXiv 2026 | edge-physical-ai-runtime-security | [Link](https://arxiv.org/abs/2610.33862) | — |
-| **P2 · Relevant** | **When is early stopping beneficial under label noise? A phase diagram for kernel gradient flow** | arXiv 2026 | training dynamics and early stopping | [Link](https://arxiv.org/abs/2610.33846) | — |
 | **P2 · Relevant** | **What Makes Good Datasets for Intelligent Multi-Modal Sensing-Communication Integration?** | arXiv 2026 | Multimodal sensing-communication dataset quality and model utility | [Link](https://arxiv.org/abs/2611.19206) | — |
 | **P0 · Strong** | **TEMPO: Makespan-Aware Expert-Parallel Load Balancing Across Memory- and Compute-Bound Regimes** | Fresh / preprint | MoE expert-parallel load balancing / serving | [Link](https://arxiv.org/abs/2608.13057) | — |
+| **P2 · Relevant** | **SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers** | arXiv 2026 | Neuromorphic / FPGA inference | [Link](https://arxiv.org/abs/2611.00104) | — |
+| **P2 · Relevant** | **Selected-Risk Calibration for Feasibility at Returned Decisions** | arXiv 2026 | inference-time surrogate calibration | [Link](https://arxiv.org/abs/2611.10050) | — |
 | **P0 · Strong** | **SCRAMJet: An Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger** | arXiv 2026 | FPGA transformer / low-latency inference | [Link](https://arxiv.org/abs/2611.00086) | — |
 | **P0 · Strong** | **SCOPE: Subspace Clustering with Online Per-Head Top-K Estimation for Sparse Video Attention** | Fresh / preprint | sparse video attention / DiT inference | [Link](https://arxiv.org/abs/2608.12780) | — |
 | **P0 · Strong** | **Rollplex: Cross-Phase GPU Spatial Sharing for Vision Language Model Post-Training** | Fresh / preprint | VLM post-training / GPU spatial sharing / RL runtime | [Link](https://arxiv.org/abs/2608.14498) | — |
 | **P0 · Strong** | **Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets** | Fresh / preprint | distributed LLM inference / edge AI PC fleet / speculative decoding | [Link](https://arxiv.org/abs/2608.19147) | [Repo](https://github.com/labscommunity/pipeline-sharded-inference-paper) |
-| **P2 · Relevant** | **Personalized health coaching via coachable health age and counterfactual wearable trajectories** | arXiv 2026 | Wearable world models / health coaching agents | [Link](https://arxiv.org/abs/2611.08568) | — |
-| **P1 · Watch** | **JEPA as a Transferable Optimizer: Learning and Understanding Black-Box Optimization from Reward-Agnostic Pretraining** | arXiv 2026 | efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.23608) | — |
 | **P0 · Strong** | **GraniKV: Asymmetric Granularity KV-Cache Paging for Multi-Agent Systems with Long Shared Prefix** | Fresh / preprint | KV-cache paging / multi-agent serving | [Link](https://arxiv.org/abs/2608.15584) | — |
 | **P0 · Strong** | **Global Simulation-Guided Dynamic Operator Scheduling for Efficient Multi-Tenant Model Serving** | Fresh / preprint | multi-tenant model serving / operator-level scheduling | [Link](https://arxiv.org/abs/2608.15762) | — |
 | **P0 · Strong** | **From LLM Inference to Agentic Workloads: Characterization and Implications for Serving Systems** | Fresh / preprint | agentic serving characterization / systems benchmark | [Link](https://arxiv.org/abs/2608.15127) | — |
 | **P2 · Relevant** | **Federated Lightweight Transformer for Network-Layer Cyberattack Detection in O-RAN** | arXiv 2026 | federated_edge_transformer | [Link](https://arxiv.org/abs/2611.09992) | — |
+| **P2 · Relevant** | **Federated Learning of Car Aerodynamics Surrogates with Spectral Optimizers** | arXiv 2026 | distributed_training_scientific_ml | [Link](https://arxiv.org/abs/2611.25300) | — |
 | **P0 · Strong** | **EcoVLA: Energy-Efficient Device-Edge Co-Inference for Vision-Language-Action Models under Real-Time Constraints** | Fresh / preprint | VLA device-edge co-inference / energy-aware runtime | [Link](https://arxiv.org/abs/2608.15502) | — |
 | **P0 · Strong** | **DeaMoE: Efficient MoE Structure for Fast Small-Batch Decoding** | Fresh / preprint | MoE architecture / small-batch decoding | [Link](https://arxiv.org/abs/2608.14385) | — |
+| **P2 · Relevant** | **CriticJEPA: World Models Are Better Critics Than Optimizers** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32357) | — |
 | **P0 · Strong** | **ClawGym II: Exploring Black-Box RL on Agent Harness** | Fresh / preprint | agent training systems | [Link](https://arxiv.org/abs/2608.16798) | — |
-| **P1 · Watch** | **BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU** | arXiv 2026 | Physical AI; humanoid policy-training efficiency | [Link](https://arxiv.org/abs/2611.16422) | — |
 | **P2 · Relevant** | **Are UFOs Real? Introducing Unified Factored Organizers** | Fresh / preprint | Algorithmic training efficiency / representation learning | [Link](https://arxiv.org/abs/2611.11862) | — |
-| **P2 · Relevant** | **ActWorld-JEPA: Action-Conditioned JEPA World Models Meet Latent Planning for End-to-End Autonomous Driving** | arXiv 2026 | Physical AI; world-model planning | [Link](https://arxiv.org/abs/2611.16579) | — |
 
-## 🏛️ Classical / Historical · 1038 canonical
+## 🏛️ Classical / Historical · 1052 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -531,6 +563,7 @@
 | **Canonical** | **AutoLoCo: Communication Efficient Distributed LLM Training via Adaptive Synchronization** | arXiv 2026 | distributed_training_inference | [Link](https://arxiv.org/abs/2609.36662) | — |
 | **Canonical** | **Bandwidth-Aware and Cost-Efficient Pipeline Parallel Scheduling in Geo-Distributed LLM Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.25375) | — |
 | **Canonical** | **BASP: Communication-Efficient Batch-Aware Sequence Parallelism for LLM Training** | arXiv 2026 | distributed training/inference / long-context training / sequence parallelism | [Link](https://arxiv.org/abs/2609.03151) | — |
+| **Canonical** | **Batching the Reflective Optimization Loop: Parallel Proposals Make GEPA Faster and Better** | arXiv 2026 | efficient-agent-optimization | [Link](https://arxiv.org/abs/2610.36774) | — |
 | **Canonical** | **Beaver: Elastic GPU Sharing between ML and Latency-Critical vRAN Workloads** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02522) | — |
 | **Canonical** | **Beyond the Trial-and-Error Loop: Hybrid Projection and Automated Tuning for Distributed Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.19423) | — |
 | **Canonical** | **Beyond Uniform Compression: Budgeted Transmission Allocation for Extreme Federated Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.39646) | — |
@@ -567,6 +600,7 @@
 | **Canonical** | **CONCAT: Consensus- and Confidence-Driven Ad Hoc Teaming for Efficient LLM-Based Multi-Agent Systems** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2605.29612) | — |
 | **Canonical** | **Concertina: Data-Centric Adaptive Pipeline Parallelism for Efficient Heterogeneous Long-Context LLM Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2509.21275) | — |
 | **Canonical** | **Conduit: An Experience Data Plane for Distributed Reinforcement Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.24456) | — |
+| **Canonical** | **ConfluxServe: Reconciling Resource Utilization and Parallelism Efficiency across Prefill and Decode in LLM Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37810) | — |
 | **Canonical** | **Consomm\'e: Conditioned Token Merging for Split Inference** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2610.32794) | — |
 | **Canonical** | **CoWindow Attention: Full Causal Coverage Is a Collective Property** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32704) | — |
 | **Canonical** | **Cross-Model Autoscaling for Shared LLM Serving** | arXiv 2026 | LLM serving | [Link](https://arxiv.org/abs/2609.29160) | — |
@@ -585,9 +619,11 @@
 | **Canonical** | **DLB: Distributed Load Balancing at Scale for Generative AI Inference** | arXiv 2026 | distributed training/inference / LLM serving | [Link](https://arxiv.org/abs/2609.21079) | — |
 | **Canonical** | **DMA-Latte: Expanding the Reach of DMA Offloads to Latency-bound ML Communication** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2511.06605) | — |
 | **Canonical** | **Do Vision Transformers Need All-to-All Attention? Global Communication Through Elastic Learned Cores** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2605.12491) | — |
+| **Canonical** | **DolphinRouting: Cluster-Level Binary Routing for Disaggregated LLM Inference Serving** | arXiv 2026 | llm_serving,kv,quant | [Link](https://arxiv.org/abs/2610.40292) | — |
 | **Canonical** | **Dr. Post-Training: A Data Regularization Perspective on LLM Post-Training** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2605.07063) | — |
 | **Canonical** | **DRLM: Deep Reinforcement Learning-Based LLM Query Orchestration in Edge Environments** | arXiv 2026 | edge/cloud heterogeneous AI systems / LLM serving / query orchestration / model-device-quantization routing | [Link](https://arxiv.org/abs/2609.00442) | — |
 | **Canonical** | **DualColl: Throughput-Optimal Bandwidth-Bound Collective Communications via Fractional Tree Packing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.15704) | — |
+| **Canonical** | **DuplexTune: Coupled-State Replay for Memory-Efficient Mixture-of-Experts Adaptation** | arXiv 2026 | MoE systems;memory-efficient training | [Link](https://arxiv.org/abs/2610.36009) | — |
 | **Canonical** | **Dynamic Expert Sharing: Decoupling Memory from Parallelism in Mixture-of-Experts Diffusion LLMs** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2602.00879) | — |
 | **Canonical** | **ECHO-2: A Large-Scale Distributed Rollout Framework for Cost-Efficient Reinforcement Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2602.02192) | — |
 | **Canonical** | **Echo: Error-Compensated 4-Bit Tensor-Parallel Communication for LLM Training and Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.14277) | — |
@@ -650,6 +686,8 @@
 | **Canonical** | **Implementation of Zero-shot Semantic Communication on Software Defined Radio** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2610.05764) | — |
 | **Canonical** | **Improvise, Adapt, Overcome: An On-The-Fly Multifidelity Algorithm for Efficient Machine Learning** | arXiv 2026 | distributed training;efficient ML | [Link](https://arxiv.org/abs/2606.02662) | — |
 | **Canonical** | **In-Flight KV Cache with Clean Anchors for Faster Autoregressive Video Diffusion** | arXiv 2026 | video_generation,diffusion,kv_cache | [Link](https://arxiv.org/abs/2609.32540) | — |
+| **Canonical** | **INC-MoE: Overlapping In-Network Collectives and Expert Computation for Expert-Parallel Mixture-of-Experts Inference** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36339) | — |
+| **Canonical** | **Kernel Performance Engineering under Physical Non-Idealities** | arXiv 2026 | llm_serving,attn | [Link](https://arxiv.org/abs/2610.37466) | — |
 | **Canonical** | **Koi: Evidence-Guided, Self-Calibrating Planning for Multi-Cloud, Heterogeneous LLM Inference Fleets** | arXiv 2026 | Heterogeneous LLM serving | [Link](https://arxiv.org/abs/2610.24355) | — |
 | **Canonical** | **KVCompass: A Discovery Plane for Internet-Scale Prefix Cache Sharing in LLM Serving** | arXiv 2026 | Distributed KV-cache serving | [Link](https://arxiv.org/abs/2610.24179) | — |
 | **Canonical** | **Lantern: Finding Committable Transactions via Back-Propagation on DAGs** | arXiv 2026 | distributed training/inference / data systems / transaction runtime | [Link](https://arxiv.org/abs/2609.03315) | — |
@@ -665,9 +703,11 @@
 | **Canonical** | **Local MixVR: Breaking the Communication-Sample Dependence in Distributed Learning** | arXiv 2026 | distributed | [Link](https://arxiv.org/abs/2606.01128) | — |
 | **Canonical** | **LOIP:Collaborative Lossless LLM Inference Serving with Offloading-based Pipeline Parallelism on Edge Devices** | arXiv 2026 | edge/cloud heterogeneous AI systems; LLM serving | [Link](https://arxiv.org/abs/2512.21835) | — |
 | **Canonical** | **Low-Rank Friction for Memory-Efficient Transformer Pretraining** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30342) | — |
+| **Canonical** | **LRMoE: Demand-Side Load Re-Calibration for Efficient MoE Training on Memory-Constrained Nodes** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37720) | — |
 | **Canonical** | **MailRail: Mitigating Incast Congestion with User-Space, Node-Based Flow Control** | arXiv 2026 | Distributed training / MoE networking | [Link](https://arxiv.org/abs/2610.22890) | — |
 | **Canonical** | **Making Analog Training Scale: Co-Designing Mapping, Optimizer, and Converters** | arXiv 2026 | edge_cloud_heterogeneous | [Link](https://arxiv.org/abs/2609.36584) | — |
 | **Canonical** | **MCCL: Measurement-based Collective Communication Library** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17091) | — |
+| **Canonical** | **MCF: A Memory- and Communication-Aware Co-Designed Framework for Long-Context LLM Inference** | arXiv 2026 | llm_serving,kv,dist | [Link](https://arxiv.org/abs/2610.34731) | — |
 | **Canonical** | **Measurement-Driven Diagnosis and Mitigation of Host-CPU Co-location Interference in Single-GPU LLM Serving on a Multi-GPU Server** | arXiv 2026 | LLM serving / CPU-GPU systems / SLO protection | [Link](https://arxiv.org/abs/2609.05425) | — |
 | **Canonical** | **MegaGraph: Towards Efficient Training of Large-Scale Graph Transformers with Automated Hybrid Parallelism** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34420) | — |
 | **Canonical** | **Memory-Efficient Expert Routing for Distributed MoE Training** | arXiv 2026 | MoE systems / distributed training | [Link](https://arxiv.org/abs/2610.07333) | — |
@@ -696,10 +736,12 @@
 | **Canonical** | **Parallelism Strategy Chaining for Fast Training Convergence** | arXiv 2026 | distributed training/inference / parallelism / online adaptation | [Link](https://arxiv.org/abs/2609.07236) | — |
 | **Canonical** | **PCM: Programmable Congestion Management for Terabit RDMA NICs** | arXiv 2026 | distributed_training_inference | [Link](https://arxiv.org/abs/2610.13130) | — |
 | **Canonical** | **Phase-HDC: Replacing Optimizer History with Gradient Thresholds in Discrete Phase Learning** | arXiv 2026 | quantization | [Link](https://arxiv.org/abs/2610.10630) | — |
+| **Canonical** | **PipeLink: Contract-Guided Linking of GPU Kernel Components** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37200) | — |
 | **Canonical** | **PipeLive: Efficient Live In-place Pipeline Parallelism Reconfiguration for Dynamic LLM Serving** | arXiv 2026 | llm_serving,kv,dist,edge | [Link](https://arxiv.org/abs/2604.12171) | — |
 | **Canonical** | **PipeSwift: Revisiting Pipeline Parallelism for Large-Scale Completion-Oriented Agentic LLM Serving** | arXiv 2026 | agentic LLM serving; pipeline parallelism | [Link](https://arxiv.org/abs/2609.16491) | — |
 | **Canonical** | **PIVOT: Perception-aware Independent Viewpoint Online Optimization** | arXiv 2026 | Efficient ML systems / Physical AI | [Link](https://arxiv.org/abs/2609.19510) | — |
 | **Canonical** | **PixelFlow: Token-Level Workload Management for Efficient Distributed DiT Serving** | arXiv 2026 | diffusion/DiT serving | [Link](https://arxiv.org/abs/2609.20723) | — |
+| **Canonical** | **Plenty of Room in the Middle: Revealing Opportunities on a GPU Cluster via Fine-Grained Monitoring** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36329) | — |
 | **Canonical** | **PopPy: Opportunistically Exploiting Parallelism in Python Agentic Workflows** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.18697) | — |
 | **Canonical** | **Poseidon: DAG-Guided Parallelism Search for LLM Pre-Training on Heterogeneous Clusters** | arXiv 2026 | distributed training/inference / heterogeneous clusters / parallelism search | [Link](https://arxiv.org/abs/2609.06086) | — |
 | **Canonical** | **PRISM: Probabilistic Runtime Insights and Scalable Performance Modeling for Large-Scale Distributed Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2510.15596) | — |
@@ -722,6 +764,7 @@
 | **Canonical** | **RoofLang: Enabling AI-Driven Architecting of LLM Inference Systems** | arXiv 2026 | LLM serving / system architecture DSL / AI-driven design-space exploration | [Link](https://arxiv.org/abs/2609.12551) | — |
 | **Canonical** | **SAGE: Efficient Protected Vision-Language Inference on Smart Glasses** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.14089) | — |
 | **Canonical** | **SAGE: Semantic-Aware Geographic Error Recovery for AI Data Movement** | arXiv 2026 | distributed training/inference / AI interconnect / fault recovery / communication latency | [Link](https://arxiv.org/abs/2609.10126) | — |
+| **Canonical** | **Sandman: A Sandbox Service for Production Agentic Reinforcement Learning** | arXiv 2026 | efficient agent systems;distributed training;runtime infrastructure | [Link](https://arxiv.org/abs/2610.39711) | — |
 | **Canonical** | **Scalability Analysis of Distributed Kolmogorov-Arnold Network Training on High-Performance Computing Systems** | arXiv 2026 | distributed training/inference / multi-GPU scaling / HPC / DDP | [Link](https://arxiv.org/abs/2609.07740) | — |
 | **Canonical** | **Scalable Levenberg-Marquardt Training Framework for Deep Learning** | arXiv 2026 | distributed neural training | [Link](https://arxiv.org/abs/2610.22925) | — |
 | **Canonical** | **Scalable long-range machine learning interatomic potentials with electrical response for atomistic material modeling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.23643) | — |
@@ -730,6 +773,7 @@
 | **Canonical** | **Scepsy: Serving Agentic Workflows Using Aggregate LLM Pipelines** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2604.15186) | — |
 | **Canonical** | **SeedFlood: A Step Toward Scalable Decentralized Fine-Tuning of LLMs** | arXiv 2026 | distributed | [Link](https://arxiv.org/abs/2602.18181) | — |
 | **Canonical** | **Seeing is believing: The case for hardware-centric inefficiency detection and remediation** | arXiv 2026 | LLM serving;distributed inference;cloud runtime | [Link](https://arxiv.org/abs/2510.26008) | — |
+| **Canonical** | **Selective and Hybrid-State Communication for Latent Multi-Agent Systems** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37779) | — |
 | **Canonical** | **SemBridge: Compiling Consumer Observations into Cross-Stack Communication Plans** | arXiv 2026 | distributed training/inference / compiler / heterogeneous communication | [Link](https://arxiv.org/abs/2609.08231) | — |
 | **Canonical** | **SequenceO1: End-to-End Ultra-Long (100K) Sequence Modeling in Recommendation with Low-Rank Caching** | arXiv 2026 | LLM/recommendation serving / ultra-long sequence / low-rank caching / fused kernel | [Link](https://arxiv.org/abs/2609.08443) | — |
 | **Canonical** | **Sharing a Fabric with Collective Communication: Two Storage Penalties in Deep Learning Training** | arXiv 2026 | distributed training/inference / storage / collective communication | [Link](https://arxiv.org/abs/2609.06506) | [Repo](https://github.com/flux-framework/dyad) |
@@ -756,11 +800,13 @@
 | **Canonical** | **Swarm Telepathy: Prefill-Free KV-Cache Transfer Across Families** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.15095) | — |
 | **Canonical** | **SyclKittens: A Tile Programming Model for Programmers and Coding Agents on Intel GPUs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.04277) | — |
 | **Canonical** | **T-CCL: Resource Efficient and Performant Collective Communication using Tensor Memory Accelerator** | arXiv 2026 | distributed training/inference; GPU communication | [Link](https://arxiv.org/abs/2610.07098) | — |
+| **Canonical** | **TAO: Tool-Aware Joint Scheduling for LLM-Based Agentic Serving** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37230) | — |
 | **Canonical** | **Task-Oriented Communications for Edge-Assisted Multi-View Localization** | arXiv 2026 | edge_cloud | [Link](https://arxiv.org/abs/2609.35173) | — |
 | **Canonical** | **Task-Oriented Key-Layer KV Communication for Efficient Latent Multi-Agent Collaboration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.08820) | — |
 | **Canonical** | **TeDiServe: High SLO Attainment Serving for Diffusion Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.29094) | — |
 | **Canonical** | **TensorHub: Scalable and Elastic Weight Transfer for LLM RL Training** | arXiv 2026 | distributed,llm_training,llm_serving | [Link](https://arxiv.org/abs/2604.09107) | — |
 | **Canonical** | **The Canonical Parallel Form as a Substrate for Parallelizing Compilers and Agentic Optimizers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28724) | — |
+| **Canonical** | **The Endgame of FSDP Communication: Layout-Aware Collectives on Copy Engines, RDMA, and NVSwitch** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38228) | — |
 | **Canonical** | **Throughput-Optimized Networks at Scale** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.27963) | — |
 | **Canonical** | **ThunderSyncRL: Lossless Acceleration of Agentic Reinforcement Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05935) | — |
 | **Canonical** | **Tiga: Compiling Graph Message Passing at Scale** | arXiv 2026 | GPU kernel/DSL/compilers | [Link](https://arxiv.org/abs/2609.24802) | — |

@@ -1,28 +1,202 @@
 # 10 · Multimodal / MLLM Serving
 
-> **996 canonical papers** mapped here, plus a broader **562-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1038 canonical papers** mapped here, plus a broader **682-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 562 tracked
+## 🆕 Latest 30 Days · 682 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P2 · Relevant** | **Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34914) | — |
+| **P2 · Relevant** | **RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34864) | — |
+| **P1 · Watch** | **Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.34778) | — |
+| **P0 · Strong** | **SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34750) | — |
+| **P2 · Relevant** | **How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34745) | — |
+| **P2 · Relevant** | **RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.34675) | — |
+| **P2 · Relevant** | **Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.34655) | — |
+| **P2 · Relevant** | **Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34614) | — |
+| **P0 · Strong** | **Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.34561) | — |
+| **P2 · Relevant** | **M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34560) | — |
+| **P2 · Relevant** | **Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.34545) | — |
+| **P2 · Relevant** | **Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34538) | — |
+| **P0 · Strong** | **PURA: Video Token Pruning via Unified Spatiotemporal Redundancy Assessment** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34521) | — |
+| **P1 · Watch** | **SkySearcher: High-Altitude Onboard VLM Reasoning for Aerial Semantic Search** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.34485) | — |
+| **P2 · Relevant** | **HoloBrain-0.5 Technical Report** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.34449) | — |
+| **P2 · Relevant** | **DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34287) | — |
+| **P2 · Relevant** | **CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34257) | — |
+| **P2 · Relevant** | **Navigent: A Geometry-Grounded Agentic Framework for Vision Language Navigation** | arXiv 2026 | multimodal,agent | [Link](https://arxiv.org/abs/2611.34249) | — |
+| **P0 · Strong** | **MulCLIP: A Multi-level Alignment Framework for Enhancing Fine-grained Long-context CLIP** | arXiv 2026 | kv,multimodal | [Link](https://arxiv.org/abs/2611.34083) | — |
+| **P2 · Relevant** | **Projector Subspace Optimization for Multimodal Continual Instruction Tuning** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.34078) | — |
+| **P2 · Relevant** | **Aegis-VLA: Reliability-Gated Action Refinement via a Trajectory World Model for Dynamic Object Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.33993) | — |
+| **P2 · Relevant** | **QK-Bench: Benchmarking Quantitative Kinematic Understanding for Dynamic Spatial Intelligence** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.33991) | — |
+| **P2 · Relevant** | **Integration of Vision-Language-Action Control for Autonomous Forklift Unloading with Limited Real-World Data** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.33880) | — |
+| **P2 · Relevant** | **$\widetilde{\varepsilon}$: Does Initial Noise Induce Directional Bias in Vision-Language-Action Models?** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.33816) | — |
+| **P2 · Relevant** | **FlipVLA: Backdoor Attacks on Vision-Language-Action(VLA) Models Only Through Bit Flips** | arXiv 2026 | VLA security / bit-flip attacks | [Link](https://arxiv.org/abs/2611.33810) | — |
+| **P2 · Relevant** | **Agentic Reinforcement Learning with Immediate and Prospective Credit Assignment for Medical Visual Reasoning** | arXiv 2026 | multimodal,agent | [Link](https://arxiv.org/abs/2611.33777) | — |
+| **P2 · Relevant** | **FailPoint-X: A Policy-Matched, Failure-Anchored Benchmark for Offline VLA Post-Training from Human Takeovers** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.33769) | — |
+| **P0 · Strong** | **ScanAR: Parallel Row-Scan Decoding for Efficient Image Generation in Unified Autoregressive Models** | arXiv 2026 | llm_serving,gen,physical | [Link](https://arxiv.org/abs/2611.33761) | — |
+| **P0 · Strong** | **VAPOR: Improving Multimodal Reasoning with Sparse Visual Updates** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.33751) | — |
+| **P2 · Relevant** | **RegHarness: Regulating What Code-as-Policy Agents Keep from Steps to Skills** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.33739) | — |
+| **P2 · Relevant** | **EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning** | arXiv 2026 | multimodal_agent_selective_routing | [Link](https://arxiv.org/abs/2611.33706) | — |
+| **P2 · Relevant** | **Read Before You Use: Improving Visual Memory Utilization in Vision-Language Models** | arXiv 2026 | mllm_visual_memory | [Link](https://arxiv.org/abs/2611.33687) | — |
+| **P1 · Watch** | **FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models** | arXiv 2026 | vla_hierarchical_latent_action_flow | [Link](https://arxiv.org/abs/2611.33635) | — |
+| **P2 · Relevant** | **Greedy Decoding Hides Good Plans: Sample-and-Verify Planning for Vision-Language Driving Models** | arXiv 2026 | physical_ai_vlm_driving_planning | [Link](https://arxiv.org/abs/2611.33621) | — |
+| **P2 · Relevant** | **Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models** | arXiv 2026 | physical_ai_vla_test_time_compute | [Link](https://arxiv.org/abs/2611.33398) | — |
+| **P0 · Strong** | **Searching Ultra-Long Videos with Decision Models** | arXiv 2026 | long_video_multimodal_inference | [Link](https://arxiv.org/abs/2611.33368) | — |
+| **P2 · Relevant** | **Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.33010) | — |
+| **P0 · Strong** | **Train What You Run: Probabilistic Convolutions for Learning Token Compaction in State Space Models** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2611.33009) | — |
+| **P2 · Relevant** | **VidForce: Predicting Force-Aware Articulation by Observing Humans** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32967) | — |
+| **P0 · Strong** | **Efficient Video Retrieval Augmented Generation via Token Allocation** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.32938) | — |
+| **P2 · Relevant** | **What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.32858) | — |
+| **P2 · Relevant** | **SAVERA: Bridging Frozen Vision and Language Models via Sparse Alignment and Visual Evidence Reuse** | arXiv 2026 | llm_serving,sparsity,efficient_attention | [Link](https://arxiv.org/abs/2611.32828) | — |
+| **P2 · Relevant** | **C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.32780) | — |
+| **P2 · Relevant** | **Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32705) | — |
+| **P2 · Relevant** | **DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32665) | — |
+| **P2 · Relevant** | **GeoSurge: Geometry-Grounded Multimodal Reasoning for Auditable Liver Resection Planning** | arXiv 2026 | multimodal surgical planning | [Link](https://arxiv.org/abs/2611.32657) | — |
+| **P1 · Watch** | **DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32654) | — |
+| **P1 · Watch** | **ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32639) | — |
+| **P2 · Relevant** | **VenusOCR2.0: Towards Efficient and Effective Document Parsing** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2611.32617) | — |
+| **P1 · Watch** | **MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32564) | — |
+| **P0 · Strong** | **Next-Manip: On-Demand Agent-Policy Collaboration for Robotic Manipulation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32533) | — |
+| **P2 · Relevant** | **Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture** | arXiv 2026 | lightweight_multimodal_inference_application | [Link](https://arxiv.org/abs/2611.33237) | — |
+| **P2 · Relevant** | **OmniPersist: Persistent Dynamic World Modeling via Coupled Panoramic Evolution** | arXiv 2026 | physical_ai_world_models;video_diffusion | [Link](https://arxiv.org/abs/2611.32473) | — |
+| **P2 · Relevant** | **TDD: Target-Discrepancy Distillation for Underwater Image Enhancement** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.32467) | — |
+| **P0 · Strong** | **ViDM: Efficient and Order-Robust Parallel Visual Decision Making** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.32461) | — |
+| **P2 · Relevant** | **See the Answer, Learn to Embed: Learning Universal Multimodal Embeddings from Hindsight** | arXiv 2026 | edge | [Link](https://arxiv.org/abs/2611.32439) | — |
+| **P0 · Strong** | **Factorized Context Attention: From Emulated to Native Grid Probing** | arXiv 2026 | kv,sparse,multimodal | [Link](https://arxiv.org/abs/2611.32423) | — |
+| **P2 · Relevant** | **LookAnything: A Foundation Model for Holistic Gaze Following** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.32351) | — |
+| **P0 · Strong** | **Beyond Hard Tokens: Predictive Memory for Multimodal Protein Generation** | arXiv 2026 | multimodal_generation;iterative_decoding;predictive_memory | [Link](https://arxiv.org/abs/2611.32347) | — |
+| **P2 · Relevant** | **GOLD-SLAM: Gaussian-splatting Omnidirectional LiDAR-Depth SLAM** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.32335) | — |
+| **P1 · Watch** | **Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning** | arXiv 2026 | VLA reliability and trajectory-level backdoor security | [Link](https://arxiv.org/abs/2611.32304) | — |
+| **P2 · Relevant** | **CaveBench: Benchmarking Abductive Physical Reasoning from Internal Observations** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.32251) | — |
+| **P2 · Relevant** | **VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.32245) | — |
+| **P2 · Relevant** | **Relational Bottleneck Models** | arXiv 2026 | multimodal_model_inference;training_free_adaptation | [Link](https://arxiv.org/abs/2611.32227) | — |
+| **P2 · Relevant** | **PoseVLN: Learning Geometric State Evolution for Vision-Language Navigation** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.32218) | — |
+| **P2 · Relevant** | **NativeDrive: Native Multimodal Foundations for Autonomous Driving** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32216) | — |
+| **P2 · Relevant** | **SoccerNarrate: Event-Grounded Streaming Soccer Commentary with Macro-Window Preference Alignment** | arXiv 2026 | streaming_multimodal_language_models | [Link](https://arxiv.org/abs/2611.32153) | — |
+| **P2 · Relevant** | **ARS-VLM: Visually Aligned Augmented Random Search for Vision-Language Models** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.32147) | — |
+| **P2 · Relevant** | **CSC-Mamba: Bridging multimodal convolutional sparse coding and state space models for multi-contrast MRI super-resolution** | arXiv 2026 | mamba_multimodal_image_models | [Link](https://arxiv.org/abs/2611.32144) | — |
+| **P0 · Strong** | **GUI-PRISM: Efficient Action Decoding for GUI Agents** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.32097) | — |
+| **P0 · Strong** | **Rethinking Post-Training Quantization for Large Vision-Language Models** | arXiv 2026 | quant,multimodal | [Link](https://arxiv.org/abs/2611.32096) | — |
+| **P2 · Relevant** | **KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32081) | — |
+| **P2 · Relevant** | **RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.32016) | — |
+| **P0 · Strong** | **Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models** | arXiv 2026 | sparse,multimodal,physical | [Link](https://arxiv.org/abs/2611.31954) | — |
+| **P2 · Relevant** | **PreWAM: Exploring the Design of Latent Future Prediction for World-Action Modeling** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.31901) | — |
+| **P0 · Strong** | **HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning** | arXiv 2026 | quantization,edge_hardware,training_efficiency | [Link](https://arxiv.org/abs/2611.31884) | — |
+| **P0 · Strong** | **Dreamcatcher: Remembering What Surprises a World Model in Video Streams** | arXiv 2026 | multimodal_llm_serving;streaming_video;token_memory | [Link](https://arxiv.org/abs/2611.31765) | — |
+| **P2 · Relevant** | **RVLM-X: Towards a Universal VLM Harness** | arXiv 2026 | multimodal_agent_harness;recursive_vlm_inference | [Link](https://arxiv.org/abs/2611.31755) | — |
+| **P2 · Relevant** | **Ground, Guide, Act: Improving VLA Spatial Generalization with Multimodal Foundation Models** | arXiv 2026 | vla_physical_ai;selective_model_routing | [Link](https://arxiv.org/abs/2611.31452) | [Repo](https://tom-zgt.github.io/MFM-VLA) |
+| **P0 · Strong** | **Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action** | arXiv 2026 | sparse;multimodal;physical | [Link](https://arxiv.org/abs/2611.31240) | — |
+| **P2 · Relevant** | **Lyris: Layout-Guided Long Video Generation with Persistent 3D Memory** | arXiv 2026 | multimodal;gen | [Link](https://arxiv.org/abs/2611.31239) | — |
+| **P1 · Watch** | **EmboEagle: An Efficient Agentic Embodied Framework for Long-horizon Robotic Manipulation** | arXiv 2026 | llm_serving;multimodal;gen;agent;physical | [Link](https://arxiv.org/abs/2611.31173) | — |
+| **P2 · Relevant** | **FATCAT: Fault Injection Attacks Targeting Chip-level Alignment** | arXiv 2026 | llm_serving;multimodal;physical | [Link](https://arxiv.org/abs/2611.31129) | — |
+| **P1 · Watch** | **WeaveVLA: 3D Relational Grounding for Vision-Language-Action Models** | arXiv 2026 | llm_serving;multimodal;physical | [Link](https://arxiv.org/abs/2611.31126) | — |
+| **P0 · Strong** | **NoveltyGate: Novelty, Not Error, Decides Which VLA Prefix Tokens to Compute Exactly** | arXiv 2026 | sparse;multimodal;physical | [Link](https://arxiv.org/abs/2611.31099) | — |
+| **P2 · Relevant** | **WorldLeague: Benchmarking Physical Agency** | arXiv 2026 | multimodal;agent;physical | [Link](https://arxiv.org/abs/2611.30989) | — |
+| **P0 · Strong** | **GlanceNav: Efficient Vision-and-Language Navigation with Streaming Memory and Counterfactual Rewind** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.30900) | — |
+| **P2 · Relevant** | **World Models as Native Latent Action Models** | arXiv 2026 | multimodal,gen,physical,edge | [Link](https://arxiv.org/abs/2611.30898) | — |
+| **P2 · Relevant** | **Can Multimodal Fusion MakeSense for Embodied Vision in Degraded Sensing?** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.30836) | — |
+| **P2 · Relevant** | **Optimising VLM Harnesses to Localise Errors in Generated Videos** | arXiv 2026 | multimodal,gen | [Link](https://arxiv.org/abs/2611.30673) | — |
+| **P1 · Watch** | **WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce** | arXiv 2026 | multimodal_mllm_serving;moe_systems_accelerators;llm_serving | [Link](https://arxiv.org/abs/2611.30662) | — |
+| **P2 · Relevant** | **SWEEP-Bench: Do Embodied Policies Act on the Speed They See?** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30637) | — |
+| **P2 · Relevant** | **GeoMerge-OPD: Balanced Skill Integration in Vision-Language-Action Models** | arXiv 2026 | multimodal,physical,edge | [Link](https://arxiv.org/abs/2611.30632) | — |
+| **P2 · Relevant** | **Auxiliary Clues Aware's Geometry Problem Solving** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.30617) | — |
+| **P0 · Strong** | **RAPID: Codec-Aware Video Decoding for Efficient Long-Video Understanding** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2611.30557) | — |
+| **P2 · Relevant** | **Body and Soul: Decoupling Robotic Brain and Policy with RoboHarness-Zero** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30550) | — |
+| **P0 · Strong** | **DelayOPSD: On-Policy Self-Distillation from a Synchronous Teacher for Real-time Asynchronous Policies** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.30534) | — |
+| **P2 · Relevant** | **JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30516) | — |
+| **P2 · Relevant** | **EgoStudy: How Does Scaling Egocentric Data Affect VLA and WAM Pretraining?** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30490) | — |
+| **P2 · Relevant** | **Test-Time Latent Computation to Improve Visual Perception in Multimodal Large Language Models** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.30480) | — |
+| **P2 · Relevant** | **OVOGO: Offline Value-Guided On-Policy Generative Optimization for Flow-Based Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30477) | — |
+| **P2 · Relevant** | **CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors** | arXiv 2026 | llm_serving,multimodal,physical,edge | [Link](https://arxiv.org/abs/2611.30449) | — |
+| **P2 · Relevant** | **ROSE-Drive: Runtime Orchestration and System Evolution for Autonomous Driving** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.30438) | — |
+| **P1 · Watch** | **AgentMoT: An Agentic Mixture-of-Transformers for End-to-End Autonomous Driving** | arXiv 2026 | llm_serving;multimodal;agent;physical | [Link](https://arxiv.org/abs/2611.30389) | — |
+| **P2 · Relevant** | **Seeing Together, Acting Apart: Shared Environmental Understanding for Multi-Robot Navigation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30310) | — |
+| **P2 · Relevant** | **ConsisX: Cross-View Consistency Thinking in 3D for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30308) | — |
+| **P2 · Relevant** | **Beyond Which: Where, How, and When in Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30291) | — |
+| **P2 · Relevant** | **Skill-Adaptive Noise Scheduling for Diffusion Policies** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.30264) | — |
+| **P2 · Relevant** | **TriSegAgent: Context-Efficient 3D Annotation with MLLMs via Tri-Planes** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.30240) | — |
+| **P2 · Relevant** | **RoboAda: Adapting Frozen Robot Policies at Test Time to Physics They Cannot See** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30209) | — |
+| **P2 · Relevant** | **Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2611.30193) | — |
+| **P0 · Strong** | **Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.30178) | — |
+| **P0 · Strong** | **Resource-Aware VLA-MPC Co-Location for Efficient Embodied AI** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30177) | — |
+| **P2 · Relevant** | **UUBench: Understanding the Unspoken toward Full-Duplex Multimodal Interaction** | arXiv 2026 | multimodal_interaction;real_time_mllm_evaluation | [Link](https://arxiv.org/abs/2611.30157) | — |
+| **P2 · Relevant** | **LeadVLA: Learning Follower-Aware Route Execution for Robot Leading** | arXiv 2026 | multimodal_serving | [Link](https://arxiv.org/abs/2611.30149) | — |
+| **P2 · Relevant** | **RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30145) | — |
+| **P2 · Relevant** | **AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2611.30120) | — |
+| **P2 · Relevant** | **Beyond Binary Correctness: A Surrogate for Confidence Learning in Large Language and Vision-Language Models** | arXiv 2026 | llm_serving;multimodal_mllm_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.30059) | — |
+| **P2 · Relevant** | **Domain advantage in two-dimensional quantum-device design with multi-modal agentic harness** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.30043) | — |
+| **P0 · Strong** | **One UWB Radar, Many Views: Comparing and Fusing Signal Representations for Human Activity Recognition** | arXiv 2026 | edge_cloud_heterogeneous_ai;multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.30033) | — |
+| **P1 · Watch** | **MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;kv_cache_long_context | [Link](https://arxiv.org/abs/2611.30011) | — |
+| **P1 · Watch** | **Towards Agentic Video Corpus Moment Retrieval** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;kv_cache_long_context | [Link](https://arxiv.org/abs/2611.29877) | — |
+| **P2 · Relevant** | **Escriba-OCR: A 1B Vision-Language Model for Error-Preserving Transcription of Handwritten Portuguese Essays** | arXiv 2026 | multimodal_mllm_serving;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29874) | — |
+| **P0 · Strong** | **Hierarchical Reasoning Action Head for Tiny Vision-Language-Action Models** | arXiv 2026 | physical_ai_vla_serving;action_head | [Link](https://arxiv.org/abs/2611.29813) | — |
+| **P2 · Relevant** | **Reasoning Beyond Imitation: Observation Conditioned Distillation for Video LLMs** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference | [Link](https://arxiv.org/abs/2611.29728) | — |
+| **P1 · Watch** | **CAR: Reducing Decoder Output Shift in Visual Token Pruning via Coverage Selection and Attention Reallocation** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29489) | — |
+| **P0 · Strong** | **PAWP-TTS: Phoneme-Aware Weight Programming for Compact Bilingual English-Nepali Speech Synthesis** | arXiv 2026 | multimodal_mllm_serving;edge_cloud_heterogeneous_ai;model_compression | [Link](https://arxiv.org/abs/2611.29455) | — |
+| **P2 · Relevant** | **HGDNA: Overlapping k-mer Tokenization for Efficient Autoregressive Genomic Language Models** | arXiv 2026 | efficient_attention;kv_cache_long_context;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.29400) | — |
+| **P2 · Relevant** | **Contact Harness: Enabling VLM Agents to Perform Contact-Rich Manipulation** | arXiv 2026 | physical_ai_vla_serving;streaming_agent;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29377) | — |
+| **P2 · Relevant** | **Beyond Attention Maps: Understanding and Improving Medical MLLMs via Visual Values** | arXiv 2026 | mllm_distillation | [Link](https://arxiv.org/abs/2611.29361) | — |
+| **P1 · Watch** | **A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation** | arXiv 2026 | physical_ai_vla_serving;streaming_agent | [Link](https://arxiv.org/abs/2611.29338) | — |
+| **P0 · Strong** | **Probe Before You Learn: Allocating Prompts from Initial Gradients under Label Noise** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference;efficient_attention | [Link](https://arxiv.org/abs/2611.29336) | — |
+| **P1 · Watch** | **FP-Prune: Rethinking Visual Token Pruning from an Information Gain Perspective** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29327) | — |
+| **P2 · Relevant** | **A2I-VLA: A Two-Stage Vision-Language-Action model with Semantic-Physical Alignment and Integration** | arXiv 2026 | physical_ai_vla_serving;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.29279) | — |
+| **P2 · Relevant** | **MM-DataLoop: Closing the Data-Side Loop for Recursive Self-Improvement in MLLM Post-Training** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29254) | — |
+| **P2 · Relevant** | **Tenlai-TTS 2.0: Continuous-Representation LLM-Based TTS System with End-to-End Training** | arXiv 2026 | multimodal_mllm_serving;diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2611.29226) | — |
+| **P2 · Relevant** | **SpatialDuet: Bayesian task routing between a metric expert and a geometry expert for spatial intelligence** | arXiv 2026 | multimodal_mllm_serving;physical_ai_vla_serving | [Link](https://arxiv.org/abs/2611.29168) | — |
+| **P2 · Relevant** | **Decoupling Perception from Generation for Agentic 3D CT Report Generation** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.29167) | — |
+| **P0 · Strong** | **MVAgent: Per-Video Agents under Global Coordination for Multi-Video Understanding** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.29154) | — |
+| **P0 · Strong** | **RVLM: Fewer Tokens, Better Resolution Scaling, Fine-Grained Spatial Grounding** | arXiv 2026 | multimodal_mllm_serving;sparsity_pruning | [Link](https://arxiv.org/abs/2611.29146) | — |
+| **P2 · Relevant** | **Bridging Blind Spots With Words: Decentralized Multi-View Spatial Reasoning via Language-Constrained Communication** | arXiv 2026 | physical_ai_vla_serving;multimodal_mllm_serving;distributed_inference | [Link](https://arxiv.org/abs/2611.29112) | — |
+| **P2 · Relevant** | **JEPA-Tuner: From Predictive Fine-Tuning to Asynchronous Execution of Vision-Language-Action Models** | arXiv 2026 | physical_ai_vla_serving;streaming_agent | [Link](https://arxiv.org/abs/2611.29096) | — |
+| **P2 · Relevant** | **Learning from Another Angle: Rotation-Based Test-Time Training for Multimodal Large Language Models** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.28972) | — |
+| **P0 · Strong** | **EmoRouter: Adaptive Modality Cascading for Multimodal Emotion Recognition** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.28960) | — |
+| **P0 · Strong** | **Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;streaming_agent | [Link](https://arxiv.org/abs/2611.28947) | — |
+| **P2 · Relevant** | **Definition-Guided In-Context Learning for Zero-Shot Spoken Language Understanding** | arXiv 2026 | multimodal_mllm_serving;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.28929) | — |
+| **P2 · Relevant** | **From Dense to Sparse: Morton-Ordered Sparse Mapping for Efficient 3D Mesh Generation** | arXiv 2026 | multimodal_mllm_serving;video_image_generation_acceleration | [Link](https://arxiv.org/abs/2611.28913) | — |
+| **P2 · Relevant** | **LIBERO-MOR: A Multimodal Robustness Benchmark Across the Vision-Language-Action Pipeline** | arXiv 2026 | physical_ai_vla_serving;world_action_model;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28867) | — |
+| **P2 · Relevant** | **Thakaa at AlexandriaX-2026: Who Gets the Final Say? Assigning Output Authority in Dialectal Arabic Machine Translation and Error Detection** | arXiv 2026 | llm_serving;multilingual_mllm_serving;model_compression | [Link](https://arxiv.org/abs/2611.28857) | — |
+| **P2 · Relevant** | **CivilCADBench: Benchmarking Multimodal LLMs for Understanding, Reconstructing, and Designing Civil Engineering Drawing Sets** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28853) | — |
+| **P2 · Relevant** | **MQCODet: Modality Quality-Guided Collaborative Optimization for UAV-Based RGB-T Tiny Pedestrian Detection** | arXiv 2026 | physical_ai_vla_serving;edge_cloud_heterogeneous_ai;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.28850) | — |
+| **P2 · Relevant** | **PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes** | arXiv 2026 | physical_ai_point_cloud_perception;multimodal_inspection | [Link](https://arxiv.org/abs/2611.28820) | — |
+| **P0 · Strong** | **AdapToC: A Unified Framework for Multi-Task Visual Token Communication** | arXiv 2026 | multimodal_mllm_serving;edge_cloud_heterogeneous_ai;video_image_generation_acceleration | [Link](https://arxiv.org/abs/2611.28775) | — |
+| **P0 · Strong** | **JevNavAgent: A Single-Forward Visual Navigation Agent with Trajectory-Level RL for Gigapixel Pathology** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.28766) | — |
+| **P2 · Relevant** | **ViewAgent3D: A Training-Free Multi-View Pipeline for 3D Scene Understanding** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.28673) | — |
+| **P2 · Relevant** | **Beyond Full-Context Accuracy: Context-Marginalized Evaluation of Test-Time Structure-Aware Inference in EEG-to-Image Retrieval** | arXiv 2026 | test-time multimodal retrieval | [Link](https://arxiv.org/abs/2611.28648) | — |
+| **P0 · Strong** | **CAR3T: Generalizable Calibration-Guided Reference-View Attention Reuse for Multi-View 3D Transformers** | arXiv 2026 | efficient_attention;3d_scene_computing;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.28591) | — |
+| **P1 · Watch** | **Tool-to-Self: Internalizing Visual Tool Capabilities via Scaffolded Reinforcement Learning** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems | [Link](https://arxiv.org/abs/2611.28564) | — |
+| **P2 · Relevant** | **From Reward Engineering to Data-Centric Reinforcement Learning for Effective Agentic Visual Tool Use** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28558) | — |
+| **P1 · Watch** | **AlpaSafe: Risk-Aware Trajectory Selection for Vision-Language-Action Models in Autonomous Driving** | arXiv 2026 | physical_ai_vla_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28509) | — |
+| **P2 · Relevant** | **Understanding Membership Inference Attacks on EEG Models** | arXiv 2026 | EEG model privacy | [Link](https://arxiv.org/abs/2611.28354) | — |
+| **P2 · Relevant** | **Defending Vision-Language-Action Models against Transferable Attacks via Visual-Proprioceptive Consistency** | arXiv 2026 | physical_ai_vla_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28346) | — |
+| **P0 · Strong** | **GERF: A Token-Efficient Multimodal Retrieval Framework for Schema-Guided Scientific Information Extraction** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28295) | — |
+| **P2 · Relevant** | **Learning a Rule Bank to Revise 3D CT Reports with Independent Evidence** | arXiv 2026 | multimodal_mllm_serving;efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28281) | — |
+| **P0 · Strong** | **Video-as-Weights: Compiling a Video Once into Parametric and Token Memory** | arXiv 2026 | multimodal_mllm_serving;kv_cache_long_context;quantization | [Link](https://arxiv.org/abs/2611.28221) | — |
 | **P2 · Relevant** | **The Dual-Tier Sentiment Framework: Scalable Multimodal UX Attribution in Web Search** | arXiv 2026 | multimodal_mllm_application | [Link](https://arxiv.org/abs/2611.27899) | — |
+| **P2 · Relevant** | **From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28197) | — |
 | **P2 · Relevant** | **Can Vision-Language Models Synthesize Executable Game-Playing Programs?** | arXiv 2026 | efficient multimodal agent interaction | [Link](https://arxiv.org/abs/2611.27741) | — |
 | **P1 · Watch** | **When Are Images Needed in Multimodal Machine Translation? Text-Only Routing for On-Demand Visual Context** | arXiv 2026 | multimodal inference routing | [Link](https://arxiv.org/abs/2611.27712) | — |
+| **P2 · Relevant** | **Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface** | arXiv 2026 | geometry-grounded motion tokens for robot world-action models | [Link](https://arxiv.org/abs/2611.27513) | — |
 | **P2 · Relevant** | **NavRSI: Recursive Harness Self-Improvement for Vision-and-Language Navigation** | arXiv 2026 | Physical AI navigation harness | [Link](https://arxiv.org/abs/2611.27499) | — |
 | **P2 · Relevant** | **Beyond Future Views: Exploring Future-State World Models for Vision-Language Navigation** | arXiv 2026 | future-state world models for vision-language navigation | [Link](https://arxiv.org/abs/2611.27418) | — |
 | **P0 · Strong** | **WePM: Hierarchical Conflict Reconciliation for Unified MLLMs** | arXiv 2026 | memory-efficient heterogeneous on-device multimodal models | [Link](https://arxiv.org/abs/2611.27365) | — |
+| **P2 · Relevant** | **ReSA: Preserving Reference-Specified Foreground in In-Context Segmentation** | arXiv 2026 | multimodal_mllm_serving;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.27341) | — |
+| **P2 · Relevant** | **SAVIOR: Sample-efficient Adaptation of Vision-Language Models for OCR Representation** | arXiv 2026 | multimodal_mllm_serving;distributed_training_inference | [Link](https://arxiv.org/abs/2611.27319) | — |
 | **P2 · Relevant** | **Parameter-Efficient Adaptation of Qwen3-VL for Handwritten Mathematical Expression Recognition** | arXiv 2026 | resource-efficient multimodal adaptation | [Link](https://arxiv.org/abs/2611.27208) | — |
 | **P2 · Relevant** | **DepthMSA: Combinatorial Training and Budget-Aware Depth Allocation for Multimodal Sentiment Analysis** | arXiv 2026 | budget-aware adaptive depth for multimodal models | [Link](https://arxiv.org/abs/2611.27198) | — |
+| **P2 · Relevant** | **Med-Agentic: Distilling Agentic Medical Reasoning with Internalized Meta-Capabilities** | arXiv 2026 | efficient_reasoning_agent_systems;agent_runtime;multimodal_mllm | [Link](https://arxiv.org/abs/2611.28176) | — |
 | **P0 · Strong** | **Dynamic Token Merging for Efficient Vision-Language Models** | arXiv 2026 | dynamic visual-token merging for efficient VLM inference | [Link](https://arxiv.org/abs/2611.27064) | — |
 | **P2 · Relevant** | **FoRe: A Force-Guided Framework for Autonomous Grasp Recovery in Vision-Language-Action Models** | arXiv 2026 | force-guided recovery for VLA grasping | [Link](https://arxiv.org/abs/2611.27011) | — |
+| **P1 · Watch** | **VideoJSON: A Minimal Harness Beats Purpose-Built Memory for Ultra-Long Video Understanding** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;kv_cache_long_context | [Link](https://arxiv.org/abs/2611.28167) | — |
 | **P2 · Relevant** | **SceneRuler: Measuring Physical Quantities in Video via Minimal Sufficient Reconstruction** | arXiv 2026 | multimodal_video_reasoning | [Link](https://arxiv.org/abs/2611.26994) | — |
+| **P2 · Relevant** | **GeoCloak: Defending Against Geolocation Reasoning in Multimodal Language Models via Perceptual Image Editing** | arXiv 2026 | MLLM geolocation privacy | [Link](https://arxiv.org/abs/2611.26987) | — |
 | **P0 · Strong** | **Analysis of Multi-Client Inference Techniques for Vision-Language-Action Models** | arXiv 2026 | multi-client VLA inference serving | [Link](https://arxiv.org/abs/2611.26944) | — |
 | **P1 · Watch** | **Tokenize Moments, Not Frames: Tokenizer-Aware Budget Allocation for Training-Free Video LLM Acceleration** | arXiv 2026 | multimodal and video LLM acceleration | [Link](https://arxiv.org/abs/2611.26933) | — |
 | **P0 · Strong** | **Perceive Once, Escalate on Demand: Handing Off Visual KV Memory from Small to Large VLMs** | arXiv 2026 | visual KV-memory handoff for cascaded VLM inference | [Link](https://arxiv.org/abs/2611.26902) | — |
+| **P2 · Relevant** | **Scoliosis5K: Multimodal Gait Analysis via Clip-Conditioned RGB-Silhouette Fusion** | arXiv 2026 | multimodal gait perception | [Link](https://arxiv.org/abs/2611.26849) | — |
 | **P1 · Watch** | **Depth-Linked Residual Tokens for Multimodal Retrieval and Generation** | arXiv 2026 | parameter-efficient multimodal retrieval and generation architecture | [Link](https://arxiv.org/abs/2611.26752) | — |
+| **P2 · Relevant** | **Model the Annotation, Not the Noise: Semantic Annotation-Channel Prompt Learning against Noisy Labels** | arXiv 2026 | multimodal_mllm_serving;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.26702) | — |
 | **P2 · Relevant** | **PhyDEX: A Benchmark for Physical Reasoning in Vision-Language-Action Models via Dynamic Extrinsic Dexterity** | arXiv 2026 | vla_physics_benchmark | [Link](https://arxiv.org/abs/2611.26565) | — |
 | **P2 · Relevant** | **FLUID: Flexible, Evidence-Grounded Situated Task Guidance** | arXiv 2026 | multimodal_task_guidance | [Link](https://arxiv.org/abs/2611.26491) | — |
 | **P2 · Relevant** | **Risk-Controlled Test-Time Adaptation for Vision-Language-Action Models** | arXiv 2026 | VLA_retrieval_augmented_adaptation | [Link](https://arxiv.org/abs/2611.26438) | — |
@@ -44,6 +218,7 @@
 | **P2 · Relevant** | **VidToC: Rethinking Video Token Compression for Multimodal Large Language Models** | arXiv 2026 | multimodal video token compression | [Link](https://arxiv.org/abs/2611.25574) | — |
 | **P2 · Relevant** | **Efficient Multimodal Agents for Auditing 3D Worlds** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.25543) | — |
 | **P2 · Relevant** | **Query-Aware vs. Query-Agnostic Training-Free Video Token Pruning in Multimodal LLMs** | arXiv 2026 | kv,sparse | [Link](https://arxiv.org/abs/2611.25537) | — |
+| **P2 · Relevant** | **CoachSI: Self-Improvement of Robot Policies with a Language Coach** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.25529) | — |
 | **P2 · Relevant** | **DRVEXO-4B-Unified: Design and Evaluation of a Modular Speech-Vision System** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.25521) | — |
 | **P2 · Relevant** | **TuringPAI: A Foundation for On-Device Physical AI** | arXiv 2026 | multimodal,physical,edge | [Link](https://arxiv.org/abs/2611.25474) | — |
 | **P0 · Strong** | **Raptor: Rejection-aware Adaptive Tree based on Speculative Decoding** | arXiv 2026 | vlm_speculative_decoding | [Link](https://arxiv.org/abs/2611.25436) | — |
@@ -51,19 +226,26 @@
 | **P2 · Relevant** | **HOPD: Historical On-Policy Distillation for SAR MLLM Continual Learning** | arXiv 2026 | continual SAR MLLM learning with LoRA replay | [Link](https://arxiv.org/abs/2611.25391) | — |
 | **P0 · Strong** | **Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models** | arXiv 2026 | MLLM_visual_KV_compression | [Link](https://arxiv.org/abs/2611.25369) | — |
 | **P2 · Relevant** | **WEVO: World Model-Enabled VLA Optimization for Whole-Body Loco-Manipulation** | arXiv 2026 | Physical AI VLA world-model post-training | [Link](https://arxiv.org/abs/2611.25251) | — |
+| **P2 · Relevant** | **Retrieving Patristic References and Modelling Topics in Bullinger's Reformation Correspondence** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.25247) | — |
+| **P1 · Watch** | **Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans** | arXiv 2026 | Physical AI VLA world-model verification | [Link](https://arxiv.org/abs/2611.25243) | — |
+| **P2 · Relevant** | **A Neurosymbolic Multimodal Framework for 30-Day Diabetic Readmission Prediction: Integrating Structured EHR Data, Dense Clinical Embeddings, and Knowledge-Grounded Symbolic Extraction** | arXiv 2026 | neurosymbolic multimodal clinical prediction | [Link](https://arxiv.org/abs/2611.25236) | — |
 | **P2 · Relevant** | **Bridging vision-language reasoning and learned control for legged navigation in the wild** | arXiv 2026 | Physical AI legged-robot navigation | [Link](https://arxiv.org/abs/2611.25215) | — |
 | **P2 · Relevant** | **VG-Steer: Visual-Geometric Policy Steering from In-Context Aligned Abstractions** | arXiv 2026 | Physical AI policy adaptation at inference time | [Link](https://arxiv.org/abs/2611.25199) | — |
+| **P2 · Relevant** | **MV-JEPA: Post-Training Video Encoders for Cross-View Understanding** | arXiv 2026 | multimodal_video_representation | [Link](https://arxiv.org/abs/2611.25172) | — |
 | **P2 · Relevant** | **$Z$-sight: Unifying Vision-Language-Action and Latent World Modeling** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24940) | — |
 | **P2 · Relevant** | **NereidVLA: Learning to Understand and Navigate the Underwater World** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24864) | — |
 | **P2 · Relevant** | **Gaspard: Expressive unified speech and gesture synthesis with continuous autoregressive flow-matching and decoupled classifier-free guidance** | arXiv 2026 | multimodal_generation | [Link](https://arxiv.org/abs/2611.24862) | — |
 | **P0 · Strong** | **Jeveration: System One Models Now Generate** | arXiv 2026 | multimodal;gen | [Link](https://arxiv.org/abs/2611.24738) | — |
 | **P2 · Relevant** | **DRIFT: Detachable Reasoning for Runtime-Flexible and Efficient End-to-End Driving** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.24719) | — |
+| **P2 · Relevant** | **Urban State Representation for Autonomous Mobility: A Survey of Multimodal Perception, Architectures, Datasets, and Benchmarks** | arXiv 2026 | physical_ai_vla_serving;multimodal_mllm_serving;world_model | [Link](https://arxiv.org/abs/2611.28129) | — |
 | **P2 · Relevant** | **SHAPE: Discrete Supervision and Parallel Continuous Streams for Learning Dexterous Manipulation from Egocentric Human Data** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24585) | — |
 | **P2 · Relevant** | **RECLAIM: Robot-Vision-Informed Adversarial Patch Defense via Embodied Attention Feedback** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24494) | — |
 | **P2 · Relevant** | **Anchoring with Visual Evidence: Explicit Semantic Anchors for Joint Change Detection and Captioning** | arXiv 2026 | semantic memory anchors for remote-sensing captioning | [Link](https://arxiv.org/abs/2611.24462) | — |
 | **P2 · Relevant** | **Homeward: No Place Like the Training View** | arXiv 2026 | llm_serving;multimodal;physical | [Link](https://arxiv.org/abs/2611.24455) | — |
 | **P2 · Relevant** | **NativeSeg: Native Vision Language Segmentation of 3D Computed Tomography via Spatial Visual Tokens and Verified Local Zoom** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.24443) | — |
+| **P2 · Relevant** | **Exploring multimodal AI--XR interactions for software development: From expert perspectives to semantic code outlines** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.24334) | — |
 | **P2 · Relevant** | **Pixel2Perspective: A Benchmark for Multi-Modal and Multi-View Generalization in Vision-Language Models** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24327) | — |
+| **P0 · Strong** | **ReMiC: Representation-Driven Token Pruning for 3D VLMs via Minimax Hierarchical Clustering** | arXiv 2026 | multimodal_mllm_serving;3d_scene_computing | [Link](https://arxiv.org/abs/2611.28124) | — |
 | **P2 · Relevant** | **KnowledgeClaw: Towards Agentic Knowledge Engineering via Omnimodal Hypergraphs** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2611.24294) | — |
 | **P0 · Strong** | **Do Thinking VLMs Need to Keep Looking at Long Videos? Write It Down, Then Look Away** | arXiv 2026 | llm_serving;kv;multimodal | [Link](https://arxiv.org/abs/2611.24259) | — |
 | **P2 · Relevant** | **Allocentric Memory, Egocentric Acting: A Dual-Frame VLA for Urban Aerial Navigation** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24247) | — |
@@ -73,6 +255,7 @@
 | **P2 · Relevant** | **AVTR: Adaptive Multimodal Reasoning with Visual Imagination** | arXiv 2026 | llm_serving;multimodal | [Link](https://arxiv.org/abs/2611.24161) | — |
 | **P2 · Relevant** | **AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24077) | — |
 | **P2 · Relevant** | **Meaning Reaches Object Choice but Not Completion: Where Is a VLA Vulnerable to Landmark Synonyms?** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.24076) | — |
+| **P2 · Relevant** | **ProtoBridge-CLIP: Observation-Masked Finding Prototypes for Medical Image--Report Representation Learning** | arXiv 2026 | medical image-report representation learning | [Link](https://arxiv.org/abs/2611.24002) | — |
 | **P2 · Relevant** | **OMNIS+: Semantic RAN Slicing and Quantization for Dynamic Split Neural Networks** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.23977) | — |
 | **P2 · Relevant** | **CoRA-VTLA: Contact-Guided Attention and Queryable Response Memory for Tactile Post-Training** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.23963) | — |
 | **P2 · Relevant** | **3DTouch: A Tactile-aware VLA Model with 3D Geometric Relations for Dexterous Manipulation** | arXiv 2026 | llm_serving;multimodal;physical | [Link](https://arxiv.org/abs/2611.23961) | — |
@@ -96,14 +279,18 @@
 | **P2 · Relevant** | **The Illusion of Grounding: Do Vision-Language Models Weigh Retrieved Text and Images Like an Ideal Observer?** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.23127) | — |
 | **P0 · Strong** | **Transfer Once, Ask Locally: Compact Audio-Visual Memory for On-Device Question Answering** | arXiv 2026 | llm_serving;sparse;edge | [Link](https://arxiv.org/abs/2611.23085) | — |
 | **P2 · Relevant** | **PhysScope: Agentic Multimodal Physics Reasoning with Grounded Visual Memory** | arXiv 2026 | llm_serving;multimodal;agent | [Link](https://arxiv.org/abs/2611.23010) | — |
+| **P2 · Relevant** | **Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.22883) | — |
 | **P2 · Relevant** | **Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.22880) | — |
 | **P2 · Relevant** | **Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.22878) | — |
 | **P2 · Relevant** | **WATERFALL: Workflow for Adaptive Training with Evolutionary Reward Formulation and Automated Learning Loops** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.22854) | — |
 | **P2 · Relevant** | **Technical Report of Mobile Manipulator Robot for Industrial Environments** | arXiv 2026 | physical_ai_runtime | [Link](https://arxiv.org/abs/2611.22852) | — |
+| **P2 · Relevant** | **OICycle: Observe, Infer, and Intervene Cycle for Belief-State Learning in Longitudinal Clinical Decision Making** | arXiv 2026 | sequential_belief_state_learning_adjacent | [Link](https://arxiv.org/abs/2611.22826) | — |
 | **P2 · Relevant** | **Visual Harness Scales General VLMs to Medical Images** | arXiv 2026 | multimodal;agent | [Link](https://arxiv.org/abs/2611.22815) | — |
 | **P0 · Strong** | **LoopZip: Visual Token Compression for Efficient Looped Vision-Language Models** | arXiv 2026 | sparse;multimodal | [Link](https://arxiv.org/abs/2611.22728) | — |
 | **P0 · Strong** | **PCRG: Training-Free Pruning and Caching of Reference Tokens for Video Generation** | arXiv 2026 | quant;sparse;multimodal;gen | [Link](https://arxiv.org/abs/2611.22717) | — |
 | **P0 · Strong** | **VSpark: Speculative Decoding for Autoregressive Vision-Language-Action Models** | arXiv 2026 | spec;multimodal;physical | [Link](https://arxiv.org/abs/2611.22666) | — |
+| **P1 · Watch** | **VideoGym: An Adaptive RL Environment for Long-Video Agents** | arXiv 2026 | efficient_video_agent_training;multimodal_agent_memory;rl_sample_efficiency | [Link](https://arxiv.org/abs/2611.28102) | — |
+| **P2 · Relevant** | **EDA: Observe, Verify, and Assess for Evidence-Grounded Multimodal Depression Analysis** | arXiv 2026 | evidence-grounded multimodal analysis | [Link](https://arxiv.org/abs/2611.22648) | — |
 | **P2 · Relevant** | **VLM-guided Grounding Expert for Generalised Referring Expression Comprehension** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.22625) | — |
 | **P2 · Relevant** | **InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation** | arXiv 2026 | multimodal;agent;physical | [Link](https://arxiv.org/abs/2611.22584) | — |
 | **P1 · Watch** | **Semantic-Guided Geometric Decoding for Token-Efficient Visual Grounding** | arXiv 2026 | llm_serving;multimodal | [Link](https://arxiv.org/abs/2611.22577) | — |
@@ -111,6 +298,7 @@
 | **P2 · Relevant** | **VoxelSBFL: Voxel-Level Spectrum-Based Failure Prediction for Vision-Language-Action Models** | arXiv 2026 | quant;multimodal;physical | [Link](https://arxiv.org/abs/2611.22453) | — |
 | **P2 · Relevant** | **CoBoVLA: Decoupling Language from Action with Discrete Codes for Robust and Interpretable Robot Manipulation** | arXiv 2026 | llm_serving;multimodal;physical | [Link](https://arxiv.org/abs/2611.22395) | — |
 | **P0 · Strong** | **SR-VLA: Stall-Reduced VLA Execution via Predicted-Input Lookahead and Selective KV Cache Repair** | arXiv 2026 | llm_serving;kv;multimodal;physical | [Link](https://arxiv.org/abs/2611.22356) | — |
+| **P0 · Strong** | **VTree: Question-Driven Growth of Hierarchical Memory for Agentic Long-Video Understanding** | arXiv 2026 | efficient_reasoning_agent_systems;multimodal_mllm_serving;kv_cache_long_context;video_inference;hierarchical_memory | [Link](https://arxiv.org/abs/2611.28093) | — |
 | **P1 · Watch** | **Cross-Modal StateKV Injection for Communication in Multi-LLM Systems across Temporal Segments** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.22304) | — |
 | **P2 · Relevant** | **Heave-Ho: Decentralized Long-Horizon Multi-Humanoid Collaboration** | arXiv 2026 | multimodal;edge | [Link](https://arxiv.org/abs/2611.22275) | — |
 | **P2 · Relevant** | **A Visual Information Extraction System Using Multimodal Large Language Models for Scanned Cognitive and Behavioral Assessments** | arXiv 2026 | multimodal LLM visual-form extraction | [Link](https://arxiv.org/abs/2611.22252) | — |
@@ -147,6 +335,7 @@
 | **P2 · Relevant** | **SAGE-VQA: A Training-Free, Self-Evolving Agentic Framework with Grounded Evidence for Knowledge-Based Visual Question Answering** | arXiv 2026 | training_free_multimodal_agent_memory | [Link](https://arxiv.org/abs/2611.19933) | — |
 | **P2 · Relevant** | **Pros4D: Modeling Evolving 4D Worlds in Latent Space for Dynamic Spatial Reasoning** | arXiv 2026 | physical_ai_world_models | [Link](https://arxiv.org/abs/2611.19803) | — |
 | **P2 · Relevant** | **TIVS: Mapping the Sensitivity Landscape of Visual Token Transformations in MLLMs** | arXiv 2026 | mllm_token_transformation_sensitivity | [Link](https://arxiv.org/abs/2611.19745) | — |
+| **P2 · Relevant** | **PathLoop: Self-Evolving Multi-Agent Reasoning for Evidence-Grounded Whole-Slide Image Analysis** | arXiv 2026 | multi_agent_reasoning;agent_memory;medical_multimodal_analysis | [Link](https://arxiv.org/abs/2611.19527) | — |
 | **P2 · Relevant** | **PALIN: Pixel-Aligned LiDAR-NIR Multimodal 3D Object Detection with Benchmark** | arXiv 2026 | multimodal_3d_perception_efficiency_adjacent | [Link](https://arxiv.org/abs/2611.19485) | — |
 | **P1 · Watch** | **StyleJudge: A Human-Validated, In-Context-Learning Vision-Language Evaluator for Artistic Style Transfer** | arXiv 2026 | compact_vision_language_evaluator | [Link](https://arxiv.org/abs/2611.19475) | — |
 | **P2 · Relevant** | **Incremental Learning of Vision-Language Models via Task Subspace Projection and Dynamic LoRA** | arXiv 2026 | parameter_efficient_vlm_continual_learning | [Link](https://arxiv.org/abs/2611.19213) | — |
@@ -156,6 +345,7 @@
 | **P1 · Watch** | **Wireless Edge-Assisted Adaptive Latent Reasoning for Vision-Language-Action Models in Physical AI** | arXiv 2026 | Physical-AI VLA edge-assisted inference and adaptive latent reasoning | [Link](https://arxiv.org/abs/2611.19131) | — |
 | **P2 · Relevant** | **RoboCoEvo: Expanding Robot Capabilities through Agent-Policy Co-Evolution** | arXiv 2026 | physical_ai_vla_agent_policy_coevolution | [Link](https://arxiv.org/abs/2611.19081) | — |
 | **P2 · Relevant** | **Bring Back Language to Actions: Restoring VLM capabilities in VLA Models via Parameter Merging** | arXiv 2026 | physical_ai_vla_parameter_merging | [Link](https://arxiv.org/abs/2611.18891) | — |
+| **P2 · Relevant** | **D\'ecoupage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation** | arXiv 2026 | long_form_audio_video_generation | [Link](https://arxiv.org/abs/2611.18866) | — |
 | **P1 · Watch** | **MMFlash: Faster Speculative Decoding for Vision-Language Models** | arXiv 2026 | multimodal-speculation | [Link](https://arxiv.org/abs/2611.18482) | — |
 | **P2 · Relevant** | **CoPre-MoE: Consolidating and Preserving MoE for Multimodal Continual Instruction Tuning** | arXiv 2026 | moe-training | [Link](https://arxiv.org/abs/2611.18417) | — |
 | **P2 · Relevant** | **Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent** | arXiv 2026 | vla-workload | [Link](https://arxiv.org/abs/2611.18397) | — |
@@ -166,8 +356,10 @@
 | **P2 · Relevant** | **VLAN: Vision-Language Accessible Navigation** | arXiv 2026 | vision-language-robot-navigation | [Link](https://arxiv.org/abs/2611.18346) | — |
 | **P2 · Relevant** | **A Generalizable Approach to Safety-Aware Robotic Behavior Planning with an Explicit Constraint Space** | arXiv 2026 | safety-aware-robotic-behavior-planning | [Link](https://arxiv.org/abs/2611.18026) | — |
 | **P2 · Relevant** | **From Images to Grounded Edits: A Real-World Benchmark for Chinese Grammatical Error Correction in Handwritten Essays** | arXiv 2026 | multimodal-agent-grounded-editing | [Link](https://arxiv.org/abs/2611.17966) | — |
+| **P2 · Relevant** | **Cracks in Embeddings: Robustness and Stability of JEPA-Based Chest X-Ray Representations** | arXiv 2026 | JEPA representation robustness | [Link](https://arxiv.org/abs/2611.17905) | — |
 | **P2 · Relevant** | **Multimodal Person Concept Model for Person Identification under Varying Observation Conditions** | arXiv 2026 | multimodal-service-robot-perception | [Link](https://arxiv.org/abs/2611.17802) | — |
 | **P2 · Relevant** | **Vision-as-a-Tool: Visual Harness for Multimodal Agentic Coding** | arXiv 2026 | multimodal-agent-architecture | [Link](https://arxiv.org/abs/2611.17797) | — |
+| **P2 · Relevant** | **Spatial Foundry: A Multimodal Dataset for Spatial Intelligence** | arXiv 2026 | physical_ai_spatial_dataset;world_model_data;3d_scene_representation | [Link](https://arxiv.org/abs/2611.17318) | — |
 | **P1 · Watch** | **XBot-Omni: An Omni-Modal Model for Embodied Understanding and Interaction** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.17160) | — |
 | **P2 · Relevant** | **Predicting Ethanol Drinking Status from Nonhuman Primate Liver Histology: A Proof of Concept for Parameter-efficient Fine-tuning in Few-Shot Vision-Language Modeling** | arXiv 2026 | multimodal PEFT | [Link](https://arxiv.org/abs/2611.17105) | — |
 | **P2 · Relevant** | **TuMAP: A Dual-View, Morphotype-Aware Pathomics Pipeline for Quantifying Renal Tubular Remodeling** | arXiv 2026 | foundation-model pathology pipeline | [Link](https://arxiv.org/abs/2611.17104) | — |
@@ -176,6 +368,7 @@
 | **P2 · Relevant** | **AgriSense: Vision-Language Decision Support and Robotic Intervention in a Virtual Greenhouse Copy title** | arXiv 2026 | Physical AI; VLA decision support | [Link](https://arxiv.org/abs/2611.16752) | — |
 | **P2 · Relevant** | **Scale-Induced Semantic Shift in Visual Prompt Injection Against VLMs and Web Agents** | arXiv 2026 | VLM and web-agent runtime security | [Link](https://arxiv.org/abs/2611.16744) | — |
 | **P2 · Relevant** | **From Foundation VLM to Versatile Driving VLM: A Triplet Incremental Training Approach** | arXiv 2026 | Physical AI; driving VLM | [Link](https://arxiv.org/abs/2611.16727) | — |
+| **P2 · Relevant** | **MusicRWKV: A Multimodal RWKV Framework for Music Representation Learning** | Fresh / preprint | multimodal music representation; long-sequence modeling; sequence compression; RWKV; efficient reasoning/retrieval | [Link](https://arxiv.org/abs/2611.16718) | [Repo](https://github.com/tanjiarui/music-rwkv) |
 | **P2 · Relevant** | **STVLA: Spatial-aware and Temporal-memory forVision-Language-Action Models** | arXiv 2026 | VLA/WAM; temporal memory | [Link](https://arxiv.org/abs/2611.16589) | — |
 | **P2 · Relevant** | **Pl@ntNet machine-to-machine identification service with Pl@ntNet API: enabling automated biodiversity monitoring through large-scale plant identification** | arXiv 2026 | Production multimodal AI service | [Link](https://arxiv.org/abs/2611.16538) | — |
 | **P2 · Relevant** | **I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History** | arXiv 2026 | Physical AI; VLM intent prediction | [Link](https://arxiv.org/abs/2611.16419) | — |
@@ -192,6 +385,7 @@
 | **P1 · Watch** | **Dynamic Block-Online Streaming ASR for Low-Resource Agglutinative Code-Switching Speech with Morphology-Aware Evaluation** | arXiv 2026 | LLM / multimodal serving | [Link](https://arxiv.org/abs/2611.15691) | — |
 | **P2 · Relevant** | **Data-Free Metrics Don't Work: The Missing Invariance Under Functionally Preserving Reparameterisations** | arXiv 2026 | LLM / multimodal serving | [Link](https://arxiv.org/abs/2611.15621) | — |
 | **P0 · Strong** | **TraceKV: Policy-Preserving Low-Rank KV Cache Compression for Reasoning Vision-Language Models** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2611.15569) | [Repo](https://github.com/AK-DREAM/TraceKV) |
+| **P2 · Relevant** | **Observations Drift, Structures Remain: Structural Pretraining with Time Alignment for Electromagnetic Signals** | arXiv 2026 | self-supervised electromagnetic signal models | [Link](https://arxiv.org/abs/2611.15566) | — |
 | **P1 · Watch** | **LLMRunner: Closed Workload Model Performance Testing Framework for LLM Servings** | arXiv 2026 | LLM / multimodal serving | [Link](https://arxiv.org/abs/2611.15372) | — |
 | **P2 · Relevant** | **VTG-RAG: Long-Video Reasoning via Query-Adaptive Coarse-to-Fine Sampling and Temporal Graph Retrieval** | arXiv 2026 | long_video_multimodal_retrieval | [Link](https://arxiv.org/abs/2611.18746) | — |
 | **P2 · Relevant** | **Towards Robust Vision-Language Reasoning: A Multi-Stage Optimization Pipeline with Masked Diffusion Model** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15238) | — |
@@ -261,12 +455,13 @@
 | **P2 · Relevant** | **Simple Test-Time Refinement for Plot-to-Code Generation via Visual-Code Diagnostics** | arXiv 2026 | mllm_test_time_refinement | [Link](https://arxiv.org/abs/2611.10840) | — |
 | **P2 · Relevant** | **Selective Cooperative Perception via Blind Spot Reasoning and Agentic Dialogue with Vision-Language Models** | arXiv 2026 | multimodal_cooperative_perception | [Link](https://arxiv.org/abs/2611.10819) | — |
 | **P2 · Relevant** | **BlenderFORGE: Framework for Optimizing Reactive 3D-Graphics Editing Ability of MLLMs** | arXiv 2026 | mllm_3d_scene_editing_agent | [Link](https://arxiv.org/abs/2611.10768) | — |
-| **P0 · Strong** | **RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating** | arXiv 2026 | production_vlm_cascade_selective_routing | [Link](https://arxiv.org/abs/2611.10746) | — |
 | **P1 · Watch** | **Locating and Repairing Domain Shift in VLM Trajectory Planning** | arXiv 2026 | Physical AI / VLM trajectory-planning adaptation efficiency | [Link](https://arxiv.org/abs/2611.10720) | — |
 | **P1 · Watch** | **MMGraph-Agent: Agentic Multimodal RAG via Cache-Inspired Multimodal Knowledge HyperGraphs** | arXiv 2026 | multimodal_rag_memory_efficiency | [Link](https://arxiv.org/abs/2611.10657) | — |
+| **P2 · Relevant** | **VisProve: Learning Typed Visual Provenance for Scientific Document Question Answering** | arXiv 2026 | visual provenance for scientific QA | [Link](https://arxiv.org/abs/2611.10642) | — |
 | **P0 · Strong** | **Reason First, Retrieve What Matters: Hypothesis-Guided Keyframe Selection for Long Video Understanding** | arXiv 2026 | long_video_mllm_keyframe_selection | [Link](https://arxiv.org/abs/2611.10609) | — |
 | **P2 · Relevant** | **An LLM-Orchestrated Multi-Modal Chatbot for Tomato Disease Consultant** | arXiv 2026 | edge multimodal LLM application and offline deployment | [Link](https://arxiv.org/abs/2611.10608) | — |
 | **P2 · Relevant** | **EgoVeil: Personalized Privacy Reasoning for Egocentric Video** | arXiv 2026 | Physical-AI egocentric video assistance | [Link](https://arxiv.org/abs/2611.10578) | — |
+| **P2 · Relevant** | **PrivMark: Pixel-Space Steering against Privacy Leakage in Vision-Language Models** | arXiv 2026 | VLM privacy protection | [Link](https://arxiv.org/abs/2611.10528) | — |
 | **P2 · Relevant** | **Bayesian Low-Rank Posteriors for Scalable Membership Inference** | arXiv 2026 | efficient_vlm_privacy_auditing | [Link](https://arxiv.org/abs/2611.10455) | — |
 | **P1 · Watch** | **Spatial Representation Distillation and Knowledge Routing for Vision-Language-Action Models** | arXiv 2026 | Physical AI / parameter-efficient VLA spatial adaptation and token routing | [Link](https://arxiv.org/abs/2611.10443) | — |
 | **P1 · Watch** | **PhysDNet: Physics-Driven Gradient Amplification for Real-Time Image Dehazing** | arXiv 2026 | edge_vision_npu_efficiency | [Link](https://arxiv.org/abs/2611.10376) | — |
@@ -285,6 +480,7 @@
 | **P0 · Strong** | **DataHelix: A CPU-GPU Co-Scheduling Data Plane for Multimodal Model Training** | arXiv 2026 | multimodal_distributed_training_data_plane | [Link](https://arxiv.org/abs/2611.09411) | — |
 | **P2 · Relevant** | **SPSC: Zero-Shot Cross-Subject EEG-to-Image Reconstruction via Semantic Preservation and Subspace Calibration** | arXiv 2026 | multimodal/MLLM serving | [Link](https://arxiv.org/abs/2611.09380) | — |
 | **P2 · Relevant** | **HiMEM: Hippocampus-Inspired Memory Consolidation, Pruning, and Composition for Vision-Language-Action Models in 3D Scenes** | arXiv 2026 | physical_ai_vla_memory_management | [Link](https://arxiv.org/abs/2611.09355) | — |
+| **P2 · Relevant** | **AUTEUR: Acoustic Plan Learning for Red-Teaming Text-to-Audio Models** | arXiv 2026 | text-to-audio model red-teaming | [Link](https://arxiv.org/abs/2611.09351) | — |
 | **P2 · Relevant** | **ABHBench: Evaluating Moral Decision-Making of Foundation Models from an Agentic Perspective** | arXiv 2026 | agentic_multimodal_evaluation | [Link](https://arxiv.org/abs/2611.09326) | — |
 | **P2 · Relevant** | **HMMF-Net: A Lightweight Hierarchical Multi-Frame Multimodal Fusion Network for Accurate Fish Feeding Intensity Assessment** | arXiv 2026 | edge_multimodal_model_efficiency | [Link](https://arxiv.org/abs/2611.09224) | — |
 | **P1 · Watch** | **Learning When to Think: Dual-Reference Offline Optimization for Adaptive VLM Reasoning** | arXiv 2026 | efficient_multimodal_reasoning | [Link](https://arxiv.org/abs/2611.09154) | — |
@@ -295,6 +491,7 @@
 | **P2 · Relevant** | **Grounding-Aware Judge Reward Reinforcement Learning for Out-of-Domain Face Anti-Spoofing** | arXiv 2026 | multimodal_post_training_domain_generalization | [Link](https://arxiv.org/abs/2611.09047) | — |
 | **P2 · Relevant** | **DobotTrack: Target-Grounded Vision-Language-Action Learning for Embodied Person Tracking** | arXiv 2026 | physical_ai_vla_tracking_and_memory | [Link](https://arxiv.org/abs/2611.09041) | — |
 | **P2 · Relevant** | **UniMore: Fine-Grained Supervision for Unified Understanding and Generation** | arXiv 2026 | unified_multimodal_post_training | [Link](https://arxiv.org/abs/2611.08996) | — |
+| **P2 · Relevant** | **Glyph: An Interpretability Engine for AI-Driven Scientific Discovery from Clinical Data** | arXiv 2026 | foundation_model_interpretability_adjacent | [Link](https://arxiv.org/abs/2611.08922) | — |
 | **P2 · Relevant** | **HomeLoop: A Simulation Framework and Benchmark for Robot-IoT Coordination in Everyday Domestic Assistance and Safety** | arXiv 2026 | physical_ai_runtime_infrastructure_benchmark | [Link](https://arxiv.org/abs/2611.08914) | — |
 | **P2 · Relevant** | **Localizing and Editing the Goal Representation of a Vision-Language-Action Model** | arXiv 2026 | physical_ai_vla_runtime_monitoring | [Link](https://arxiv.org/abs/2611.08895) | — |
 | **P1 · Watch** | **GeoJeV: Unified Spatial Probability for Training-Free Efficient Evidence Acquisition in Ultra-High-Resolution Remote Sensing** | arXiv 2026 | multimodal_evidence_acquisition | [Link](https://arxiv.org/abs/2611.08879) | — |
@@ -329,6 +526,7 @@
 | **P0 · Strong** | **Where Is VLA Inference Time Spent? Bottlenecks and Optimization Interactions Across GPUs** | arXiv 2026 | llm_serving;quant;sparse;multimodal;physical | [Link](https://arxiv.org/abs/2611.06710) | — |
 | **P0 · Strong** | **CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation** | arXiv 2026 | llm_serving;kv | [Link](https://arxiv.org/abs/2611.06501) | — |
 | **P2 · Relevant** | **$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.06447) | — |
+| **P1 · Watch** | **SnakeTranslate: Weakly Supervised Policy Learning from Offline Parallel Text for Simultaneous Translation** | arXiv 2026 | llm_serving;kv_cache_long_context;streaming_inference;multimodal_mllm | [Link](https://arxiv.org/abs/2611.28055) | — |
 | **P2 · Relevant** | **MonoLaDN: Language-Guided DeNoising for Monocular 3D Object Detection** | arXiv 2026 | llm_serving;multimodal | [Link](https://arxiv.org/abs/2611.06282) | — |
 | **P1 · Watch** | **Can Astra Solve RoboMME without Breaking the Bank?** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.06184) | — |
 | **P1 · Watch** | **EarthJev: Efficient Visual Evidence Acquisition and Decision for UHR Remote Sensing Understanding** | arXiv 2026 | MLLM inference / visual evidence acquisition for high-resolution remote sensing | [Link](https://arxiv.org/abs/2611.10005) | — |
@@ -359,6 +557,7 @@
 | **P0 · Strong** | **SPOD: Recovering Suppressed Temporal Evidence in Video-LLMs via Single-Pass Orthogonal Decomposition** | arXiv 2026 | multimodal_serving | [Link](https://arxiv.org/abs/2611.04728) | — |
 | **P2 · Relevant** | **Token Importance-Aware Semantic Communication Enabled Robust Video Transmission** | arXiv 2026 | Token-aware semantic video communication | [Link](https://arxiv.org/abs/2611.12928) | — |
 | **P0 · Strong** | **BtsPruner: Role-Aware Visual Token Pruning for Large Vision-Language Models** | arXiv 2026 | multimodal_serving | [Link](https://arxiv.org/abs/2611.04537) | — |
+| **P2 · Relevant** | **Hybrid Particle-Voxel Dynamics for Multimodal 3D World Simulation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04492) | — |
 | **P0 · Strong** | **ReListen: Training-Free Evidence Localization in Hour-Long Audio with Frozen Audio Language Models** | arXiv 2026 | multimodal_serving | [Link](https://arxiv.org/abs/2611.04480) | — |
 | **P2 · Relevant** | **Entropy-Gated Dynamic Rectification for Object Hallucination in Large Vision-Language Models** | arXiv 2026 | multimodal_serving | [Link](https://arxiv.org/abs/2611.04438) | — |
 | **P2 · Relevant** | **Sketchpad: certified exact arithmetic with a small vision-language model** | arXiv 2026 | efficient_reasoning_agent | [Link](https://arxiv.org/abs/2611.04434) | — |
@@ -435,7 +634,6 @@
 | **P0 · Strong** | **Hybrid Computer Use: A Unified Programmatic, Semantic, and Visual Interface for General Agents** | arXiv 2026 | efficient reasoning/agent systems; multimodal agents | [Link](https://arxiv.org/abs/2610.41432) | — |
 | **P0 · Strong** | **SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models** | arXiv | VLA quantization / Physical AI serving | [Link](https://arxiv.org/abs/2610.41408) | — |
 | **P1 · Watch** | **Parse Before You Execute: Efficient Spatial Reasoning with Executable Primitives** | arXiv | efficient VLM spatial reasoning / agent tools | [Link](https://arxiv.org/abs/2610.41389) | — |
-| **P1 · Watch** | **Queryable Gaussian View Index: Text Retrieval and Selective Camera Localization** | arXiv 2026 | 3D scene systems; efficient perception; Physical AI | [Link](https://arxiv.org/abs/2610.41373) | — |
 | **P2 · Relevant** | **CalibSwitch: Observation-Driven Camera-LiDAR Extrinsic Recovery and Selective Maintenance for Multimodal Perception** | arXiv 2026 | edge/cloud/heterogeneous AI; multimodal systems | [Link](https://arxiv.org/abs/2610.41352) | — |
 | **P1 · Watch** | **Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation** | arXiv 2026 | efficient reasoning/agent systems; VLA/WAM/Physical AI | [Link](https://arxiv.org/abs/2610.41320) | — |
 | **P1 · Watch** | **Hawkeye: Reading Illegible Text with Vision Language Models** | arXiv 2026 | multimodal/MLLM serving; edge AI | [Link](https://arxiv.org/abs/2610.41254) | — |
@@ -451,91 +649,10 @@
 | **P2 · Relevant** | **VeriCUA: Verification as Agentic Exploration for Computer-Using Agents** | arXiv 2026 | multimodal,agent | [Link](https://arxiv.org/abs/2610.40578) | — |
 | **P2 · Relevant** | **Gym-Anything for Robotics: Scaling physical simulations with digital agents** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.40565) | — |
 | **P2 · Relevant** | **BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.40532) | — |
-| **P2 · Relevant** | **Improving Fine-Grained Manipulation through Demonstration Expansion and Execution Design** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.40430) | — |
-| **P1 · Watch** | **HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.40373) | — |
-| **P0 · Strong** | **PathoJev: Efficient Pathology Decisions from Shared Visual Context** | arXiv | multimodal inference / shared visual context | [Link](https://arxiv.org/abs/2610.40752) | — |
-| **P2 · Relevant** | **TaskFrame: Connecting Task-Level Planning with Frame-Level Control for Game Agents** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2610.40276) | — |
-| **P2 · Relevant** | **ScienceJudge: Pattern Perturbation Augmentation for Sentence-Level Scientific Claim Verification** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40238) | — |
-| **P2 · Relevant** | **Apriel Voice 27B Preview: An Open Model for Speech, Reasoning, and Tool Use** | arXiv 2026 | multimodal/MLLM serving; efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2610.40738) | — |
-| **P1 · Watch** | **SelfThinker: Self-Evolving Reasoning via Reliability-Verified Intrinsic Visual Thoughts** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.40115) | — |
-| **P1 · Watch** | **How Far Are We From On-Device VLM Inference? A Measurement Study on Edge NPUs** | arXiv 2026 | llm_serving,attn,multimodal,edge | [Link](https://arxiv.org/abs/2610.40039) | — |
-| **P1 · Watch** | **RoboSeed: Multidimensional Evaluation of Vision-Language-Action and World-Action Models: Capability, Resource Affordability, and Research Evidence** | arXiv 2026 | llm_serving,multimodal,physical,edge | [Link](https://arxiv.org/abs/2610.40026) | — |
-| **P2 · Relevant** | **LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2610.40016) | — |
-| **P2 · Relevant** | **Greenscapes: Optimized Vegetation Configurations in Cities** | arXiv 2026 | multimodal generation; 3D scene generation | [Link](https://arxiv.org/abs/2610.40007) | — |
-| **P2 · Relevant** | **How Much Should a VLA Trust Its Reasoning? Step-Level Guidance as a Measured Action-Value Function** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.40002) | — |
-| **P2 · Relevant** | **Quantum-Inspired Convolutional Networks for High-Resolution Pseudo-Label Generation from Multimodal Earth Observation Data** | arXiv 2026 | edge | [Link](https://arxiv.org/abs/2610.39773) | — |
-| **P0 · Strong** | **Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2610.39562) | — |
-| **P2 · Relevant** | **From Reasoning to Action: Consequence-Grounded Alignment for Vision-Language-Action Models** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2610.39543) | — |
-| **P2 · Relevant** | **PRIME W0: Physical Priors from World Models for Embodied Manipulation** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2610.39528) | — |
-| **P2 · Relevant** | **Calibrating Attention-Based Token Pruning for Efficient Multi-Image Synthesis in UMMs** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39467) | — |
-| **P2 · Relevant** | **Integrating Heterogeneous Echocardiography AI Outputs in Language Space: Learnable Late Fusion with a Supervised LLM** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39464) | — |
-| **P1 · Watch** | **Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning** | arXiv 2026 | llm_serving,multimodal,gen,physical | [Link](https://arxiv.org/abs/2610.39451) | — |
-| **P2 · Relevant** | **Ask to Evolve: A Unified Harness for Lifelong Embodied Navigation with Hybrid Action Space and Persistent Memory** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.39446) | — |
-| **P2 · Relevant** | **PathCowork: Learning from real-world pathology practice to build AI copilots** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39441) | — |
-| **P1 · Watch** | **Decoding Geometry, Not Tokens: Efficient VLMs for Robot Affordance and Trajectory Prediction** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2610.39416) | — |
-| **P0 · Strong** | **OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation** | arXiv 2026 | Onboard VLA / aerial Physical AI | [Link](https://arxiv.org/abs/2610.39287) | — |
-| **P2 · Relevant** | **Online Dense Reinforcement Learning with Planning-Grounding Agent for UI Navigation on Live IOS Apps** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39264) | — |
-| **P2 · Relevant** | **Leaving, Staying, or Living There? Duration Commonsense Reasoning with Human-LLM Co-annotations** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38755) | — |
-| **P0 · Strong** | **Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models** | arXiv 2026 | VLA quantization / mixed precision | [Link](https://arxiv.org/abs/2610.38661) | — |
-| **P2 · Relevant** | **Automatic Iconographic Annotation of Medieval Illuminations: Comparing Generative Vision-Language Models and Supervised Discriminative Classifiers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38462) | — |
-| **P2 · Relevant** | **What Should a Navigator Remember? Spatiotemporal Memory for Zero-Shot Vision-Language Navigation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38318) | — |
-| **P0 · Strong** | **Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38303) | — |
-| **P2 · Relevant** | **MATCH: Execution-Aware Hierarchical Reinforcement Learning for Vision-and-Language Navigation in Continuous Environment** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38248) | — |
-| **P2 · Relevant** | **Complementing Text Based Moderation with Multimodal Grounding: Detecting Fraudulent Inducement Behaviors on Short Video Platforms** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38185) | — |
-| **P1 · Watch** | **Can Discrete Tokens Serve as Semantically Lossless Representations of Visual Signals?** | arXiv 2026 | multimodal_visual_quantization | [Link](https://arxiv.org/abs/2610.37662) | — |
-| **P1 · Watch** | **Gym-Anything-RT: Scaling Real-Time Environments for Vision-Language Agents** | arXiv 2026 | multimodal,agent | [Link](https://arxiv.org/abs/2610.37567) | — |
-| **P2 · Relevant** | **When Visual Evidence Is Insufficient: How Instructions, Post-Training, and Internal Activations Shape Refusal in Multimodal Language Models** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2610.37430) | — |
-| **P2 · Relevant** | **PDRVLA: A Vision-Language-Action Model with Physical Dynamics Representations** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37381) | — |
-| **P2 · Relevant** | **VLA-Stem: A Lightweight Safety Mechanism for Vision-Language-Action Models via Reinforcement Learning** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37378) | — |
-| **P1 · Watch** | **EmbeddingGemma 2: Unified and Efficient Multimodal Representations** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37364) | — |
-| **P2 · Relevant** | **TimeLineXR: An Interactive Exploration of Time in Vision-Language Models** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37349) | — |
-| **P2 · Relevant** | **CodeCap-Bench: Can Code Serve as a Good Video Caption?** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2610.37341) | — |
-| **P2 · Relevant** | **Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37330) | — |
-| **P1 · Watch** | **Vision-Language-Action or World-Action? Just Action Models** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37219) | — |
-| **P2 · Relevant** | **Zhengrong-Spatial-Aware 1.0: Advancing 3D Multimodal Intelligence** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37216) | — |
-| **P2 · Relevant** | **Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37215) | — |
-| **P1 · Watch** | **GAWM: A Compact Latent World-Action Model for Multi-Task Robot Manipulation** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37091) | — |
-| **P2 · Relevant** | **PailitaoMMSearch2.0 Technical Report: Scaling Generative Retrieval to Unified End-to-End Multimodal Search** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.36958) | — |
-| **P2 · Relevant** | **DocXEval: A Systematic Evaluation of Explainability in Multimodal Document Understanding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.36929) | — |
-| **P2 · Relevant** | **Developing a Speech Language Model for Basque** | arXiv 2026 | speech-llm-serving | [Link](https://arxiv.org/abs/2610.36911) | — |
-| **P2 · Relevant** | **OmniGlimpse: Asymmetric Identity Memory for Online Multi-View Tracking** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36785) | — |
-| **P2 · Relevant** | **Efficient Remote Sensing Image-Text Retrieval via Interaction-Free Recall and Text-Guided Reranking** | arXiv | multimodal_retrieval | [Link](https://arxiv.org/abs/2610.36756) | — |
-| **P0 · Strong** | **Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs** | arXiv 2026 | sparse,multimodal | [Link](https://arxiv.org/abs/2610.36671) | — |
-| **P2 · Relevant** | **ARISE: Authentic Reference-Informed Stability Enhancement for Continual Multimodal Forgery Detection** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2610.36509) | — |
-| **P2 · Relevant** | **SpecLST: Spectral-Enhanced Long-Short Term Spatio-Temporal Multimodal Modeling for Traffic Forecasting** | arXiv 2026 | efficient-long-context-moe | [Link](https://arxiv.org/abs/2610.36393) | — |
-| **P2 · Relevant** | **Evaluating Federated Vision-Language and Vision-Only Models for Privacy-Aware Breast Cancer Imaging** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2610.36379) | — |
-| **P2 · Relevant** | **Diagnosing and Correcting Bias in MLLM for Long Video Understanding** | arXiv 2026 | multimodal/MLLM serving | [Link](https://arxiv.org/abs/2610.36210) | — |
-| **P2 · Relevant** | **MedVTok: A General-Purpose Medical Visual Tokenizer** | arXiv 2026 | multimodal-tokenization | [Link](https://arxiv.org/abs/2610.35842) | — |
-| **P2 · Relevant** | **Profiling a Frontier Agent with EBench: From Direct Control to Harness with Policy** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35832) | — |
-| **P2 · Relevant** | **Pretraining Knows What, Simulation Teaches How: Compositional Generalization for Agentic Robotics** | arXiv 2026 | simulation_to_robotics | [Link](https://arxiv.org/abs/2610.35817) | — |
-| **P1 · Watch** | **OmniBrain-0: A Unified Agentic Model for Embodied Intelligence** | arXiv 2026 | VLA/WAM/Physical AI serving;efficient agents | [Link](https://arxiv.org/abs/2610.36013) | — |
-| **P2 · Relevant** | **Quantifying the failure of symmetry learning in linear diffusion models due to initialization and finite-sample effects** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.35720) | — |
-| **P2 · Relevant** | **From Self-Confidence to Statistical Accuracy: Scaling Human-in-the-Loop Evaluation with Direct and LLM-Assisted Auditing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35698) | — |
-| **P2 · Relevant** | **Robot-Aligned 3D Gaussian Splatting for Precise Reaching with Wrist-Camera VLA Policies** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35626) | — |
-| **P1 · Watch** | **Context-Aware Generation and Modulation of Expressive Motion Behavior using Multimodal Foundation Models** | arXiv 2026 | physical-ai-motion-generation-distillation | [Link](https://arxiv.org/abs/2610.35615) | — |
-| **P0 · Strong** | **TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35489) | — |
-| **P0 · Strong** | **Shared Context, Separate Engines: Streaming Vision--Language Inference on Edge SoCs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35309) | — |
-| **P2 · Relevant** | **AgenticCity-Bench: Longitudinal Multimodal Observations of Urban Dynamics with Agentic Reasoning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35293) | — |
-| **P2 · Relevant** | **Beyond Vision-Language Models: Visual-Semantic Affect Graphs for Emotion Recognition in Artworks** | arXiv 2026 | multimodal_vlm_graph_reasoning | [Link](https://arxiv.org/abs/2610.35244) | — |
-| **P2 · Relevant** | **MemVLN: Streaming Episodic Memory for Vision-Language Navigation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.35066) | — |
-| **P2 · Relevant** | **JevVLA: Jev-Inspired Energy-Based Adaptation for Vision-Language-Action Policies** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.35010) | — |
-| **P1 · Watch** | **GUIFlow: Temporal Redundancy-Aware Incremental Inference for GUI Agents** | arXiv 2026 | kv,spec,multimodal | [Link](https://arxiv.org/abs/2610.34959) | — |
-| **P2 · Relevant** | **PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.34921) | — |
-| **P2 · Relevant** | **Benchmarking Obstacle-Conditioned Safety in Household Robot Navigation** | arXiv 2026 | VLA/Physical AI evaluation | [Link](https://arxiv.org/abs/2610.34674) | — |
-| **P2 · Relevant** | **RobotAgentBench: Towards Open-world Robot Autonomy** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2610.34649) | — |
-| **P1 · Watch** | **Cross-Modal Data Co-Locality for Heterogeneous Storage Systems** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2610.34595) | — |
-| **P1 · Watch** | **VTC-AUDIT: An Interventional Reliability Audit for Visual-Token Compression under Paired Image Shifts** | arXiv 2026 | quant,sparse,multimodal | [Link](https://arxiv.org/abs/2610.34545) | — |
-| **P0 · Strong** | **TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning** | arXiv 2026 | llm_serving,sparse,multimodal,physical | [Link](https://arxiv.org/abs/2610.34519) | — |
-| **P2 · Relevant** | **MulFCoder: Framework-conditioned Multi-agent for MLLM-based Multi-framework Front-end Code Generation** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.34418) | — |
-| **P2 · Relevant** | **RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions** | arXiv 2026 | multimodal,gen,physical,edge | [Link](https://arxiv.org/abs/2610.34356) | — |
-| **P2 · Relevant** | **Variational Cognitive Memory Abstraction for Long-Horizon Vision-Language-Action Models** | arXiv 2026 | Physical AI | [Link](https://arxiv.org/abs/2610.34251) | — |
-| **P2 · Relevant** | **MIS-VQA: An Annotation-Driven Surgical Vision-Language Dataset for Complex Surgical Understanding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.34210) | — |
-| **P2 · Relevant** | **RoboDuo: Attempt, Check and Atomic Recovery through Code for Vision-Language-Action Models** | arXiv 2026 | Physical AI | [Link](https://arxiv.org/abs/2610.34108) | — |
 | **P2 · Relevant** | **ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain** | Fresh / preprint | VLA/WAM and Physical AI | [Link](https://arxiv.org/abs/2611.26414) | — |
 | **P2 · Relevant** | **Zero-Gated Cross-Attention** | arXiv | multimodal_adapters | [Link](https://arxiv.org/abs/2611.01116) | — |
 | **P2 · Relevant** | **WM^MLLM: Turning MLLMs into World Models** | arXiv 2026 | Multimodal world models and persistent generation state | [Link](https://arxiv.org/abs/2611.24193) | — |
 | **P2 · Relevant** | **What Makes Good Datasets for Intelligent Multi-Modal Sensing-Communication Integration?** | arXiv 2026 | Multimodal sensing-communication dataset quality and model utility | [Link](https://arxiv.org/abs/2611.19206) | — |
-| **P1 · Watch** | **Verify2Act: Critic-Guided Latent World Models for Verifying Language-Conditioned Manipulation Plans** | arXiv 2026 | Physical AI VLA world-model verification | [Link](https://arxiv.org/abs/2611.25243) | — |
 | **P2 · Relevant** | **UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation** | arXiv | multimodal generation; hybrid attention; low-priority architecture work | [Link](https://arxiv.org/abs/2611.16517) | — |
 | **P2 · Relevant** | **Towards Reliable VLM Judges: State-Conditional Invariance and Presentation-Aware Diagnostics** | arXiv 2026 | VLM judge reliability for embodied tasks | [Link](https://arxiv.org/abs/2611.13596) | — |
 | **P2 · Relevant** | **Towards Pose-Robust Few-Shot Vision-Language-Action Models** | arXiv 2026 | VLA robustness and deployment | [Link](https://arxiv.org/abs/2611.24360) | — |
@@ -545,33 +662,36 @@
 | **P2 · Relevant** | **Sage S2.1 Flash Technical Report** | Fresh / preprint | MoE model report; multimodal and agent-system context | [Link](https://arxiv.org/abs/2611.21072) | — |
 | **P0 · Strong** | **Rollplex: Cross-Phase GPU Spatial Sharing for Vision Language Model Post-Training** | Fresh / preprint | VLM post-training / GPU spatial sharing / RL runtime | [Link](https://arxiv.org/abs/2608.14498) | — |
 | **P0 · Strong** | **Role-Conditioned Sub-Token Routing for Efficient Vision-Language-Action Policies** | Fresh / preprint | VLA efficiency / KV compression / sub-token routing | [Link](https://arxiv.org/abs/2608.18410) | — |
+| **P2 · Relevant** | **RoboProbe: Benchmarking Physical Plausibility of Robot World Models** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.32152) | — |
+| **P0 · Strong** | **RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating** | arXiv 2026 | production_vlm_cascade_selective_routing | [Link](https://arxiv.org/abs/2611.10746) | — |
 | **P0 · Strong** | **Reflex: Enabling Fast and Predictive Vision-Language-Action Models for Reaction-Critical Manipulation** | Fresh / preprint | fast VLA runtime / reaction-critical manipulation | [Link](https://arxiv.org/abs/2608.14379) | — |
+| **P2 · Relevant** | **OmniAct: One Policy, One Million Embodiments** | arXiv 2026 | Cross-embodiment flow-matching robot foundation policy | [Link](https://arxiv.org/abs/2611.33158) | — |
 | **P0 · Strong** | **OCRia-1 Technical Report** | arXiv 2026 | Document VLM / efficient multimodal inference | [Link](https://arxiv.org/abs/2611.00092) | — |
+| **P0 · Strong** | **Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation** | Fresh / preprint | video/image generation acceleration; multimodal/MLLM serving; efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2611.31358) | — |
 | **P0 · Strong** | **NebulaVLA: A Dual-Frequency Vision-Language-Action Model With Guide Action for Robotic Manipulation** | Fresh / preprint | VLA efficient inference | [Link](https://arxiv.org/abs/2608.16503) | — |
 | **P2 · Relevant** | **NatureFusion: Rethinking Infrared and Visible Image Fusion as Natural Complementary Enhancement** | Fresh / preprint | video and image generation acceleration | [Link](https://arxiv.org/abs/2611.01607) | — |
-| **P2 · Relevant** | **MV-JEPA: Post-Training Video Encoders for Cross-View Understanding** | arXiv 2026 | multimodal_video_representation | [Link](https://arxiv.org/abs/2611.25172) | — |
 | **P2 · Relevant** | **MotoVerse: A Benchmark for Predictive Perception of Motorized Two-Wheelers in Dense Unstructured Traffic** | arXiv 26 | predictive perception for two-wheelers | [Link](https://arxiv.org/abs/2611.06007) | — |
 | **P2 · Relevant** | **Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies** | arXiv 2026 | vla_action_head_flow_matching_training | [Link](https://arxiv.org/abs/2611.27171) | — |
-| **P2 · Relevant** | **Hybrid Particle-Voxel Dynamics for Multimodal 3D World Simulation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04492) | — |
 | **P2 · Relevant** | **Hy ASR 3.0 Technical Report** | Fresh / preprint | multimodal and MLLM serving; LLM-based speech recognition | [Link](https://arxiv.org/abs/2611.14908) | — |
 | **P0 · Strong** | **GVT3D: Gesture-Vision-Text Token Enrichment for 3D Embodied Reference Understanding** | arXiv 2026 | Physical-AI multimodal perception / point-cloud foveation and compute reduction | [Link](https://arxiv.org/abs/2611.04422) | — |
+| **P2 · Relevant** | **Grounded in Contact: Reducing Floating and Interpenetration Artifacts with Multimodal Skill-Effect Models** | arXiv 2026 | physical_ai_action_effect_model;multimodal_manipulation;flow_matching | [Link](https://arxiv.org/abs/2611.29662) | — |
+| **P2 · Relevant** | **Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation** | arXiv 2026 | physical_ai_reward_model | [Link](https://arxiv.org/abs/2611.24926) | — |
 | **P2 · Relevant** | **From Single-Shot QA to Continuous Perception: Revisiting the Energy Composition and Optimization Boundary of Edge VLMs** | arXiv 2026 | Edge VLM energy profiling | [Link](https://arxiv.org/abs/2611.00036) | — |
 | **P2 · Relevant** | **Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning** | arXiv 2026 | Diffusion-transformer flow policies for continuous robotic control | [Link](https://arxiv.org/abs/2611.19825) | — |
-| **P2 · Relevant** | **Fly as Instructed: Refining World-Action Policies for UAV Vision-Language Navigation** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2611.22883) | — |
 | **P2 · Relevant** | **FlowBench: Counterfactual Imagination Training for Spatial Intelligence** | arXiv 2026 | Physical-AI world model / VLM training data and evaluation | [Link](https://arxiv.org/abs/2611.03937) | — |
 | **P0 · Strong** | **FlashDrive: Flash Vision-Language-Action Inference for Autonomous Driving** | Fresh / preprint | full-stack VLA inference acceleration | [Link](https://arxiv.org/abs/2608.12932) | — |
 | **P2 · Relevant** | **Explicitly capturing demonstrator multi-modality for distillation into diffusion policies** | arXiv 2026 | Physical AI / diffusion-policy multimodal action distillation | [Link](https://arxiv.org/abs/2611.10949) | — |
+| **P1 · Watch** | **EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data** | arXiv 2026 | embodied-AI multimodal analytics runtime | [Link](https://arxiv.org/abs/2611.33765) | — |
 | **P2 · Relevant** | **EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming** | arXiv 26 | Physical AI / cross-embodiment manipulation / multimodal policy training | [Link](https://arxiv.org/abs/2611.16728) | — |
-| **P2 · Relevant** | **Ego4Gen: Generating Geometry-Grounded Motion Tokens as a World-Action Interface** | arXiv 2026 | geometry-grounded motion tokens for robot world-action models | [Link](https://arxiv.org/abs/2611.27513) | — |
 | **P0 · Strong** | **EcoVLA: Energy-Efficient Device-Edge Co-Inference for Vision-Language-Action Models under Real-Time Constraints** | Fresh / preprint | VLA device-edge co-inference / energy-aware runtime | [Link](https://arxiv.org/abs/2608.15502) | — |
 | **P2 · Relevant** | **ECGJev: Question-Conditioned Option Scoring for 12-Lead ECG Interpretation** | Fresh / preprint | ECG multimodal decision decoding / compact signal-token representation | [Link](https://arxiv.org/abs/2611.02041) | — |
-| **P2 · Relevant** | **D\'ecoupage: Directorial Audio-Visual Control for Long Multi-Shot Video Generation** | arXiv 2026 | long_form_audio_video_generation | [Link](https://arxiv.org/abs/2611.18866) | — |
-| **P2 · Relevant** | **CoachSI: Self-Improvement of Robot Policies with a Language Coach** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.25529) | — |
 | **P0 · Strong** | **CausalPrune: Counterfactual Causal Token Pruning for Efficient Large Vision-Language Models** | arXiv 2026 | Multimodal / LVLM token pruning | [Link](https://arxiv.org/abs/2611.00058) | — |
+| **P2 · Relevant** | **Can Visual World Models See Force?** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34422) | — |
+| **P1 · Watch** | **Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning** | arXiv 2026 | physical_ai_agentic_manipulation | [Link](https://arxiv.org/abs/2611.32813) | — |
 | **P2 · Relevant** | **Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience** | arXiv 2026 | robot_agent_skill_reuse_multi_embodiment | [Link](https://arxiv.org/abs/2611.26376) | — |
 | **P0 · Strong** | **Algorithm-Architecture Co-Design for Efficient VLA Inference via Speculative Inference and Verification** | Fresh / preprint | VLA speculative inference / algorithm-architecture co-design | [Link](https://arxiv.org/abs/2608.15636) | — |
 
-## 🏛️ Classical / Historical · 904 canonical
+## 🏛️ Classical / Historical · 914 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -679,6 +799,7 @@
 | **Canonical** | **CatchUp: Depth-Aware Re-Admission of Visual Tokens for Efficient Large Vision-Language Models** | arXiv | multimodal | [Link](https://arxiv.org/abs/2610.23324) | — |
 | **Canonical** | **MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models** | arXiv | multimodal,physical | [Link](https://arxiv.org/abs/2610.22951) | — |
 | **Canonical** | **MemLLM: End-to-end In-Storage Acceleration of On-device Retrieval-Augmented Generation using Precomputed KV Caches** | arXiv | kv,multimodal,edge | [Link](https://arxiv.org/abs/2610.22579) | — |
+| **Canonical** | **PathoJev: Efficient Pathology Decisions from Shared Visual Context** | arXiv | multimodal inference / shared visual context | [Link](https://arxiv.org/abs/2610.40752) | — |
 | **Canonical** | **A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model** | arXiv 2026 | VLA/WAM/Physical AI serving / adaptive early exit / flow action-head acceleration | [Link](https://arxiv.org/abs/2604.05672) | [Repo](https://github.com/ATeam-Research/A1) |
 | **Canonical** | **ACPruner: Visual Token Pruning as Biased Attention Coverage Maximization in LVLMs** | arXiv 2026 | multimodal,token_pruning | [Link](https://arxiv.org/abs/2609.34558) | — |
 | **Canonical** | **ActionCache: Training-Free Acceleration for Vision-Language-Action Models with Action Caching and Refinement** | arXiv 2026 | VLA/WAM/Physical AI serving / action cache / flow action-head acceleration | [Link](https://arxiv.org/abs/2607.06370) | — |
@@ -725,6 +846,7 @@
 | **Canonical** | **Deflating the Hessian: Rank-4 W4A4 Quantization for Multimodal Diffusion Transformers** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.11315) | — |
 | **Canonical** | **Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding** | arXiv 2026 | speculative decoding; multimodal serving | [Link](https://arxiv.org/abs/2609.26638) | — |
 | **Canonical** | **Distributed Information Bottleneck Theory for Multi-Modal Task-Aware Semantic Communication** | arXiv 2026 | multimodal serving; distributed/edge AI; compression | [Link](https://arxiv.org/abs/2510.04000) | — |
+| **Canonical** | **Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38303) | — |
 | **Canonical** | **Drift Says When, Budget Says How Much: Rate-Controlled KV Re-selection for Long-Form Multimodal Generation** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2610.31433) | — |
 | **Canonical** | **Drift-Based Policy Optimization: Native One-Step Policy Learning for Online Robot Control** | arXiv 2026 | one-step generative action inference | [Link](https://arxiv.org/abs/2604.03540) | — |
 | **Canonical** | **DriftingVLA: Native One-Step Vision-Language-Action Generation via Per-Dimension Temporal Drifting** | arXiv 2026 | VLA/WAM/Physical AI serving / action-head acceleration | [Link](https://arxiv.org/abs/2608.29749) | — |
@@ -765,6 +887,7 @@
 | **Canonical** | **From Token Importance to Conditional Removability: Rethinking Visual Token Pruning in Multimodal Large Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.26484) | — |
 | **Canonical** | **G$^2$TR: Generation-Guided Visual Token Reduction for Separate-Encoder Unified Multimodal Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.12309) | — |
 | **Canonical** | **Gaze Attention: Query-Adaptive Visual Routing for Efficient Multimodal LLMs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.13080) | — |
+| **Canonical** | **GazeVLM: Gaze-Guided Foveated Inference for Efficient Vision-Language Models** | arXiv 2026 | multimodal_vlm_inference | [Link](https://arxiv.org/abs/2509.16476) | — |
 | **Canonical** | **GeoGR: Spatial-Semantic Token Compression and Group Routing for Efficient 3D VLMs** | arXiv 2026 | multimodal_mllm_serving | [Link](https://arxiv.org/abs/2610.13035) | — |
 | **Canonical** | **GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed** | arXiv 2026 | multimodal,speculative_decoding,physical | [Link](https://arxiv.org/abs/2609.39600) | — |
 | **Canonical** | **GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents** | arXiv 2026 | efficient_agent_inference | [Link](https://arxiv.org/abs/2610.36877) | — |
@@ -798,6 +921,7 @@
 | **Canonical** | **LoC-Path: Learning to Compress for Pathology Multimodal Large Language Models** | arXiv 2026 | efficient_multimodal_model | [Link](https://arxiv.org/abs/2512.05391) | — |
 | **Canonical** | **LocalNav: Distilling Frontier VLMs and Embodied RL for On-Device Object Goal Navigation** | arXiv 2026 | Physical AI;edge inference;model compression | [Link](https://arxiv.org/abs/2606.27871) | — |
 | **Canonical** | **Look Back, Think Ahead: Visual Memory on Demand for Efficient Multimodal Reasoning** | arXiv 2026 | llm_serving,sparse,multimodal,gen | [Link](https://arxiv.org/abs/2610.12060) | — |
+| **Canonical** | **Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs** | arXiv 2026 | sparse,multimodal | [Link](https://arxiv.org/abs/2610.36671) | — |
 | **Canonical** | **LVMH: A Meta-Optimization Harness for Long-Video Agent Memory** | arXiv 2026 | multimodal agent memory serving | [Link](https://arxiv.org/abs/2610.23904) | — |
 | **Canonical** | **LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2609.15863) | — |
 | **Canonical** | **MAD-Guard: Controlled Study of Autoregressive Generation versus Direct Decision Interfaces for Closed Multimodal Forensic Tasks** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33683) | — |
@@ -830,6 +954,7 @@
 | **Canonical** | **OmniTide: Co-Designing Algorithms and Systems for Efficient On-Device Omni-LLM Streaming** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34653) | — |
 | **Canonical** | **OnceSelect: Reusable Data Selection for Efficient Multimodal Instruction Tuning** | arXiv 2026 | multimodal/MLLM serving | [Link](https://arxiv.org/abs/2605.26761) | — |
 | **Canonical** | **One Ranking, Any Budget: Matryoshka Evidence-to-Context Frame Selection for Long-Video Understanding** | arXiv 2026 | multimodal,long_context,video,acceleration | [Link](https://arxiv.org/abs/2608.05707) | — |
+| **Canonical** | **OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation** | arXiv 2026 | Onboard VLA / aerial Physical AI | [Link](https://arxiv.org/abs/2610.39287) | — |
 | **Canonical** | **OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute** | arXiv 2026 | edge,multimodal,distillation | [Link](https://arxiv.org/abs/2609.36374) | — |
 | **Canonical** | **P4Q: Co-designing Token Pruning and Quantization for Vision-Language Model Acceleration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34867) | — |
 | **Canonical** | **PACE: A Unified Condense-and-Extract Paradigm for Fast VLM Inference** | arXiv 2026 | multimodal/MLLM serving / visual token efficiency | [Link](https://arxiv.org/abs/2608.27206) | [Repo](https://github.com/jjL357/PACE) |
@@ -844,7 +969,9 @@
 | **Canonical** | **ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.17850) | — |
 | **Canonical** | **Progress Probes $P^2$: Lightweight Runtime Monitoring for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.31613) | — |
 | **Canonical** | **Quantile Head for Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34061) | — |
+| **Canonical** | **Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models** | arXiv 2026 | VLA quantization / mixed precision | [Link](https://arxiv.org/abs/2610.38661) | — |
 | **Canonical** | **RAFM-SER++: A Lightweight Multimodal Emotion Recognition Framework for Real-Time Behavioral Monitoring in Surveillance Systems** | arXiv 2026 | multimodal/MLLM serving / lightweight asymmetric fusion / real-time inference | [Link](https://arxiv.org/abs/2609.07409) | — |
+| **Canonical** | **Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference** | arXiv 2026 | llm_serving,sparse,multimodal | [Link](https://arxiv.org/abs/2610.39562) | — |
 | **Canonical** | **RankGround: Efficient High-Resolution GUI Grounding via Lightweight Reranker-Guided Crop Selection** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.18690) | — |
 | **Canonical** | **RAVEL: Asynchronous Rolling Inference for Flow-Based Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34170) | — |
 | **Canonical** | **REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models** | arXiv 2026 | llm_serving,multimodal,gen,physical | [Link](https://arxiv.org/abs/2610.12007) | — |
@@ -880,6 +1007,7 @@
 | **Canonical** | **Scout: Open-World Species Recognition on the Edge** | arXiv 2026 | edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2609.22897) | — |
 | **Canonical** | **Selection-Based Structured Reasoning: Toward Efficient Multimodal Search Agents** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2610.01892) | — |
 | **Canonical** | **ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding** | arXiv 2026 | multimodal/MLLM serving / streaming video / Physical-AI protected | [Link](https://arxiv.org/abs/2609.02780) | [Repo](https://github.com/CURRENTF/ShallowStream) |
+| **Canonical** | **Shared Context, Separate Engines: Streaming Vision--Language Inference on Edge SoCs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35309) | — |
 | **Canonical** | **SharQ: Bridging Activation Sparsity and FP4 Quantization for LLM Inference** | arXiv 2026 | llm_serving;quant;sparse;multimodal;gen | [Link](https://arxiv.org/abs/2606.26587) | — |
 | **Canonical** | **SheafPrune: Sheaf-Guided Graph Propagation for Visual Token Pruning** | arXiv 2026 | multimodal_mllm_serving | [Link](https://arxiv.org/abs/2610.13263) | — |
 | **Canonical** | **SLIP-VLA: Single-Step Latent Imagination for Policy Learning in Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33575) | — |
@@ -915,9 +1043,11 @@
 | **Canonical** | **Towards Automatic Video Annotation with ASH: Zero-Shot Open-Vocabulary Multi-Object Tracking and Segmentation** | arXiv 2026 | multimodal/MLLM serving | [Link](https://arxiv.org/abs/2610.01022) | — |
 | **Canonical** | **Towards Scalable Context-Aware Single-Cell Spatial Transcriptomics Prediction from Histology Images** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36429) | — |
 | **Canonical** | **Towards Scalable RLVR: Multimodal Instruction Following Data Synthesis and Distillation** | arXiv 2026 | multimodal,training_efficiency | [Link](https://arxiv.org/abs/2609.16059) | — |
+| **Canonical** | **TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35489) | — |
 | **Canonical** | **TrainBridge: Agentic NPU Training Optimization Guided by GPU Compilation Evidence** | arXiv 2026 | kernel,multimodal,agent,edge | [Link](https://arxiv.org/abs/2610.29171) | — |
 | **Canonical** | **TrajMind: Chaining Role-Specialized LoRAs for Fast-and-Slow Collective Trajectory Anomaly Diagnosis** | arXiv 2026 | efficient reasoning/agent systems / multimodal serving / conditional execution / LoRA routing | [Link](https://arxiv.org/abs/2609.02540) | — |
 | **Canonical** | **TReVS: Integrating Textual Relevance and Visual Saliency for Efficient Vision-Language Model Token Pruning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37581) | — |
+| **Canonical** | **TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning** | arXiv 2026 | llm_serving,sparse,multimodal,physical | [Link](https://arxiv.org/abs/2610.34519) | — |
 | **Canonical** | **Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05025) | — |
 | **Canonical** | **TTE-Flash: Accelerating Reasoning-based Multimodal Representations via Think-Then-Embed Tokens** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.16638) | — |
 | **Canonical** | **TwinPrune: Density-Aware Two-Phase Token Pruning for Vision-Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17530) | — |

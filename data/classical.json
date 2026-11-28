@@ -18307,6 +18307,27 @@
     ]
   },
   {
+    "title": "PathoJev: Efficient Pathology Decisions from Shared Visual Context",
+    "venue": "arXiv",
+    "topic": "multimodal inference / shared visual context",
+    "arxiv": "2610.40752",
+    "doi": "",
+    "official_id": "arXiv:2610.40752",
+    "paper_url": "https://arxiv.org/abs/2610.40752",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "PathoJev 通过共享 slide context 与 batched question suffixes，摘要报告 WSI-Bench 9.1× faster、8/64-question workload 更高加速；实证多模态推理效率。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Multimodal / MLLM Serving"
+    ]
+  },
+  {
     "title": "Peak-Memory Schedules You Can Trust: Exact Realization, Certified Optimality, and the Limits of Recomputation for Inference",
     "venue": "arXiv",
     "topic": "",
@@ -19760,6 +19781,28 @@
     ]
   },
   {
+    "title": "A knowledge-driven nonconvex square-root regularization framework for joint group sparsity and structured smoothness",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35428",
+    "doi": "",
+    "official_id": "arXiv:2610.35428",
+    "paper_url": "https://arxiv.org/abs/2610.35428",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "The official abstract introduces structured group sparsity and a double-screened IRLS-thresholding algorithm explicitly designed to reduce computational cost and improve numerical stability; a concrete efficient-learning optimization contribution.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Sparsity / Pruning",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "A Matryoshka Hierarchical RAG for Efficient Multi-Hop Question Answering",
     "venue": "arXiv 2026",
     "topic": "",
@@ -20048,6 +20091,27 @@
     ]
   },
   {
+    "title": "A Unified Hessian-Guided Framework for Post-Training Quantization",
+    "venue": "arXiv 2026",
+    "topic": "quant",
+    "arxiv": "2610.40345",
+    "doi": "",
+    "official_id": "arXiv:2610.40345",
+    "paper_url": "https://arxiv.org/abs/2610.40345",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Low-bit quantization enables efficient deployment of large language models by reducing memory footprint and computational cost. Achieving high accuracy at low precision requires selecting quantization ranges, linear transformations, and weight rounding decisio",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization"
+    ]
+  },
+  {
     "title": "A Universal Context-Reuse Layer for Cross-Model KV Sharing",
     "venue": "arXiv 2026",
     "topic": "KV cache / LLM serving / cross-model context reuse / multi-agent inference",
@@ -20137,6 +20201,30 @@
       "Multimodal / MLLM Serving",
       "Diffusion / Flow Acceleration",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers",
+    "venue": "arXiv 2026",
+    "topic": "sparse",
+    "arxiv": "2610.39663",
+    "doi": "",
+    "official_id": "arXiv:2610.39663",
+    "paper_url": "https://arxiv.org/abs/2610.39663",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Video diffusion transformers generate high-quality videos, but the quadratic cost of 3D full attention dominates their inference. Dynamic block-sparse attention reduces this cost by computing exact attention only on key/value blocks selected from current activ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning",
+      "Efficient Attention",
+      "Diffusion / Flow Acceleration"
     ]
   },
   {
@@ -21404,6 +21492,28 @@
     "tracking_tier": "Canonical",
     "directions": [
       "LLM Serving"
+    ]
+  },
+  {
+    "title": "AdapTS: Lightweight Teacher-Student Approach for Multi-Class and Continual Visual Anomaly Detection",
+    "venue": "arXiv 2026",
+    "topic": "edge",
+    "arxiv": "2603.17530",
+    "doi": "",
+    "official_id": "arXiv:2603.17530",
+    "paper_url": "https://arxiv.org/abs/2603.17530",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Visual Anomaly Detection (VAD) is crucial for industrial inspection. However, most methods are designed for single-category models, and Teacher-Student (TS) approaches, despite their efficiency, have not been designed for the Continual scenario, where they nee",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -24266,6 +24376,28 @@
     ]
   },
   {
+    "title": "Balanced State Subspaces for Mamba-2 State Compression",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.36617",
+    "doi": "",
+    "official_id": "arXiv:2610.36617",
+    "paper_url": "https://arxiv.org/abs/2610.36617",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Mamba-2 compresses all context into a fixed-size recurrent state that dominates decoding memory and bandwidth. Existing compressors quantize state values or prune state coordinates, scoring each channel independently in the native basis. We examine trained Mam",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning"
+    ]
+  },
+  {
     "title": "Bandwidth-Aware and Cost-Efficient Pipeline Parallel Scheduling in Geo-Distributed LLM Training",
     "venue": "arXiv 2026",
     "topic": "",
@@ -24466,6 +24598,29 @@
     "directions": [
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Batching the Reflective Optimization Loop: Parallel Proposals Make GEPA Faster and Better",
+    "venue": "arXiv 2026",
+    "topic": "efficient-agent-optimization",
+    "arxiv": "2610.36774",
+    "doi": "",
+    "official_id": "arXiv:2610.36774",
+    "paper_url": "https://arxiv.org/abs/2610.36774",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Batched GEPA reflective optimization evaluates parallel proposals, often cuts wall-clock to half or less and fastest runs to one-quarter/one-third, while improving held-out scores and dollar/metric-call efficiency; direct efficient agent-optimizer candidate; download primary PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -24930,6 +25085,28 @@
     ]
   },
   {
+    "title": "Beyond the Estimate: Wiener-Informed Decoding for Easier Training of Pixel-Space Flow Models",
+    "venue": "arXiv 2026",
+    "topic": "diffusion/flow acceleration;video/image generation",
+    "arxiv": "2610.36192",
+    "doi": "",
+    "official_id": "arXiv:2610.36192",
+    "paper_url": "https://arxiv.org/abs/2610.36192",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Wiener-informed Decoding speeds pixel-space flow-model training; official abstract reports PixelDiT-XL comparable ImageNet-256 quality with 37.5% fewer epochs and modest parameter overhead, directly relevant generative-model training acceleration.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Video / Image Generation",
+      "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
     "title": "Beyond the Trial-and-Error Loop: Hybrid Projection and Automated Tuning for Distributed Training",
     "venue": "arXiv 2026",
     "topic": "",
@@ -25054,6 +25231,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
+    "title": "Bi-Phase Training: Learning Efficiently From Scratch",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37934",
+    "doi": "",
+    "official_id": "arXiv:2610.37934",
+    "paper_url": "https://arxiv.org/abs/2610.37934",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents Bi-Phase Training to reduce the compute cost of training foundational models from scratch.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -25701,6 +25899,27 @@
     ]
   },
   {
+    "title": "Build, Don't Play: Self-Improving LLM Research Agents Develop a Hearthstone Battlegrounds AI That Rivals Top Players",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.33845",
+    "doi": "",
+    "official_id": "arXiv:2610.33845",
+    "paper_url": "https://arxiv.org/abs/2610.33845",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "AutoTavern builds a learned game-playing policy via a self-improving LLM research system and reports 0.03 s decision time versus up to 26 s for frontier LLMs, with stronger task performance. Direct efficient agent/reasoning system candidate; retain and attempt primary PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "Building a Nested LADDER for LLM Unstructured Post-Training Pruning",
     "venue": "arXiv 2026",
     "topic": "LLM sparsity/pruning",
@@ -25788,6 +26007,28 @@
       "GPU Kernel / DSL / Compiler",
       "Distributed Training / Inference",
       "Video / Image Generation"
+    ]
+  },
+  {
+    "title": "CAB: Accelerating Flow and Diffusion Sampling via Rectification and Corrected Adams-Bashforth",
+    "venue": "arXiv 2026",
+    "topic": "diffusion_flow,training_efficiency",
+    "arxiv": "2605.16736",
+    "doi": "",
+    "official_id": "arXiv:2605.16736",
+    "paper_url": "https://arxiv.org/abs/2605.16736",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Flow and diffusion models achieve high-fidelity, high-resolution image synthesis, but often require many function evaluations (NFEs) at sampling time. Existing acceleration methods either require additional training through distillation or rely on training-fre",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Diffusion / Flow Acceleration"
     ]
   },
   {
@@ -26080,6 +26321,29 @@
       "Efficient Attention",
       "GPU Kernel / DSL / Compiler",
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading",
+    "venue": "arXiv 2026",
+    "topic": "quantization/model compression; heterogeneous edge AI",
+    "arxiv": "2610.40699",
+    "doi": "",
+    "official_id": "arXiv:2610.40699",
+    "paper_url": "https://arxiv.org/abs/2610.40699",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "CalibCause通过quality-gated MoE与knowledge distillation将student参数量较teacher减少52%，并保留接近baseline的跨环境表现；直接命中模型压缩/轻量化部署。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "MoE Systems / Accelerators",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -26588,6 +26852,29 @@
     ]
   },
   {
+    "title": "Causal Attention on CPU: A Cache-Aware and Load-Balanced Scheduling Kernel for Prefill",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38809",
+    "doi": "",
+    "official_id": "arXiv:2610.38809",
+    "paper_url": "https://arxiv.org/abs/2610.38809",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents a cache-aware CPU attention kernel with task dispatch and reports kernel speedups and reduced SGLang TTFT.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Efficient Attention",
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
     "title": "Causal Forcing++: Scalable Few-Step Autoregressive Diffusion Distillation for Real-Time Interactive Video Generation",
     "venue": "arXiv 2026",
     "topic": "",
@@ -26871,6 +27158,28 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37386",
+    "doi": "",
+    "official_id": "arXiv:2610.37386",
+    "paper_url": "https://arxiv.org/abs/2610.37386",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: Mixture-of-Experts (MoE) models are bottlenecked by loading routed-expert weights from memory during interactive decoding at small batch sizes. Because most intermediate channels in a routed expert contribute little to a",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "MoE Systems / Accelerators"
     ]
   },
   {
@@ -27486,6 +27795,28 @@
     "directions": [
       "LLM Serving",
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "CoDeQ: Compression with a Dead-Zone Quantizer for Differentiable Joint Pruning--Quantization",
+    "venue": "arXiv 2026",
+    "topic": "joint_pruning_quantization",
+    "arxiv": "2512.12981",
+    "doi": "",
+    "official_id": "arXiv:2512.12981",
+    "paper_url": "https://arxiv.org/abs/2512.12981",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "提出可微 dead-zone quantizer，将 layerwise pruning 与 fixed/mixed precision quantization 联合优化；在 VGG7 上以 2-bit activations 达到 0.05% relative BOPs、精度下降仅 0.32pp，并在 DeiT-Tiny/ImageNet-1K 上以 8.12% relative BOPs 保持 FP32-level accuracy，属于直接模型压缩与推理成本优化。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning"
     ]
   },
   {
@@ -28573,6 +28904,29 @@
     ]
   },
   {
+    "title": "ConfluxServe: Reconciling Resource Utilization and Parallelism Efficiency across Prefill and Decode in LLM Serving",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37810",
+    "doi": "",
+    "official_id": "arXiv:2610.37810",
+    "paper_url": "https://arxiv.org/abs/2610.37810",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents heterogeneous prefill/decode parallel execution and SLO-aware serving, reporting 1.26–1.62x goodput gains.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Distributed Training / Inference",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Conjugate Compilation: Self-Improving Agentic Co-Compilation for Speculative Decoding",
     "venue": "arXiv 2026",
     "topic": "Speculative decoding / compiler",
@@ -28898,6 +29252,27 @@
     ]
   },
   {
+    "title": "ConvRoute-ViT: Convolutional Token Routing for Efficient Vision Transformers",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38284",
+    "doi": "",
+    "official_id": "arXiv:2610.38284",
+    "paper_url": "https://arxiv.org/abs/2610.38284",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents convolutional token routing for Vision Transformers, directly targeting attention's quadratic cost.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Attention"
+    ]
+  },
+  {
     "title": "Cooperative Coevolution for Resource-Constrained Agentic LLM Post-Training",
     "venue": "arXiv 2026",
     "topic": "Resource-constrained LLM agent post-training / evolution strategies",
@@ -28962,6 +29337,27 @@
     ]
   },
   {
+    "title": "CopyLoop: Fast Looped Transformer Decoding via Context Copying and Shallow Screening",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38822",
+    "doi": "",
+    "official_id": "arXiv:2610.38822",
+    "paper_url": "https://arxiv.org/abs/2610.38822",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents CopyLoop fast looped-Transformer decoding using context copying and shallow screening, directly targeting inference cost.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "CORAL-KV: Compact Cross-Layer Prediction and Residual Coding for Autoregressive Video KV Caches",
     "venue": "arXiv 2026",
     "topic": "video_image_generation_acceleration",
@@ -29021,6 +29417,49 @@
     "is_latest_30d": false,
     "tracking_tier": "Canonical",
     "directions": [
+      "Quantization"
+    ]
+  },
+  {
+    "title": "CORMA: Constraint-Routed Decision Mamba for Generalizable Multi-Constraint Offline Safe Reinforcement Learning",
+    "venue": "arXiv 2026",
+    "topic": "efficient-safe-rl-policy-inference",
+    "arxiv": "2610.34208",
+    "doi": "",
+    "official_id": "arXiv:2610.34208",
+    "paper_url": "https://arxiv.org/abs/2610.34208",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "CORMA replaces quadratic Decision-Transformer sequence modeling with constraint-routed Mamba for offline safe RL and reports 37% lower inference latency plus stronger unseen-budget generalization; high-value efficient action/policy inference candidate; download primary PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "CoS-VQ: Coordinated Shared-Scale Vector Quantization for Large Language Models",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37336",
+    "doi": "",
+    "official_id": "arXiv:2610.37336",
+    "paper_url": "https://arxiv.org/abs/2610.37336",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: Large language models (LLMs) require substantial memory, motivating low-bit weight quantization for efficient deployment. Existing vector quantization (VQ) methods often improve accuracy by increasing the effective codin",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
       "Quantization"
     ]
   },
@@ -29177,6 +29616,31 @@
     "tracking_tier": "Canonical",
     "directions": [
       "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
+    "title": "CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,sparse,moe,edge",
+    "arxiv": "2610.37442",
+    "doi": "",
+    "official_id": "arXiv:2610.37442",
+    "paper_url": "https://arxiv.org/abs/2610.37442",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Mixture-of-Experts (MoE) inference on memory-constrained edge platforms is often dominated by expert-weight movement rather than computation. Although each token activates only a small subset of experts, routing is input-dependent, so all experts must remain a",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Sparsity / Pruning",
+      "MoE Systems / Accelerators",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -29787,6 +30251,29 @@
     ]
   },
   {
+    "title": "DCKV: Learned Transform Coding of the Prompt KV Cache in Hybrid Language Models",
+    "venue": "arXiv 2026",
+    "topic": "kv",
+    "arxiv": "2610.36950",
+    "doi": "",
+    "official_id": "arXiv:2610.36950",
+    "paper_url": "https://arxiv.org/abs/2610.36950",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Hybrid language models keep a key-value (KV) cache only in their few full-attention layers, but this cache is still the part of a prompt's state that grows with the prompt and that must be stored or moved to reuse it. We present DCKV, a differentiable codec fo",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "KV Cache / Long Context",
+      "Quantization",
+      "Efficient Attention"
+    ]
+  },
+  {
     "title": "DCM-SAM: Defect-Conditioned Mixture of LoRA Experts for NPU-Deployed AM Defect Segmentation",
     "venue": "arXiv 2026",
     "topic": "",
@@ -30296,6 +30783,29 @@
     "directions": [
       "LLM Serving",
       "Speculative Decoding"
+    ]
+  },
+  {
+    "title": "DeepInfer-Mac: Running a 750B-Class MoE on a 24 GB Laptop",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,quant",
+    "arxiv": "2610.36564",
+    "doi": "",
+    "official_id": "arXiv:2610.36564",
+    "paper_url": "https://arxiv.org/abs/2610.36564",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: DeepInfer-Mac runs the 750B-class DeepSeek-V4.1-Flash model on a MacBook Air with 24 GB of unified memory. A mixed low-bit conversion occupies 338 GiB on the internal SSD. About 7.6 GiB of weights remain resident; routed experts and Engram rows are loaded when",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "MoE Systems / Accelerators"
     ]
   },
   {
@@ -30825,6 +31335,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "Depth through Recurrence: Towards Ultra-Efficient On-Device ASR",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37833",
+    "doi": "",
+    "official_id": "arXiv:2610.37833",
+    "paper_url": "https://arxiv.org/abs/2610.37833",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents weight-shared recurrent ASR and on-device personalization, retaining accuracy with an order of magnitude fewer parameters and lower inference energy.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -31786,6 +32317,29 @@
     ]
   },
   {
+    "title": "Do We Need an LLM to Know Why Sources Conflict? Decision Models for Knowledge-Conflict Typing in RAG",
+    "venue": "arXiv 2026",
+    "topic": "efficient-rag-decision-models",
+    "arxiv": "2610.36915",
+    "doi": "",
+    "official_id": "arXiv:2610.36915",
+    "paper_url": "https://arxiv.org/abs/2610.36915",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Typed decision models replace generative RAG conflict typing with a single forward pass and report 4–39× lower billed cost and 2.6–6× lower latency; the uncertainty cascade retains comparable accuracy at 25–37% of the frontier model's cost. High-value efficient reasoning/serving candidate; download primary PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Efficient Reasoning / Agents",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Document Optimization for Black-Box Retrieval via Reinforcement Learning",
     "venue": "arXiv 2026",
     "topic": "LLM serving",
@@ -31912,6 +32466,52 @@
     "directions": [
       "Efficient Attention",
       "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
+    "title": "DolphinRouting: Cluster-Level Binary Routing for Disaggregated LLM Inference Serving",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,kv,quant",
+    "arxiv": "2610.40292",
+    "doi": "",
+    "official_id": "arXiv:2610.40292",
+    "paper_url": "https://arxiv.org/abs/2610.40292",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Prefill-decode (PD) disaggregation isolates the two phases of large language model serving, but request-level path selection must account for prefill work, cache reuse, and decode demand. We present DolphinRouting, which learns this choice from end-to-end SLO ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
+      "Quantization",
+      "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "Don't Ask the LLM: Visual Token Pruning with Spectral Structure and Semantic Relevance",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38303",
+    "doi": "",
+    "official_id": "arXiv:2610.38303",
+    "paper_url": "https://arxiv.org/abs/2610.38303",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents pre-LLM visual-token pruning and reports over 95% performance retention at at most 11.1% tokens with 3.2x end-to-end speedup.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Sparsity / Pruning",
+      "Multimodal / MLLM Serving"
     ]
   },
   {
@@ -32511,6 +33111,27 @@
     ]
   },
   {
+    "title": "Dual DeltaNet: Value-Side Memory Reorganization for Linear Attention",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38578",
+    "doi": "",
+    "official_id": "arXiv:2610.38578",
+    "paper_url": "https://arxiv.org/abs/2610.38578",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents Dual DeltaNet value-side memory reorganization for linear attention, directly targeting efficient sequence-model memory and computation.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Attention"
+    ]
+  },
+  {
     "title": "Dual Dimensionality for Local and Global Attention",
     "venue": "arXiv 2026",
     "topic": "KV cache;long-context inference",
@@ -32764,6 +33385,52 @@
     ]
   },
   {
+    "title": "DuplexTune: Coupled-State Replay for Memory-Efficient Mixture-of-Experts Adaptation",
+    "venue": "arXiv 2026",
+    "topic": "MoE systems;memory-efficient training",
+    "arxiv": "2610.36009",
+    "doi": "",
+    "official_id": "arXiv:2610.36009",
+    "paper_url": "https://arxiv.org/abs/2610.36009",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "DuplexTune replays coupled hidden states for MoE adaptation; official abstract reports 38.8GB versus 64.8GB peak H800 memory and 25.1 versus 19.9 samples/s compared with checkpointed SFT, with explicit quality tradeoffs.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "MoE Systems / Accelerators",
+      "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "DWISE: Denoising Workload-Informed Scheduling Engine",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,edge",
+    "arxiv": "2610.39852",
+    "doi": "",
+    "official_id": "arXiv:2610.39852",
+    "paper_url": "https://arxiv.org/abs/2610.39852",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Unlike autoregressive large language models (AR-LLMs), diffusion LLMs (dLLMs) generate text by iteratively denoising many tokens in parallel, offering a promising path to efficient inference. Existing serving frameworks, however, schedule dLLM requests with po",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Diffusion / Flow Acceleration",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "DyMD: Preserving Interaction Dynamics through Distribution Matching Distillation in Few-Step Video World Models",
     "venue": "arXiv 2026",
     "topic": "",
@@ -32826,6 +33493,27 @@
       "LLM Serving",
       "Multimodal / MLLM Serving",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "DynaFix: Iterative Automated Program Repair Driven by Execution-Level Dynamic Information",
+    "venue": "arXiv 2026",
+    "topic": "efficient_coding_agent_inference",
+    "arxiv": "2512.24635",
+    "doi": "",
+    "official_id": "arXiv:2512.24635",
+    "paper_url": "https://arxiv.org/abs/2512.24635",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "DynaFix uses execution-level traces in iterative LLM-based program repair and reports 60–70% lower token consumption than prior LLM repair methods, a concrete cost-efficiency gain for coding-agent inference.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -33519,6 +34207,28 @@
     ]
   },
   {
+    "title": "Echo: Scaling Visual Reinforcement Learning with Off-policy Experience",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37865",
+    "doi": "",
+    "official_id": "arXiv:2610.37865",
+    "paper_url": "https://arxiv.org/abs/2610.37865",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract studies off-policy experience for GPU-accelerated visual RL simulation, directly targeting the compute cost of RL training.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "GPU Kernel / DSL / Compiler",
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "EchoPath: Execution-Level Replayable Memory for GUI Agents",
     "venue": "arXiv 2026",
     "topic": "",
@@ -33721,6 +34431,28 @@
       "GPU Kernel / DSL / Compiler",
       "Diffusion / Flow Acceleration",
       "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "EdgePace: Deadline- and Freshness-Aware LLM Scheduling on Unified-Memory Platforms",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37307",
+    "doi": "",
+    "official_id": "arXiv:2610.37307",
+    "paper_url": "https://arxiv.org/abs/2610.37307",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: Large language models (LLMs) increasingly run on edge devices alongside tasks that continuously process sensor data. In many applications, these foreground tasks prepare observations as inputs to the LLM, whose outputs g",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
       "Edge / Cloud / Heterogeneous AI"
     ]
   },
@@ -34082,6 +34814,28 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "Efficient Quantization Training with Stochastic Rounding via Structured Subspace Randomness",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,quant",
+    "arxiv": "2610.36587",
+    "doi": "",
+    "official_id": "arXiv:2610.36587",
+    "paper_url": "https://arxiv.org/abs/2610.36587",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Low-precision training often relies on stochastic rounding (SR) to keep quantized gradients unbiased and prevent small updates from rounding to zero. Standard SR draws an independent random threshold for every gradient element. However, accelerators generate r",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization"
     ]
   },
   {
@@ -34729,6 +35483,30 @@
     ]
   },
   {
+    "title": "Enabling Fully Integer-Only Inference for Lightweight Detection Transformers",
+    "venue": "arXiv 2026",
+    "topic": "quant,edge",
+    "arxiv": "2607.24981",
+    "doi": "",
+    "official_id": "arXiv:2607.24981",
+    "paper_url": "https://arxiv.org/abs/2607.24981",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Promote: the first-party abstract describes a direct, technically substantive efficient-ML systems or algorithm contribution with concrete evidence. First-party arXiv abstract evidence: Vision Transformer detectors now approach the accuracy of CNNs but remain difficult to deploy on NPUs and microcontrollers because key components, including deformable attention, feature fusion, and nonlinear activation functions, are not natively compatible with integer arithmetic. Existing quantized detectors either retain operators such as Softmax, GELU, and LayerNorm or focus on heavyweight backbones, leaving lightweight detection transformers without an end-to-end integer implementation. We",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Efficient Attention",
+      "GPU Kernel / DSL / Compiler",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Enabling High-Bandwidth Flash for Generative Recommendation Serving with Write-Aware KV Cache Policy",
     "venue": "arXiv 2026",
     "topic": "LLM/recommendation serving / KV cache / flash tiering / endurance-aware cache policy",
@@ -34792,6 +35570,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "LLM Serving"
+    ]
+  },
+  {
+    "title": "Energy-Efficient FPGA Implementation of an End-to-End Cosine-Domain CNN Using High-Level Synthesis",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.39268",
+    "doi": "",
+    "official_id": "arXiv:2610.39268",
+    "paper_url": "https://arxiv.org/abs/2610.39268",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents an energy-efficient FPGA implementation of an end-to-end CNN for low-power edge AI.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -34944,6 +35743,30 @@
     "directions": [
       "GPU Kernel / DSL / Compiler",
       "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,agent",
+    "arxiv": "2610.37609",
+    "doi": "",
+    "official_id": "arXiv:2610.37609",
+    "paper_url": "https://arxiv.org/abs/2610.37609",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: As executable environments for language agents scale, generating and verifying their rollouts becomes increasingly expensive. Under finite rollout budgets, this raises an important question: can data management at the environment level make agentic reinforceme",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Speculative Decoding",
+      "Quantization",
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -35912,6 +36735,27 @@
     ]
   },
   {
+    "title": "FAD-KV: Adaptive Dictionary KV Caching for Efficient Reasoning Decoding",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37921",
+    "doi": "",
+    "official_id": "arXiv:2610.37921",
+    "paper_url": "https://arxiv.org/abs/2610.37921",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents adaptive dictionary KV caching for reasoning decoding, directly targeting the memory bottleneck of autoregressive inference.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "FAME: An FPGA-Based Platform for Approximate Multipliers Evaluation with Pattern-Guided DNN Retraining",
     "venue": "arXiv 2026",
     "topic": "",
@@ -36158,6 +37002,29 @@
       "LLM Serving",
       "Video / Image Generation",
       "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "FastBEVFusion: Simple Multi-Modal Fusion for 3D Object Detection at 50 FPS",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37153",
+    "doi": "",
+    "official_id": "arXiv:2610.37153",
+    "paper_url": "https://arxiv.org/abs/2610.37153",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: Reliable real-time 3D object detection based on LiDAR and camera data is critical for safety in autonomous driving, where systems must accurately perceive their surroundings with minimal latency. Many state-of-the-art sy",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "GPU Kernel / DSL / Compiler",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -37759,6 +38626,29 @@
     ]
   },
   {
+    "title": "FlatCake: A Flat KVCache Storage Architecture for LLM Serving",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38355",
+    "doi": "",
+    "official_id": "arXiv:2610.38355",
+    "paper_url": "https://arxiv.org/abs/2610.38355",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents a flat DRAM/SSD KV architecture and direct GPU streaming, reporting lower TTFT, higher throughput and reduced read amplification.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
     "title": "Flattening Every Memory Peak in Long-Context Mixture-of-Experts Training",
     "venue": "arXiv 2026",
     "topic": "moe_training_memory",
@@ -38260,6 +39150,30 @@
     "tracking_tier": "Canonical",
     "directions": [
       "LLM Serving",
+      "Efficient Attention",
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
+    "title": "Folding Attention Biases into Keys Makes Compacted KV Caches Run on Standard Kernels",
+    "venue": "arXiv 2026",
+    "topic": "kv,attn",
+    "arxiv": "2610.36520",
+    "doi": "",
+    "official_id": "arXiv:2610.36520",
+    "paper_url": "https://arxiv.org/abs/2610.36520",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Attention Matching (AM) compacts a KV cache by keeping some keys per head, refitting their values and adding a bias to each kept key's logit. FlashAttention and vLLM's paged caches have no input for it. We fold the bias into the keys along one closed-form dire",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "KV Cache / Long Context",
+      "Quantization",
       "Efficient Attention",
       "GPU Kernel / DSL / Compiler"
     ]
@@ -38860,6 +39774,27 @@
     ]
   },
   {
+    "title": "Frequency-Guided Adaptive Computation for Efficient Single-Image Super-Resolution",
+    "venue": "arXiv 2026",
+    "topic": "adaptive_sparse_vision_inference",
+    "arxiv": "2505.06975",
+    "doi": "",
+    "official_id": "arXiv:2505.06975",
+    "paper_url": "https://arxiv.org/abs/2505.06975",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "提出无需可学习 router 的频率引导输入自适应稀疏计算，并分别实现 CNN masked projection 与 Transformer inactive-window bypass；在五种 backbone 上报告 FLOPs 降低 23.6–49.2%、实测 runtime 降低 10.6–32.0%，效率指标和跨架构验证充分。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Sparsity / Pruning"
+    ]
+  },
+  {
     "title": "Frequency-Step Cache: Separating Synchronization and Repair for Efficient Autoregressive Video Diffusion",
     "venue": "arXiv 2026",
     "topic": "",
@@ -39008,6 +39943,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "GPU Kernel / DSL / Compiler",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "From Generation to Scoring: Scaling LLM-Based Semantic Labeling at LinkedIn",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.36383",
+    "doi": "",
+    "official_id": "arXiv:2610.36383",
+    "paper_url": "https://arxiv.org/abs/2610.36383",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: For efficiency, industrial large language model (LLM) labelers often pack many candidate labels into one prompt and generate a YES/NO answer for each, even when each decision depends only on the entit",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
       "Edge / Cloud / Heterogeneous AI"
     ]
   },
@@ -39340,6 +40296,30 @@
     ]
   },
   {
+    "title": "GAAC: Lossless KV Compression for Bandwidth-Efficient LLM Inference on Personal Devices",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38210",
+    "doi": "",
+    "official_id": "arXiv:2610.38210",
+    "paper_url": "https://arxiv.org/abs/2610.38210",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents lossless KV compression and fused serving kernels, reporting lower resident KV memory, decode-attention speedup and higher throughput.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Efficient Attention",
+      "GPU Kernel / DSL / Compiler",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "GaLe: memory-efficient Global Approximate and Local Exact features",
     "venue": "arXiv 2026",
     "topic": "edge/cloud/heterogeneous AI systems / memory-efficient inference",
@@ -39515,6 +40495,28 @@
     ]
   },
   {
+    "title": "GazeVLM: Gaze-Guided Foveated Inference for Efficient Vision-Language Models",
+    "venue": "arXiv 2026",
+    "topic": "multimodal_vlm_inference",
+    "arxiv": "2509.16476",
+    "doi": "",
+    "official_id": "arXiv:2509.16476",
+    "paper_url": "https://arxiv.org/abs/2509.16476",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "针对 VLM visual-token 计算开销提出 training-free gaze-guided ROI 与 two-scale inference；摘要报告 visual tokens 最多减少 84.2%、prefill FLOPs 减少 92.8%、prefill speedup 最高 11.6 倍，同时改善 answer-match accuracy，属于直接的多模态推理加速。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Multimodal / MLLM Serving"
+    ]
+  },
+  {
     "title": "GCD: GCM-consistent Diffusion for Zero-shot Downscaling across Heterogeneous GCMs",
     "venue": "arXiv 2026",
     "topic": "Diffusion/flow acceleration; iterative generative inference",
@@ -39556,6 +40558,28 @@
     "directions": [
       "LLM Serving",
       "Speculative Decoding"
+    ]
+  },
+  {
+    "title": "GearUp: DAG-aware Acceleration for Serverless Inference Serving via Slack-guided Pre-loading",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38196",
+    "doi": "",
+    "official_id": "arXiv:2610.38196",
+    "paper_url": "https://arxiv.org/abs/2610.38196",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents DAG-aware serverless inference preloading and instance reuse, reducing end-to-end latency and GPU/host memory while improving scaling.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "GPU Kernel / DSL / Compiler"
     ]
   },
   {
@@ -39665,6 +40689,28 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "Geometry Matters in Packed 3D Attention",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38694",
+    "doi": "",
+    "official_id": "arXiv:2610.38694",
+    "paper_url": "https://arxiv.org/abs/2610.38694",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract studies packed 3D attention and sequence-order geometry, a direct attention-kernel efficiency problem.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Attention",
+      "GPU Kernel / DSL / Compiler"
     ]
   },
   {
@@ -40020,6 +41066,29 @@
     ]
   },
   {
+    "title": "GPA-VGGT: Geometry-Preserving Acceleration of VGGT",
+    "venue": "arXiv 2026",
+    "topic": "sparse",
+    "arxiv": "2610.37000",
+    "doi": "",
+    "official_id": "arXiv:2610.37000",
+    "paper_url": "https://arxiv.org/abs/2610.37000",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Feed-forward geometry models such as VGGT recover camera parameters, depth maps, and point maps from one to hundreds of views in a single forward pass, making them powerful backbones for multi-view 3D perception. However, VGGT's global attention is quadratic i",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning",
+      "Efficient Attention"
+    ]
+  },
+  {
     "title": "GpFlash: Maximizing Speed and Minimizing Memory for Gaussian Process Training and Prediction",
     "venue": "arXiv 2026",
     "topic": "",
@@ -40343,6 +41412,27 @@
       "Distributed Training / Inference",
       "Efficient Reasoning / Agents",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "GRASP: Graph Agentic Search over Propositions for Multi-hop Question Answering",
+    "venue": "arXiv 2026",
+    "topic": "efficient_agentic_retrieval",
+    "arxiv": "2605.16598",
+    "doi": "",
+    "official_id": "arXiv:2605.16598",
+    "paper_url": "https://arxiv.org/abs/2605.16598",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "GRASP directly optimizes agentic multi-hop retrieval for accuracy and token efficiency, using 40-50% fewer tokens than IRCoT+HippoRAG2 in open retrieval and 30% fewer tokens than the next most accurate method in LongBench. This is a strong efficient-reasoning/agent-systems result.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -41398,6 +42488,29 @@
     ]
   },
   {
+    "title": "HERON: Real-Time Obstacle-Aware Reachability Maps for Mobile Manipulators",
+    "venue": "arXiv 2026",
+    "topic": "Embedded neural reachability / robot runtime",
+    "arxiv": "2610.38233",
+    "doi": "",
+    "official_id": "arXiv:2610.38233",
+    "paper_url": "https://arxiv.org/abs/2610.38233",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract reports a 3D U-Net on Jetson AGX Orin with TensorRT INT8 at 115 ms/8.57 Hz versus roughly 90 minutes for cuRobo map computation. Direct embedded runtime acceleration for mobile manipulation; promote P0 and attempt PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "HetCCL: Efficient LLM Training on Heterogeneous Vendor GPUs",
     "venue": "arXiv 2026",
     "topic": "heterogeneous-llm-training",
@@ -41969,6 +43082,28 @@
     ]
   },
   {
+    "title": "HLA: Hadamard Linear Attention",
+    "venue": "arXiv 2026",
+    "topic": "attn,gen",
+    "arxiv": "2602.12128",
+    "doi": "",
+    "official_id": "arXiv:2602.12128",
+    "paper_url": "https://arxiv.org/abs/2602.12128",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Promote: the first-party abstract describes a direct, technically substantive efficient-ML systems or algorithm contribution with concrete evidence. First-party arXiv abstract evidence: The attention mechanism is an important reason for the success of transformers. It relies on computing pairwise relations between tokens. To reduce the high computational cost of standard quadratic attention, linear attention has been proposed as an efficient approximation. It employs kernel functions that are applied independently to the inputs before the pairwise similarities are calculated. That allows for an efficient computational procedure which, however, amounts to a low-degree rational f",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Attention",
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
     "title": "HLSmith: An Expert-Guided Agentic Framework for C/C++-to-HLS Translation",
     "venue": "arXiv 2026",
     "topic": "",
@@ -42054,6 +43189,28 @@
     "directions": [
       "Quantization",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction",
+    "venue": "arXiv 2026",
+    "topic": "3dgs_rendering_acceleration",
+    "arxiv": "2610.37668",
+    "doi": "",
+    "official_id": "arXiv:2610.37668",
+    "paper_url": "https://arxiv.org/abs/2610.37668",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract: compact hexagonal surfels improve memory-constrained 3D rendering/reconstruction; reports 2.31x higher FPS per primitive and lower training VRAM than 2DGS, with multi-scene evaluations.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Video / Image Generation",
+      "VLA / WAM / Physical AI"
     ]
   },
   {
@@ -42166,6 +43323,27 @@
     ]
   },
   {
+    "title": "How Much is Left? LLMs Linearly Encode Their Remaining Output Length",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving",
+    "arxiv": "2607.05316",
+    "doi": "",
+    "official_id": "arXiv:2607.05316",
+    "paper_url": "https://arxiv.org/abs/2607.05316",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Promote: the first-party abstract describes a direct, technically substantive efficient-ML systems or algorithm contribution with concrete evidence. First-party arXiv abstract evidence: Large Language models generate tokens, without explicitly keeping track of the length of the generated text. This paper asks the question: can we estimate the number of tokens remaining in a generated response, using just a linear probe on the model's hidden states? Previous work on inference scheduling established that length is statistically predictable, using nonlinear methods. This paper contributes a linear representation method, using frozen hidden states of 7-8B instruction-tuned models, ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving"
+    ]
+  },
+  {
     "title": "How Much Planning Is Enough? Reducing Search and Computation in World-Model Planning",
     "venue": "arXiv 2026",
     "topic": "Efficient ML / Physical AI",
@@ -42271,6 +43449,28 @@
     "tracking_tier": "Canonical",
     "directions": [
       "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
+    "title": "HPC: Hierarchical Point-based Latent Representation for Streaming Dynamic Gaussian Splatting Compression",
+    "venue": "arXiv 2026",
+    "topic": "agent_runtime",
+    "arxiv": "2602.00671",
+    "doi": "",
+    "official_id": "arXiv:2602.00671",
+    "paper_url": "https://arxiv.org/abs/2602.00671",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Promote: the first-party abstract describes a direct, technically substantive efficient-ML systems or algorithm contribution with concrete evidence. First-party arXiv abstract evidence: While dynamic Gaussian Splatting has driven significant advances in free-viewpoint video, maintaining its rendering quality with a small memory footprint for efficient streaming transmission still presents an ongoing challenge. Existing streaming dynamic Gaussian Splatting compression methods typically leverage a latent representation to drive the neural network for predicting Gaussian residuals between frames. Their core latent representations can be categorized into structured grid-based and u",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Video / Image Generation",
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -42560,6 +43760,29 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "Hyperion: Hierarchical Scheduling for Parallel LLM Acceleration in Multi-tier Networks",
+    "venue": "arXiv 2026",
+    "topic": "heterogeneous_llm_serving",
+    "arxiv": "2511.14450",
+    "doi": "",
+    "official_id": "arXiv:2511.14450",
+    "paper_url": "https://arxiv.org/abs/2511.14450",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "联合优化多层异构节点上的 LLM model partitioning 与 request scheduling，面向 Llama 3/Phi-3 报告相对 GPipe/HEFT 延迟降低最高 46.9%/31.1%，长序列延迟降低 25.5% 且 GPU utilization 更高，属于直接的 cloud-edge/heterogeneous LLM inference 系统贡献。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "GPU Kernel / DSL / Compiler",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -42931,6 +44154,27 @@
     ]
   },
   {
+    "title": "IMPACT: Constraint-Aware Search for Imperfectly Factorized Accelerator Mappings",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.39040",
+    "doi": "",
+    "official_id": "arXiv:2610.39040",
+    "paper_url": "https://arxiv.org/abs/2610.39040",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract directly studies DNN accelerator mapping across hardware/memory hierarchy, a core architecture-efficiency problem.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Implementation of Zero-shot Semantic Communication on Software Defined Radio",
     "venue": "arXiv 2026",
     "topic": "Efficient ML / systems",
@@ -43060,6 +44304,29 @@
       "GPU Kernel / DSL / Compiler",
       "Distributed Training / Inference",
       "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
+    "title": "INC-MoE: Overlapping In-Network Collectives and Expert Computation for Expert-Parallel Mixture-of-Experts Inference",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.36339",
+    "doi": "",
+    "official_id": "arXiv:2610.36339",
+    "paper_url": "https://arxiv.org/abs/2610.36339",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: In expert-parallel mixture-of-experts (MoE) serving, dispatch moves tokens to the accelerators hosting their selected experts, and combine returns expert outputs to each token's owner. Both operations",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "MoE Systems / Accelerators",
+      "Distributed Training / Inference"
     ]
   },
   {
@@ -44134,6 +45401,28 @@
     ]
   },
   {
+    "title": "JustGoal: With Only a Goal, the AI Baseline Is Above the Expert Kernels",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.36434",
+    "doi": "",
+    "official_id": "arXiv:2610.36434",
+    "paper_url": "https://arxiv.org/abs/2610.36434",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: A small number of GPU kernels often determines the efficiency of large language model training and inference. High-performance kernel development typically relies on expert knowledge through manual im",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "GPU Kernel / DSL / Compiler",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "JustQuant: You Don't Need Smoothing, SVD, or Rotation for 4-Bit Activation Quantization",
     "venue": "arXiv 2026",
     "topic": "",
@@ -44307,6 +45596,30 @@
       "GPU Kernel / DSL / Compiler",
       "Multimodal / MLLM Serving",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Kernel Performance Engineering under Physical Non-Idealities",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,attn",
+    "arxiv": "2610.37466",
+    "doi": "",
+    "official_id": "arXiv:2610.37466",
+    "paper_url": "https://arxiv.org/abs/2610.37466",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Physical non-idealities in integrated circuit (IC) design and fabrication are concealed by conventional hardware abstractions, yet they can limit kernel performance and obscure optimization opportunities. Using distributed shared memory (DSMEM) on NVIDIA H100 ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "GPU Kernel / DSL / Compiler",
+      "Distributed Training / Inference"
     ]
   },
   {
@@ -44793,6 +46106,30 @@
     "directions": [
       "LLM Serving",
       "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
+    "title": "KV Cache Quantization for Diffusion Language Models",
+    "venue": "arXiv 2026",
+    "topic": "kv,quant,gen",
+    "arxiv": "2610.39853",
+    "doi": "",
+    "official_id": "arXiv:2610.39853",
+    "paper_url": "https://arxiv.org/abs/2610.39853",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: KV cache quantization is well studied for autoregressive language models, where cached prefix states are exact under causal attention and quantization is mainly a cache reconstruction problem. Diffusion language models (dLLMs) break this assumption. Fast dLLM ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "KV Cache / Long Context",
+      "Quantization",
+      "Efficient Attention",
+      "Diffusion / Flow Acceleration"
     ]
   },
   {
@@ -46440,6 +47777,28 @@
     ]
   },
   {
+    "title": "Learning When to Commit: Schedule Distillation for Fast Diffusion Language Models",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35804",
+    "doi": "",
+    "official_id": "arXiv:2610.35804",
+    "paper_url": "https://arxiv.org/abs/2610.35804",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract proposes schedule distillation for fast diffusion language-model decoding, reducing generation rounds by learning commit timing; code linked by authors, full throughput/quality verification pending.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
     "title": "Learning without Overwriting: Structural Knowledge Fusion for Continual Learning",
     "venue": "arXiv 2026",
     "topic": "",
@@ -46532,6 +47891,29 @@
     ]
   },
   {
+    "title": "Less is more: learning what to profile for GPU kernel optimization",
+    "venue": "arXiv 2026",
+    "topic": "kernel,edge",
+    "arxiv": "2610.36576",
+    "doi": "",
+    "official_id": "arXiv:2610.36576",
+    "paper_url": "https://arxiv.org/abs/2610.36576",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Large language models have recently shown strong potential for automatically optimizing GPU kernels, yet their effectiveness depends critically on the hardware information available to the kernel optimization model. Existing systems typically rely on predefine",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "GPU Kernel / DSL / Compiler",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Let It Be Simple: One-Step Action Generation for Vision-Language-Action Models",
     "venue": "arXiv 2026",
     "topic": "multimodal,gen,physical",
@@ -46553,6 +47935,29 @@
       "Video / Image Generation",
       "Diffusion / Flow Acceleration",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Let the Gate Decide: Per-Lookup Precision for Quantized Conditional Memory in LLMs",
+    "venue": "arXiv 2026",
+    "topic": "quantization;LLM serving;KV/conditional memory",
+    "arxiv": "2610.35985",
+    "doi": "",
+    "official_id": "arXiv:2610.35985",
+    "paper_url": "https://arxiv.org/abs/2610.35985",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "GateRQ uses gate-ranked 1-bit residual-code precision for conditional-memory rows, reports 7.8x GPU table-memory reduction and 11-31% vLLM throughput improvement at limited PopQA loss; directly strong memory/serving co-optimization.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "GPU Kernel / DSL / Compiler"
     ]
   },
   {
@@ -46907,6 +48312,29 @@
     ]
   },
   {
+    "title": "LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving",
+    "arxiv": "2610.36853",
+    "doi": "",
+    "official_id": "arXiv:2610.36853",
+    "paper_url": "https://arxiv.org/abs/2610.36853",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Achieving high-quality reconstruction and responsive camera tracking remains challenging for monocular RGB Gaussian splatting SLAM under a limited optimization budget. We present an online system that addresses this challenge by combining learned geometric pri",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Video / Image Generation"
+    ]
+  },
+  {
     "title": "LinMorph: Learning to Morph Weights for Efficient Video DiT Linearization",
     "venue": "arXiv 2026",
     "topic": "",
@@ -46925,6 +48353,29 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
+    "title": "LinQuant: Functional Invariances for Low-Precision Linear Recurrences",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,quant",
+    "arxiv": "2610.39418",
+    "doi": "",
+    "official_id": "arXiv:2610.39418",
+    "paper_url": "https://arxiv.org/abs/2610.39418",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Linear recurrences are emerging as practical alternatives to softmax attention in large language models, appearing in both standalone and hybrid architectures. However, despite their rapid emergence, low-precision inference remains much less developed for thes",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Efficient Attention"
     ]
   },
   {
@@ -47666,6 +49117,30 @@
     ]
   },
   {
+    "title": "Look Only When Needed: Certificate-Guided Visual Routing for Efficient Diffusion VLMs",
+    "venue": "arXiv 2026",
+    "topic": "sparse,multimodal",
+    "arxiv": "2610.36671",
+    "doi": "",
+    "official_id": "arXiv:2610.36671",
+    "paper_url": "https://arxiv.org/abs/2610.36671",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Diffusion vision-language models (DVLMs) process their entire input at every denoising step. Since visual tokens make up 89-97% of this input on the benchmarks we study, most of the decoding computation is spent repeatedly processing the same image. Visual tok",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning",
+      "Multimodal / MLLM Serving",
+      "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
     "title": "Looking Back to Move Forward: Temporal Verification for Generative Robot Policies",
     "venue": "arXiv 2026",
     "topic": "vla,flow_matching,action_verification",
@@ -47774,6 +49249,27 @@
     ]
   },
   {
+    "title": "LoRA on a Budget: Function-Aware Post-Hoc Compression for Adapter Fleets",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.36386",
+    "doi": "",
+    "official_id": "arXiv:2610.36386",
+    "paper_url": "https://arxiv.org/abs/2610.36386",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: Low-Rank Adaptation (LoRA) has become a key mechanism for efficiently specializing foundation models into many task- and user-specific variants. Serving many LoRA adapters under a shared resource budg",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving"
+    ]
+  },
+  {
     "title": "LoSA: Near-Lossless Sparse Attention for Training-Free Video Diffusion Acceleration",
     "venue": "arXiv 2026",
     "topic": "video/image generation acceleration / sparse attention / video diffusion",
@@ -47817,6 +49313,29 @@
     "directions": [
       "LLM Serving",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Low-Bit GDN Recurrent-State Quantization: Global Gradient-aware Allocation and Pure-Write Sliding Windows",
+    "venue": "arXiv 2026",
+    "topic": "kv,quant,attn",
+    "arxiv": "2610.39931",
+    "doi": "",
+    "official_id": "arXiv:2610.39931",
+    "paper_url": "https://arxiv.org/abs/2610.39931",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Linear attention stores historical information in a recurrent state of fixed size, providing a compact memory representation for long-context inference. Reducing state precision further lowers per-request storage requirements, but quantized writeback errors en",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "KV Cache / Long Context",
+      "Quantization",
+      "Efficient Attention"
     ]
   },
   {
@@ -47953,6 +49472,29 @@
     "directions": [
       "Quantization",
       "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
+    "title": "LRMoE: Demand-Side Load Re-Calibration for Efficient MoE Training on Memory-Constrained Nodes",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37720",
+    "doi": "",
+    "official_id": "arXiv:2610.37720",
+    "paper_url": "https://arxiv.org/abs/2610.37720",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents memory-aware MoE training with recalibrated backward demand, compact communication and grouped GEMMs, reducing time to fixed-loss targets by 21.2–44.8%.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "MoE Systems / Accelerators",
+      "GPU Kernel / DSL / Compiler",
+      "Distributed Training / Inference"
     ]
   },
   {
@@ -48730,6 +50272,29 @@
     ]
   },
   {
+    "title": "MCF: A Memory- and Communication-Aware Co-Designed Framework for Long-Context LLM Inference",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,kv,dist",
+    "arxiv": "2610.34731",
+    "doi": "",
+    "official_id": "arXiv:2610.34731",
+    "paper_url": "https://arxiv.org/abs/2610.34731",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "MCF co-designs dynamic KV replication/sharding and query-centric decoding with FPGA compute-NIC routing for long-context inference. Direct distributed inference communication architecture; official abstract reports TTFT/throughput evaluation.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
+      "Distributed Training / Inference"
+    ]
+  },
+  {
     "title": "ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence",
     "venue": "arXiv 2026",
     "topic": "VLA/WAM/Physical AI serving",
@@ -49495,6 +51060,29 @@
     ]
   },
   {
+    "title": "Metacognitive Decoding: Efficient Inference for Diffusion Language Agents",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37642",
+    "doi": "",
+    "official_id": "arXiv:2610.37642",
+    "paper_url": "https://arxiv.org/abs/2610.37642",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Diffusion language models offer a promising path to efficient agents through parallel token generation. However, efficient interaction requires adapting both where computation is spent and how much text is generated. We introduce a metacognitive controller tha",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Diffusion / Flow Acceleration",
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "Metacognitive Selective Ensemble for Mobile Systems",
     "venue": "arXiv 2026",
     "topic": "edge/cloud/heterogeneous AI systems",
@@ -50235,6 +51823,30 @@
     "is_latest_30d": false,
     "tracking_tier": "Canonical",
     "directions": [
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "MobileMoE: Scaling On-Device Mixture of Experts",
+    "venue": "arXiv 2026",
+    "topic": "quant,sparse,moe,edge",
+    "arxiv": "2605.27358",
+    "doi": "",
+    "official_id": "arXiv:2605.27358",
+    "paper_url": "https://arxiv.org/abs/2605.27358",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Mixture-of-Experts (MoE) has become the de facto architecture for hundred-billion-parameter language models, yet its advantages at sub-billion scales for on-device deployment remain largely unexplored. To close this gap, we present MobileMoE, a family of on-de",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning",
+      "MoE Systems / Accelerators",
       "Edge / Cloud / Heterogeneous AI"
     ]
   },
@@ -51109,6 +52721,28 @@
     ]
   },
   {
+    "title": "Multi-State Linear Attention with Generalized Second-Order Routing",
+    "venue": "arXiv 2026",
+    "topic": "efficient_attention_long_context",
+    "arxiv": "2610.37645",
+    "doi": "",
+    "official_id": "arXiv:2610.37645",
+    "paper_url": "https://arxiv.org/abs/2610.37645",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract: MERLIN multi-state linear attention routes segment memory using first and second key moments; improves long-context benchmarks and beats baselines using 4x more memory.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "KV Cache / Long Context",
+      "Efficient Attention"
+    ]
+  },
+  {
     "title": "Multi-Turn LLM Conversations under the Least-Recently-Used Policy: Mean-Field Asymptotics and Hit Ratio Approximation",
     "venue": "arXiv 2026",
     "topic": "LLM serving / KV cache / multi-turn conversations / cache provisioning",
@@ -51556,6 +53190,32 @@
     "directions": [
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38095",
+    "doi": "",
+    "official_id": "arXiv:2610.38095",
+    "paper_url": "https://arxiv.org/abs/2610.38095",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract describes efficient MoE hybrid models with native speculative decoding, NVFP4 quantization and high-throughput GPU inference.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Speculative Decoding",
+      "Quantization",
+      "MoE Systems / Accelerators",
+      "GPU Kernel / DSL / Compiler",
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -52639,6 +54299,28 @@
     ]
   },
   {
+    "title": "One Megakernel is Not Enough: Predicting Where to Cut for Streaming Inference",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35336",
+    "doi": "",
+    "official_id": "arXiv:2610.35336",
+    "paper_url": "https://arxiv.org/abs/2610.35336",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract studies learned fusion-cut placement for streaming inference rather than blanket megakernels; reports 4.05x lower engine-level mean batch TTFA p95 and 19.7% throughput increase.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
     "title": "One Patch, Three Roles: What Is Actually Coupled in Autoregressive Time-Series Forecasting?",
     "venue": "arXiv 2026",
     "topic": "",
@@ -52950,6 +54632,29 @@
     ]
   },
   {
+    "title": "OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation",
+    "venue": "arXiv 2026",
+    "topic": "Onboard VLA / aerial Physical AI",
+    "arxiv": "2610.39287",
+    "doi": "",
+    "official_id": "arXiv:2610.39287",
+    "paper_url": "https://arxiv.org/abs/2610.39287",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract describes a compact action expert and temporal memory reducing closed-loop compute, with onboard 10 Hz action chunks on Jetson Orin NX and zero-shot physical flight. Direct, high-value resource-constrained VLA serving result; promote P0 and attempt PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "OpenPhone: Mobile Agentic Foundation Models",
     "venue": "arXiv 2026",
     "topic": "",
@@ -53217,6 +54922,27 @@
     ]
   },
   {
+    "title": "OSWAM: An Effective World Action Model with One-Step Action Generation",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35850",
+    "doi": "",
+    "official_id": "arXiv:2610.35850",
+    "paper_url": "https://arxiv.org/abs/2610.35850",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract proposes one-step action generation for World Action Models, directly reducing iterative action inference in autonomous driving/embodied control; prioritize full-paper validation of runtime and control quality.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "OTT3R: Multi-View 3D Reconstruction and Fast Dataset Generation at 1% Compute",
     "venue": "arXiv 2026",
     "topic": "edge,multimodal,distillation",
@@ -53347,6 +55073,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Quantization",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "p-DCIM: A 28nm Probabilistic SRAM DCIM based Ising Machine for Near-Memory Context Selection in LLM-RAG Pipeline",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37033",
+    "doi": "",
+    "official_id": "arXiv:2610.37033",
+    "paper_url": "https://arxiv.org/abs/2610.37033",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: We present a fabricated SRAM DCIM Ising machine that performs set-level context selection for large language model (LLM) with retrieval-augmented generation (RAG). In RAG, the evidence-selection stage",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
       "Edge / Cloud / Heterogeneous AI"
     ]
   },
@@ -54170,6 +55917,28 @@
     ]
   },
   {
+    "title": "PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.39216",
+    "doi": "",
+    "official_id": "arXiv:2610.39216",
+    "paper_url": "https://arxiv.org/abs/2610.39216",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract reports phase-aware MoE inference placement, prefetching and zero-copy scheduling with 2.5–10.3x prefill and 2.1–6.1x decode throughput gains.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "MoE Systems / Accelerators"
+    ]
+  },
+  {
     "title": "PE-OPSD: Internalizing Prompt Enhancement into Flow-matching Models via On-Policy Self-Distillation",
     "venue": "arXiv 2026",
     "topic": "diffusion_flow_acceleration",
@@ -54493,6 +56262,29 @@
     ]
   },
   {
+    "title": "PhOSv1: Efficient Scaling of Model Sleeping on a Single Server for Autoscaling with GPU-Context Deduplication",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,kernel",
+    "arxiv": "2610.39999",
+    "doi": "",
+    "official_id": "arXiv:2610.39999",
+    "paper_url": "https://arxiv.org/abs/2610.39999",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Autoscaling is a key mechanism in model-as-a-service systems, where fast scale-up is essential because the scale-up time directly determines how long a model service remains overloaded, which in turn governs serving quality. The state-of-the-art approach, mode",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
     "title": "Physically Partitioned KVCache Format for CPU--GPU Load Balancing in MoE Inference",
     "venue": "arXiv 2026",
     "topic": "",
@@ -54622,6 +56414,29 @@
     "directions": [
       "Speculative Decoding",
       "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
+    "title": "PipeLink: Contract-Guided Linking of GPU Kernel Components",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37200",
+    "doi": "",
+    "official_id": "arXiv:2610.37200",
+    "paper_url": "https://arxiv.org/abs/2610.37200",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: The fastest machine-learning kernels are compositions of components, such as loaders, matrix-multiply mainloops, epilogues and communication stages, that run concurrently on one GPU streaming multiprocessor and share its",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "GPU Kernel / DSL / Compiler",
+      "Distributed Training / Inference"
     ]
   },
   {
@@ -54801,6 +56616,28 @@
     ]
   },
   {
+    "title": "PLANING: A Loosely Coupled Triangle-Gaussian Framework for Streaming 3D Reconstruction",
+    "venue": "arXiv 2026",
+    "topic": "physical",
+    "arxiv": "2601.22046",
+    "doi": "",
+    "official_id": "arXiv:2601.22046",
+    "paper_url": "https://arxiv.org/abs/2601.22046",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Streaming reconstruction from monocular image sequences remains challenging, as existing methods typically favor either high-quality rendering or accurate geometry, but rarely both. We present PLANING, an efficient on-the-fly reconstruction framework built on ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Planner-as-Router: Joint Plan-Time Model Routing for Cost-Efficient Multi-Agent Workflows",
     "venue": "arXiv 2026",
     "topic": "",
@@ -54819,6 +56656,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "Planning in 8 Tokens: A Compact Discrete Tokenizer for Latent World Model",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_world_model_planning",
+    "arxiv": "2603.05438",
+    "doi": "",
+    "official_id": "arXiv:2603.05438",
+    "paper_url": "https://arxiv.org/abs/2603.05438",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "针对实时 world-model planning 的 latent-token 计算瓶颈，将每帧 observation 压缩到最多 8 个离散 tokens，并在保持竞争性规划表现的同时报告 orders-of-magnitude faster planning；直接降低 Physical-AI 决策时计算开销，属于高价值 action/world-model efficiency 工作。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "VLA / WAM / Physical AI"
     ]
   },
   {
@@ -54841,6 +56699,28 @@
     "directions": [
       "Video / Image Generation",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Plenty of Room in the Middle: Revealing Opportunities on a GPU Cluster via Fine-Grained Monitoring",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.36329",
+    "doi": "",
+    "official_id": "arXiv:2610.36329",
+    "paper_url": "https://arxiv.org/abs/2610.36329",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: GPU clusters have become essential computing resources for AI and scientific research in academia and industry. However, their high cost and growing demand often result in long queueing delays. While ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "GPU Kernel / DSL / Compiler",
+      "Distributed Training / Inference"
     ]
   },
   {
@@ -55212,6 +57092,31 @@
     ]
   },
   {
+    "title": "Practical activation sparsity for quantized LLMs on personal devices",
+    "venue": "arXiv 2026",
+    "topic": "edge_llm_quantization_sparsity",
+    "arxiv": "2511.04477",
+    "doi": "",
+    "official_id": "arXiv:2511.04477",
+    "paper_url": "https://arxiv.org/abs/2511.04477",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "直接解决量化与 activation sparsity 难以联合执行的问题，提出 zigzag weight layout、GPU thread load balancing 和融合于既有 decode kernels 的零值检测；已集成 llama.cpp 并覆盖手机到桌面五类设备，报告 1.45–2.15 倍 token generation speedup、每 token 能耗最高降低 2.6 倍，属于核心 edge LLM 推理优化。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Sparsity / Pruning",
+      "GPU Kernel / DSL / Compiler",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Praxist: From Experimental Artifacts to Solution Lineages",
     "venue": "arXiv 2026",
     "topic": "",
@@ -55401,6 +57306,29 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Prefetch-Steered Routing: Deterministic Cache-Aware Expert Selection for Offloaded Mixture-of-Experts Decoding",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,spec,moe",
+    "arxiv": "2610.34721",
+    "doi": "",
+    "official_id": "arXiv:2610.34721",
+    "paper_url": "https://arxiv.org/abs/2610.34721",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Prefetch-steered deterministic cache-aware MoE routing separates logical routing from asynchronous physical copies; official abstract reports 2.2–2.3x batch-1 decode speedup versus exact LRU on OLMoE, with quality caveats and other-model results.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
+      "MoE Systems / Accelerators"
     ]
   },
   {
@@ -56832,6 +58760,29 @@
     ]
   },
   {
+    "title": "Quantize by Doing: Task-Guided Mixed-Precision Quantization of Vision-Language-Action Models",
+    "venue": "arXiv 2026",
+    "topic": "VLA quantization / mixed precision",
+    "arxiv": "2610.38661",
+    "doi": "",
+    "official_id": "arXiv:2610.38661",
+    "paper_url": "https://arxiv.org/abs/2610.38661",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract proposes task-guided mixed-precision PTQ across four VLA models, with roughly 4-bit weights and under 6-bit activations. Direct protected VLA memory/quantization contribution; promote P0 and attempt PDF, noting SIMPLER gain is small and real-robot transfer failed on pi0.5.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Quantizing Looped Transformers: Feedback Exposure and Calibration Blindness",
     "venue": "arXiv 2026",
     "topic": "",
@@ -57248,6 +59199,30 @@
     "tracking_tier": "Canonical",
     "directions": [
       "LLM Serving"
+    ]
+  },
+  {
+    "title": "Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,sparse,multimodal",
+    "arxiv": "2610.39562",
+    "doi": "",
+    "official_id": "arXiv:2610.39562",
+    "paper_url": "https://arxiv.org/abs/2610.39562",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Multi-turn conversations with multimodal large language models (MLLMs) reuse input context, but long multimodal inputs increase time to first token (TTFT). Query-aware hard pruning reduces prefill tokens but permanently excludes information that later question",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Sparsity / Pruning",
+      "Multimodal / MLLM Serving"
     ]
   },
   {
@@ -58079,6 +60054,27 @@
     ]
   },
   {
+    "title": "Recurrent Second-Order Learning for Efficient Video Super-Resolution",
+    "venue": "arXiv 2026",
+    "topic": "diffusion_flow_video",
+    "arxiv": "2603.26134",
+    "doi": "",
+    "official_id": "arXiv:2603.26134",
+    "paper_url": "https://arxiv.org/abs/2603.26134",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Promote: the first-party abstract describes a direct, technically substantive efficient-ML systems or algorithm contribution with concrete evidence. First-party arXiv abstract evidence: Video super-resolution (VSR) seeks to reconstruct high-resolution frames from low-resolution inputs. While diffusion-based methods have substantially improved perceptual quality, extending them to video remains challenging for two reasons: strong generative priors can introduce temporal instability, and multi-frame diffusion pipelines are often too expensive for practical deployment. To address both challenges simultaneously, we propose InstaVSR, a lightweight diffusion framework for efficient v",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
     "title": "Recursive Agent Optimization",
     "venue": "arXiv 2026",
     "topic": "efficient reasoning/agent systems",
@@ -58693,6 +60689,27 @@
     ]
   },
   {
+    "title": "Relevance-Guided Residual Calibration for Spectral Compression of Dense Retrieval Embeddings",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37707",
+    "doi": "",
+    "official_id": "arXiv:2610.37707",
+    "paper_url": "https://arxiv.org/abs/2610.37707",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents relevance-guided residual calibration for spectral compression of dense retrieval embeddings, directly reducing storage and scoring cost.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "ReMAP: Restoring the Perceptual Cycle with Reasoning-Time Latent Visual Memory",
     "venue": "arXiv 2026",
     "topic": "multimodal/MLLM serving",
@@ -58867,6 +60884,29 @@
       "KV Cache / Long Context",
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Request-Adaptive Execution for Efficient Hybrid LLM Inference",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving",
+    "arxiv": "2610.37432",
+    "doi": "",
+    "official_id": "arXiv:2610.37432",
+    "paper_url": "https://arxiv.org/abs/2610.37432",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Hybrid large language models (LLMs) have emerged as a promising way to combine the modeling capability of the Attention mechanism with the efficiency of state space models (SSMs). However, most existing hybrid LLMs still inherit a static design philosophy: onc",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Efficient Attention"
     ]
   },
   {
@@ -59284,6 +61324,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Rethinking Multiplication in Neural Networks with Hadamard Transform-Assisted Operators",
+    "venue": "arXiv 2026",
+    "topic": "compute_in_memory_inference",
+    "arxiv": "2509.23103",
+    "doi": "",
+    "official_id": "arXiv:2509.23103",
+    "paper_url": "https://arxiv.org/abs/2509.23103",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "HMA introduces multiplication-avoiding Hadamard operators for compute-in-memory inference. The abstract reports 85.71% fewer conventional MACs and 85.54% fewer general multiplications while matching or improving accuracy across CNNs, making it a direct accelerator/efficient-inference contribution.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -59855,6 +61916,32 @@
       "Speculative Decoding",
       "KV Cache / Long Context",
       "Sparsity / Pruning"
+    ]
+  },
+  {
+    "title": "Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,moe,edge",
+    "arxiv": "2610.40305",
+    "doi": "",
+    "official_id": "arXiv:2610.40305",
+    "paper_url": "https://arxiv.org/abs/2610.40305",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Modern LLMs strain device memory through large model weights and attention states, particularly in resource-constrained scenarios. Existing systems separately provision memory for model weights and attention states, imposing fixed fixed boundaries that cannot ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
+      "Quantization",
+      "Efficient Attention",
+      "MoE Systems / Accelerators",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -60817,6 +62904,27 @@
     ]
   },
   {
+    "title": "Sample Where You Struggle: Sharpening Base Model Reasoning via Entropy-Guided Power Sampling",
+    "venue": "arXiv 2026",
+    "topic": "entropy_guided_reasoning_sampling",
+    "arxiv": "2606.09926",
+    "doi": "",
+    "official_id": "arXiv:2606.09926",
+    "paper_url": "https://arxiv.org/abs/2606.09926",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "EGPS uses token entropy to skip deterministic blocks and localize sampling to high-entropy regions; it reports up to 12.6x wall-clock speedup over Metropolis-Hastings power sampling while matching or improving reasoning accuracy, a direct efficient-reasoning inference method.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "Sample-Guided Exact Top-K Selection for Long-Context Sparse Attention",
     "venue": "arXiv 2026",
     "topic": "efficient attention / sparse attention / GPU kernel",
@@ -60859,6 +62967,28 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Sandman: A Sandbox Service for Production Agentic Reinforcement Learning",
+    "venue": "arXiv 2026",
+    "topic": "efficient agent systems;distributed training;runtime infrastructure",
+    "arxiv": "2610.39711",
+    "doi": "",
+    "official_id": "arXiv:2610.39711",
+    "paper_url": "https://arxiv.org/abs/2610.39711",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Sandman 是生产级 agentic RL sandbox service，支持 11,858 peak concurrency，降低 provisioning/command latency 并比 tuned baseline 快 44% 完成交付；agent runtime/infra 高价值。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -61434,6 +63564,27 @@
       "LLM Serving",
       "Sparsity / Pruning",
       "Efficient Attention"
+    ]
+  },
+  {
+    "title": "Scaling Structure-Aware Virtual Screening to Billions of Molecules with SPRINT",
+    "venue": "arXiv 2026",
+    "topic": "large_scale_plm_inference",
+    "arxiv": "2411.15418",
+    "doi": "",
+    "official_id": "arXiv:2411.15418",
+    "paper_url": "https://arxiv.org/abs/2411.15418",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "SPRINT uses protein-language-model embeddings and vector-based search to scale structure-aware virtual screening; the abstract reports querying the 6.7-billion-compound ENAMINE database against the whole human proteome in 16 minutes, a concrete large-scale ML inference/retrieval throughput result.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving"
     ]
   },
   {
@@ -62052,6 +64203,28 @@
     ]
   },
   {
+    "title": "Selective and Hybrid-State Communication for Latent Multi-Agent Systems",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37779",
+    "doi": "",
+    "official_id": "arXiv:2610.37779",
+    "paper_url": "https://arxiv.org/abs/2610.37779",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents selective KV and hybrid recurrent-state communication for latent multi-agent LLMs, reducing payload and reporting 1.16–2.78x speedups.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "Selective Critique for Cost-Aware LLM Agents in Long-Horizon Decision Making",
     "venue": "arXiv 2026",
     "topic": "Efficient ML / Physical AI",
@@ -62452,6 +64625,30 @@
     ]
   },
   {
+    "title": "Shared Context, Separate Engines: Streaming Vision--Language Inference on Edge SoCs",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35309",
+    "doi": "",
+    "official_id": "arXiv:2610.35309",
+    "paper_url": "https://arxiv.org/abs/2610.35309",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract describes state-versioned KV reuse/import and concurrent CPU/GPU/NPU scheduling for streaming VLM inference on edge SoCs; reports up to 2.48x throughput versus serial and 4.6x lower first-token latency with KV import.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "GPU Kernel / DSL / Compiler",
+      "Multimodal / MLLM Serving",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Shared Global KV with Layer-Specific Local History",
     "venue": "arXiv 2026",
     "topic": "",
@@ -62824,6 +65021,27 @@
     ]
   },
   {
+    "title": "SimplexLoRA: Dynamic Rank Updating via Alternating Minimization with Simplex Projection",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37206",
+    "doi": "",
+    "official_id": "arXiv:2610.37206",
+    "paper_url": "https://arxiv.org/abs/2610.37206",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: The success of large language models in real-world applications relies on parameter-efficient fine-tuning methods such as Low-Rank Adaptation (LoRA), which inserts compact, trainable adapters into selected layers. In thi",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving"
+    ]
+  },
+  {
     "title": "Simthesizer: An Agent-Driven Simulation Framework for LLM Serving Systems",
     "venue": "arXiv 2026",
     "topic": "LLM serving / serving simulator / agentic workloads / disaggregated serving / speculative decoding / KV cache",
@@ -62978,6 +65196,27 @@
     ]
   },
   {
+    "title": "SkillMem: Compact External Skill Memory for Latent Multi-Agent Reasoning",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.37935",
+    "doi": "",
+    "official_id": "arXiv:2610.37935",
+    "paper_url": "https://arxiv.org/abs/2610.37935",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents compact latent skill memory and role-conditioned retrieval for multi-agent LLMs, reporting up to 4.23x end-to-end inference speedup and lower storage.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "Skip What You Can Predict: Predictive Repositioning for Policy Optimization for Efficient LLM Training",
     "venue": "arXiv 2026",
     "topic": "distributed_training",
@@ -63106,6 +65345,29 @@
       "LLM Serving",
       "GPU Kernel / DSL / Compiler",
       "Distributed Training / Inference"
+    ]
+  },
+  {
+    "title": "SLICE-CiM: Selective Layer-wise Inference Control Engine with Confidence-Based Early Exit for SRAM based Digital Compute-in-Memory",
+    "venue": "arXiv 2026",
+    "topic": "sparse,edge",
+    "arxiv": "2610.37601",
+    "doi": "",
+    "official_id": "arXiv:2610.37601",
+    "paper_url": "https://arxiv.org/abs/2610.37601",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Digital SRAM compute-in-memory (CIM) macros enable energy-efficient CNN inference by eliminating off-chip weight transfers; however, peripheral control logic introduces three inefficiencies: bit- slice over-activation at reduced precision (L1), unnecessary acc",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -64233,6 +66495,56 @@
     ]
   },
   {
+    "title": "SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,kv,quant,sparse,edge",
+    "arxiv": "2610.34824",
+    "doi": "",
+    "official_id": "arXiv:2610.34824",
+    "paper_url": "https://arxiv.org/abs/2610.34824",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "SPARTA combines ternary sparse dataflow, shared bit-serial attention datapath and two-stage Top-k/Top-p KV reduction; official abstract reports 3.9x Jetson throughput and 8.3x energy efficiency with quality-dependent loss. Strong hardware/system contribution; validate benchmark settings in full paper.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
+      "Quantization",
+      "Sparsity / Pruning",
+      "Efficient Attention",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "SparVAR: Exploring Sparsity in Visual AutoRegressive Modeling for Training-Free Acceleration",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,sparse,attn",
+    "arxiv": "2602.04361",
+    "doi": "",
+    "official_id": "arXiv:2602.04361",
+    "paper_url": "https://arxiv.org/abs/2602.04361",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Visual AutoRegressive (VAR) modeling has garnered significant attention for its innovative next-scale prediction paradigm. However, mainstream VAR paradigms attend to all tokens across historical scales at each autoregressive step. As the next scale resolution",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Sparsity / Pruning",
+      "Efficient Attention"
+    ]
+  },
+  {
     "title": "SpCCL: A Sparsity-Aware Collective Communication Library for GPU Platforms",
     "venue": "arXiv 2026",
     "topic": "",
@@ -64622,6 +66934,28 @@
       "Quantization",
       "Sparsity / Pruning",
       "Efficient Attention",
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "Spine: Compiling Subtask Trees into Structured Context for Long-Horizon Coding Agents",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37224",
+    "doi": "",
+    "official_id": "arXiv:2610.37224",
+    "paper_url": "https://arxiv.org/abs/2610.37224",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: Long-horizon coding tasks contain nested subtasks. Typically, agents record interactions sequentially into a growing history, causing context inflation and performance degradation. Compressing or trimming the history wit",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
       "Efficient Reasoning / Agents"
     ]
   },
@@ -65639,6 +67973,27 @@
     ]
   },
   {
+    "title": "Streaming Speech Recognition on a Microcontroller: a 65.7M-Parameter Transducer in 2 and 4 Bits on the ESP32-P4",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38739",
+    "doi": "",
+    "official_id": "arXiv:2610.38739",
+    "paper_url": "https://arxiv.org/abs/2610.38739",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents streaming on-device ASR in 2- and 4-bit formats on a microcontroller, directly targeting constrained inference.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Streaming-Aware Diffusion for Real-Time Video Super-Resolution via Cross-Step Attention",
     "venue": "arXiv 2026",
     "topic": "llm_serving,gen",
@@ -65769,6 +68124,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "KV Cache / Long Context"
+    ]
+  },
+  {
+    "title": "Subspace Clifford Networks",
+    "venue": "arXiv 2026",
+    "topic": "fused-cuda-efficient-architecture",
+    "arxiv": "2610.37226",
+    "doi": "",
+    "official_id": "arXiv:2610.37226",
+    "paper_url": "https://arxiv.org/abs/2610.37226",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Subspace Clifford Networks reduce intermediate feature expansion, fuse CUDA forward/backward kernels without global-memory intermediate buffers, and report lower parameter count/training time; direct high-value GPU-kernel/model-architecture candidate; download primary PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "GPU Kernel / DSL / Compiler"
     ]
   },
   {
@@ -65918,6 +68294,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "SVDP: Training-Free Contextual Sparsity Predictors for Fast LLM Inference",
+    "venue": "arXiv 2026",
+    "topic": "sparse",
+    "arxiv": "2603.14110",
+    "doi": "",
+    "official_id": "arXiv:2603.14110",
+    "paper_url": "https://arxiv.org/abs/2603.14110",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Promote: the first-party abstract describes a direct, technically substantive efficient-ML systems or algorithm contribution with concrete evidence. First-party arXiv abstract evidence: Contextual sparsity is one of the approaches used to reduce computational complexity in the inference process of large language models (LLMs). Existing techniques for efficient LLM inference acceleration based on contextual sparsity with minimal accuracy degradation require training sparse pattern predictors. This paper presents a framework for accelerating inference of ReGLU-based feed-forward networks (FFNs) within LLMs. The proposed framework provides a fast, training-free method for building",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Sparsity / Pruning"
     ]
   },
   {
@@ -66100,6 +68497,28 @@
     ]
   },
   {
+    "title": "TableTune: Measured, Self-Correcting Draft-Length Tables for Dynamic Speculative Decoding",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38968",
+    "doi": "",
+    "official_id": "arXiv:2610.38968",
+    "paper_url": "https://arxiv.org/abs/2610.38968",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents measured, self-correcting speculative-decoding tables and a serving controller, with throughput recovery and gains under live load.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Speculative Decoding"
+    ]
+  },
+  {
     "title": "Tabular Foundation Models Are Effectively Shallow",
     "venue": "arXiv 2026",
     "topic": "sparsity_pruning",
@@ -66277,6 +68696,30 @@
     ]
   },
   {
+    "title": "Taming Multi-Dimensional Skew in Sparse Matrix Multiplication with Contention-Aware Scheduling [Technical Report]",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,sparse",
+    "arxiv": "2610.36822",
+    "doi": "",
+    "official_id": "arXiv:2610.36822",
+    "paper_url": "https://arxiv.org/abs/2610.36822",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Sparse general matrix-matrix multiplication (SpGEMM) is a key kernel in graph analytics, relational queries, and machine learning. Yet, its performance remains a significant challenge, due to the inherent sparsity and, more critically, the prevalent skew patte",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Sparsity / Pruning",
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
     "title": "Tandem: Serving Hybrid Linear-Attention GUI Agents on Mobile NPUs",
     "venue": "arXiv 2026",
     "topic": "llm_serving,spec,attn,edge",
@@ -66298,6 +68741,29 @@
       "Efficient Attention",
       "Efficient Reasoning / Agents",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "TAO: Tool-Aware Joint Scheduling for LLM-Based Agentic Serving",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.37230",
+    "doi": "",
+    "official_id": "arXiv:2610.37230",
+    "paper_url": "https://arxiv.org/abs/2610.37230",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms a direct reusable high-value AI acceleration or serving mechanism: Agentic services alternate between model inference on clustered GPUs and external tools on distributed CPUs. In this scenario, existing systems (1) overlook tool-return readiness in service evaluation, wasting limited re",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -66476,6 +68942,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Video / Image Generation",
+      "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
+    "title": "TDLM: Adaptive Temporal Integration for Diffusion Language Models",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.36940",
+    "doi": "",
+    "official_id": "arXiv:2610.36940",
+    "paper_url": "https://arxiv.org/abs/2610.36940",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: Masked diffusion language models repeatedly compute representations for unresolved tokens, but conventional denoisers do not explicitly retain these representations for reuse across steps. We introduc",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
       "Diffusion / Flow Acceleration"
     ]
   },
@@ -67141,6 +69628,27 @@
       "Speculative Decoding",
       "Multimodal / MLLM Serving",
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "The Endgame of FSDP Communication: Layout-Aware Collectives on Copy Engines, RDMA, and NVSwitch",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38228",
+    "doi": "",
+    "official_id": "arXiv:2610.38228",
+    "paper_url": "https://arxiv.org/abs/2610.38228",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents layout-aware FSDP collectives using copy engines, RDMA and NVSwitch, directly targeting distributed-training communication efficiency.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Distributed Training / Inference"
     ]
   },
   {
@@ -68897,6 +71405,31 @@
     ]
   },
   {
+    "title": "TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35489",
+    "doi": "",
+    "official_id": "arXiv:2610.35489",
+    "paper_url": "https://arxiv.org/abs/2610.35489",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract describes foreground/background semantic token pruning plus SNR-adaptive JSCC for cloud-edge 3D-VQA; reports 90% visual-token pruning with under 1% CIDEr loss, 18x further token compression and 180x total transmitted-data reduction. Strong direct relevance to multimodal/Physical-AI serving.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Sparsity / Pruning",
+      "Multimodal / MLLM Serving",
+      "Edge / Cloud / Heterogeneous AI",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "TRACE: Rollout-Guided Quantization-Aware Training for FP4 Reinforcement Learning of MoE Language Models",
     "venue": "arXiv 2026",
     "topic": "quantization; MoE systems/accelerators; efficient reasoning",
@@ -69459,6 +71992,52 @@
     ]
   },
   {
+    "title": "TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,sparse,multimodal,physical",
+    "arxiv": "2610.34519",
+    "doi": "",
+    "official_id": "arXiv:2610.34519",
+    "paper_url": "https://arxiv.org/abs/2610.34519",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "TRIAGE jointly selects visual-token KV reuse versus pruning using shallow-layer drift and cache age, addressing embedded VLA prefill latency. Direct Physical-AI serving/visual-token acceleration contribution; inspect action fidelity and deployment measurements.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Sparsity / Pruning",
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Triage: Skip, Skim, or Refine Attention Tiles in Video Diffusion Transformers",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35706",
+    "doi": "",
+    "official_id": "arXiv:2610.35706",
+    "paper_url": "https://arxiv.org/abs/2610.35706",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract proposes tile-level skip/skim/refine mixed-precision attention for video diffusion transformers; reports higher PSNR than competing attention acceleration baselines.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Attention",
+      "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
     "title": "TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks",
     "venue": "arXiv 2026",
     "topic": "agentic_kv_quantization",
@@ -69568,6 +72147,28 @@
       "LLM Serving",
       "MoE Systems / Accelerators",
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "TRIM: Achieving Extreme Sparsity with Targeted Row-wise Iterative Metric-driven Pruning",
+    "venue": "arXiv 2026",
+    "topic": "sparse",
+    "arxiv": "2505.16743",
+    "doi": "",
+    "official_id": "arXiv:2505.16743",
+    "paper_url": "https://arxiv.org/abs/2505.16743",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Large language models (LLMs) present substantial computational and memory challenges. Existing one-shot pruning methods often use a uniform sparsity target for all rows within a layer, which can be too coarse at high sparsity. This work introduces TRIM (Target",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning"
     ]
   },
   {
@@ -70011,6 +72612,27 @@
     "directions": [
       "Video / Image Generation",
       "Diffusion / Flow Acceleration"
+    ]
+  },
+  {
+    "title": "Two-Stage Clipping: Linear-Time Approximate and Exact Mixed-Norm Projections for Transformers",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38598",
+    "doi": "",
+    "official_id": "arXiv:2610.38598",
+    "paper_url": "https://arxiv.org/abs/2610.38598",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents structured Transformer sparsification with O(n^2) projection complexity and measured runtime improvements over proximal baselines.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -70551,6 +73173,28 @@
       "LLM Serving",
       "KV Cache / Long Context",
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "UniVer: A Unified Perspective for Multi-step and Multi-draft Speculative Decoding",
+    "venue": "arXiv 2026",
+    "topic": "spec",
+    "arxiv": "2605.04543",
+    "doi": "",
+    "official_id": "arXiv:2605.04543",
+    "paper_url": "https://arxiv.org/abs/2605.04543",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as route-defining Strong. Evidence: Speculative decoding accelerates Large Language Models via draft-then-verify, where verification can be framed as an Optimal Transport (OT) problem. Existing approaches typically handle multi-draft and multi-step aspects in isolation, applying either flat OT t",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Speculative Decoding",
+      "Quantization"
     ]
   },
   {
@@ -71530,6 +74174,31 @@
     ]
   },
   {
+    "title": "VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,quant,kernel,physical",
+    "arxiv": "2610.34717",
+    "doi": "",
+    "official_id": "arXiv:2610.34717",
+    "paper_url": "https://arxiv.org/abs/2610.34717",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "VLA-HWBench benchmarks 18 VLA models and seven-stage latency on Jetson AGX Thor and AMD Ryzen AI Max+; reports 82x/157x configuration variance and 2.6–2.9x gains from 4-bit fused kernels. Important first-party hardware characterization for Physical-AI serving.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "GPU Kernel / DSL / Compiler",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "VLA-Precision: Asymmetric Co-Bootstrapping for Efficient Real-World Online RL of Vision-Language-Action Models",
     "venue": "arXiv 2026",
     "topic": "VLA / Physical AI / real-world online RL / streaming runtime",
@@ -72056,6 +74725,28 @@
     ]
   },
   {
+    "title": "WAKMan: Workload Aware KVCache Manager",
+    "venue": "arXiv 2026",
+    "topic": "other",
+    "arxiv": "2610.36355",
+    "doi": "",
+    "official_id": "arXiv:2610.36355",
+    "paper_url": "https://arxiv.org/abs/2610.36355",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official arXiv abstract presents a reusable high-impact AI efficiency mechanism: Prefix caching enables a Large Language Model (LLM) servers to reuse the Key-Value (KV) states and accelerate prefill computation stage for requests that share a prefix with earlier prompts, thus redu",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context"
+    ]
+  },
+  {
     "title": "WAM-Cache: Staleness-Bounded KV Reuse for Efficient World Action Models",
     "venue": "arXiv 2026",
     "topic": "gen,physical",
@@ -72323,6 +75014,27 @@
     ]
   },
   {
+    "title": "WebViSE: Scaling Visual Design Intelligence from the Open Web for LLM Website Generation",
+    "venue": "arXiv 2026",
+    "topic": "efficient-agent-skill-retrieval",
+    "arxiv": "2610.33929",
+    "doi": "",
+    "official_id": "arXiv:2610.33929",
+    "paper_url": "https://arxiv.org/abs/2610.33929",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "WebViSE's skill DAG for LLM website generation improves retrieval at only 39.09% of estimated baseline cost and can internalize skills into model weights; high-value efficient agent/retrieval candidate; download primary PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "WEFT: Scaling Tool-Use Post-Training for General-Purpose Agents",
     "venue": "arXiv 2026",
     "topic": "",
@@ -72557,6 +75269,29 @@
       "Sparsity / Pruning",
       "Multimodal / MLLM Serving",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "When and Why to Use TMA: A Workload-Grounded Characterization of Tensor Memory Acceleration on NVIDIA Hopper GPUs",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,attn,kernel",
+    "arxiv": "2610.34907",
+    "doi": "",
+    "official_id": "arXiv:2610.34907",
+    "paper_url": "https://arxiv.org/abs/2610.34907",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party H100 characterization of TMA versus cp.async/DSM in FlashAttention-3 and FlashInfer workloads; studies transfer-size crossover, multicast and paged KV dispatch. Concrete GPU kernel/DSL design guidance.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Efficient Attention",
+      "GPU Kernel / DSL / Compiler"
     ]
   },
   {
@@ -73227,6 +75962,27 @@
     ]
   },
   {
+    "title": "Where to Learn and How Far to Roll Out: Efficient Adaptive Training for GUI Agents",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.39251",
+    "doi": "",
+    "official_id": "arXiv:2610.39251",
+    "paper_url": "https://arxiv.org/abs/2610.39251",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract presents efficient adaptive training for GUI agents by learning when/how far to roll out trajectories, targeting RL training cost.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "Which Tokens to Merge? Diffusion Dynamics for Efficient Image Generation",
     "venue": "arXiv 2026",
     "topic": "llm_serving,sparse,gen",
@@ -73337,6 +76093,31 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "Why Speculative Decoding Works Better Than Predicted on Sparse MoE Models",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.38981",
+    "doi": "",
+    "official_id": "arXiv:2610.38981",
+    "paper_url": "https://arxiv.org/abs/2610.38981",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Official abstract directly studies speculative decoding efficiency on sparse MoE serving, with kernel profiling and a validated routing-overlap model.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving",
+      "Speculative Decoding",
+      "Sparsity / Pruning",
+      "MoE Systems / Accelerators",
+      "GPU Kernel / DSL / Compiler"
     ]
   },
   {
@@ -73654,27 +76435,6 @@
     ]
   },
   {
-    "title": "world2vec: Mechanistic world models through latent dynamics learning",
-    "venue": "arXiv 2026",
-    "topic": "compact world models; efficient control; latent dynamics",
-    "arxiv": "2610.40637",
-    "doi": "",
-    "official_id": "arXiv:2610.40637",
-    "paper_url": "https://arxiv.org/abs/2610.40637",
-    "code_url": "",
-    "formal_class": "CANONICAL_HIGH_VALUE",
-    "physical_ai": true,
-    "decision": "PROMOTE_STRONG",
-    "why": "First-party abstract reports at least one order of magnitude fewer parameters than DreamerV3, TD-MPC2, and LeWM while achieving state-of-the-art continuous-environment control and system identification. This is a concrete compact-model efficiency contribution in world-model/control systems; promote strong.",
-    "published_at": "",
-    "updated_at": "",
-    "is_latest_30d": false,
-    "tracking_tier": "Canonical",
-    "directions": [
-      "VLA / WAM / Physical AI"
-    ]
-  },
-  {
     "title": "WorldAttention: An Efficient Attention Architecture for Interactive Video World Models",
     "venue": "arXiv 2026",
     "topic": "",
@@ -73693,6 +76453,29 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Efficient Attention"
+    ]
+  },
+  {
+    "title": "WorldBridge: Bridging Video and Action for Task Generalization in World Action Models",
+    "venue": "arXiv 2026",
+    "topic": "VLA/WAM/Physical AI; action-head/flow/diffusion",
+    "arxiv": "2610.40748",
+    "doi": "",
+    "official_id": "arXiv:2610.40748",
+    "paper_url": "https://arxiv.org/abs/2610.40748",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": true,
+    "decision": "PROMOTE_STRONG",
+    "why": "WorldBridge研究WAM视频泛化到动作执行的桥接，视频/动作专家与joint flow matching，在多个机器人基准取得高成功率，属于Physical AI action/video generation模型。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Video / Image Generation",
+      "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
     ]
   },
   {
@@ -73716,6 +76499,27 @@
       "Distributed Training / Inference",
       "Edge / Cloud / Heterogeneous AI",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "WorldPager: Zero-Stall Tiered Memory for Long-Horizon World Models on a Single Consumer GPU",
+    "venue": "arXiv 2026",
+    "topic": "",
+    "arxiv": "2610.35529",
+    "doi": "",
+    "official_id": "arXiv:2610.35529",
+    "paper_url": "https://arxiv.org/abs/2610.35529",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "First-party abstract proposes tiered KV memory paging for long-horizon interactive world models on RTX 4090 with host RAM and NVMe; explicitly targets stalls, session length and visual consistency.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "GPU Kernel / DSL / Compiler"
     ]
   },
   {
@@ -74138,6 +76942,27 @@
     "directions": [
       "Sparsity / Pruning",
       "Efficient Attention"
+    ]
+  },
+  {
+    "title": "ZEBRA: Zero-shot Budgeted Resource Allocation for LLM Orchestration",
+    "venue": "arXiv 2026",
+    "topic": "efficient_agent_orchestration",
+    "arxiv": "2605.20485",
+    "doi": "",
+    "official_id": "arXiv:2605.20485",
+    "paper_url": "https://arxiv.org/abs/2605.20485",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "ZEBRA performs inference-time budget allocation across multi-agent pipeline phases; at half the unconstrained spend it retains 94.4% of unconstrained quality versus 88.1% for direct LLM allocation, directly addressing efficient reasoning and agent cost control.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Efficient Reasoning / Agents"
     ]
   },
   {
@@ -85031,6 +87856,27 @@
     ]
   },
   {
+    "title": "Factorized Gradients for Scalable Highly-expressive Parametric Diffeomorphisms",
+    "venue": "arXiv 26",
+    "topic": "GPU kernel/numerical acceleration; differentiable geometry for vision",
+    "arxiv": "2610.34766",
+    "doi": "",
+    "official_id": "arXiv:2610.34766",
+    "paper_url": "https://arxiv.org/abs/2610.34766",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Full-text reassessment: promote strong. The paper demonstrates a reusable GPU algorithmic efficiency improvement with factorized gradient complexity O(dTN)→O(TN+dC), up to ~10^4× gradient speedup and ~500× lower peak GPU memory, plus 3D vision/neural-operator applications; accepted at NeurIPS 2026.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "GPU Kernel / DSL / Compiler"
+    ]
+  },
+  {
     "title": "Fast and Fusiest: An Optimal Fusion-Aware Mapper for Accelerator Design",
     "venue": "arXiv 26",
     "topic": "ai_accelerator_fusion_mapping",
@@ -89134,6 +91980,27 @@
     ]
   },
   {
+    "title": "Morphlux: Transforming Torus Fabrics for Efficient Multi-tenant ML",
+    "venue": "ASPLOS 2026",
+    "topic": "ML infrastructure; interconnect; multi-tenant training",
+    "arxiv": "2508.03674",
+    "doi": "10.1145/3779212.3790238",
+    "official_id": "ASPLOS2026_3779212.3790238",
+    "paper_url": "https://arxiv.org/abs/2508.03674",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "Author/official source reports up to 66% more tenant bandwidth, 70% less compute fragmentation, and 1.72x model fine-tuning throughput.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "LLM Serving"
+    ]
+  },
+  {
     "title": "MSCCL++: Rethinking GPU Communication Abstractions for Cutting-edge AI Applications",
     "venue": "ASPLOS 2026",
     "topic": "distributed AI / GPU communication runtime",
@@ -89420,27 +92287,6 @@
     "physical_ai": false,
     "decision": "BACKFILL_HIGH",
     "why": "ASPLOS 2026 LLM serving system breaking workload silos via SLO-aware co-scheduling. Author-reported evaluation shows 23% fewer GPUs and up to 2.4x higher goodput under load.",
-    "published_at": "",
-    "updated_at": "",
-    "is_latest_30d": false,
-    "tracking_tier": "Canonical",
-    "directions": [
-      "LLM Serving"
-    ]
-  },
-  {
-    "title": "Reconfigurable Torus Fabrics for Multi-tenant ML",
-    "venue": "ASPLOS 2026",
-    "topic": "ML infrastructure; interconnect; multi-tenant training",
-    "arxiv": "2508.03674",
-    "doi": "10.1145/3779212.3790238",
-    "official_id": "ASPLOS2026_3779212.3790238",
-    "paper_url": "https://arxiv.org/abs/2508.03674",
-    "code_url": "",
-    "formal_class": "CANONICAL_HIGH_VALUE",
-    "physical_ai": false,
-    "decision": "PROMOTE_STRONG",
-    "why": "Author/official source reports up to 66% more tenant bandwidth, 70% less compute fragmentation, and 1.72x model fine-tuning throughput.",
     "published_at": "",
     "updated_at": "",
     "is_latest_30d": false,
@@ -120637,6 +123483,28 @@
     ]
   },
   {
+    "title": "A Stitch in Time Saves Nine: Proactive Self-Refinement for Language Models",
+    "venue": "ICLR 2026",
+    "topic": "token-efficient LLM generation and online self-refinement",
+    "arxiv": "",
+    "doi": "",
+    "official_id": "ICLR2026:f501955a5d98997ea4cc622089cba7ca",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f501955a5d98997ea4cc622089cba7ca-Abstract-Conference.html",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "The official abstract proposes proactive in-generation refinement instead of regenerating whole responses and reports 41.6% lower average token consumption with an 8.2% accuracy improvement on Qwen3-8B. This is a direct, quantified inference-token reduction and a strong efficient-reasoning result.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Efficient Reasoning / Agents"
+    ]
+  },
+  {
     "title": "A$^2$FM: An Adaptive Agent Foundation Model for Tool-Aware Hybrid Reasoning",
     "venue": "ICLR 2026",
     "topic": "Efficient reasoning and tool-using agent inference",
@@ -126869,6 +129737,27 @@
     ]
   },
   {
+    "title": "INSTANT: Compressing Gradients and Activations for Resource-Efficient Training",
+    "venue": "ICLR 2026",
+    "topic": "low-rank gradient and activation compression for resource-efficient training",
+    "arxiv": "",
+    "doi": "",
+    "official_id": "ICLR2026:d368aba36f74776cc7a1079332a31973",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/d368aba36f74776cc7a1079332a31973-Abstract-Conference.html",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "The first-party abstract directly targets backpropagation compute and memory bottlenecks by projecting gradients and activations into a low-rank subspace, and reports 15x lower computational cost with 32x lower memory; this is a strong, quantitatively supported efficient-training contribution.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization"
+    ]
+  },
+  {
     "title": "Investigating Redundancy in Multimodal Large Language Models with Multiple Vision Encoders",
     "venue": "ICLR 2026",
     "topic": "Efficient MLLM architecture and encoder pruning",
@@ -129411,6 +132300,27 @@
     "physical_ai": false,
     "decision": "PROMOTE_STRONG",
     "why": "The official abstract selects a 10% Alpaca-GPT4 subset using reusable neuron-activation features and reports it consistently outperforming larger-data selection baselines. This is direct, quality-gated instruction-tuning efficiency.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "NLI : Non-uniform Linear Interpolation Approximation of Nonlinear Operations for Efficient LLMs Inference",
+    "venue": "ICLR 2026",
+    "topic": "hardware-friendly nonlinear approximation for LLM inference",
+    "arxiv": "",
+    "doi": "",
+    "official_id": "ICLR2026:812c6e27edecd771cc494eb4a06e8927",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/812c6e27edecd771cc494eb4a06e8927-Abstract-Conference.html",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "The abstract directly targets SiLU, RMSNorm, and Softmax precision/compute costs with a calibration-free, hardware-friendly interpolation framework and near-lossless integration into LLMs; this is a concrete inference datapath optimization aligned with accelerator architecture.",
     "published_at": "",
     "updated_at": "",
     "is_latest_30d": false,
@@ -134888,6 +137798,28 @@
     ]
   },
   {
+    "title": "TokenSeek: Memory Efficient Fine Tuning via Instance-Aware Token Ditching",
+    "venue": "ICLR 2026",
+    "topic": "instance-aware token pruning for activation-memory-efficient fine-tuning",
+    "arxiv": "",
+    "doi": "",
+    "official_id": "ICLR2026:e6a11b618402617342f38f5b49430937",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/e6a11b618402617342f38f5b49430937-Abstract-Conference.html",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "TokenSeek provides a transformer-wide instance-aware token-pruning plugin and reports fine-tuning with only 14.8% of the memory on Llama 3.2 1B while maintaining or improving performance; this is a strong, quantitatively supported activation-memory optimization.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Quantization",
+      "Sparsity / Pruning"
+    ]
+  },
+  {
     "title": "TokMem: One-Token Procedural Memory for Large Language Models",
     "venue": "ICLR 2026",
     "topic": "prompt-processing overhead and procedural memory",
@@ -136215,6 +139147,27 @@
     "tracking_tier": "Canonical",
     "directions": [
       "Efficient Reasoning / Agents"
+    ]
+  },
+  {
+    "title": "When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling",
+    "venue": "ICLR 2026",
+    "topic": "selective token-level LLM ensembling for efficient inference",
+    "arxiv": "",
+    "doi": "",
+    "official_id": "ICLR2026:f039f5b34b2c2ae27808cf2a01ac3306",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f039f5b34b2c2ae27808cf2a01ac3306-Abstract-Conference.html",
+    "code_url": "",
+    "formal_class": "CANONICAL_HIGH_VALUE",
+    "physical_ai": false,
+    "decision": "PROMOTE_STRONG",
+    "why": "The official abstract introduces SAFE, which selects only a small subset of token positions for ensembling based on tokenization mismatch and next-token consensus. It reports better accuracy and efficiency than prior methods even when ensembling fewer than 1% of tokens, directly reducing the inference overhead of multi-model ensembling.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "tracking_tier": "Canonical",
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
