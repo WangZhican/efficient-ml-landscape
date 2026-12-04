@@ -1,19 +1,109 @@
 # 06 · Efficient Attention
 
-> **1038 canonical papers** mapped here, plus a broader **290-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1094 canonical papers** mapped here, plus a broader **311-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 290 tracked
+## 🆕 Latest 30 Days · 311 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P0 · Strong** | **ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.06315) | — |
+| **P0 · Strong** | **Not Every Token Deserves Softmax** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2612.06276) | — |
+| **P2 · Relevant** | **WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2612.06185) | — |
+| **P0 · Strong** | **Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs** | arXiv 2026 | diffusion_llm_parallel_decoding,efficient_reasoning | [Link](https://arxiv.org/abs/2612.06029) | — |
+| **P0 · Strong** | **MosaicAttention: Dual-Pooled Sparse Attention for Accelerating Multi-View 3D Geometry Transformers** | arXiv 2026 | efficient_attention,sparsity_pruning,3d_transformers | [Link](https://arxiv.org/abs/2612.05940) | — |
+| **P0 · Strong** | **XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving** | arXiv 2026 | llm_serving,kv_cache_long_context,sparsity_pruning | [Link](https://arxiv.org/abs/2612.05921) | — |
+| **P0 · Strong** | **SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization** | arXiv 2026 | efficient_attention,gpu_kernel_accelerator,llm_serving | [Link](https://arxiv.org/abs/2612.05716) | — |
+| **P0 · Strong** | **DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs** | arXiv 2026 | vla_wam_serving,multimodal_serving,token_pruning | [Link](https://arxiv.org/abs/2612.05634) | — |
+| **P0 · Strong** | **Semantic Token Ordering for Faithful Video Diffusion Acceleration** | arXiv 2026 | diffusion_flow_acceleration,video_image_generation_acceleration | [Link](https://arxiv.org/abs/2612.05158) | — |
+| **P0 · Strong** | **CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion** | arXiv 2026 | video_diffusion_inference_acceleration | [Link](https://arxiv.org/abs/2612.05037) | — |
+| **P0 · Strong** | **Hybrid-Recast: Converting Qwen3 to a GQA-Mamba2 Hybrid** | arXiv 2026 | hybrid_attention_ssm_llm_architecture | [Link](https://arxiv.org/abs/2612.04818) | — |
+| **P0 · Strong** | **Lightning Context Parallel** | arXiv 2026 | efficient attention; GPU kernels; distributed inference; multimodal serving | [Link](https://arxiv.org/abs/2612.04363) | — |
+| **P2 · Relevant** | **Unwrite: Deleting Records from Linear Attention Memory without Replay** | arXiv 2026 | efficient reasoning/agent systems; linear-attention memory | [Link](https://arxiv.org/abs/2612.04321) | — |
+| **P0 · Strong** | **SparkStreamer: A unified acceleration framework for streaming audio-visual generation** | arXiv 2026 | video/image generation acceleration; multimodal serving; sparsity; quantization | [Link](https://arxiv.org/abs/2612.04263) | — |
+| **P1 · Watch** | **Synchro: Learning a Unified Video World Model with View-Time Autoregression** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.04228) | — |
+| **P2 · Relevant** | **CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation** | arXiv 2026 | vla_safety_critic | [Link](https://arxiv.org/abs/2612.04466) | — |
+| **P0 · Strong** | **SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.04175) | — |
+| **P0 · Strong** | **Fast and Adaptive Visual Memory for Video and World Models** | arXiv 2026 | kv,gen,physical | [Link](https://arxiv.org/abs/2612.04174) | — |
+| **P0 · Strong** | **VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2612.03959) | — |
+| **P1 · Watch** | **DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2612.03855) | — |
+| **P1 · Watch** | **Reconstruct to Retain: Reinforced Visual Token Compression via Semantics-Preserving Rewards** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2612.03818) | — |
+| **P1 · Watch** | **Value Locality in Specialized Vision Transformers** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2612.03809) | — |
+| **P1 · Watch** | **Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation** | arXiv 2026 | industrial_autoregressive_recommendation_serving | [Link](https://arxiv.org/abs/2612.04447) | — |
+| **P2 · Relevant** | **Action-aware visual steering for world-action models** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2612.03768) | — |
+| **P1 · Watch** | **Is High-Bandwidth Flash Cost-Effective? A Cross-Layer Analysis of When and Where It Pays Off in LLM Serving** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.03685) | — |
+| **P0 · Strong** | **DLA: Decomposed Latent Attention for Looped Language Models** | arXiv 2026 | KV cache / long-context inference | [Link](https://arxiv.org/abs/2612.02990) | — |
+| **P2 · Relevant** | **UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory** | arXiv 2026 | Video / world-model inference; efficient attention | [Link](https://arxiv.org/abs/2612.02942) | — |
+| **P0 · Strong** | **SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention** | arXiv 2026 | Sparsity / pruning; efficient attention; agent serving | [Link](https://arxiv.org/abs/2612.02762) | — |
+| **P2 · Relevant** | **4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2612.02443) | — |
+| **P0 · Strong** | **Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.02368) | — |
+| **P2 · Relevant** | **Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.02074) | — |
+| **P0 · Strong** | **PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention** | arXiv 2026 | kv,sparse,attn,agent | [Link](https://arxiv.org/abs/2612.01902) | — |
+| **P0 · Strong** | **Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation** | arXiv 2026 | llm_serving,kv,sparse,attn | [Link](https://arxiv.org/abs/2612.01823) | — |
+| **P0 · Strong** | **AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2612.01782) | — |
+| **P2 · Relevant** | **Anchored and Aging: A Deep Dive into What Attention Sinks Do in Next-Scale Visual Autoregression** | arXiv 2026 | llm_serving,kv,gen | [Link](https://arxiv.org/abs/2612.01437) | — |
+| **P0 · Strong** | **TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2612.01314) | — |
+| **P0 · Strong** | **CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling** | arXiv 2026 | llm_serving,rag_prefill,kv_cache_reuse | [Link](https://arxiv.org/abs/2612.01288) | — |
+| **P0 · Strong** | **How Do RNNs and Transformers Divide Labor in Hybrid Language Models?** | arXiv 2026 | kv_cache_long_context,hybrid_rnn_transformer,model_compression | [Link](https://arxiv.org/abs/2612.01267) | — |
+| **P0 · Strong** | **AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k** | arXiv 2026 | efficient_attention,sparse_attention,streaming_topk | [Link](https://arxiv.org/abs/2612.01233) | — |
+| **P0 · Strong** | **CAR-KV: Conditional Visual KV Incremental Delivery for Disaggregated Edge VLM Serving** | arXiv 2026 | multimodal_serving,kv_cache_long_context,edge_cloud | [Link](https://arxiv.org/abs/2612.01105) | — |
+| **P0 · Strong** | **StandIn: Restoring Position and Attention Mass in Training-Free Visual Token Pruning** | arXiv 2026 | multimodal_serving,visual_token_pruning,efficient_attention | [Link](https://arxiv.org/abs/2612.00844) | — |
+| **P0 · Strong** | **Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression** | arXiv 2026 | KV cache / long-context serving | [Link](https://arxiv.org/abs/2612.00550) | — |
+| **P2 · Relevant** | **GateCheck: Executable Semantic Contracts for Silent Failures in Learned Gates and Attention Components** | arXiv 2026 | learned_gate_and_attention_semantic_verification | [Link](https://arxiv.org/abs/2612.04394) | — |
+| **P2 · Relevant** | **Stable3R: Streaming 3D Reconstruction with Stable Geometric References** | arXiv 2026 | KV cache/long-context | [Link](https://arxiv.org/abs/2611.41722) | — |
+| **P2 · Relevant** | **DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.41489) | — |
+| **P1 · Watch** | **ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression** | arXiv 2026 | kv,multimodal | [Link](https://arxiv.org/abs/2611.41446) | — |
+| **P0 · Strong** | **IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving** | arXiv 2026 | llm_serving,kv,sparse | [Link](https://arxiv.org/abs/2611.41127) | — |
+| **P1 · Watch** | **VISAI OpenSpeech: An Encoder-Decoder ASR Model with Adjustable Inference Cost** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.41102) | — |
+| **P2 · Relevant** | **Will It Render? Learned Attention Steering for Object Presence in Text-to-Video** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.40949) | — |
+| **P2 · Relevant** | **Gaussian Self-Attention at Long Contexts: Sharp Rates, Score Rank, and Causal Masks** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2611.40895) | — |
+| **P2 · Relevant** | **GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.40869) | — |
+| **P2 · Relevant** | **DualFormer: An Efficient MetaFormer with Parallel Token Mixers and Polynomial Kernel Mixing** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.40857) | — |
+| **P2 · Relevant** | **Klein Neural Networks++** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.40824) | — |
+| **P2 · Relevant** | **Depth-Wise Inference Dynamics in Transformers: An Intervention-Based Decomposition of Self-Attention and MLP Contributions** | arXiv 2026 | efficient_attention;llm_inference_analysis | [Link](https://arxiv.org/abs/2611.40792) | — |
+| **P0 · Strong** | **MOSAIC-VLA: Merged Visual Tokens Need Their Weight Back** | arXiv 2026 | vla_token_merging | [Link](https://arxiv.org/abs/2611.40787) | — |
+| **P0 · Strong** | **EnLA: Enriching Linear Attention for Diffusion Transformers** | arXiv 2026 | attn,gen | [Link](https://arxiv.org/abs/2611.40678) | — |
+| **P2 · Relevant** | **Explaining Length Extrapolation Across Attention Architectures** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2611.40623) | — |
+| **P2 · Relevant** | **When Less Memory Helps: Selective Recall and Compression Pressure in Recurrent Models** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.40596) | — |
+| **P1 · Watch** | **A Shared Future-Attention Direction in Key Space for KV Cache Eviction** | arXiv 2026 | kv_cache_eviction | [Link](https://arxiv.org/abs/2611.40486) | — |
+| **P0 · Strong** | **Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding** | arXiv 2026 | edge_speculative_decoding | [Link](https://arxiv.org/abs/2611.39994) | — |
+| **P0 · Strong** | **SparseWafer: Fast Dynamic Sparse Prefill on a Wafer-Scale Accelerator** | arXiv 2026 | sparse_attention_accelerator | [Link](https://arxiv.org/abs/2611.39931) | — |
+| **P2 · Relevant** | **Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions** | arXiv 2026 | multi_camera_road_segmentation | [Link](https://arxiv.org/abs/2611.39878) | — |
+| **P2 · Relevant** | **One Prior, Every Encoder: Distilling Where to Look into Histopathology MIL** | arXiv 2026 | efficient_training;multimodal_vision_attention_transfer | [Link](https://arxiv.org/abs/2611.39859) | — |
+| **P0 · Strong** | **LoSpAttn: Fast Training-Free Hybrid Attention for Vision and Diffusion Transformers** | arXiv 2026 | diffusion_attention_acceleration | [Link](https://arxiv.org/abs/2611.39521) | — |
+| **P1 · Watch** | **CANN Bench 2: Evolving a Hardware-Anchored Kernel Benchmark to the Frontier** | arXiv 2026 | gpu_kernel_dsl_compiler_quantization_efficient_attention | [Link](https://arxiv.org/abs/2612.04382) | — |
+| **P2 · Relevant** | **Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)** | arXiv 2026 | efficient_attention_theory | [Link](https://arxiv.org/abs/2611.39147) | — |
+| **P0 · Strong** | **ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models** | arXiv 2026 | fp4_attention_kv_cache | [Link](https://arxiv.org/abs/2611.39144) | — |
+| **P2 · Relevant** | **Context on the Imaginary Axis: Input-Conditioned Convolution for Natural Language Inference** | arXiv 2026 | attention_free_sequence_mixing | [Link](https://arxiv.org/abs/2611.39142) | — |
+| **P0 · Strong** | **Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs** | arXiv 2026 | kv_cache_quantization | [Link](https://arxiv.org/abs/2611.38968) | — |
+| **P1 · Watch** | **A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators** | arXiv 2026 | kv_metadata_accelerator | [Link](https://arxiv.org/abs/2611.38777) | — |
+| **P0 · Strong** | **Direct access attention: associative recall at a fraction of the compute of softmax, linear attention and state-space models** | arXiv 2026 | sublinear_compute_attention | [Link](https://arxiv.org/abs/2611.38402) | — |
+| **P2 · Relevant** | **Append-Observational Geometry and Nonlinear Widths of Softmax Attention States** | arXiv 2026 | efficient attention | [Link](https://arxiv.org/abs/2611.38381) | — |
+| **P0 · Strong** | **Sparse Attention with Entropy-Triggered KV Refresh** | arXiv 2026 | sparse_attention_kv_cache | [Link](https://arxiv.org/abs/2611.38285) | — |
+| **P1 · Watch** | **Native Position Reindexing for Sparse Attention** | arXiv 2026 | Long-context and sparse attention | [Link](https://arxiv.org/abs/2611.37952) | — |
+| **P0 · Strong** | **SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation** | arXiv 2026 | Video/audio generation acceleration and linear attention | [Link](https://arxiv.org/abs/2611.37711) | — |
+| **P2 · Relevant** | **BudgetGT: Distributed Full-Graph Transformer on Large Graphs with Budgeted Attention and Memory** | arXiv 2026 | Distributed training and graph transformers | [Link](https://arxiv.org/abs/2611.37397) | — |
+| **P1 · Watch** | **PhasorPT: Continuous Geometry for Convolution-Free Point Transformers** | arXiv 2026 | Efficient 3D perception and attention kernels | [Link](https://arxiv.org/abs/2611.37160) | — |
+| **P1 · Watch** | **ICL-R: Reconstructing the Computational Effects of Demonstrations for Implicit Multimodal In-Context Learning** | arXiv 2026 | multimodal context reduction | [Link](https://arxiv.org/abs/2611.37031) | — |
+| **P0 · Strong** | **WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs** | arXiv 2026 | Linear-attention state and prefix-cache serving | [Link](https://arxiv.org/abs/2611.36893) | — |
+| **P0 · Strong** | **cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs** | arXiv 2026 | GPU kernels for linear attention | [Link](https://arxiv.org/abs/2611.36424) | — |
+| **P0 · Strong** | **FocusEarth: Where to Look and What to Preserve for Ultra-High-Resolution Remote Sensing VQA** | arXiv 2026 | MLLM visual-token compression and efficient attention | [Link](https://arxiv.org/abs/2611.36278) | — |
+| **P1 · Watch** | **Stiefel-Projected 4D Tucker Fast-Weight Memory: Zero-SVD Cubic-Kernel Linear Attention, Exact Subspace Unlearning and O(1) Multi-Hop Retrieval** | arXiv 2026 | Linear attention and long-context recurrent memory | [Link](https://arxiv.org/abs/2611.36196) | — |
+| **P2 · Relevant** | **GeoDINO: A Unified Geometry-Aware Framework for Multimodal Remote Sensing Semantic Segmentation Across Domains** | arXiv 2026 | parameter-efficient multimodal vision | [Link](https://arxiv.org/abs/2611.36058) | — |
+| **P0 · Strong** | **A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal** | arXiv 2026 | efficient attention and FP8 inference kernels | [Link](https://arxiv.org/abs/2611.36044) | — |
+| **P0 · Strong** | **Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs** | arXiv 2026 | llm_serving_kv_quantization | [Link](https://arxiv.org/abs/2612.04377) | — |
+| **P0 · Strong** | **TriDiT: Accelerating Video Editing via Dynamic Source Token Compression** | arXiv 2026 | Video-generation and DiT acceleration | [Link](https://arxiv.org/abs/2611.35927) | — |
+| **P2 · Relevant** | **Video MLLMs Are Implicitly Early In-Fusion: Architectural Lessons for Native Video Training** | arXiv 2026 | video MLLM architecture and attention placement | [Link](https://arxiv.org/abs/2611.35913) | — |
+| **P1 · Watch** | **IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds** | arXiv 2026 | Video generation memory and spatial attention | [Link](https://arxiv.org/abs/2611.35610) | — |
+| **P0 · Strong** | **ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion** | arXiv 2026 | Video/diffusion acceleration and low-precision KV cache | [Link](https://arxiv.org/abs/2611.35314) | — |
 | **P0 · Strong** | **Mixture-of-Loops Transformer** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.34923) | — |
 | **P0 · Strong** | **LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE** | arXiv 2026 | llm_serving,kv,gen,physical | [Link](https://arxiv.org/abs/2611.34912) | — |
 | **P2 · Relevant** | **HOG-WAM: Improving Visual Robustness through Future Gradient Prediction** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2611.34811) | — |
 | **P0 · Strong** | **DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity** | arXiv 2026 | llm_serving,kv,spec,sparse,agent | [Link](https://arxiv.org/abs/2611.34776) | — |
 | **P2 · Relevant** | **One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.34760) | — |
 | **P0 · Strong** | **DuCo: Exploiting Dual Cross-Layer Consistency for Sparse Geometric Attention** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.34608) | — |
+| **P0 · Strong** | **Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena** | arXiv 2026 | Subquadratic protein models and efficient attention | [Link](https://arxiv.org/abs/2611.35055) | — |
 | **P0 · Strong** | **Rank Before You Encode: Reading a Few Percent of a Whole-Slide Image** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.34523) | — |
 | **P0 · Strong** | **Admoab-DETR: Resolution-Tiered Fusion for Infrared-Visible Object Detection with Missing Modalities** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.34163) | — |
 | **P0 · Strong** | **TaCo: Rethinking Correlation for Visual Tracking on Edge Devices** | arXiv 2026 | edge | [Link](https://arxiv.org/abs/2611.34084) | — |
@@ -47,6 +137,7 @@
 | **P2 · Relevant** | **WaveSR: Physics-Inspired Wave Evolution Attention for Efficient Image Super-Resolution** | arXiv 2026 | efficient_attention,video_image_generation,training_efficiency | [Link](https://arxiv.org/abs/2611.31984) | — |
 | **P2 · Relevant** | **Rethinking Universal Time Series Foundation Models from Unified Representations to Shared Dynamics (UniTFU)** | arXiv 2026 | llm_serving,edge | [Link](https://arxiv.org/abs/2611.31921) | — |
 | **P0 · Strong** | **ET: Efficient Transfer from Softmax to Hybrid Attention** | arXiv 2026 | efficient_attention;diffusion_inference;model_conversion | [Link](https://arxiv.org/abs/2611.31770) | — |
+| **P2 · Relevant** | **Eliciting sandbagged LLM capability via structural interventions on attention-head functional networks** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2611.31615) | — |
 | **P0 · Strong** | **ModernELECTRA: Replaced-Token Detection with Boundary-Window Reconstruction for Compact Encoders that Classify and Embed** | arXiv 2026 | compact_language_models;efficient_attention;embedding_serving | [Link](https://arxiv.org/abs/2611.31495) | — |
 | **P2 · Relevant** | **Reducing Order Sensitivity in Decision Models** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.31174) | — |
 | **P1 · Watch** | **Tokens as Locality-Preserving Anchors: Scalable Novel View Synthesis with Target-Adaptive Token Routing** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.31156) | — |
@@ -86,6 +177,7 @@
 | **P0 · Strong** | **CAR3T: Generalizable Calibration-Guided Reference-View Attention Reuse for Multi-View 3D Transformers** | arXiv 2026 | efficient_attention;3d_scene_computing;multimodal_mllm_serving | [Link](https://arxiv.org/abs/2611.28591) | — |
 | **P1 · Watch** | **Coupled Dynamical System for Sparsemax Attention** | arXiv 2026 | efficient_attention;moe_systems_accelerators;hardware_architecture | [Link](https://arxiv.org/abs/2611.28534) | — |
 | **P0 · Strong** | **DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving** | arXiv 2026 | llm_serving;sparsity_pruning;efficient_attention | [Link](https://arxiv.org/abs/2611.28522) | — |
+| **P2 · Relevant** | **HiPPO Functional Memory: Coordinate-Queryable Attention for Irregular Time Series** | arXiv 2026 | memory_efficient_attention | [Link](https://arxiv.org/abs/2611.28465) | — |
 | **P2 · Relevant** | **SONATI: Spatio-temporal ocean neighbourhood asymmetric transformer for imputation of sparse, tabular data with uncertainty** | arXiv 2026 | efficient_attention;distributed_training_inference | [Link](https://arxiv.org/abs/2611.28270) | — |
 | **P0 · Strong** | **Topology Hub Optimal Transport: Eliminating Long Context Dilution at Flash Speed** | arXiv 2026 | linear-size optimal-transport attention for long contexts | [Link](https://arxiv.org/abs/2611.27951) | — |
 | **P0 · Strong** | **FastD4RT: Training-Free Acceleration of Dynamic 4D Reconstruction and Tracking** | arXiv 2026 | video_image_generation_acceleration;efficient_attention;3d_scene_computing | [Link](https://arxiv.org/abs/2611.28193) | — |
@@ -212,94 +304,23 @@
 | **P1 · Watch** | **Recursive Sparse Attention: Million-Token Length Extrapolation at Logarithmic Cost** | arXiv 2026 | Efficient attention / long context | [Link](https://arxiv.org/abs/2611.07232) | — |
 | **P1 · Watch** | **FastAFD: When Does Attention-FFN Disaggregation Pay on Rack-Scale NVLink?** | arXiv 2026 | LLM serving / MoE disaggregation | [Link](https://arxiv.org/abs/2611.07149) | — |
 | **P0 · Strong** | **Systolic Linear Attention: Co-Designing Tile-Grouped Gated Delta Attention for TPUs** | arXiv 2026 | attn;moe;kernel | [Link](https://arxiv.org/abs/2611.06828) | — |
-| **P1 · Watch** | **Uncertainty-Driven Efficient Communication for UAV-Based Collaborative Perception** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.06635) | — |
-| **P0 · Strong** | **HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning** | arXiv 2026 | llm_serving;edge | [Link](https://arxiv.org/abs/2611.06513) | — |
-| **P0 · Strong** | **Tools Need Not Speak in Text: Latent Context Compression for Agents** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.06500) | — |
-| **P2 · Relevant** | **$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.06447) | — |
-| **P2 · Relevant** | **PARGAR: Pilot-Aware Graph Attention for Sparse-Pilot Neural OFDM Receivers** | arXiv 2026 | wireless_neural_receiver | [Link](https://arxiv.org/abs/2611.06432) | — |
-| **P0 · Strong** | **NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation** | arXiv 2026 | kv;quant;gen | [Link](https://arxiv.org/abs/2611.06377) | — |
-| **P0 · Strong** | **Accelerating Long-Context Decoding in Large-Scale Hybrid LLMs Without Retraining** | arXiv 2026 | kv;sparse | [Link](https://arxiv.org/abs/2611.06133) | — |
-| **P0 · Strong** | **Ab Initio Accuracy Beyond the Cutoff: Distributed Message-Passing Equivariant Attention at Tens-of-Millions-of-Atom Scale** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.06122) | — |
-| **P0 · Strong** | **Shallow Encoding Emits Deep Memories** | arXiv 2026 | llm_serving;kv;agent | [Link](https://arxiv.org/abs/2611.06084) | — |
-| **P0 · Strong** | **RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models** | arXiv 2026 | sparse;multimodal | [Link](https://arxiv.org/abs/2611.06047) | — |
-| **P2 · Relevant** | **ChanSFormer: A Channel Agnostic Vision Transformer for Multi-Channel Cell Painting Images** | arXiv 2026 | llm_serving;edge | [Link](https://arxiv.org/abs/2611.06015) | — |
-| **P1 · Watch** | **DecoupAttn: Decoupled Sparse Attention for Training-Free Acceleration of Video Diffusion** | arXiv 2026 | video/diffusion acceleration; sparse attention; cache reuse | [Link](https://arxiv.org/abs/2611.05917) | — |
-| **P1 · Watch** | **CHARM+: Cross-Hardware Attention with Re-Merge Multistream Mechanism** | arXiv 2026 | distributed training; efficient attention; cross-hardware communication | [Link](https://arxiv.org/abs/2611.05906) | — |
-| **P0 · Strong** | **Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning** | arXiv 2026 | Multi-agent LLM systems / shared KV cache / training efficiency | [Link](https://arxiv.org/abs/2611.06956) | — |
-| **P2 · Relevant** | **Learned Smartphone ISP on Mobile GPUs: Mobile AI 2026 Challenge Report** | arXiv 2026 | mobile_isp_inference | [Link](https://arxiv.org/abs/2611.05008) | — |
-| **P0 · Strong** | **LeanSparse: Memory-Efficient Serving for Native Sparse-Attention LLMs** | arXiv 2026 | kv_cache_long_context | [Link](https://arxiv.org/abs/2611.04671) | — |
-| **P0 · Strong** | **Exploiting Biases in Attention for Transformers** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.04657) | — |
-| **P2 · Relevant** | **A Parametric Linear Conic Projection for Structured Sparse Attention** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.04479) | — |
-| **P1 · Watch** | **Formalizing PTX in Lean to Prove GPU Kernel Correctness** | arXiv 2026 | gpu_kernel_compiler | [Link](https://arxiv.org/abs/2611.04447) | — |
-| **P2 · Relevant** | **SWAP-INR: Implicit Neural Representation with Switchable Attention Paths for Time-varying Multivariate Scientific Data Compression** | arXiv 2026 | edge_cloud_heterogeneous | [Link](https://arxiv.org/abs/2611.04423) | — |
-| **P0 · Strong** | **LiquidCP: Decoupling Attention Tasks from Communication and Kernel Boundaries in Context Parallelism** | arXiv 2026 | distributed_training_inference | [Link](https://arxiv.org/abs/2611.04401) | — |
-| **P0 · Strong** | **Coarse Semantic Blocks for Efficient Training-Free Sparse Attention** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.04313) | — |
-| **P1 · Watch** | **LiSA: Linear Stochastic Attention for Long-Range Visual Modeling** | arXiv 2026 | linear stochastic attention for long-range visual modeling | [Link](https://arxiv.org/abs/2611.04216) | — |
-| **P0 · Strong** | **TB-Transolver: Parallelized and Coherent Long-Horizon Rollouts via Temporal Bundling for Time-Dependent PDEs** | arXiv 2026 | temporal bundling for fast scientific transformer training | [Link](https://arxiv.org/abs/2611.04063) | — |
-| **P1 · Watch** | **Reviso: Not All Visual Evidence Deserves Equal Attention in Video Captioning** | arXiv 2026 | multimodal inference / adaptive video evidence selection | [Link](https://arxiv.org/abs/2611.03602) | — |
-| **P0 · Strong** | **FLAMIA: FLAsh MIcroscaling Attention for Fast and Causally Safe Training on Blackwell** | arXiv 2026 | GPU attention kernels / microscaling quantization | [Link](https://arxiv.org/abs/2611.03344) | — |
-| **P0 · Strong** | **Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention** | arXiv 2026 | sparse-attention indexer overlap for long-context decoding | [Link](https://arxiv.org/abs/2611.03768) | — |
-| **P0 · Strong** | **CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention** | arXiv 2026 | long-context inference / KV cache / sparse attention | [Link](https://arxiv.org/abs/2611.03200) | — |
-| **P2 · Relevant** | **Attention Residual U-Net for Enhanced Cross-Dataset Polyp Localization in Endoscopy** | arXiv 2026 | medical vision model architecture | [Link](https://arxiv.org/abs/2611.02726) | — |
-| **P0 · Strong** | **AttentionIndex: Accelerating Learned Sparse Attention with a Causal Inverted-File Index** | arXiv 2026 | Long-context / learned sparse attention | [Link](https://arxiv.org/abs/2611.02508) | — |
-| **P0 · Strong** | **Turbo-GMM: FlashAttention-Inspired GPU-Accelerated Gaussian Mixture Model** | arXiv 2026 | GPU kernels / fused EM | [Link](https://arxiv.org/abs/2611.02449) | — |
-| **P2 · Relevant** | **MUPA${}^2$S: Multimodal Unified Perception with Asymmetric Attention for Stress Assessment** | arXiv 2026 | Parameter-efficient multimodal fusion | [Link](https://arxiv.org/abs/2611.01974) | — |
-| **P0 · Strong** | **ReWY: Faster Gradient Computation for Delta-Rule Attention Family** | arXiv 2026 | Linear-attention backward kernel optimization | [Link](https://arxiv.org/abs/2611.01940) | — |
-| **P0 · Strong** | **Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models** | arXiv 2026 | speculative decoding;MLLM serving;visual token efficiency | [Link](https://arxiv.org/abs/2611.01617) | — |
-| **P0 · Strong** | **FOCUS: Closed-Loop Attention Feedback for Efficient Vision-Language Understanding** | arXiv 2026 | multimodal/MLLM serving;efficient reasoning | [Link](https://arxiv.org/abs/2611.01438) | — |
-| **P0 · Strong** | **When Should an Agent Refresh? Adaptive Index Reuse for Efficient Long-Horizon Reasoning** | arXiv 2026 | efficient reasoning/agent systems;KV cache | [Link](https://arxiv.org/abs/2611.01429) | — |
-| **P0 · Strong** | **FlyWheel: Attention Kernels Built for the TPU** | arXiv 2026 | efficient attention;GPU kernel;LLM serving | [Link](https://arxiv.org/abs/2611.01426) | — |
-| **P0 · Strong** | **Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference** | arXiv 2026 | diffusion/flow acceleration;efficient attention;GPU kernels | [Link](https://arxiv.org/abs/2611.01320) | — |
-| **P0 · Strong** | **Fast and Exact Relative-Position Attention via Structure-Aware Kernels** | arXiv 2026 | efficient attention;GPU kernels;multimodal inference | [Link](https://arxiv.org/abs/2611.01182) | — |
-| **P0 · Strong** | **CuPH: Parallel Cubical Persistent Homology via Level-Synchronous Component Tracking** | arXiv 2026 | GPU kernel/DSL/compiler;efficient attention | [Link](https://arxiv.org/abs/2611.01078) | — |
-| **P0 · Strong** | **Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention** | arXiv 2026 | KV cache;quantization;sparse attention | [Link](https://arxiv.org/abs/2611.01022) | — |
-| **P0 · Strong** | **Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference** | arXiv 2026 | quantization;KV cache;long-context inference | [Link](https://arxiv.org/abs/2611.00915) | — |
-| **P0 · Strong** | **CLiS: Plug-and-Play Attention Acceleration for Video Diffusion on TPUs via Certified Stabilization** | arXiv 2026 | video/image generation acceleration;efficient attention;TPU | [Link](https://arxiv.org/abs/2611.00444) | — |
-| **P0 · Strong** | **PAM-Mamba - Efficient Dense Action Detection using Mamba** | arXiv 2026 | video/image generation acceleration;efficient attention | [Link](https://arxiv.org/abs/2611.00423) | — |
-| **P0 · Strong** | **TileWeave: Heterogeneous Tiling for Sparse Prefill on Mobile SoCs** | arXiv 2026 | KV cache;efficient attention;edge inference | [Link](https://arxiv.org/abs/2611.00408) | — |
-| **P0 · Strong** | **SIEVE: Preserving Cross-Image Evidence via Depth-Aware Token Compression** | arXiv 2026 | MLLM serving;token compression;efficient attention | [Link](https://arxiv.org/abs/2611.00351) | — |
-| **P0 · Strong** | **Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention** | arXiv | subquadratic sparse attention / long context | [Link](https://arxiv.org/abs/2610.42147) | — |
-| **P0 · Strong** | **Subquadratic Attention with a Hierarchical Tree-Structured Indexer** | arXiv | subquadratic attention / long-context | [Link](https://arxiv.org/abs/2610.42112) | — |
-| **P1 · Watch** | **DAMI: Dual-Axis Memory Initialization for Enhanced Long-Context Retrieval in Gated Linear Attention** | arXiv | long-context retrieval / linear attention | [Link](https://arxiv.org/abs/2610.41994) | — |
-| **P2 · Relevant** | **Dynamical Memory Transformer: Selective Recurrent Memories with Constant Cost Attention** | arXiv | constant-cost attention / recurrent memory | [Link](https://arxiv.org/abs/2610.41850) | — |
-| **P2 · Relevant** | **Radial Kernel Attention for Long-Range Modeling in Polymer Machine Learning Force Fields** | arXiv | linear-cost scientific ML attention | [Link](https://arxiv.org/abs/2610.41675) | — |
-| **P1 · Watch** | **Attention Maps Know When to Think: Training-Free Difficulty-Aware Chain-of-Thought for Reasoning Segmentation** | arXiv | efficient multimodal reasoning / adaptive CoT | [Link](https://arxiv.org/abs/2610.41618) | — |
-| **P2 · Relevant** | **Sparse Text Diffusion under Dual Budgets: Context Connectivity and Expert Activation** | arXiv | sparse diffusion / dual compute budgets | [Link](https://arxiv.org/abs/2610.41487) | — |
-| **P0 · Strong** | **SparseGDN: Chunk Sparse in Linear Attention** | arXiv | linear attention sparsity / prefill | [Link](https://arxiv.org/abs/2610.41420) | — |
-| **P0 · Strong** | **In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents** | arXiv 2026 | efficient reasoning/agent systems; KV cache/long-context | [Link](https://arxiv.org/abs/2610.41291) | — |
-| **P2 · Relevant** | **When can Optimally Trained Transformers Achieve Near-Lossless Token Prediction for non-Markovian Data?** | arXiv 2026 | transformer_context_theory | [Link](https://arxiv.org/abs/2610.41038) | — |
-| **P2 · Relevant** | **Fewer Heads, Fewer Memories: Pruning Redundant Attention Heads Suppresses Verbatim Memorisation** | arXiv | attention-head pruning / LLM behavior | [Link](https://arxiv.org/abs/2610.40974) | — |
-| **P0 · Strong** | **UFMF: Radar-Guided Kinematic Priors for Real-Time 4D Occupancy Forecasting** | arXiv 2026 | multimodal serving; efficient perception; Physical AI | [Link](https://arxiv.org/abs/2610.40947) | — |
-| **P1 · Watch** | **Kernel-based Interpolatory Methods for Context Compression of Attention Mechanisms** | arXiv | KV-cache compression / long-context attention | [Link](https://arxiv.org/abs/2610.40943) | — |
-| **P2 · Relevant** | **Zero-Gated Cross-Attention** | arXiv | multimodal_adapters | [Link](https://arxiv.org/abs/2611.01116) | — |
-| **P2 · Relevant** | **UniSpark: Exploring Hybrid Attention for Multimodal Understanding and Generation** | arXiv | multimodal generation; hybrid attention; low-priority architecture work | [Link](https://arxiv.org/abs/2611.16517) | — |
-| **P2 · Relevant** | **TokenStream: Multi-Subject Personalized Video Generation with Token-wise LoRA and Guided Attention** | arXiv 2026 | video generation / parameter-efficient adaptation | [Link](https://arxiv.org/abs/2611.16897) | — |
 | **P0 · Strong** | **TileMix: Tile-Centric Mixed-Precision Attention for LLM Inference Acceleration** | Fresh / preprint | mixed-precision attention kernel / long-context inference | [Link](https://arxiv.org/abs/2608.17336) | — |
-| **P1 · Watch** | **Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation** | arXiv 2026 | Physical_AI;robot_manipulation;action_policy;cross_embodiment_transfer | [Link](https://arxiv.org/abs/2611.32797) | — |
+| **P1 · Watch** | **Tabular Selective Attention** | arXiv 2026 | efficient_attention,sparsity,context_pruning | [Link](https://arxiv.org/abs/2612.02222) | — |
 | **P0 · Strong** | **SQuad: Sub-Quadratic Attention Distillation for Efficient Video Generation** | Fresh / preprint | video generation acceleration / efficient attention | [Link](https://arxiv.org/abs/2608.16585) | — |
-| **P0 · Strong** | **SFA: A Statistical Physics-Inspired Diffusion Transformer for Efficient and High-Quality Image Generation** | arXiv 2026 | Diffusion acceleration / efficient attention | [Link](https://arxiv.org/abs/2611.00027) | — |
-| **P0 · Strong** | **SCRAMJet: An Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger** | arXiv 2026 | FPGA transformer / low-latency inference | [Link](https://arxiv.org/abs/2611.00086) | — |
+| **P2 · Relevant** | **SparTrack3D: Spatial Attention Distributions for Robust Tracking in 3D** | arXiv 2026 | physical_ai,3d_perception,efficient_attention | [Link](https://arxiv.org/abs/2612.01257) | — |
 | **P0 · Strong** | **SCOPE: Subspace Clustering with Online Per-Head Top-K Estimation for Sparse Video Attention** | Fresh / preprint | sparse video attention / DiT inference | [Link](https://arxiv.org/abs/2608.12780) | — |
-| **P1 · Watch** | **SCANO: Restoring Boundary-Condition Completeness in Sampled Meshes with a Sliced-Cross-Attention Neural Operator for 3D Thermal Fields** | arXiv | neural_operator_efficiency | [Link](https://arxiv.org/abs/2611.04603) | — |
+| **P1 · Watch** | **Relation-Mediated Attention for Cross-Modal Information Transfer** | arXiv 2026 | Multimodal models; robotic manipulation; VLA/WAM; cross-modal attention | [Link](https://arxiv.org/abs/2612.04108) | — |
 | **P0 · Strong** | **ReCache: Efficient KV Cache Reuse and Compression for Tool-Augmented LLM Agents** | Fresh / preprint | agent serving / KV cache reuse / compression | [Link](https://arxiv.org/abs/2608.19662) | [Repo](https://github.com/EIT-NLP/ReCache) |
-| **P2 · Relevant** | **Reading Why: Born-Measured Attention with Exact Word Evidence on Light and Qubits** | arXiv 2026 | heterogeneous and non-von-Neumann ML hardware | [Link](https://arxiv.org/abs/2611.05355) | — |
-| **P2 · Relevant** | **Patch Attention Wisely: Understanding Patch Length in Attention-Based Forecasting** | arXiv 2026 | efficient attention architecture / time-series forecasting | [Link](https://arxiv.org/abs/2611.08160) | — |
-| **P1 · Watch** | **On-Policy Morphing into Hybrid Attention Models** | arXiv 2026 | Hybrid attention / long-context efficiency | [Link](https://arxiv.org/abs/2611.24809) | — |
-| **P2 · Relevant** | **Length Is Cheap, Competition Is Not: Attention Predicts Context Rot in Retrieval** | arXiv | long_context_retrieval | [Link](https://arxiv.org/abs/2611.04169) | — |
-| **P1 · Watch** | **How to Turn an Attention Neural Network into an Interpretable Hard-Logic Predicate Circuit: Truth-Table Predicate Extraction and State-Machine Merging under Ship-of-Theseus Replacement** | arXiv 2026 | ML accelerator / logic circuit | [Link](https://arxiv.org/abs/2611.24381) | — |
+| **P2 · Relevant** | **HybridRSC: Compact Gated CNN-Attention Networks for Fine-Grained Road Surface Classification** | arXiv 2026 | edge_hardware,efficient_inference,compact_models | [Link](https://arxiv.org/abs/2612.01231) | — |
 | **P0 · Strong** | **GraniKV: Asymmetric Granularity KV-Cache Paging for Multi-Agent Systems with Long Shared Prefix** | Fresh / preprint | KV-cache paging / multi-agent serving | [Link](https://arxiv.org/abs/2608.15584) | — |
-| **P2 · Relevant** | **FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping** | arXiv 2026 | physical_ai_dexterous_grasping;cross_embodiment_policy | [Link](https://arxiv.org/abs/2611.29195) | — |
+| **P0 · Strong** | **GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning** | arXiv 2026 | physical_ai_inference_acceleration | [Link](https://arxiv.org/abs/2612.05871) | — |
 | **P0 · Strong** | **FlashPrefill V2: Block-Sparse Prefill Attention for Long-Context LLM Serving** | Fresh / preprint | long-context LLM serving / block-sparse prefill attention / GPU kernel | [Link](https://arxiv.org/abs/2608.19758) | — |
 | **P0 · Strong** | **FlashAttention for Scalable Vector Architectures** | Fresh / preprint | efficient attention / CPU vector architecture / llama.cpp | [Link](https://arxiv.org/abs/2608.18656) | — |
 | **P0 · Strong** | **Every Expert Counts: ExactMoE for Memory-Efficient W4A16 Inference** | Fresh / preprint | MoE memory-efficient W4A16 inference / GPU slot cache | [Link](https://arxiv.org/abs/2608.15383) | — |
-| **P0 · Strong** | **Eliciting the Recall Capacity of Linear Attention** | arXiv 2026 | efficient_attention;linear_attention;long_context;associative_recall | [Link](https://arxiv.org/abs/2611.32969) | — |
-| **P1 · Watch** | **Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies** | arXiv 2026 | Bimanual action-token granularity and compute-accuracy trade-off | [Link](https://arxiv.org/abs/2611.32108) | — |
 | **P0 · Strong** | **DeaMoE: Efficient MoE Structure for Fast Small-Batch Decoding** | Fresh / preprint | MoE architecture / small-batch decoding | [Link](https://arxiv.org/abs/2608.14385) | — |
-| **P2 · Relevant** | **AttnSR: Attention Step Reward for Long-Horizon Agentic RL** | arXiv 2026 | efficient agent learning / reinforcement learning | [Link](https://arxiv.org/abs/2611.07932) | — |
-| **P2 · Relevant** | **Attention at Absolute Zero** | arXiv 2026 | hard attention and large-scale retrieval | [Link](https://arxiv.org/abs/2611.11937) | — |
-| **P2 · Relevant** | **ARLoop: Fully-Open Pre-trained Looped Transformers with Attention Residuals** | arXiv | looped_transformers | [Link](https://arxiv.org/abs/2611.05234) | — |
+| **P2 · Relevant** | **BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments** | arXiv 2026 | physical_ai_policy; heterogeneous_robot_runtime | [Link](https://arxiv.org/abs/2612.03153) | — |
 
-## 🏛️ Classical / Historical · 889 canonical
+## 🏛️ Classical / Historical · 937 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -380,12 +401,15 @@
 | **Canonical** | **AudioRWKV: Efficient and Stable Bidirectional RWKV for Audio Pattern Recognition** | arXiv | efficient attention; multimodal serving; long-sequence audio inference | [Link](https://arxiv.org/abs/2509.02167) | — |
 | **Canonical** | **AuroraLong: Bringing RNNs Back to Efficient Open-Ended Video Understanding** | arXiv | multimodal/MLLM serving; video understanding; efficient attention; long-context inference | [Link](https://arxiv.org/abs/2507.02591) | — |
 | **Canonical** | **LADY: Linear Attention for Autonomous Driving Efficiency without Transformers** | arXiv | VLA/WAM/Physical AI serving; efficient attention; cloud-edge; runtime/infra | [Link](https://arxiv.org/abs/2512.15038) | — |
+| **Canonical** | **Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention** | arXiv | subquadratic sparse attention / long context | [Link](https://arxiv.org/abs/2610.42147) | — |
 | **Canonical** | **Layerwise Repacking: Variable-Length Hybrid-Attention Training without an Extra Redistribution Pass** | arXiv | distributed training/hybrid attention | [Link](https://arxiv.org/abs/2610.35989) | — |
 | **Canonical** | **OccRWKV: Rethinking Efficient 3D Semantic Occupancy Prediction with Linear Complexity** | arXiv | VLA/WAM/Physical AI serving; 3D scene perception; efficient attention; runtime/infra | [Link](https://arxiv.org/abs/2409.19987) | — |
 | **Canonical** | **Prism Attention: Proposal-Refined Index Sharing Mechanism for Efficient LLMs Inference** | arXiv |  | [Link](https://arxiv.org/abs/2610.22985) | — |
 | **Canonical** | **ROSA-Tuning: Enhancing Long-Context Modeling via Suffix Matching** | arXiv | KV cache; long-context inference; efficient attention; LLM serving | [Link](https://arxiv.org/abs/2602.02499) | — |
 | **Canonical** | **Sink-Sparse Hybrid Attention for Efficient Inference in T2I/T2V Diffusion Transformers** | arXiv |  | [Link](https://arxiv.org/abs/2610.22975) | — |
 | **Canonical** | **Slim attention: cut your context memory in half without loss -- K-cache is all you need for MHA** | arXiv | attention memory optimization | [Link](https://arxiv.org/abs/2503.05840) | — |
+| **Canonical** | **SparseGDN: Chunk Sparse in Linear Attention** | arXiv | linear attention sparsity / prefill | [Link](https://arxiv.org/abs/2610.41420) | — |
+| **Canonical** | **Subquadratic Attention with a Hierarchical Tree-Structured Indexer** | arXiv | subquadratic attention / long-context | [Link](https://arxiv.org/abs/2610.42112) | — |
 | **Canonical** | **Bole: Efficient Tree Speculation for Hybrid-Attention Language Models** | arXiv / 90d targeted recall backfill | LLM serving / speculative decoding / hybrid attention / GPU kernel-runtime co-design | [Link](https://arxiv.org/abs/2608.01651) | — |
 | **Canonical** | **SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference** | arXiv / major-group reverse census true miss | long-context LLM inference / sparse attention / KV offload / GPU runtime | [Link](https://arxiv.org/abs/2606.04511) | [Repo](https://github.com/NVlabs/SparDA) |
 | **Canonical** | **HAT: Hardware-Aware Transformers for Efficient Natural Language Processing** | arXiv 20 | edge AI,efficient attention,hardware-aware architecture search | [Link](https://arxiv.org/abs/2005.14187) | [Repo](https://hanlab.mit.edu/projects/hat) |
@@ -393,8 +417,10 @@
 | **Canonical** | **Kinetics: Rethinking Test-Time Scaling Laws** | arXiv 2025 | efficient reasoning / test-time scaling / sparse attention / inference cost modeling | [Link](https://arxiv.org/abs/2506.05333) | [Repo](https://github.com/Infini-AI-Lab/Kinetics) |
 | **Canonical** | **A Self-Pruning Transformer: Extreme KV-Cache Compression with Universal Attention** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09051) | — |
 | **Canonical** | **A Universal Context-Reuse Layer for Cross-Model KV Sharing** | arXiv 2026 | KV cache / LLM serving / cross-model context reuse / multi-agent inference | [Link](https://arxiv.org/abs/2608.30963) | — |
+| **Canonical** | **Ab Initio Accuracy Beyond the Cutoff: Distributed Message-Passing Equivariant Attention at Tens-of-Millions-of-Atom Scale** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.06122) | — |
 | **Canonical** | **AB-Attention: Accurate Block Attention for Accelerating Video Diffusion Transformers** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.39663) | — |
 | **Canonical** | **Accelerating Cross-Model LLM Inference via Attention Map Reuse** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.14688) | — |
+| **Canonical** | **Accelerating Long-Context Decoding in Large-Scale Hybrid LLMs Without Retraining** | arXiv 2026 | kv;sparse | [Link](https://arxiv.org/abs/2611.06133) | — |
 | **Canonical** | **ACPruner: Visual Token Pruning as Biased Attention Coverage Maximization in LVLMs** | arXiv 2026 | multimodal,token_pruning | [Link](https://arxiv.org/abs/2609.34558) | — |
 | **Canonical** | **Adamas: Hadamard Sparse Attention for Efficient Long-Context Inference** | arXiv 2026 | Sparse attention / KV compression / long-context inference | [Link](https://arxiv.org/abs/2510.18413) | — |
 | **Canonical** | **Adaptive Visual Token Reduction for Accelerated Image Understanding** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09252) | — |
@@ -406,9 +432,11 @@
 | **Canonical** | **Architecture-Aware Reinforcement Learning Makes Sliding-Window Attention Competitive in Math Reasoning** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2606.11634) | — |
 | **Canonical** | **AReA: Adaptive Receptive-Field Attention for Efficient High-Resolution Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17227) | — |
 | **Canonical** | **ATLAS: Attention-Guided Test-Time Latent Selection for Compositional Visual Autoregressive Generation** | arXiv 2026 | video_image_generation_acceleration | [Link](https://arxiv.org/abs/2610.25390) | — |
+| **Canonical** | **Attention Latent Feedback** | arXiv 2026 | MoE architecture; autoregressive decoding; inference efficiency | [Link](https://arxiv.org/abs/2611.31154) | — |
 | **Canonical** | **Attention Quantization for Tabular Foundation Models** | arXiv 2026 | quantization / efficient attention / GPU kernels | [Link](https://arxiv.org/abs/2609.13031) | — |
 | **Canonical** | **Attention Sinks and Outliers in Attention Residuals** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.17887) | — |
 | **Canonical** | **Attention-Discounted Adaptive Sampler for Masked Diffusion Language Models** | arXiv 2026 | diffusion_flow | [Link](https://arxiv.org/abs/2606.10829) | — |
+| **Canonical** | **AttentionIndex: Accelerating Learned Sparse Attention with a Causal Inverted-File Index** | arXiv 2026 | Long-context / learned sparse attention | [Link](https://arxiv.org/abs/2611.02508) | — |
 | **Canonical** | **Attn-Forcing: Learning Full-Context Attention Proxies for Streaming Video Generation** | arXiv 2026 | attention,gen,kv | [Link](https://arxiv.org/abs/2610.30036) | — |
 | **Canonical** | **AttnCompress: Dynamic Attention-Guided Trajectory Compression for Software Engineering Agents** | arXiv 2026 | efficient reasoning/agent systems / context compression / agent serving | [Link](https://arxiv.org/abs/2609.08318) | — |
 | **Canonical** | **AttnFuse: A Composable DSL for Compiling Attentions to Fused GPU Kernels** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.13612) | — |
@@ -432,13 +460,17 @@
 | **Canonical** | **Causal Attention on CPU: A Cache-Aware and Load-Balanced Scheduling Kernel for Prefill** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38809) | — |
 | **Canonical** | **CEDAR: Error-Bounded Residual Routing for Efficient Long-Context Attention** | arXiv 2026 | efficient attention / long context / sparse routing / kernel acceleration | [Link](https://arxiv.org/abs/2609.07237) | — |
 | **Canonical** | **Certified Sparse Attention via Perturbed Retrieval** | arXiv 2026 | Sparse attention / certified approximation | [Link](https://arxiv.org/abs/2610.24991) | — |
+| **Canonical** | **CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention** | arXiv 2026 | long-context inference / KV cache / sparse attention | [Link](https://arxiv.org/abs/2611.03200) | — |
 | **Canonical** | **CLFTv2: Efficient Camera-LiDAR Fusion for Semantic Segmentation via Hierarchical Feature Pyramids** | arXiv 2026 | VLA/WAM/Physical AI / multimodal perception / efficient attention / edge inference | [Link](https://arxiv.org/abs/2609.09881) | — |
+| **Canonical** | **CLiS: Plug-and-Play Attention Acceleration for Video Diffusion on TPUs via Certified Stabilization** | arXiv 2026 | video/image generation acceleration;efficient attention;TPU | [Link](https://arxiv.org/abs/2611.00444) | — |
+| **Canonical** | **Coarse Semantic Blocks for Efficient Training-Free Sparse Attention** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.04313) | — |
 | **Canonical** | **Compact Attention: Exploiting Structured Spatio-Temporal Sparsity for Fast Video Generation** | arXiv 2026 | image_video_generation_acceleration | [Link](https://arxiv.org/abs/2508.12969) | — |
 | **Canonical** | **CompactAttention: Accelerating Chunked Prefill with Block-Union KV Selection** | arXiv 2026 | llm_serving,kv,sparse,attn | [Link](https://arxiv.org/abs/2605.16839) | — |
 | **Canonical** | **Competition Domains Matter: Selective Head Globalization for Training-Free Sparse Attention in Video Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.14672) | — |
 | **Canonical** | **CompileMask: Bridging the Gap Between Expressiveness and Efficiency in Attention Masking** | arXiv 2026 | gpu_kernel_dsl_compilers | [Link](https://arxiv.org/abs/2610.13474) | — |
 | **Canonical** | **ConvRoute-ViT: Convolutional Token Routing for Efficient Vision Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38284) | — |
 | **Canonical** | **CoWindow Attention: Full Causal Coverage Is a Collective Property** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32704) | — |
+| **Canonical** | **CuPH: Parallel Cubical Persistent Homology via Level-Synchronous Component Tracking** | arXiv 2026 | GPU kernel/DSL/compiler;efficient attention | [Link](https://arxiv.org/abs/2611.01078) | — |
 | **Canonical** | **CyFA: Linear Sequence Modeling with Relative-Time-Partitioned Memory** | arXiv 2026 | efficient attention | [Link](https://arxiv.org/abs/2609.36259) | — |
 | **Canonical** | **Data-Free Pruning of Self-Attention Layers in LLMs** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2512.20636) | — |
 | **Canonical** | **DCKV: Learned Transform Coding of the Prompt KV Cache in Hybrid Language Models** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2610.36950) | — |
@@ -458,29 +490,38 @@
 | **Canonical** | **Dual DeltaNet: Value-Side Memory Reorganization for Linear Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38578) | — |
 | **Canonical** | **Dual Dimensionality for Local and Global Attention** | arXiv 2026 | KV cache;long-context inference | [Link](https://arxiv.org/abs/2606.18587) | — |
 | **Canonical** | **DualKV: Shared-Prompt Flash Attention for Efficient RL Training with Large Rollouts and Long Contexts** | arXiv 2026 | shared_prompt_attention_kernel | [Link](https://arxiv.org/abs/2605.15422) | — |
+| **Canonical** | **DynamicRad: Content-Adaptive Sparse Attention for Long Video Diffusion** | arXiv 2026 | video_diffusion_sparse_attention | [Link](https://arxiv.org/abs/2604.20470) | — |
 | **Canonical** | **Dynamics-Aware Sparse Attention for Efficient Autoregressive Video Diffusion** | arXiv 2026 | llm_serving,kv,sparse,gen | [Link](https://arxiv.org/abs/2610.26262) | — |
 | **Canonical** | **ECO: Energy-Oriented Configuration Optimization for Attention FFN Disaggregated LLM Serving** | arXiv 2026 | LLM serving; edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2610.08373) | — |
 | **Canonical** | **EDiS: Edge Disjoint Subgraph Sparsification Framework for Graph Neural Networks** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.09059) | — |
 | **Canonical** | **Efficient FlashAttention on Blackwell via Fixed-Shift Softmax and Persistent Scheduling** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2610.02229) | — |
 | **Canonical** | **EFQ-Softmax: Exp-Free Quantization for Softmax** | arXiv 2026 | quantization / efficient attention / low-bit inference kernels | [Link](https://arxiv.org/abs/2609.09721) | — |
+| **Canonical** | **Elastic Precision: Software-Hardware Co-Design of a Mixed-Precision Architecture for Long-Context LLM Inference** | arXiv 2026 | quantization;KV cache;long-context inference | [Link](https://arxiv.org/abs/2611.00915) | — |
 | **Canonical** | **Elastic Threshold Attention: Learned Contextual Sparsity for Long-Context Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.20888) | — |
+| **Canonical** | **Eliciting the Recall Capacity of Linear Attention** | arXiv 2026 | efficient_attention;linear_attention;long_context;associative_recall | [Link](https://arxiv.org/abs/2611.32969) | — |
 | **Canonical** | **Empowering Hybrid Attention Models on NPUs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32114) | — |
 | **Canonical** | **Enabling Fully Integer-Only Inference for Lightweight Detection Transformers** | arXiv 2026 | quant,edge | [Link](https://arxiv.org/abs/2607.24981) | — |
 | **Canonical** | **EntmaxKV: Support-Aware Decoding for Entmax Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.21649) | — |
 | **Canonical** | **EpiKV: Epiphany-Aware KV Cache Eviction Without the Attention Matrix** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2606.26472) | — |
 | **Canonical** | **Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2512.12602) | — |
+| **Canonical** | **Exploiting Biases in Attention for Transformers** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.04657) | — |
 | **Canonical** | **Express Language Modeling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.10944) | — |
+| **Canonical** | **Fast and Exact Relative-Position Attention via Structure-Aware Kernels** | arXiv 2026 | efficient attention;GPU kernels;multimodal inference | [Link](https://arxiv.org/abs/2611.01182) | — |
 | **Canonical** | **Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers** | arXiv 2026 | kv;attn;edge | [Link](https://arxiv.org/abs/2605.21325) | — |
 | **Canonical** | **FEAT: A Linear-Complexity Foundation Model for Extremely Large Structured Data** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2603.16513) | — |
 | **Canonical** | **Few Bits, One Law: Toward W2A4KV2** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09202) | — |
 | **Canonical** | **Fine-Tuning a KV Cache Concatenation-Aware Model or Recomputing KV Caches? Why Not Both?** | arXiv 2026 | KV cache/long-context / RAG serving / prefill acceleration | [Link](https://arxiv.org/abs/2609.09768) | — |
+| **Canonical** | **FireFly-S: Exploiting Dual-Side Sparsity for Spiking Neural Networks Acceleration with Reconfigurable Spatial Architecture** | arXiv 2026 | quant,sparse | [Link](https://arxiv.org/abs/2408.15578) | — |
 | **Canonical** | **Fixed State, Long Reach: What a Constant-Size Cache Buys Block Diffusion at Scale** | arXiv 2026 | KV cache/long-context / diffusion language models / constant-state cache / inference acceleration | [Link](https://arxiv.org/abs/2609.11998) | — |
+| **Canonical** | **FLAMIA: FLAsh MIcroscaling Attention for Fast and Causally Safe Training on Blackwell** | arXiv 2026 | GPU attention kernels / microscaling quantization | [Link](https://arxiv.org/abs/2611.03344) | — |
 | **Canonical** | **FlashBoB: I/O-Efficient Exact Backward-over-Backward for Softmax Attention** | arXiv 2026 | efficient attention | [Link](https://arxiv.org/abs/2609.24089) | — |
 | **Canonical** | **FlashMask-3: Efficient and Expressive Mask-Aware Distributed Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17901) | — |
 | **Canonical** | **FlashNorm: Fast Normalization for Transformers** | arXiv 2026 | GPU kernels; efficient attention/Transformer inference | [Link](https://arxiv.org/abs/2407.09577) | — |
 | **Canonical** | **FLASHSWIN: Unlocking Large Windows and Dense Tokens in Swin Vision Transformers with Memory Efficient Attention** | arXiv 2026 | efficient attention / vision transformer memory | [Link](https://arxiv.org/abs/2610.04664) | — |
 | **Canonical** | **FLEX-WAM: Flexible Block-Causal World-Action Models for Long-Horizon Imagination and Planning** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.05483) | — |
 | **Canonical** | **Flux Attention: Context-Aware Hybrid Attention for Efficient LLMs Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2604.07394) | — |
+| **Canonical** | **FlyWheel: Attention Kernels Built for the TPU** | arXiv 2026 | efficient attention;GPU kernel;LLM serving | [Link](https://arxiv.org/abs/2611.01426) | — |
+| **Canonical** | **FOCUS: Closed-Loop Attention Feedback for Efficient Vision-Language Understanding** | arXiv 2026 | multimodal/MLLM serving;efficient reasoning | [Link](https://arxiv.org/abs/2611.01438) | — |
 | **Canonical** | **FoldAttention: Declared-Reference Softmax for Fast Decode and Deterministic Backward** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33410) | — |
 | **Canonical** | **Folding Attention Biases into Keys Makes Compacted KV Caches Run on Standard Kernels** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2610.36520) | — |
 | **Canonical** | **FoveaTree: Information-Density Trees for Query-Guided Visual Token Pruning in Video Large Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.16744) | — |
@@ -496,9 +537,11 @@
 | **Canonical** | **GrowPage: On-Demand KV Budgeting for Efficient LLM Reasoning Serving** | arXiv 2026 | KV cache/long-context / efficient reasoning / LLM serving | [Link](https://arxiv.org/abs/2609.03494) | — |
 | **Canonical** | **HALO-WA: Hybrid-Attention Latent-Guided Online Reinforcement Learning for World-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2607.04265) | — |
 | **Canonical** | **Hardware-aware Calibrated Clustered Attention for Efficient Visual Geometric Transformers** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09274) | — |
+| **Canonical** | **HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning** | arXiv 2026 | llm_serving;edge | [Link](https://arxiv.org/abs/2611.06513) | — |
 | **Canonical** | **High-Throughput Generative Video Super-Resolution on a Single Consumer GPU** | arXiv 2026 | video_image_generation_acceleration | [Link](https://arxiv.org/abs/2610.13179) | — |
 | **Canonical** | **HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2610.05739) | — |
 | **Canonical** | **HLA: Hadamard Linear Attention** | arXiv 2026 | attn,gen | [Link](https://arxiv.org/abs/2602.12128) | — |
+| **Canonical** | **How Many Visual Tokens Do Multimodal Language Models Need? Scaling Visual Token Pruning with F^3A** | arXiv 2026 | sparse,multimodal | [Link](https://arxiv.org/abs/2605.16359) | — |
 | **Canonical** | **Hybrid Latent Attention for Looped Language Models** | arXiv 2026 | KV cache/long-context | [Link](https://arxiv.org/abs/2610.07940) | — |
 | **Canonical** | **HyperVAttention: Efficient Sparse Attention with Spatio-Temporal Clustering for Video Diffusion** | arXiv 2026 | video_diffusion_sparse_attention | [Link](https://arxiv.org/abs/2607.03012) | — |
 | **Canonical** | **HYPIC: Position-Independent Caching for Hybrid-Attention LLM Serving** | arXiv 2026 | llm_serving;kv;attn;agent | [Link](https://arxiv.org/abs/2607.01299) | — |
@@ -508,8 +551,10 @@
 | **Canonical** | **iCATS: Fast Video Generation via Interaction-Aware Sparse Attention and Timestep-Adaptive Sparsity** | arXiv 2026 | sparse,kernel,gen | [Link](https://arxiv.org/abs/2610.11302) | — |
 | **Canonical** | **Improving Video Sparse Attention with Fine-grained Router and Sparse Rebasing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32882) | — |
 | **Canonical** | **In-Context Multi-Operator Learning with DeepOSets** | arXiv 2026 | efficient-operator-learning-architecture | [Link](https://arxiv.org/abs/2512.16074) | — |
+| **Canonical** | **In-Model Context Compression with Agentic Soft Tokens for Long-Horizon LLM Agents** | arXiv 2026 | efficient reasoning/agent systems; KV cache/long-context | [Link](https://arxiv.org/abs/2610.41291) | — |
 | **Canonical** | **Intra-Prompt Parallel Decoding for Common-Context Question Answering** | arXiv 2026 | LLM serving / parallel decoding / shared-context inference | [Link](https://arxiv.org/abs/2609.05707) | — |
 | **Canonical** | **IronViT: Toward Efficient Generalist Visual Representation Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.29252) | — |
+| **Canonical** | **Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention** | arXiv 2026 | KV cache;quantization;sparse attention | [Link](https://arxiv.org/abs/2611.01022) | — |
 | **Canonical** | **Joint Subspace Sparse Attention for Efficient Long-Context Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.19026) | — |
 | **Canonical** | **Knowing When to Stop: Adaptive Action Chunking via Internal Cross-Attention Dynamics in VLAs** | arXiv 2026 | VLA/WAM/Physical AI serving / adaptive action execution | [Link](https://arxiv.org/abs/2609.00908) | — |
 | **Canonical** | **KPage: Cross-Block Page Compaction for Hardware-Efficient Sparse Attention** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.28096) | — |
@@ -525,10 +570,12 @@
 | **Canonical** | **Latest Exact Match Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.25802) | — |
 | **Canonical** | **LazyFlash: Forward-Dense, Backward-Sparse Attention for Accelerated Long-Context Fine-Tuning** | arXiv 2026 | Efficient attention/LLM training | [Link](https://arxiv.org/abs/2610.31911) | — |
 | **Canonical** | **LEAF: LUT-aware Efficient Attention on FPGAs** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.27078) | — |
+| **Canonical** | **LeanSparse: Memory-Efficient Serving for Native Sparse-Attention LLMs** | arXiv 2026 | kv_cache_long_context | [Link](https://arxiv.org/abs/2611.04671) | — |
 | **Canonical** | **LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models** | arXiv 2026 | sparse,multimodal,edge | [Link](https://arxiv.org/abs/2604.23950) | — |
 | **Canonical** | **Libra: Taming Attention Workload Skew in Long-Context LLM Training with Bounded Sequence Pool** | arXiv 2026 | distributed | [Link](https://arxiv.org/abs/2607.23250) | — |
 | **Canonical** | **LinQuant: Functional Invariances for Low-Precision Linear Recurrences** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.39418) | — |
 | **Canonical** | **LIPAR: Training-free Latent Inter-Frame Pruning with Attention Recovery** | arXiv 2026 | video/image generation acceleration;diffusion/flow | [Link](https://arxiv.org/abs/2603.05811) | — |
+| **Canonical** | **LiquidCP: Decoupling Attention Tasks from Communication and Kernel Boundaries in Context Parallelism** | arXiv 2026 | distributed_training_inference | [Link](https://arxiv.org/abs/2611.04401) | — |
 | **Canonical** | **LISA: Linear-Indexed Sparse Attention for Efficient Long-Context Reasoning** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2607.19358) | — |
 | **Canonical** | **LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention** | arXiv 2026 | llm_serving,kv,sparse | [Link](https://arxiv.org/abs/2607.11976) | — |
 | **Canonical** | **LogSig-SSM: Time-Series Modelling with Multi-Scale Log-Signature Compression for State-Space Models** | arXiv 2026 | efficient attention | [Link](https://arxiv.org/abs/2610.05051) | — |
@@ -538,6 +585,8 @@
 | **Canonical** | **LPM: Industrial-Scale Generative Video Restoration** | arXiv 2026 | video/image generation acceleration; diffusion serving; industrial video restoration; quantization; TensorRT-LLM | [Link](https://arxiv.org/abs/2607.13460) | — |
 | **Canonical** | **LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding** | arXiv 2026 | KV cache/long-context / efficient attention / LLM decoding | [Link](https://arxiv.org/abs/2602.04541) | [Repo](https://lg9077.github.io/lycheedecode/) |
 | **Canonical** | **Machine-Interpretable Information: Compiling Documents into Searchable and Readable Protocol States** | arXiv 2026 | KV cache/long-context | [Link](https://arxiv.org/abs/2609.23371) | — |
+| **Canonical** | **MAGE: All-[MASK] Block Already Knows Where to Look in Block Diffusion LLM** | arXiv 2026 | efficient attention; KV cache/long-context; diffusion/flow acceleration | [Link](https://arxiv.org/abs/2602.14209) | — |
+| **Canonical** | **Make Each Token Count: Towards Improving Long-Context Performance with KV Cache Eviction** | arXiv 2026 | kv,multimodal | [Link](https://arxiv.org/abs/2605.09649) | — |
 | **Canonical** | **MassAlloc Attention: Let Attention Allocate Its Own Compute** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32712) | — |
 | **Canonical** | **MC-Sparse: Deconstructing and Closing the Dense-Sparse Attention Gap in Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.06801) | — |
 | **Canonical** | **Memory Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28399) | — |
@@ -548,12 +597,15 @@
 | **Canonical** | **More Value per Key: Asymmetric Sparse Attention for Faster LLM Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.04753) | — |
 | **Canonical** | **Mosaic: Efficient CPU-GPU Coordinated Block-Sparse Attention** | arXiv 2026 | CPU-GPU coordinated sparse attention for long-context decoding | [Link](https://arxiv.org/abs/2605.07719) | — |
 | **Canonical** | **MpFA: Hardware-Efficient Train-Free QK4V8 FlashAttention Kernels on Blackwell GPUs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33135) | — |
+| **Canonical** | **Multi-layer Indexer: Overlapping Selection and Attention in DeepSeek Sparse Attention** | arXiv 2026 | sparse-attention indexer overlap for long-context decoding | [Link](https://arxiv.org/abs/2611.03768) | — |
 | **Canonical** | **Multi-State Linear Attention with Generalized Second-Order Routing** | arXiv 2026 | efficient_attention_long_context | [Link](https://arxiv.org/abs/2610.37645) | — |
 | **Canonical** | **NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads** | arXiv 2026 | llm_serving,kv,moe,dist | [Link](https://arxiv.org/abs/2605.21100) | — |
+| **Canonical** | **NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation** | arXiv 2026 | kv;quant;gen | [Link](https://arxiv.org/abs/2611.06377) | — |
 | **Canonical** | **Native Dual Pools or Shared Paging? Memory Organization for Concurrent Hybrid LLM Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.15755) | — |
 | **Canonical** | **Near-Oracle KV Selection via Pre-hoc Sparsity for Long-Context Inference** | arXiv 2026 | efficient attention | [Link](https://arxiv.org/abs/2602.08329) | — |
 | **Canonical** | **NOSA: Native and Offloadable Sparse Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2510.13602) | — |
 | **Canonical** | **Not All Dimensions Are Equal: Outlier-Aware Attention Linearization with Grouped Quadratic Kernels** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2610.13674) | — |
+| **Canonical** | **Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning** | arXiv 2026 | Multi-agent LLM systems / shared KV cache / training efficiency | [Link](https://arxiv.org/abs/2611.06956) | — |
 | **Canonical** | **On State Reduction in Linear Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2602.04852) | — |
 | **Canonical** | **On-Demand Attention: Language Models Know When to Recall** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.20734) | — |
 | **Canonical** | **On-Policy Attention Linearization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.31947) | — |
@@ -564,6 +616,7 @@
 | **Canonical** | **PACE: Periodic and Channel-Aligned Encoding of Four-Bit Recurrent States** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.29545) | — |
 | **Canonical** | **Page-EntroKV: Hardware-Aligned, Entropy-Weighted KV-Cache Eviction under Grouped-Query Attention** | arXiv 2026 | KV cache / long-context / LLM serving | [Link](https://arxiv.org/abs/2610.03135) | — |
 | **Canonical** | **PageWeaver: KV-Guided Query Unions for Sparse Attention** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2610.11201) | — |
+| **Canonical** | **PAM-Mamba - Efficient Dense Action Detection using Mamba** | arXiv 2026 | video/image generation acceleration;efficient attention | [Link](https://arxiv.org/abs/2611.00423) | — |
 | **Canonical** | **Parameterized Stripe Attention for Efficient Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37001) | — |
 | **Canonical** | **PARK: Accurate Block Retrieval for Sparse Attention in Video Diffusion Transformers** | arXiv 2026 | gen,sparse,gpu | [Link](https://arxiv.org/abs/2609.38978) | — |
 | **Canonical** | **Post-Boundary Bridge: Must Local Attention Go Global Between Global Layers?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.02680) | — |
@@ -589,10 +642,13 @@
 | **Canonical** | **RegVGGT: Sustainable Visual Geometry Grounding for Streaming via Regulated Memory** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.23286) | — |
 | **Canonical** | **RelaxKV: Recomputation Guided by the Query with Sparse Context Attention for Efficient KV Cache Reuse** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33503) | — |
 | **Canonical** | **Reorienting the Vector Axis: Restructuring FlashAttention for Long-Vector Processors** | arXiv 2026 | llm_serving,attn | [Link](https://arxiv.org/abs/2610.29489) | — |
+| **Canonical** | **Representative Attention For Vision Transformers** | arXiv 2026 | Efficient attention for vision transformers | [Link](https://arxiv.org/abs/2605.14913) | — |
 | **Canonical** | **Request-Adaptive Execution for Efficient Hybrid LLM Inference** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.37432) | — |
 | **Canonical** | **Rethinking Heterogeneous System Disaggregation for Subquadratic Attention** | arXiv 2026 | LLM serving / efficient attention / heterogeneous disaggregation / energy-efficient inference | [Link](https://arxiv.org/abs/2609.13134) | — |
 | **Canonical** | **Rethinking Sequence Compression with Test-time Regression** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2610.31574) | — |
 | **Canonical** | **REVA: Reusable Evidence View Aggregation for Context-Efficient RAG Serving** | arXiv 2026 | LLM serving / RAG / context compression | [Link](https://arxiv.org/abs/2609.11209) | — |
+| **Canonical** | **ReWY: Faster Gradient Computation for Delta-Rule Attention Family** | arXiv 2026 | Linear-attention backward kernel optimization | [Link](https://arxiv.org/abs/2611.01940) | — |
+| **Canonical** | **RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models** | arXiv 2026 | sparse;multimodal | [Link](https://arxiv.org/abs/2611.06047) | — |
 | **Canonical** | **Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2610.40305) | — |
 | **Canonical** | **RoLA: Rotary-Positioned Low-Rank Linear Attention for Efficient Diffusion Transformers** | arXiv 2026 | video/image generation acceleration / diffusion/flow acceleration / efficient attention | [Link](https://arxiv.org/abs/2609.06712) | — |
 | **Canonical** | **RoLaQ: Joint Rotation and Range Calibration for 2-Bit KV Caches in Multi-Head Latent Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.20686) | — |
@@ -606,9 +662,14 @@
 | **Canonical** | **SANTA++: Sampling Attention through Representative Keys** | arXiv 2026 | attn | [Link](https://arxiv.org/abs/2609.35629) | — |
 | **Canonical** | **SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking** | arXiv 2026 | sparsity/pruning / efficient attention / long-context / Triton kernel | [Link](https://arxiv.org/abs/2609.13141) | — |
 | **Canonical** | **Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head** | arXiv 2026 | efficient_attention,kv,long_context,sparse | [Link](https://arxiv.org/abs/2609.38832) | — |
+| **Canonical** | **SCRAMJet: An Ultra Low Latency JetClass-Scale Transformer for the HL-LHC Level-1 Trigger** | arXiv 2026 | FPGA transformer / low-latency inference | [Link](https://arxiv.org/abs/2611.00086) | — |
+| **Canonical** | **Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models** | arXiv 2026 | speculative decoding;MLLM serving;visual token efficiency | [Link](https://arxiv.org/abs/2611.01617) | — |
 | **Canonical** | **Self-Indexing Attention for Compression-Compatible Sparse Long-Context LLM Inference** | arXiv 2026 | kv,quant | [Link](https://arxiv.org/abs/2609.13205) | — |
 | **Canonical** | **SequenceO1: End-to-End Ultra-Long (100K) Sequence Modeling in Recommendation with Low-Rank Caching** | arXiv 2026 | LLM/recommendation serving / ultra-long sequence / low-rank caching / fused kernel | [Link](https://arxiv.org/abs/2609.08443) | — |
+| **Canonical** | **SFA: A Statistical Physics-Inspired Diffusion Transformer for Efficient and High-Quality Image Generation** | arXiv 2026 | Diffusion acceleration / efficient attention | [Link](https://arxiv.org/abs/2611.00027) | — |
+| **Canonical** | **Shallow Encoding Emits Deep Memories** | arXiv 2026 | llm_serving;kv;agent | [Link](https://arxiv.org/abs/2611.06084) | — |
 | **Canonical** | **Shift-Accumulate Attention: Multiplier-Free Query--Key Products for Transformer Decoding** | arXiv 2026 | quantization / efficient attention / KV cache / GPU kernels | [Link](https://arxiv.org/abs/2609.09208) | — |
+| **Canonical** | **SIEVE: Preserving Cross-Image Evidence via Depth-Aware Token Compression** | arXiv 2026 | MLLM serving;token compression;efficient attention | [Link](https://arxiv.org/abs/2611.00351) | — |
 | **Canonical** | **SlimKV: Joint Token-Feature KV Cache Compression with Reconstruction-Free Beacon Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02953) | — |
 | **Canonical** | **SMat-Attention: Structured Long-Context Sequence Modeling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36062) | — |
 | **Canonical** | **SOLAR: SVD-Optimized Lifelong Attention for Recommendation** | arXiv 2026 | efficient_attention,production | [Link](https://arxiv.org/abs/2603.02561) | — |
@@ -622,6 +683,7 @@
 | **Canonical** | **SPLASH: Co-Designing Sparse Attention with High-Bandwidth Flash for Efficient Long-Context Inference** | arXiv 2026 | KV cache/long-context; sparse attention | [Link](https://arxiv.org/abs/2609.23816) | — |
 | **Canonical** | **SPLASH: Switching Parallel Layouts of Attention with Seamless Handoff for LLM Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37626) | — |
 | **Canonical** | **STAR-Pro: Stage-Wise Token Adaptive Reduction with Progressive Refinement for Efficient Large Vision-Language Models** | arXiv 2026 | multimodal/MLLM serving / visual token pruning / adaptive compute | [Link](https://arxiv.org/abs/2609.05916) | [Repo](https://github.com/EasonAI-5589/starpro) |
+| **Canonical** | **Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference** | arXiv 2026 | diffusion/flow acceleration;efficient attention;GPU kernels | [Link](https://arxiv.org/abs/2611.01320) | — |
 | **Canonical** | **STILL: Selecting Tokens for Intra-Layer Hybrid Attention to Linearize LLMs** | arXiv 2026 | efficient attention | [Link](https://arxiv.org/abs/2602.02180) | — |
 | **Canonical** | **Stratified Sparse Attention: Reducing the Sparse-to-Dense Gap at Extreme Sparsity** | arXiv 2026 | kv,sparse,kernel | [Link](https://arxiv.org/abs/2610.28441) | — |
 | **Canonical** | **StreamFusion: Scalable Sequence Parallelism for Distributed Inference of Diffusion Transformers on GPUs** | arXiv 2026 | video/image generation acceleration; diffusion/flow acceleration; distributed inference; sequence parallelism; GPU communication | [Link](https://arxiv.org/abs/2601.20273) | — |
@@ -629,17 +691,22 @@
 | **Canonical** | **Switching Linear Attention** | arXiv 2026 | efficient_attention,linear_attention | [Link](https://arxiv.org/abs/2609.39034) | — |
 | **Canonical** | **Tandem: Serving Hybrid Linear-Attention GUI Agents on Mobile NPUs** | arXiv 2026 | llm_serving,spec,attn,edge | [Link](https://arxiv.org/abs/2610.26660) | — |
 | **Canonical** | **TAP: Efficient Long-Horizon Agent Pruning via Trajectory-Anchored Recovery** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09074) | — |
+| **Canonical** | **TB-Transolver: Parallelized and Coherent Long-Horizon Rollouts via Temporal Bundling for Time-Dependent PDEs** | arXiv 2026 | temporal bundling for fast scientific transformer training | [Link](https://arxiv.org/abs/2611.04063) | — |
 | **Canonical** | **The Extender: A Log-Structured Transformer** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32759) | — |
 | **Canonical** | **The World Model Hardware Accelerator** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.16244) | — |
+| **Canonical** | **TileWeave: Heterogeneous Tiling for Sparse Prefill on Mobile SoCs** | arXiv 2026 | KV cache;efficient attention;edge inference | [Link](https://arxiv.org/abs/2611.00408) | — |
+| **Canonical** | **Tools Need Not Speak in Text: Latent Context Compression for Agents** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.06500) | — |
 | **Canonical** | **Towards Generalization of Block Attention via Automatic Segmentation and Block Distillation** | arXiv 2026 | kv_long_context | [Link](https://arxiv.org/abs/2605.15913) | — |
 | **Canonical** | **Transform Trained Transformer for Accelerating Native 4K Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2512.13492) | — |
 | **Canonical** | **Triadic Linear Attention: Three-Dimensional Recurrent States for Long-Context Sequence Modeling** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2609.36529) | — |
 | **Canonical** | **Triage: Skip, Skim, or Refine Attention Tiles in Video Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35706) | — |
 | **Canonical** | **Trilinear Compute-in-Memory Architecture for Energy-Efficient Transformer Acceleration** | arXiv 2026 | Transformer accelerator / compute-in-memory architecture | [Link](https://arxiv.org/abs/2604.07628) | — |
 | **Canonical** | **Tucker Bottleneck Attention for Multi-Dimensional Sequence Modeling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.09090) | — |
+| **Canonical** | **Turbo-GMM: FlashAttention-Inspired GPU-Accelerated Gaussian Mixture Model** | arXiv 2026 | GPU kernels / fused EM | [Link](https://arxiv.org/abs/2611.02449) | — |
 | **Canonical** | **Turbo4DGen: Ultra-Fast Acceleration for 4D Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.29572) | — |
 | **Canonical** | **TurboPairFormer: Fast and Stable Protein Folding Model Training with an Optimized Triangle Attention Kernel** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05854) | — |
 | **Canonical** | **TwinKV: A Composable Repair Pass for KV Cache Eviction via Pairwise Key Redundancy** | arXiv 2026 | KV cache / long-context inference / training-free eviction repair | [Link](https://arxiv.org/abs/2608.27128) | — |
+| **Canonical** | **UFMF: Radar-Guided Kinematic Priors for Real-Time 4D Occupancy Forecasting** | arXiv 2026 | multimodal serving; efficient perception; Physical AI | [Link](https://arxiv.org/abs/2610.40947) | — |
 | **Canonical** | **UlaCache: Unified Logical Addressing for Sparse LLM Serving** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.29820) | — |
 | **Canonical** | **UltraQuant: 4-bit KV Caching for Context-Heavy Agents** | arXiv 2026 | KV cache/long-context / quantization / efficient reasoning-agent systems / serving | [Link](https://arxiv.org/abs/2606.20474) | — |
 | **Canonical** | **UltraTex: Unleashing 2K Multi-View Diffusion for 3D Texturing** | arXiv 2026 | video/image generation acceleration; diffusion acceleration | [Link](https://arxiv.org/abs/2609.23169) | — |
@@ -660,6 +727,7 @@
 | **Canonical** | **WavePrune: One period is often enough for RoPE** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06963) | — |
 | **Canonical** | **When and Why to Use TMA: A Workload-Grounded Characterization of Tensor Memory Acceleration on NVIDIA Hopper GPUs** | arXiv 2026 | llm_serving,attn,kernel | [Link](https://arxiv.org/abs/2610.34907) | — |
 | **Canonical** | **When Can Attention Heads Be Statically Defined?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34650) | — |
+| **Canonical** | **When Should an Agent Refresh? Adaptive Index Reuse for Efficient Long-Horizon Reasoning** | arXiv 2026 | efficient reasoning/agent systems;KV cache | [Link](https://arxiv.org/abs/2611.01429) | — |
 | **Canonical** | **When the KV Cache Is Slower Than the GPU: Scaling Remote KV Tiers for Context-Parallel Prefill** | arXiv 2026 | llm_serving,kv,moe | [Link](https://arxiv.org/abs/2610.21500) | — |
 | **Canonical** | **Where Compute Matters: Heterogeneous Attention for Efficient Video Diffusion** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.31050) | — |
 | **Canonical** | **WIRE: Weight Space Implicit Representation Encoding of Frozen Video LLMs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17355) | — |
@@ -822,12 +890,13 @@
 | **Canonical** | **FSGen: Agile Fused and Sparse Accelerator Generator with Accurate Power Model for LLM Applications** | DAC 2026 | LLM inference accelerator / fused-operator dataflow / sparsity / hardware generator / RTL / PPA-aware design-space exploration / edge and heterogeneous AI systems | [Link](https://arxiv.org/abs/2608.09252) | [Repo](https://github.com/hkust-zhiyao/FSGen) |
 | **Canonical** | **Accelerating Online Mapping and Behavior Prediction via Direct BEV Feature Attention** | ECCV 2024 | Fast BEV feature attention for autonomous-driving mapping and behavior prediction | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10635_ECCV_2024_paper.php) | [Repo](https://github.com/alfredgu001324/MapBEVPrediction) |
 | **Canonical** | **Agent Attention: On the Integration of Softmax and Linear Attention** | ECCV 2024 | efficient attention/transformers/generative inference | [Link](https://arxiv.org/abs/2312.08874) | — |
+| **Canonical** | **BK-SDM: A Lightweight, Fast, and Cheap Version of Stable Diffusion** | ECCV 2024 | diffusion inference acceleration / compact edge generation | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7138_ECCV_2024_paper.php) | [Repo](https://github.com/Nota-NetsPresso/BK-SDM) |
 | **Canonical** | **Efficient Cascaded Multiscale Adaptive Network for Image Restoration** | ECCV 2024 | efficient image restoration; adaptive convolution | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2840_ECCV_2024_paper.php) | — |
 | **Canonical** | **Efficient Diffusion Transformer with Step-wise Dynamic Attention Mediators** | ECCV 2024 | diffusion/flow acceleration / efficient attention | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2391_ECCV_2024_paper.php) | — |
 | **Canonical** | **Efficient Vision Transformers with Partial Attention** | ECCV 2024 | efficient attention; ViT; high-resolution vision | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/11047_ECCV_2024_paper.php) | — |
 | **Canonical** | **FlexAttention for Efficient High-Resolution Vision-Language Models** | ECCV 2024 | multimodal/MLLM serving / efficient attention | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3642_ECCV_2024_paper.php) | — |
 | **Canonical** | **Grid-Attention: Enhancing Computational Efficiency of Large Vision Models without Fine-Tuning** | ECCV 2024 | efficient attention/high-resolution vision and generation | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6640_ECCV_2024_paper.php) | — |
-| **Canonical** | **HiDiffusion: Unlocking Higher-Resolution Creativity and Efficiency in Pretrained Diffusion Models** | ECCV 2024 | diffusion inference acceleration | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6764_ECCV_2024_paper.php) | — |
+| **Canonical** | **HiDiffusion: Unlocking Higher-Resolution Creativity and Efficiency in Pretrained Diffusion Models** | ECCV 2024 | diffusion inference acceleration / high-resolution generation | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/6764_ECCV_2024_paper.php) | — |
 | **Canonical** | **Inf-DiT: Upsampling any-resolution image with memory-efficient diffusion transformer.** | ECCV 2024 | diffusion memory efficiency | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10940_ECCV_2024_paper.php) | — |
 | **Canonical** | **Mamba-ND: Selective State Space Modeling for Multi-Dimensional Data** | ECCV 2024 | efficient attention alternatives; multidimensional SSM | [Link](https://arxiv.org/abs/2402.05892) | [Repo](https://github.com/jacklishufan/Mamba-ND) |
 | **Canonical** | **NGP-RT: Fusing Multi-Level Hash Features with Lightweight Attention for Real-Time Novel View Synthesis** | ECCV 2024 | real-time neural rendering | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/3255_ECCV_2024_paper.php) | — |

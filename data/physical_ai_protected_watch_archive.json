@@ -398,6 +398,30 @@
     ]
   },
   {
+    "title": "You don't need long context",
+    "venue": "arXiv 2026",
+    "topic": "long_context_compaction",
+    "arxiv": "2611.05306",
+    "doi": "",
+    "official_id": "arXiv:2611.05306",
+    "paper_url": "https://arxiv.org/abs/2611.05306",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Later tokens are costlier to generate than earlier tokens. On frontier open weight models, the disparity in cost may rise to as much as 7x. Through frequent compaction, we show across a broa”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "XS-VLA: Teaching Tiny Vision-Language-Action Models with Spatial Supervision and Demonstration Conditioning",
     "venue": "arXiv 2026",
     "topic": "multimodal,gen,physical",
@@ -1334,6 +1358,27 @@
     ]
   },
   {
+    "title": "When to Refine: Selective Search for Frozen Visual World Models",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI planning and adaptive inference-time compute",
+    "arxiv": "2611.24470",
+    "doi": "",
+    "official_id": "arXiv:2611.24470",
+    "paper_url": "https://arxiv.org/abs/2611.24470",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Directly reduces planning work: 23.81% fewer candidate plans and 17.22% lower controller time per batch, with 89.29% paired success retention; retain as high-value adaptive-compute work, while noting the small 16-scene/two-seed evaluation and modest success trade-off.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "When to Ask for Help: A Decision-Theoretic Account and Measurement Standard for Slow-Module Scheduling in Dual-System Vision-Language-Action Models",
     "venue": "arXiv 2026",
     "topic": "llm_serving,multimodal,physical",
@@ -1422,6 +1467,30 @@
     "is_latest_30d": false,
     "directions": [
       "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "When Does Test-Time Search Help World Action Models? An Empirical Audit of Candidate Selection and Simulator Integrity",
+    "venue": "arXiv 2026",
+    "topic": "VLA/WAM serving; sparsity/pruning; efficient reasoning",
+    "arxiv": "2610.41970",
+    "doi": "",
+    "official_id": "arXiv:2610.41970",
+    "paper_url": "https://arxiv.org/abs/2610.41970",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "WAM test-time search审计同时测量selector信号、token-pruning真实端到端加速与渲染完整性；虽结果偏负且配置受限，但对Physical AI推理效率评估有价值。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Sparsity / Pruning",
+      "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -2024,6 +2093,27 @@
     "directions": [
       "LLM Serving",
       "Video / Image Generation",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Wake Up to the Past: Using Memory to Model Fluid Wake Effects on Robots",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI temporal memory and multi-robot dynamics",
+    "arxiv": "2603.22472",
+    "doi": "",
+    "official_id": "arXiv:2603.22472",
+    "paper_url": "https://arxiv.org/abs/2603.22472",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "A temporal-memory predictor for wake interactions in aerial/aquatic robots improves closed-loop prediction over memoryless baselines with a reasonable compute footprint; retain as protected Physical-AI memory/runtime work.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
       "VLA / WAM / Physical AI"
     ]
   },
@@ -2631,6 +2721,30 @@
     "directions": [
       "Multimodal / MLLM Serving",
       "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Vision-Language Models Are Joint Denoisers in Robotic Action Generation",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI;action-head;diffusion",
+    "arxiv": "2611.01215",
+    "doi": "",
+    "official_id": "arXiv:2611.01215",
+    "paper_url": "https://arxiv.org/abs/2611.01215",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "JADE 联合 VLM/action expert denoising 并减少 sampling steps，涉及 Physical AI action generation 与 latency trade-off；结果值得跟踪，但未见明确 serving/system efficiency evaluation。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Multimodal / MLLM Serving",
+      "Diffusion / Flow Acceleration",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -3284,6 +3398,28 @@
     ]
   },
   {
+    "title": "Value-Guided Adaptive Action Chunking for Reinforcement Learning",
+    "venue": "arXiv 2026",
+    "topic": "VLA action-generation and adaptive chunking",
+    "arxiv": "2605.10044",
+    "doi": "",
+    "official_id": "arXiv:2605.10044",
+    "paper_url": "https://arxiv.org/abs/2605.10044",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Adaptive action chunking selects chunk length from a single value-function forward pass and explicitly improves VLA applicability; retain for action-generation and sequential-inference efficiency analysis.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Value as Memory: Online Value-Guided Post-training for General Robot Policies",
     "venue": "arXiv 2026",
     "topic": "gen",
@@ -3703,6 +3839,28 @@
     ]
   },
   {
+    "title": "UniT: Unified Geometry Learning with Group Causal Transformer",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI geometry perception and bounded KV cache",
+    "arxiv": "2605.21131",
+    "doi": "",
+    "official_id": "arXiv:2605.21131",
+    "paper_url": "https://arxiv.org/abs/2605.21131",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "A unified causal geometry transformer uses queue-style KV caching to discard outdated states and bound memory for online long-horizon perception; high-value Physical-AI runtime/cache architecture.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "KV Cache / Long Context",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "UniReflex: Plug-and-Play Force Control for Pretrained Generative Policies via Fast-Slow Reflex",
     "venue": "",
     "topic": "LLM serving",
@@ -4088,6 +4246,30 @@
     "is_latest_30d": false,
     "directions": [
       "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Uncertainty-Driven Efficient Communication for UAV-Based Collaborative Perception",
+    "venue": "arXiv 2026",
+    "topic": "efficient_attention",
+    "arxiv": "2611.06635",
+    "doi": "",
+    "official_id": "arXiv:2611.06635",
+    "paper_url": "https://arxiv.org/abs/2611.06635",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "WATCHLIST_HIGH_VALUE: The first-party abstract is materially relevant to an active efficient-ML or protected Physical-AI direction, but the current evidence is narrower, benchmark-led, early-stage, or less conclusive than the strong tier; retain for follow-up rather than discard. Paper: Uncertainty-Driven Efficient Communication for UAV-Based Collaborative Perception. Official arXiv abstract evidence: Unmanned aerial vehicle (UAV)-based collaborative perception enables multiple agents to share complementary perceptual information, overcoming limitations such as occlusion and limited sensing range. Communication efficiency is a critical bottleneck, as UAVs operate under stringent bandwidth and computational constraints. However, existing spatial selection methods focus predominantly on foreground regions to reduce missed detections, neglecting perceptually ambiguous regions and leaving false detections unresolved",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Efficient Attention",
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -4538,6 +4720,29 @@
     "is_latest_30d": false,
     "directions": [
       "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Trajectory Evaluation via Rollout-Free World Model for End-to-end Autonomous Driving",
+    "venue": "arXiv 2026",
+    "topic": "rollout_free_world_model",
+    "arxiv": "2611.05072",
+    "doi": "",
+    "official_id": "arXiv:2611.05072",
+    "paper_url": "https://arxiv.org/abs/2611.05072",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Although existing candidate trajectory evaluators have substantially improved end-to-end planning accuracy, their underlying mechanism remains suboptimal. Model-based evaluators typically ma”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -5434,6 +5639,30 @@
     ]
   },
   {
+    "title": "Throughput-Optimal Control of Distributed Computing Networks for Service DAGs",
+    "venue": "arXiv 2026",
+    "topic": "distributed_service_dag_scheduling",
+    "arxiv": "2611.05007",
+    "doi": "",
+    "official_id": "arXiv:2611.05007",
+    "paper_url": "https://arxiv.org/abs/2611.05007",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Executing service workflows with directed acyclic graph (DAG) dependencies over wireless distributed computing networks requires joint control of function placement, routing, and scheduling,”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning",
     "venue": "arXiv 2026",
     "topic": "vla_world_model",
@@ -6306,6 +6535,29 @@
     ]
   },
   {
+    "title": "TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI / belief-space mobile manipulation",
+    "arxiv": "2611.03584",
+    "doi": "",
+    "official_id": "arXiv:2611.03584",
+    "paper_url": "https://arxiv.org/abs/2611.03584",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official abstract combines LVLM agents with task-and-motion planning under partial observability, explicitly balancing open-world reasoning and planning cost; preserve as protected Physical-AI runtime/planning work.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Taming VLAs under Robot Execution Errors: Self-Compensation and Stress Testing",
     "venue": "arXiv 2026",
     "topic": "",
@@ -6435,6 +6687,28 @@
     "updated_at": "",
     "is_latest_30d": false,
     "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "TacMind: Benchmarking and Modeling Tactile Interaction for Robotic Manipulation",
+    "venue": "arXiv 26",
+    "topic": "tactile world model / causal cache / flow-based action refinement",
+    "arxiv": "2611.00455",
+    "doi": "",
+    "official_id": "arXiv:2611.00455",
+    "paper_url": "https://arxiv.org/abs/2611.00455",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "The official abstract introduces a streaming tactile latent world model with causal caching and a vision-tactile-language-action policy that refines action proposals through flow reversal. It includes real-robot manipulation experiments and directly touches protected Physical-AI cache and action-generation paths, but does not quantify an inference-speed or compute reduction. Retain as high-value P1 watchlist and attempt the primary arXiv PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -6928,6 +7202,28 @@
     "updated_at": "",
     "is_latest_30d": false,
     "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "Physical_AI;robot_manipulation;action_policy;cross_embodiment_transfer",
+    "arxiv": "2611.32797",
+    "doi": "",
+    "official_id": "arXiv:2611.32797",
+    "paper_url": "https://arxiv.org/abs/2611.32797",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "The official abstract reports a geometry-centric manipulation policy with only 30K learned parameters, 96% LIBERO success, 80.2% zero-shot transfer across five unseen robot arms, and 21/24 real-robot trials. This directly matches the protected Physical-AI/action-policy scope; retain as high-value watchlist because it is currently a technical report without peer-reviewed venue confirmation.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Efficient Attention",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -7501,6 +7797,27 @@
     ]
   },
   {
+    "title": "STAR: Steering Action Representations during Inference",
+    "venue": "arXiv",
+    "topic": "training-free VLA inference",
+    "arxiv": "2610.41009",
+    "doi": "",
+    "official_id": "arXiv:2610.41009",
+    "paper_url": "https://arxiv.org/abs/2610.41009",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "STAR 是训练-free VLA inference steering，摘要报告平均任务成功率 +4.0 percentage points；Physical AI 推理方向相关，但没有直接 latency/compute 指标。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "STAR: Sparse Tactile Representation Learning in Vision-Tactile-Language-Action Models for Dexterous Manipulation",
     "venue": "arXiv 2026",
     "topic": "VLA/WAM/Physical AI serving / sparse multimodal representation / tactile tokens",
@@ -7679,6 +7996,28 @@
       "Quantization",
       "Sparsity / Pruning",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "SRL-MPC: Shape-Aware Reinforcement Learned Model Predictive Control",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI real-time MPC and adaptive control",
+    "arxiv": "2608.21175",
+    "doi": "",
+    "official_id": "arXiv:2608.21175",
+    "paper_url": "https://arxiv.org/abs/2608.21175",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "An RL-adapted MPC controller updates parameters in real time for heterogeneous robot geometries and is tested on real robots; retain for protected Physical-AI runtime/control efficiency.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -7884,6 +8223,28 @@
       "Quantization",
       "Sparsity / Pruning",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Spectral and Conformal: Neural Network Methods for Calibrated Trajectory Prediction and Control-Point Intervals",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI;edge/cloud;runtime",
+    "arxiv": "2611.00231",
+    "doi": "",
+    "official_id": "arXiv:2611.00231",
+    "paper_url": "https://arxiv.org/abs/2611.00231",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Spectral/conformal trajectory predictor achieves 3.45ms inference and ~100Hz closed-loop pipeline on Raspberry Pi Zero 2 W, relevant to Physical AI control; retain for reading though primary contribution is safety/calibration. ",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -8766,6 +9127,28 @@
     ]
   },
   {
+    "title": "Simulator-as-Proxy World Model for Robot Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "physical",
+    "arxiv": "2611.32786",
+    "doi": "",
+    "official_id": "arXiv:2611.32786",
+    "paper_url": "https://arxiv.org/abs/2611.32786",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as high-value reading Watch. Evidence: Video world models for robots are increasingly conditioned on a simulated or rendered proxy of the scene, on the assumption that the video will show what the proxy shows. Testing this assumption requires a proxy whose state is explicit and can be perturbed. We",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "SimPT: An Automated Simulation Framework for Intervention-Based VLA Post-Training",
     "venue": "arXiv 2026",
     "topic": "multimodal,physical",
@@ -8855,6 +9238,30 @@
     "directions": [
       "LLM Serving",
       "GPU Kernel / DSL / Compiler",
+      "Multimodal / MLLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs",
+    "venue": "arXiv 2026",
+    "topic": "vla_gradient_routing",
+    "arxiv": "2611.05249",
+    "doi": "",
+    "official_id": "arXiv:2611.05249",
+    "paper_url": "https://arxiv.org/abs/2611.05249",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Vision-language-action (VLA) models increasingly pair a pre-trained vision-language model (VLM) with a flow-matching expert that conditions its action predictions on the VLM's key-value repr”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
       "Multimodal / MLLM Serving",
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
@@ -9309,6 +9716,28 @@
     ]
   },
   {
+    "title": "Seeing Through the Illusion: Test-Time Scaling for World Action Models",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI / world-action-model inference-time scaling",
+    "arxiv": "2611.03585",
+    "doi": "",
+    "official_id": "arXiv:2611.03585",
+    "paper_url": "https://arxiv.org/abs/2611.03585",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official abstract proposes pre-execution rollout selection for WAMs using action validity, inverse-dynamics consistency, and task progress. Preserve as protected Physical-AI inference/runtime work; evidence is promising but requires deeper evaluation.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Seeing is Not Believing: Breaking the Physical-to-Digital Trust Boundary in Robotics",
     "venue": "",
     "topic": "LLM serving",
@@ -9690,6 +10119,29 @@
     "is_latest_30d": false,
     "directions": [
       "Video / Image Generation",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI;KV cache;streaming agent",
+    "arxiv": "2611.00756",
+    "doi": "",
+    "official_id": "arXiv:2611.00756",
+    "paper_url": "https://arxiv.org/abs/2611.00756",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "SceneBound 为 streaming 3D reconstruction/VGGT 设计 training-free keyframe/KV write policy，关注 memory growth 与 drift；Physical AI/world-model memory 高价值，但无明确 latency/energy measurement。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "KV Cache / Long Context",
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
@@ -10488,6 +10940,29 @@
     ]
   },
   {
+    "title": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
+    "venue": "arXiv 2026",
+    "topic": "model_policy_routing",
+    "arxiv": "2611.05275",
+    "doi": "",
+    "official_id": "arXiv:2611.05275",
+    "paper_url": "https://arxiv.org/abs/2611.05275",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Artificial general intelligence (AGI) requires a method that can understand, generate, reason, and act across diverse domains and modalities. Rather than relying on a single model to master ”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "RotVLA: Rotational Latent Action for Vision-Language-Action Model",
     "venue": "arXiv 2026",
     "topic": "VLA/WAM/Physical AI serving",
@@ -11054,6 +11529,28 @@
     ]
   },
   {
+    "title": "RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI evaluation runtime and VLA benchmark infrastructure",
+    "arxiv": "2611.03850",
+    "doi": "",
+    "official_id": "arXiv:2611.03850",
+    "paper_url": "https://arxiv.org/abs/2611.03850",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方摘要提出跨 benchmark 的统一 policy/adapter 与并行调度，在 LIBERO、RoboTwin 上将评测提速 4.45–6.16 倍，四卡场景最高 25.04 倍且保持结果一致；属于受保护的 VLA runtime/infra 高价值成果，虽主要加速 evaluation 而非在线 serving，列 P1。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "RoboRSI: Stable, efficient, and reusable robot self-evolution in complex real-world environments",
     "venue": "arXiv 2026",
     "topic": "edge",
@@ -11472,6 +11969,29 @@
     "is_latest_30d": false,
     "directions": [
       "Quantization",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory",
+    "venue": "arXiv 2026",
+    "topic": "efficient reasoning/agent systems; VLA/WAM/Physical AI serving",
+    "arxiv": "2610.42141",
+    "doi": "",
+    "official_id": "arXiv:2610.42141",
+    "paper_url": "https://arxiv.org/abs/2610.42141",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "RoboArchitect通过迭代修改冻结策略外围harness提升机器人任务成功率，且维护持久经验；对应Physical AI agent/harness系统，但未给出推理效率优化。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
@@ -12417,6 +12937,28 @@
     ]
   },
   {
+    "title": "Remember What Changes the Odds: Critic-Gated Event Memory for Long-Horizon Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_streaming_agent_memory",
+    "arxiv": "2611.16386",
+    "doi": "",
+    "official_id": "arXiv:2611.16386",
+    "paper_url": "https://arxiv.org/abs/2611.16386",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Critic-gated event memory explicitly avoids processing full observation histories and selects outcome-relevant events for long-horizon manipulation; strong Physical-AI streaming-agent memory relevance, pending end-to-end latency and energy validation.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "ReMem: Streaming Video Understanding With Long Context Retention",
     "venue": "arXiv 2026",
     "topic": "Efficient ML / Physical AI",
@@ -12435,6 +12977,30 @@
     "is_latest_30d": false,
     "directions": [
       "KV Cache / Long Context",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World Model Approach",
+    "venue": "arXiv 2026",
+    "topic": "physical,edge",
+    "arxiv": "2611.32520",
+    "doi": "",
+    "official_id": "arXiv:2611.32520",
+    "paper_url": "https://arxiv.org/abs/2611.32520",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as high-value reading Watch. Evidence: Collaborative edge computing supports AI agent applications by distributing execution across heterogeneous user-controlled devices with limited resources. This paper studies reliability-aware AI agent execution under node failures and wireless disruptions. The",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "Efficient Reasoning / Agents",
+      "Edge / Cloud / Heterogeneous AI",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -13303,6 +13869,32 @@
     ]
   },
   {
+    "title": "RC-GeoCP: Geometric Consensus for 4D Radar--Camera Collaborative Perception",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI / distributed edge perception",
+    "arxiv": "2603.00654",
+    "doi": "",
+    "official_id": "arXiv:2603.00654",
+    "paper_url": "https://arxiv.org/abs/2603.00654",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Retain as P1 because it gives a concrete communication-efficiency result for multi-agent perception: sparse exchange retains 98.6-99.1% of dense AP with 63.8-69.3% fewer bytes per link. It is relevant to heterogeneous/cloud-edge Physical AI, although it is not an ML serving accelerator.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Sparsity / Pruning",
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "RawVLA: Embodied Neural Image Signal Processor For Robotic Manipulation",
     "venue": "arXiv 2026",
     "topic": "",
@@ -13956,6 +14548,28 @@
     ]
   },
   {
+    "title": "Progress Predicts Policy",
+    "venue": "arXiv 2026",
+    "topic": "language-conditioned robot action generation and action-head simplification",
+    "arxiv": "2611.22491",
+    "doi": "",
+    "official_id": "arXiv:2611.22491",
+    "paper_url": "https://arxiv.org/abs/2611.22491",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "The official abstract proposes a language-conditioned progress field whose gradient induces robot actions through a shared world model, explicitly avoiding a separate action head and iterative search. This is directly relevant to the protected action-generation/action-head direction and could simplify the VLA policy inference path. The abstract reports simulated and real manipulation results but no measured latency, FLOPs, memory, throughput, or energy comparison. Retain as a high-value watch for primary-PDF/full-text verification; do not promote to strong without demonstrated efficiency.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Programmable World Model",
     "venue": "arXiv 2026",
     "topic": "VLA/WAM/Physical AI / world models / persistent state / programmable simulation",
@@ -14181,6 +14795,27 @@
     ]
   },
   {
+    "title": "PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_vla_wam",
+    "arxiv": "2611.04870",
+    "doi": "",
+    "official_id": "arXiv:2611.04870",
+    "paper_url": "https://arxiv.org/abs/2611.04870",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "基于官方 arXiv 元数据与摘要：构建跨具身动作条件多视角世界模型并使用大规模机器人演示，Physical AI价值高，但摘要尚未给出足够明确的推理加速证据。本轮按 WATCHLIST_HIGH_VALUE 处理；不将摘要未披露的硬件、系统指标或外部验证当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "PRIME: Perception Feedback with Situational Memory Embeddings in VLA Models",
     "venue": "arXiv 2026",
     "topic": "VLA/WAM/Physical AI serving / memory",
@@ -14338,6 +14973,29 @@
       "LLM Serving",
       "Distributed Training / Inference",
       "Edge / Cloud / Heterogeneous AI",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics",
+    "venue": "arXiv 2026",
+    "topic": "Audio-visual world models and Physical-AI planning",
+    "arxiv": "2611.37579",
+    "doi": "",
+    "official_id": "arXiv:2611.37579",
+    "paper_url": "https://arxiv.org/abs/2611.37579",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "A joint audio-video representation and autoregressive world model with lightweight action adapters, useful protected Physical-AI/multimodal world-model research despite no explicit serving-cost result.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Multimodal / MLLM Serving",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -15765,6 +16423,27 @@
     ]
   },
   {
+    "title": "PAct: Part-Decomposed Single-View Articulated Object Generation",
+    "venue": "arXiv 2026",
+    "topic": "physical",
+    "arxiv": "2602.14965",
+    "doi": "",
+    "official_id": "arXiv:2602.14965",
+    "paper_url": "https://arxiv.org/abs/2602.14965",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Watch: the first-party abstract describes a directly relevant, technically promising efficient-ML or protected Physical-AI contribution that merits full-paper verification. First-party arXiv abstract evidence: Articulated objects are central to interactive 3D applications, including embodied AI, robotics, and VR/AR, where functional part decomposition and kinematic motion are essential. Yet producing high-fidelity articulated assets remains difficult to scale because it requires reliable part decomposition and kinematic rigging. Existing approaches largely fall into two paradigms: optimization-based reconstruction or distillation, which can be accurate but often takes tens of minutes to hours per inst",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models",
     "venue": "arXiv 2026",
     "topic": "Physical AI / adaptive action execution",
@@ -16166,6 +16845,28 @@
     "is_latest_30d": false,
     "directions": [
       "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI / navigation world models",
+    "arxiv": "2611.01844",
+    "doi": "",
+    "official_id": "arXiv:2611.01844",
+    "paper_url": "https://arxiv.org/abs/2611.01844",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Generalist navigation WAM with latent-action pretraining and a 17.5M-observation dataset is a high-value physical-AI direction, although inference cost is not quantified.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -16732,6 +17433,29 @@
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI visuo-tactile world/action models",
+    "arxiv": "2603.19201",
+    "doi": "",
+    "official_id": "arXiv:2603.19201",
+    "paper_url": "https://arxiv.org/abs/2603.19201",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "A visuo-tactile WAM with a 60 Hz reflex controller and broad real-robot evaluation; retain as protected Physical-AI action/runtime architecture, although no model-efficiency gain is quantified.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
     ]
   },
   {
@@ -17434,6 +18158,27 @@
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Nexus-VLA: Bridging Human and Robot Experiences via a Shared Hierarchical Semantic Latent Space",
+    "venue": "arXiv",
+    "topic": "human-to-robot transfer / VLA",
+    "arxiv": "2610.42021",
+    "doi": "",
+    "official_id": "arXiv:2610.42021",
+    "paper_url": "https://arxiv.org/abs/2610.42021",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Nexus-VLA 通过 human-robot joint training 与 hierarchical semantic latent 提升 cross-embodiment data utilization，RoboCasa-GR1 80.5% success；Physical AI 高价值观察。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
     ]
   },
   {
@@ -18451,6 +19196,28 @@
     ]
   },
   {
+    "title": "Motion Conditioned World Modeling for Embodied Visual Tracking",
+    "venue": "arXiv 2026",
+    "topic": "physical",
+    "arxiv": "2611.32900",
+    "doi": "",
+    "official_id": "arXiv:2611.32900",
+    "paper_url": "https://arxiv.org/abs/2611.32900",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as high-value reading Watch. Evidence: World models support embodied decision-making by predicting future environment states. In embodied visual tracking, uncertain target motion and robot-induced viewpoint changes jointly affect visual observations, making future-state prediction challenging. We p",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "MOSS: Mode-Oriented Source Shaping for Robot Flow Matching Policies",
     "venue": "arXiv 2026",
     "topic": "gen,physical",
@@ -18516,6 +19283,29 @@
     "updated_at": "",
     "is_latest_30d": false,
     "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_moe_world_model",
+    "arxiv": "2611.25336",
+    "doi": "",
+    "official_id": "arXiv:2611.25336",
+    "paper_url": "https://arxiv.org/abs/2611.25336",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "以刚体、可变形与抓取动力学专家构建 3D 机器人世界模型，并接入 MPC 完成多类真实操作任务；同时覆盖 MoE 与 Physical AI/world model，是高价值研究阅读对象，尽管摘要未给出 serving 加速指标。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "MoE Systems / Accelerators",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -19933,6 +20723,29 @@
     ]
   },
   {
+    "title": "MDSKILL: Learning to Internalize Skill Memory through Multi-View Distillation for Efficient Dynamic Agent Self-Evolution",
+    "venue": "arXiv 2026",
+    "topic": "agent_memory_distillation",
+    "arxiv": "2611.05313",
+    "doi": "",
+    "official_id": "arXiv:2611.05313",
+    "paper_url": "https://arxiv.org/abs/2611.05313",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Skill memories encode past experiences as textual prompts to improve reinforcement learning (RL) for self-evolving agents. Complementing RL, On-Policy Self-Distillation (OPSD) provides dense”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "MDE-VIO: Enhancing Visual-Inertial Odometry Using Learned Depth Priors",
     "venue": "arXiv 2026",
     "topic": "",
@@ -20251,6 +21064,27 @@
     "decision": "WATCH",
     "tracking_tier": "P1 · Watch",
     "why": "Consistency-flow robot policy",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Mamba3R: Fixed-Capacity Selective State Memory for Long-Sequence 3D Reconstruction",
+    "venue": "arXiv 2026",
+    "topic": "fixed-capacity state memory for streaming 3D reconstruction",
+    "arxiv": "2611.04221",
+    "doi": "",
+    "official_id": "arXiv:2611.04221",
+    "paper_url": "https://arxiv.org/abs/2611.04221",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方摘要提出 1.28M 参数的 Mamba3R state-memory adapter，固定内存预算下保持吞吐变化不超过 1.4%，RTX 4060 离线重放 11.7 FPS；属于受保护的 Physical-AI streaming perception/runtime 高价值成果，列 P1。",
     "published_at": "",
     "updated_at": "",
     "is_latest_30d": false,
@@ -21754,6 +22588,28 @@
     ]
   },
   {
+    "title": "Learning World Models through Contrastive Identification of Actions",
+    "venue": "arXiv 2026",
+    "topic": "physical",
+    "arxiv": "2611.32776",
+    "doi": "",
+    "official_id": "arXiv:2611.32776",
+    "paper_url": "https://arxiv.org/abs/2611.32776",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as high-value reading Watch. Evidence: Latent world models enable goal-directed planning from offline visual data, but prediction alone does not specify which action-related distinctions their representations should preserve. Inverse dynamics provides auxiliary supervision, yet squared-error action",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Learning While Deploying: Fleet-Scale Reinforcement Learning for Generalist Robot Policies",
     "venue": "",
     "topic": "multimodal/MLLM serving / VLA/WAM/Physical AI serving / edge/cloud/heterogeneous AI systems",
@@ -22176,6 +23032,29 @@
     "is_latest_30d": false,
     "directions": [
       "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "efficient reasoning/agent systems; VLA/WAM/Physical AI",
+    "arxiv": "2610.41320",
+    "doi": "",
+    "official_id": "arXiv:2610.41320",
+    "paper_url": "https://arxiv.org/abs/2610.41320",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "LEXP通过harness的任务规划、经验保留与条件化复用提升冻结VLM reasoner的实体操作成功率；是Physical AI agent/harness方向高价值记录，但无推理加速主张。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Multimodal / MLLM Serving",
+      "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -22644,6 +23523,28 @@
     ]
   },
   {
+    "title": "Latent Barrier Steering: Hierarchical Safety for Generative Planning",
+    "venue": "arXiv 2026",
+    "topic": "flow-matching robot action planning",
+    "arxiv": "2611.13227",
+    "doi": "",
+    "official_id": "arXiv:2611.13227",
+    "paper_url": "https://arxiv.org/abs/2611.13227",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "该工作直接面向flow-matching生成式机器人规划，将行为latent安全引导与路径空间CBF-QP分层，减少后续安全修正负担，覆盖受保护的action-flow/diffusion方向。虽然摘要未给出端到端推理时延或硬件吞吐，仍是值得精读的Physical-AI生成规划方法，列为P1观察而非强推。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "LateMatch: Breaking the Interaction Bottleneck via Cacheable Matching for Efficient Visual Localization",
     "venue": "arXiv 2026",
     "topic": "Physical AI / visual localization",
@@ -22941,6 +23842,28 @@
     ]
   },
   {
+    "title": "L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory",
+    "venue": "arXiv 2026",
+    "topic": "gen",
+    "arxiv": "2610.40614",
+    "doi": "",
+    "official_id": "arXiv:2610.40614",
+    "paper_url": "https://arxiv.org/abs/2610.40614",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as high-value reading Watch. Evidence: Interactive world models generate visual content conditioned on user actions, yet maintaining spatial consistency over long-horizon exploration in real time remains challenging. Existing approaches rely on either temporal context or explicit 3D memory, both of",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "KPI: A Promptable Kernel for Physical Interaction on Humanoids",
     "venue": "arXiv 2026",
     "topic": "physical_ai",
@@ -23004,6 +23927,28 @@
     "directions": [
       "Diffusion / Flow Acceleration",
       "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Knowing What You Carry: Scalable Physics-Anchored World Models for Robotic Planning with Liquid Payloads",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_gpu_world_model_runtime",
+    "arxiv": "2611.28387",
+    "doi": "",
+    "official_id": "arXiv:2611.28387",
+    "paper_url": "https://arxiv.org/abs/2611.28387",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "面向液体载荷机器人规划，构建 GPU-parallel FLIP/多刚体模拟器及 physics-anchored world model，在单 GPU 的 20 Hz control tick 内批量评估数千个候选动作，并改善接近翻覆边界时的安全规划；这是 Physical-AI 实时规划 runtime 的高价值系统工作，保留重点观察。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "GPU Kernel / DSL / Compiler",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -23165,6 +24110,27 @@
     "directions": [
       "Quantization",
       "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI; VLA; action generation; world models",
+    "arxiv": "2611.24062",
+    "doi": "",
+    "official_id": "arXiv:2611.24062",
+    "paper_url": "https://arxiv.org/abs/2611.24062",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "紧密对应Physical AI的world model与action generation，采用双latent分离动力学预测和任务条件控制，并以约39.1M参数获得有竞争力的LIBERO成功率；尽管效率不是论文主目标，因方向保护列为高价值观察。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
       "VLA / WAM / Physical AI"
     ]
   },
@@ -24653,6 +25619,27 @@
     ]
   },
   {
+    "title": "HIPC: Humanoid Iterative Planning and Control via Goal-Conditioned Motion Closure",
+    "venue": "arXiv 2026",
+    "topic": "VLA/WAM/Physical AI; action generation; runtime",
+    "arxiv": "2610.41334",
+    "doi": "",
+    "official_id": "arXiv:2610.41334",
+    "paper_url": "https://arxiv.org/abs/2610.41334",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "HIPC把生成式humanoid motion planning与执行反馈组成实时异步闭环，并明确处理推理延迟与latency compensation；属于Physical AI action generation/runtime高价值邻接工作，保留阅读但摘要未报告模型推理效率优化。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "HINT: Human-Intent Inception for Long-Horizon Robot Manipulation",
     "venue": "arXiv 2026",
     "topic": "VLA/WAM/Physical AI serving / sparse semantic reasoning / low-latency control",
@@ -24672,6 +25659,29 @@
     "directions": [
       "LLM Serving",
       "Sparsity / Pruning",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "HiLo-WAM: Decoupling Long-Horizon Task Evolution and Local Dynamics in World Action Models",
+    "venue": "arXiv 2026",
+    "topic": "world_action_model_efficiency",
+    "arxiv": "2611.05023",
+    "doi": "",
+    "official_id": "arXiv:2611.05023",
+    "paper_url": "https://arxiv.org/abs/2611.05023",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“World Action Models (WAMs) improve robotic manipulation by jointly modeling visual dynamics and robot actions. However, most existing WAMs model dense short-horizon visual dynamics, capturin”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
@@ -25628,6 +26638,29 @@
     ]
   },
   {
+    "title": "GSBR: Geometric Support Behavior Regularization for Online RL",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI policy learning / online RL throughput and sample efficiency",
+    "arxiv": "2611.05295",
+    "doi": "",
+    "official_id": "arXiv:2611.05295",
+    "paper_url": "https://arxiv.org/abs/2611.05295",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方摘要提出面向 diffusion/flow-matching base policy 的几何支持行为正则化，在 19 个任务、4 个机器人基准上报告成功率从 33% 提升到 95%，并报告较次优 RL 方法约 23% 的 normalized throughput 增益。该吞吐指标尚不能等同于模型推理延迟或硬件吞吐，因此作为高价值 P1 观察项而非 P0 系统加速结论；按规则立即尝试官方 PDF。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Grounding Image Matching in 3D with MASt3R",
     "venue": "ECCV 2024",
     "topic": "fast 3D image matching and localization",
@@ -25977,6 +27010,51 @@
     ]
   },
   {
+    "title": "GPWM: Modeling the World as 3D Particle Motion",
+    "venue": "arXiv 26",
+    "topic": "generative physical world model",
+    "arxiv": "2611.08338",
+    "doi": "",
+    "official_id": "arXiv:2611.08338",
+    "paper_url": "https://arxiv.org/abs/2611.08338",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "GPWM 是统一的 3D 粒子世界模型，结合 flow matching 与 diffusion forcing，覆盖物理演化和机器人接触式规划，直接命中 WAM/action-flow 保护方向；虽未报告推理效率优化，仍属高价值 Physical-AI 架构观察项。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "GPU-accelerated Incremental Euclidean Distance Transform for Online Motion Planning of Mobile Robots",
+    "venue": "arXiv",
+    "topic": "GPU motion planning / Physical AI",
+    "arxiv": "2610.41667",
+    "doi": "",
+    "official_id": "arXiv:2610.41667",
+    "paper_url": "https://arxiv.org/abs/2610.41667",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "GPU-accelerated incremental EDT 面向在线移动机器人规划，方向符合 edge/Physical AI runtime，但摘要缺少量化加速结果；高价值观察。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "GPU Kernel / DSL / Compiler",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "GPU-Accelerated Bregman Douglas-Rachford Splitting for Discrete Optimal Transport",
     "venue": "arXiv 2026",
     "topic": "Efficient ML / Physical AI",
@@ -26040,6 +27118,29 @@
     "is_latest_30d": false,
     "directions": [
       "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Going Deeper With Memories",
+    "venue": "arXiv 2026",
+    "topic": "language_model_multiscale_compression",
+    "arxiv": "2611.05255",
+    "doi": "",
+    "official_id": "arXiv:2611.05255",
+    "paper_url": "https://arxiv.org/abs/2611.05255",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Byte level language models avoid tokenizer dependence and provide universal coverage, but processing every byte at full resolution is expensive. We introduce DeepMem, a causal multiscale arc”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -27780,6 +28881,30 @@
     ]
   },
   {
+    "title": "From Ambiguous Tickets to Ranked Hypotheses: Multi-Agent Root-Cause Analysis for Autonomous Heavy-Vehicle Software",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI agent runtime and telemetry efficiency",
+    "arxiv": "2611.23294",
+    "doi": "",
+    "official_id": "arXiv:2611.23294",
+    "paper_url": "https://arxiv.org/abs/2611.23294",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方摘要描述自动驾驶矿卡的多模态遥测根因分析，使用非神经工具先选择并共享遥测证据，使每个 incident 的查询成本较 per-analyst querying 降低一半以上，并在 12 个真实工业事故上评估。它是 Physical-AI agent/runtime 的高价值邻域，但尚未报告模型 serving latency、GPU 资源或可复用的推理加速器机制，因此仅列 watchlist，不升为 strong。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "GPU Kernel / DSL / Compiler",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "From 12 to 200 Demonstrations: How ACT, Diffusion Policy, SmolVLA and $\\pi_{0.5}$ Scale on a Low-Cost Arm",
     "venue": "arXiv 2026",
     "topic": "other",
@@ -28388,6 +29513,28 @@
     ]
   },
   {
+    "title": "FlowMoDE: Coarse-to-fine Flow Matching for Detail-aware Sim-to-Real Monocular Depth Estimation",
+    "venue": "arXiv 2026",
+    "topic": "diffusion/flow acceleration; Physical AI perception",
+    "arxiv": "2610.41190",
+    "doi": "",
+    "official_id": "arXiv:2610.41190",
+    "paper_url": "https://arxiv.org/abs/2610.41190",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "FlowMoDE针对机器人场景的单目深度估计，采用coarse-to-fine flow matching并明确瞄准多步diffusion低效问题；与flow/diffusion生成加速及Physical AI感知邻接，保留阅读，但摘要未给出直接推理时延或步数加速量化。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "FlowDec: Temporal Conditional Flow Decorruptor for Robust Continuous Vision-Language Navigation",
     "venue": "",
     "topic": "LLM serving / multimodal/MLLM serving / video/image generation acceleration / VLA/WAM/Physical AI serving",
@@ -28756,6 +29903,28 @@
       "Multimodal / MLLM Serving",
       "Video / Image Generation",
       "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "FieldRT: Reconfigurable Architecture from Geometric Sensitivity to Streaming Acceleration",
+    "venue": "arXiv 2026",
+    "topic": "edge/cloud;heterogeneous AI;hardware accelerators",
+    "arxiv": "2611.00476",
+    "doi": "",
+    "official_id": "arXiv:2611.00476",
+    "paper_url": "https://arxiv.org/abs/2611.00476",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "FieldRT 将 geometric sensitivity 与 streaming custom-PL architecture 联合设计，目标为 edge BEV perception；硬件/几何协同值得读，但摘要未报告明确 latency/energy gains。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Edge / Cloud / Heterogeneous AI",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -30256,6 +31425,29 @@
     ]
   },
   {
+    "title": "EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data",
+    "venue": "arXiv 2026",
+    "topic": "embodied-AI multimodal analytics runtime",
+    "arxiv": "2611.33765",
+    "doi": "",
+    "official_id": "arXiv:2611.33765",
+    "paper_url": "https://arxiv.org/abs/2611.33765",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "EMMA is an operator-oriented query-processing system for embodied-AI video/LiDAR/GPS data. Its staged predicate evaluation, adaptive scene skipping, and shared world store reduce deep-model calls and query execution cost while preserving accuracy. This is directly relevant to Physical-AI runtime/infrastructure; retain for full-paper verification because the abstract does not quantify the efficiency gains.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Emergent Neural Automaton Policies: Learning Symbolic Structure from Visuomotor Trajectories",
     "venue": "arXiv 2026",
     "topic": "Physical AI VLA model compression",
@@ -30853,6 +32045,28 @@
     "decision": "WATCH",
     "tracking_tier": "P1 · Watch",
     "why": "Embodied data pipeline efficiency: unified hand/scene interaction reconstruction with ~6x throughput for large-scale annotation.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "EgoExo-WM: Unlocking Exo Video for Ego World Models",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI / world-action models",
+    "arxiv": "2605.15477",
+    "doi": "",
+    "official_id": "arXiv:2605.15477",
+    "paper_url": "https://arxiv.org/abs/2605.15477",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Retain as P1 because it improves whole-body action-conditioned egocentric world-model training and downstream planning using in-the-wild video. It is strategically relevant to WAM/VLA data and model capability, although the abstract does not claim inference-serving efficiency.",
     "published_at": "",
     "updated_at": "",
     "is_latest_30d": false,
@@ -31471,6 +32685,30 @@
     ]
   },
   {
+    "title": "DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking",
+    "venue": "arXiv 2026",
+    "topic": "llm_serving,physical",
+    "arxiv": "2611.32944",
+    "doi": "",
+    "official_id": "arXiv:2611.32944",
+    "paper_url": "https://arxiv.org/abs/2611.32944",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "First-party arXiv abstract confirms an explicit efficient-ML mechanism and quantitative/technical contribution; curated as high-value reading Watch. Evidence: Whole-body motion tracking enables humanoid robots to reproduce diverse skills from human demonstrations. Existing model-free reinforcement learning methods either distill motion specialists into a single policy at the cost of performance or train a generalist",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Quantization",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "DynamicVLA: A Vision-Language-Action Model for Dynamic Object Manipulation",
     "venue": "arXiv 2026",
     "topic": "physical_ai",
@@ -31629,6 +32867,29 @@
     ]
   },
   {
+    "title": "Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies",
+    "venue": "arXiv 2026",
+    "topic": "Bimanual action-token granularity and compute-accuracy trade-off",
+    "arxiv": "2611.32108",
+    "doi": "",
+    "official_id": "arXiv:2611.32108",
+    "paper_url": "https://arxiv.org/abs/2611.32108",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "The official abstract explicitly studies action-token granularity, cross-arm attention, memory scores, execution speed, and an accuracy-compute trade-off across several policy sizes. It remains an action-policy architecture rather than a reusable serving system, but its direct relevance to efficient action generation warrants high-value watchlist retention.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Efficient Attention",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Duet: Dual-Robot Understanding via Efficient Teaching",
     "venue": "arXiv 2026",
     "topic": "",
@@ -31734,6 +32995,30 @@
     "is_latest_30d": false,
     "directions": [
       "LLM Serving",
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Dual-Source Latent Memory Weaving for Vision-Language-Action Models",
+    "venue": "arXiv 2026",
+    "topic": "VLA/WAM/Physical AI serving; KV cache/long-context",
+    "arxiv": "2607.07608",
+    "doi": "",
+    "official_id": "arXiv:2607.07608",
+    "paper_url": "https://arxiv.org/abs/2607.07608",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "提出将短期/长期历史压缩为 latent memory tokens 并直接融入 VLA 推理，在 bounded context 下支持长时程动作生成；虽未量化加速收益，但对 Physical-AI memory/runtime 架构具有高价值。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "KV Cache / Long Context",
       "Multimodal / MLLM Serving",
       "VLA / WAM / Physical AI"
     ]
@@ -32331,6 +33616,28 @@
     ]
   },
   {
+    "title": "DrawSplat: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction",
+    "venue": "arXiv 2026",
+    "topic": "3DGS/SLAM; efficient perception; Physical AI",
+    "arxiv": "2610.41602",
+    "doi": "",
+    "official_id": "arXiv:2610.41602",
+    "paper_url": "https://arxiv.org/abs/2610.41602",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "DrawSplat是Gaussian SLAM/3D reconstruction框架，使用anchor-based implicit Gaussian representation与adaptive sampling以提升compactness/efficiency，直接邻接3DGS/Physical AI视觉系统；保留阅读，摘要未给明确吞吐/能耗对比。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Video / Image Generation",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "DORA: Divergence-Oriented Data-Relay Algorithm for Partially Connected Robot Teams",
     "venue": "arXiv 2026",
     "topic": "",
@@ -32393,6 +33700,29 @@
     "is_latest_30d": false,
     "directions": [
       "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Domain-Aware Hierarchical Federated Learning for UAV Swarms Across Heterogeneous Environments",
+    "venue": "arXiv 2026",
+    "topic": "distributed training;edge/cloud",
+    "arxiv": "2611.01812",
+    "doi": "",
+    "official_id": "arXiv:2611.01812",
+    "paper_url": "https://arxiv.org/abs/2611.01812",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "DA-HFL 针对 UAV swarm heterogeneous environments 的 hierarchical federated training，覆盖 communication/resource constraints，但主要是 simulation 且量化收益不够具体。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Distributed Training / Inference",
+      "Edge / Cloud / Heterogeneous AI",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -34155,6 +35485,28 @@
     ]
   },
   {
+    "title": "D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI / VLM robotic reward inference",
+    "arxiv": "2611.03622",
+    "doi": "",
+    "official_id": "arXiv:2611.03622",
+    "paper_url": "https://arxiv.org/abs/2611.03622",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official abstract addresses zero-shot video progress/reward estimation for robotics and avoids confirmation bias; retain as protected action/inference-model work pending efficiency and robustness review.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Cycle-World: Mitigating Error Accumulation in Long-term Video World Models via Reverse-Prediction Cycle Consistency",
     "venue": "arXiv 26",
     "topic": "streaming_world",
@@ -34466,6 +35818,29 @@
     "updated_at": "",
     "is_latest_30d": false,
     "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Creating Power Flexibility in Datacenters via Query Routing",
+    "venue": "arXiv 2026",
+    "topic": "datacenter_query_routing_energy",
+    "arxiv": "2611.05148",
+    "doi": "",
+    "official_id": "arXiv:2611.05148",
+    "paper_url": "https://arxiv.org/abs/2611.05148",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“The growing energy requirements of large language model inference highlight the need for datacenters to support safe grid operation by providing power demand flexibility, while maintaining s”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -35599,6 +36974,31 @@
     ]
   },
   {
+    "title": "Communication-Efficient Private Federated Reinforcement Learning with Post-Quantum Authentication for Vehicular Networks",
+    "venue": "arXiv",
+    "topic": "communication-efficient federated RL / edge",
+    "arxiv": "2610.41055",
+    "doi": "",
+    "official_id": "arXiv:2610.41055",
+    "paper_url": "https://arxiv.org/abs/2610.41055",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "vehicular federated RL 中 one-bit quantization 减少 92.4% authenticated uplink size，且在同等隐私预算下改善路由指标；属于通信受限 edge/distributed ML。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents",
+      "Edge / Cloud / Heterogeneous AI",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Communication-Aware Robot Execution for Cloud Inference under Spatially Heterogeneous Connectivity",
     "venue": "arXiv 2026",
     "topic": "",
@@ -36589,6 +37989,28 @@
     ]
   },
   {
+    "title": "CarryQ: Temporal Error Compensation for Robot Action Tokenization",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI action-token quantization and temporal error compensation",
+    "arxiv": "2611.35389",
+    "doi": "",
+    "official_id": "arXiv:2611.35389",
+    "paper_url": "https://arxiv.org/abs/2611.35389",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "The official abstract directly studies quantization error in sequential robot action tokens and introduces residual feedback so later token choices compensate for earlier rounding error. It reports improved replay success and substantial gains on physical insertion tasks at low bit widths. This is a high-value Physical-AI quantization result that may enable lower-precision action representations, although the abstract does not yet establish an inference-latency or hardware-acceleration gain. Retain as P1 for full-paper inspection and attempt the primary arXiv PDF.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "CarryOn: A Dual-Loop Harness for Personalized and Reliable Robot Assistance",
     "venue": "arXiv 2026",
     "topic": "multimodal,physical",
@@ -36879,6 +38301,28 @@
     "is_latest_30d": false,
     "directions": [
       "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Can Astra Solve RoboMME without Breaking the Bank?",
+    "venue": "arXiv 2026",
+    "topic": "multimodal;physical",
+    "arxiv": "2611.06184",
+    "doi": "",
+    "official_id": "arXiv:2611.06184",
+    "paper_url": "https://arxiv.org/abs/2611.06184",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "WATCHLIST_HIGH_VALUE: The first-party abstract is materially relevant to an active efficient-ML or protected Physical-AI direction, but the current evidence is narrower, benchmark-led, early-stage, or less conclusive than the strong tier; retain for follow-up rather than discard. Paper: Can Astra Solve RoboMME without Breaking the Bank?. Official arXiv abstract evidence: Robotic manipulation often requires remembering information that is no longer visible, such as an object's location before occlusion or the order of a demonstrated action sequence. A large vision-language planner can read this history, but calling it before every action chunk is slow and costly. We present a three-tier system for the RoboMME benchmark. GPT-6 Astra (System 2) selects a grounded subtask from stored visual history, a $\\pi_{0.5}$ vision-language-action policy (System 1) executes it, and a fine-tuned Qw",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Multimodal / MLLM Serving",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -38721,6 +40165,29 @@
     ]
   },
   {
+    "title": "Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_agentic_manipulation",
+    "arxiv": "2611.32813",
+    "doi": "",
+    "official_id": "arXiv:2611.32813",
+    "paper_url": "https://arxiv.org/abs/2611.32813",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Atomic Policy combines VLM state/goal reasoning, PDDL planning, an agentic skill-execution harness, and feedback on simulated and real-robot long-horizon manipulation. It is a high-value Physical-AI/agent-runtime reference, although the abstract does not claim inference-efficiency gains.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Multimodal / MLLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "ATM: Why Latent World Models Can Fail to Plan",
     "venue": "arXiv 2026",
     "topic": "physical,world_model",
@@ -39416,6 +40883,30 @@
     ]
   },
   {
+    "title": "Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations",
+    "venue": "arXiv 2026",
+    "topic": "Long-horizon robot in-context learning and bounded demonstration context",
+    "arxiv": "2611.32353",
+    "doi": "",
+    "official_id": "arXiv:2611.32353",
+    "paper_url": "https://arxiv.org/abs/2611.32353",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "The official abstract describes a large robot in-context-learning foundation model and a training-free progress tracker that bounds the demonstration window and supports rollback. This is directly relevant to long-horizon agent context/memory efficiency, although the abstract does not establish a reusable serving runtime or hardware acceleration; retain on the high-value watchlist.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "Any-to-Bokeh: Arbitrary-Subject Video Refocusing with Video Diffusion Model",
     "venue": "ICLR 2026",
     "topic": "One-step video-diffusion inference for depth-aware bokeh rendering",
@@ -39527,6 +41018,29 @@
     "is_latest_30d": false,
     "directions": [
       "LLM Serving",
+      "Multimodal / MLLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "AnchorVLA: Bridging Discrete Decisions and Continuous Trajectories for Vision-Language-Action Planning",
+    "venue": "arXiv 2026",
+    "topic": "multimodal,physical",
+    "arxiv": "2607.03182",
+    "doi": "",
+    "official_id": "arXiv:2607.03182",
+    "paper_url": "https://arxiv.org/abs/2607.03182",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Watch: the first-party abstract describes a directly relevant, technically promising efficient-ML or protected Physical-AI contribution that merits full-paper verification. First-party arXiv abstract evidence: Vision-Language-Action (VLA) models have been introduced into driving planning to improve long-tail generalization, commonsense reasoning, high-level semantic understanding, and explainability. However, existing VLA planners mainly follow planning-head-based trajectory prediction or full-trajectory autoregressive generation: the former only weakly constrains continuous trajectory generation with VLA reasoning, while the latter requires long sequences of low-information-density coordinate tokens,",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
       "Multimodal / MLLM Serving",
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI"
@@ -39843,6 +41357,28 @@
     "directions": [
       "Sparsity / Pruning",
       "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data",
+    "venue": "arXiv 2026",
+    "topic": "cross-embodiment VLA from handheld demonstrations",
+    "arxiv": "2611.03815",
+    "doi": "",
+    "official_id": "arXiv:2611.03815",
+    "paper_url": "https://arxiv.org/abs/2611.03815",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方摘要报告从 16,151 小时手持示教训练的双臂 VLA，在十项任务上成功率 78%，显著高于同示教数据下对比模型，并开放数据与权重；属于受保护 VLA/WAM 高价值成果，但摘要未提供推理效率/serving优化，列 P1 观察。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -40304,6 +41840,29 @@
     ]
   },
   {
+    "title": "Aero-VPA: Few-Step Flow-Matching Control over Non-Reconstructive JEPA Latents for Agile Flight on Edge Hardware",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_vla_wam",
+    "arxiv": "2611.04392",
+    "doi": "",
+    "official_id": "arXiv:2611.04392",
+    "paper_url": "https://arxiv.org/abs/2611.04392",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "基于官方 arXiv 元数据与摘要：将JEPA视觉预测与两步flow matching用于边缘飞行控制，并给出闭环仿真评估，契合Physical AI action-head与flow方向。本轮按 WATCHLIST_HIGH_VALUE 处理；不将摘要未披露的硬件、系统指标或外部验证当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
     "title": "AERO-VIS: Asynchronous Event-based Real-time Onboard Visual-Inertial SLAM",
     "venue": "arXiv 2026",
     "topic": "",
@@ -40394,6 +41953,30 @@
       "Efficient Reasoning / Agents",
       "VLA / WAM / Physical AI",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Adversarial Speculative Reasoning Improves Long Horizon Agents",
+    "venue": "arXiv 2026",
+    "topic": "speculative_decoding_reasoning",
+    "arxiv": "2611.05345",
+    "doi": "",
+    "official_id": "arXiv:2611.05345",
+    "paper_url": "https://arxiv.org/abs/2611.05345",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "官方 arXiv 一手摘要要点：“Speculative decoding has been treated purely as a systems optimization that speeds up large language model decoding without changing the model behavior. Under this view, the growing effort t”。该工作与高效推理、agentic serving 或 Physical AI 的机制/系统设计高度邻接，但现有摘要证据尚不足以直接认定为核心加速贡献，列为 P1 观察。 未将摘要未披露的硬件指标、系统结果或外部复现当作既定事实。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Speculative Decoding",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
     ]
   },
   {
@@ -41111,6 +42694,28 @@
     "is_latest_30d": false,
     "directions": [
       "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "A World Model for Assembly Sequence Planning",
+    "venue": "arXiv 2026",
+    "topic": "Physical-AI world-model planning",
+    "arxiv": "2611.35251",
+    "doi": "",
+    "official_id": "arXiv:2611.35251",
+    "paper_url": "https://arxiv.org/abs/2611.35251",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "A latent world-model planner avoids exact simulator calls for assembly-sequence look-ahead; useful protected Physical-AI planning efficiency, although no latency or compute reduction is quantified.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Quantization",
       "VLA / WAM / Physical AI"
     ]
   },

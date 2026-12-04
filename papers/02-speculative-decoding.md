@@ -1,13 +1,66 @@
 # 02 · Speculative Decoding
 
-> **590 canonical papers** mapped here, plus a broader **142-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **629 canonical papers** mapped here, plus a broader **172-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 142 tracked
+## 🆕 Latest 30 Days · 172 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P0 · Strong** | **HeadStart: Verifier-Guided Parallel Drafting for Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2612.06227) | — |
+| **P0 · Strong** | **Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets** | arXiv 2026 | speculative_decoding,llm_serving | [Link](https://arxiv.org/abs/2612.05672) | — |
+| **P2 · Relevant** | **TensorLean: Formal Verification of Production GPU Kernels** | arXiv 2026 | attn,kernel | [Link](https://arxiv.org/abs/2612.05654) | — |
+| **P2 · Relevant** | **Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.05625) | — |
+| **P0 · Strong** | **LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs** | arXiv 2026 | speculative_decoding,edge_heterogeneous | [Link](https://arxiv.org/abs/2612.05572) | — |
+| **P0 · Strong** | **CurveK: Throughput-Curve Estimation for Batched Speculative Decoding** | arXiv 2026 | speculative_decoding,llm_serving | [Link](https://arxiv.org/abs/2612.05252) | — |
+| **P0 · Strong** | **SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding** | arXiv 2026 | vla_wam_serving,speculative_decoding,physical_ai | [Link](https://arxiv.org/abs/2612.05210) | — |
+| **P1 · Watch** | **Native Draft Architectures for Speculative Decoding in the Coding Era** | arXiv 2026 | speculative_decoding_for_code_generation | [Link](https://arxiv.org/abs/2612.05048) | — |
+| **P0 · Strong** | **The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding** | arXiv 2026 | speculative_decoding_budget_and_drafter_optimization | [Link](https://arxiv.org/abs/2612.04869) | — |
+| **P0 · Strong** | **DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR** | arXiv 2026 | high_throughput_speculative_serving_and_rlvr | [Link](https://arxiv.org/abs/2612.04814) | — |
+| **P0 · Strong** | **Cadence: Regulating the Speculation Externality in LLM Serving** | arXiv 2026 | speculative decoding; LLM serving; runtime scheduling | [Link](https://arxiv.org/abs/2612.04294) | — |
+| **P2 · Relevant** | **Toward Information-Aware and Verifiable Agentic Systems for Software Engineering** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2612.03971) | — |
+| **P1 · Watch** | **Far, Not Just Long: What Limits Long-Context Speculative Decoding** | arXiv 2026 | kv,spec | [Link](https://arxiv.org/abs/2612.03576) | — |
+| **P0 · Strong** | **LoopD: Diffusion Drafting for Looped Language Models** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2612.03418) | — |
+| **P0 · Strong** | **LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models** | arXiv 2026 | Speculative decoding; long-context; multimodal serving | [Link](https://arxiv.org/abs/2612.02985) | — |
+| **P0 · Strong** | **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding** | arXiv 2026 | spec,sparse,moe | [Link](https://arxiv.org/abs/2612.01990) | — |
+| **P0 · Strong** | **Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs** | arXiv 2026 | llm_serving,spec,multimodal,physical | [Link](https://arxiv.org/abs/2612.01806) | — |
+| **P2 · Relevant** | **GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation** | arXiv 2026 | gen,agent | [Link](https://arxiv.org/abs/2612.01798) | — |
+| **P0 · Strong** | **Prompt-Based Speculative Decoding for Grammatical Error Correction** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2612.01605) | — |
+| **P2 · Relevant** | **Redraft, Don't Resample: When Test-Time Compute Scales in Generative 3D Reconstruction** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2612.01457) | — |
+| **P0 · Strong** | **Seeing Sooner: Speculative Action Execution in Edge-Cloud Collaboration for AI Glasses** | arXiv 2026 | multimodal_serving,edge_cloud,speculative_agent_execution | [Link](https://arxiv.org/abs/2612.01152) | — |
+| **P0 · Strong** | **Speculative Loop: An Empirical Analysis of Draft Depth for Loop Transformers** | arXiv 2026 | speculative_decoding,loop_transformer,llm_serving | [Link](https://arxiv.org/abs/2612.00989) | — |
+| **P0 · Strong** | **Speculate Wide, Answer Narrow: Lossless Speculative Tool Execution for Reasoning Agents** | arXiv 2026 | agent_systems,speculative_tool_execution,latency | [Link](https://arxiv.org/abs/2612.00940) | — |
+| **P1 · Watch** | **HybridSpec-CUA: Accelerating Long-Horizon Computer-Use Agents with Hybrid Interfaces via Irreversibility-Aware Speculation** | arXiv 2026 | agent_systems,speculative_tool_execution,safety_runtime | [Link](https://arxiv.org/abs/2612.00870) | — |
+| **P2 · Relevant** | **LASSI-Verify: Adaptive Empirical Verification of LLM-Generated Parallel Scientific Code Transformations** | arXiv 2026 | GPU code verification tooling | [Link](https://arxiv.org/abs/2612.00686) | — |
+| **P0 · Strong** | **SpecRouter: Reusable Payoff Prediction for Cost-Aware Speculative Decoding** | arXiv 2026 | speculative decoding / LLM serving | [Link](https://arxiv.org/abs/2612.00644) | — |
+| **P0 · Strong** | **LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation** | arXiv 2026 | llm_serving,sparse,gen | [Link](https://arxiv.org/abs/2611.41409) | — |
+| **P2 · Relevant** | **CES: A Validated, Reproducible, and Scalable Simulator for the Edge-Cloud Continuum** | arXiv 2026 | edge_heterogeneous | [Link](https://arxiv.org/abs/2611.41387) | — |
+| **P0 · Strong** | **When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding** | arXiv 2026 | speculative decoding / LLM serving | [Link](https://arxiv.org/abs/2612.00081) | — |
+| **P1 · Watch** | **RoboVerify: A Self-Verification Framework for Agentic Robotics** | arXiv 2026 | robot_agent_runtime | [Link](https://arxiv.org/abs/2611.40769) | — |
+| **P2 · Relevant** | **VaRL: Value-assisted Reinforcement Learning for Diffusion Post-Training** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.40610) | — |
+| **P0 · Strong** | **ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding** | arXiv 2026 | multimodal_speculative_decoding | [Link](https://arxiv.org/abs/2611.40301) | — |
+| **P0 · Strong** | **Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2611.40037) | — |
+| **P0 · Strong** | **Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding** | arXiv 2026 | edge_speculative_decoding | [Link](https://arxiv.org/abs/2611.39994) | — |
+| **P0 · Strong** | **SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding** | arXiv 2026 | long_context_speculative_decoding | [Link](https://arxiv.org/abs/2611.39543) | — |
+| **P0 · Strong** | **FastDC: Efficient Execution of Hallucination Detection and Correction for Large Language Models** | arXiv 2026 | efficient_agent_serving | [Link](https://arxiv.org/abs/2611.39311) | — |
+| **P1 · Watch** | **Verify What Matters: Cost-Aware Long Video Generation with GIVER** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2611.39307) | — |
+| **P0 · Strong** | **Arbora: Candidate-Aware Mixture of Speculators for Block Diffusion Drafters** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2611.38735) | — |
+| **P0 · Strong** | **JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference** | arXiv 2026 | efficient_agent_serving | [Link](https://arxiv.org/abs/2611.38629) | — |
+| **P1 · Watch** | **AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2611.38572) | — |
+| **P0 · Strong** | **DMTP: A Better First Token for Block Drafting via MTP** | arXiv 2026 | speculative decoding | [Link](https://arxiv.org/abs/2611.37561) | — |
+| **P0 · Strong** | **Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation** | arXiv 2026 | Autoregressive video generation and KV-cache reuse | [Link](https://arxiv.org/abs/2611.37541) | — |
+| **P0 · Strong** | **Parallel-Parallel Speculative Decoding** | arXiv 2026 | Speculative decoding and LLM serving | [Link](https://arxiv.org/abs/2611.37439) | — |
+| **P2 · Relevant** | **QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification** | arXiv 2026 | agentic hardware formal verification | [Link](https://arxiv.org/abs/2611.36857) | — |
+| **P0 · Strong** | **Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving** | arXiv 2026 | LLM serving and pipeline-parallel scheduling | [Link](https://arxiv.org/abs/2611.36722) | — |
+| **P2 · Relevant** | **Config But Verify! ReGeNet: A Reflective Multi-Agent Framework for Multimodal Intent-Based Networking** | arXiv 2026 | Efficient multimodal agent orchestration | [Link](https://arxiv.org/abs/2611.36629) | — |
+| **P0 · Strong** | **SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models** | arXiv 2026 | Physical AI and asynchronous WAM serving | [Link](https://arxiv.org/abs/2611.36361) | — |
+| **P0 · Strong** | **SpecGUI: Co-Designing Phase-Specialised Speculative Decoding and Visual Token Pruning for Efficient GUI Agents** | arXiv 2026 | Agent inference, speculative decoding, and visual-token pruning | [Link](https://arxiv.org/abs/2611.36290) | — |
+| **P2 · Relevant** | **Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs** | arXiv 2026 | Physical-AI multimodal sensing | [Link](https://arxiv.org/abs/2611.36143) | — |
+| **P0 · Strong** | **TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics** | arXiv 2026 | VLA/WAM serving and speculative action decoding | [Link](https://arxiv.org/abs/2611.36064) | — |
+| **P0 · Strong** | **Speculative Action Generation for World Action Models** | arXiv 2026 | Physical AI, WAM/VLA action generation | [Link](https://arxiv.org/abs/2611.36009) | — |
+| **P0 · Strong** | **Tree Speculative Decoding with In-Call KV Repair on a Commercial Static-Graph NPU** | arXiv 2026 | NPU inference and speculative decoding | [Link](https://arxiv.org/abs/2611.35587) | — |
+| **P0 · Strong** | **SpecZip: Efficient Speculative Drafter Training on Compressed Hidden-State Caches** | arXiv 2026 | speculative decoding training and cache compression | [Link](https://arxiv.org/abs/2611.35534) | — |
 | **P0 · Strong** | **DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity** | arXiv 2026 | llm_serving,kv,spec,sparse,agent | [Link](https://arxiv.org/abs/2611.34776) | — |
 | **P1 · Watch** | **ShowNow: Fine-Grained Speculative Streaming for Responsive World Models** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.34693) | — |
 | **P0 · Strong** | **Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2611.34092) | — |
@@ -42,6 +95,7 @@
 | **P2 · Relevant** | **QuASAR: Toward an LLM-Assisted Framework for Screening, Prototyping, and Assessing Quantum-Advantage Opportunities in Scientific Computing** | arXiv 2026 | efficient_reasoning_agent_systems;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.27778) | — |
 | **P0 · Strong** | **FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference** | arXiv 2026 | speculative-decoding memory hierarchy and accelerator architecture | [Link](https://arxiv.org/abs/2611.27701) | — |
 | **P2 · Relevant** | **Vega-Fafnir: Is Greedy Decoding the Same Decoding? Where Rounding Noise in Speculative Verification Comes From and What Removing It Costs** | arXiv 2026 | numerical reproducibility of speculative decoding | [Link](https://arxiv.org/abs/2611.27554) | — |
+| **P2 · Relevant** | **Verifying and Strengthening Neural Tangent Kernel Theory** | arXiv 2026 | formal_ntk_training_width_analysis | [Link](https://arxiv.org/abs/2611.27487) | — |
 | **P0 · Strong** | **Cannot Wait to Verify: Parallel Drafting to Eliminate Verifier Idle Time in Speculative Decoding** | arXiv 2026 | parallel drafting for speculative decoding | [Link](https://arxiv.org/abs/2611.27477) | — |
 | **P0 · Strong** | **Trailblazer-F: Speculative Action-Flow Inference for Autonomous Driving** | arXiv 2026 | speculative action-flow inference for autonomous driving | [Link](https://arxiv.org/abs/2611.27226) | — |
 | **P2 · Relevant** | **Budget-Aware Predict-and-Verify Theorem Proving with Heterogeneous LLM Solvers** | arXiv 2026 | budget-aware efficient reasoning | [Link](https://arxiv.org/abs/2611.26906) | — |
@@ -124,34 +178,10 @@
 | **P2 · Relevant** | **HyFlash: A Prefix-Memory Prior for On-Device Speculative Decoding** | arXiv 2026 | Speculative decoding | [Link](https://arxiv.org/abs/2611.07263) | — |
 | **P2 · Relevant** | **An LLM-Orchestrated Neuro-Symbolic Framework for Verifying Diagnostic Signal Reachability in Electronic Systems** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2611.07040) | — |
 | **P0 · Strong** | **SpecCompact: Accelerating LLM Agent Context Compaction with Slot-Parallel Semantic Speculative Verification** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.06876) | — |
-| **P0 · Strong** | **D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2611.06425) | — |
-| **P1 · Watch** | **Split-KV: Efficient Context Parallelism for Training Diffusion Drafters** | arXiv 2026 | speculative decoding; diffusion drafters; context parallelism | [Link](https://arxiv.org/abs/2611.05926) | — |
-| **P1 · Watch** | **RECAP: Context-Aware Prediction Recycling with Request-Local and Persistent Memories for Multimodal Speculative Decoding** | arXiv 2026 | multimodal LLM serving; speculative decoding; prediction memory | [Link](https://arxiv.org/abs/2611.05894) | — |
-| **P0 · Strong** | **Give the Drafter a Second Chance to Guess: Parallel Reconsideration for Speculative Decoding** | arXiv 2026 | Speculative decoding and drafter-side inference optimization | [Link](https://arxiv.org/abs/2611.05724) | — |
-| **P0 · Strong** | **Hybrid Spark: Adaptive Speculative Decoding That Lets the Content Choose the Drafter** | arXiv 2026 | Adaptive speculative decoding for LLM serving | [Link](https://arxiv.org/abs/2611.05611) | — |
-| **P1 · Watch** | **Adversarial Speculative Reasoning Improves Long Horizon Agents** | arXiv 2026 | speculative_decoding_reasoning | [Link](https://arxiv.org/abs/2611.05345) | — |
-| **P2 · Relevant** | **Agentic Behavior Engineering: A Design-by-Contract Methodology for Specifying, Verifying, and Governing Enterprise AI Agents** | arXiv 2026 | Agent systems / behavior contracts | [Link](https://arxiv.org/abs/2611.05454) | — |
-| **P0 · Strong** | **HybridSpec: Throughput-Aware Speculative Decoding for Hybrid GDN-MoE Models** | arXiv 2026 | speculative decoding / hybrid GDN-MoE verification | [Link](https://arxiv.org/abs/2611.04055) | — |
-| **P1 · Watch** | **Testing Processor Contracts in Speculative Decoding Engines** | arXiv 2026 | speculative-decoding engine correctness and conformance | [Link](https://arxiv.org/abs/2611.04042) | — |
-| **P0 · Strong** | **SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding** | arXiv 2026 | speculative_decoding_distillation | [Link](https://arxiv.org/abs/2611.02846) | — |
-| **P0 · Strong** | **SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding** | arXiv 2026 | Speculative decoding / autonomous systems optimization | [Link](https://arxiv.org/abs/2611.02501) | — |
-| **P0 · Strong** | **FactorSpec: Serving Exact Relational Constraints as Speculative Drafts** | arXiv 2026 | Speculative decoding / structured generation | [Link](https://arxiv.org/abs/2611.02297) | — |
-| **P0 · Strong** | **Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models** | arXiv 2026 | speculative decoding;MLLM serving;visual token efficiency | [Link](https://arxiv.org/abs/2611.01617) | — |
-| **P0 · Strong** | **TVP: TV is Almost All You Need for Speculative Decoding** | arXiv 2026 | speculative decoding;efficient reasoning | [Link](https://arxiv.org/abs/2611.00588) | — |
-| **P0 · Strong** | **Weights That Stay: On-Chip Megakernels for Serial Heads in Speculative Decoding** | arXiv 2026 | speculative decoding;GPU kernels;LLM serving | [Link](https://arxiv.org/abs/2611.00506) | — |
-| **P0 · Strong** | **TraceSpec: Understanding and Improving Speculative Decoding for LLM Agents** | arXiv | speculative decoding / agent inference | [Link](https://arxiv.org/abs/2610.41177) | — |
-| **P2 · Relevant** | **The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model** | arXiv | diffusion language models / speculative drafting | [Link](https://arxiv.org/abs/2610.40847) | — |
-| **P2 · Relevant** | **TextSeal2: Distortion-Free LLM Watermarking with Copula Mixing and Memoryless Races** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2610.40613) | — |
-| **P0 · Strong** | **When Should Diffusion Language Models Reconsider Their Commitments?** | arXiv 2026 | Diffusion language models / parallel decoding with selective token revision | [Link](https://arxiv.org/abs/2611.11551) | — |
-| **P2 · Relevant** | **VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.30572) | — |
-| **P2 · Relevant** | **Verifying the Outputs of PDE Solvers: From Finite Elements to Neural Surrogates** | arXiv 2026 | neural surrogates / scientific ML | [Link](https://arxiv.org/abs/2611.31211) | — |
-| **P0 · Strong** | **ReMaRL: Learning to Unmask and Remask in Frozen Diffusion Language Models** | arXiv 2026 | Diffusion acceleration; efficient reasoning; parallel decoding | [Link](https://arxiv.org/abs/2611.22576) | — |
 | **P0 · Strong** | **Pre-Compiled Pipeline Shards for Distributed LLM Inference on Intel AI PC Fleets** | Fresh / preprint | distributed LLM inference / edge AI PC fleet / speculative decoding | [Link](https://arxiv.org/abs/2608.19147) | [Repo](https://github.com/labscommunity/pipeline-sharded-inference-paper) |
-| **P2 · Relevant** | **How Much Dependency Can a Marginal Rule See? Total Correlation in Diffusion LM Parallel Decoding** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2611.31990) | — |
-| **P2 · Relevant** | **ECGJev: Question-Conditioned Option Scoring for 12-Lead ECG Interpretation** | Fresh / preprint | ECG multimodal decision decoding / compact signal-token representation | [Link](https://arxiv.org/abs/2611.02041) | — |
 | **P0 · Strong** | **Algorithm-Architecture Co-Design for Efficient VLA Inference via Speculative Inference and Verification** | Fresh / preprint | VLA speculative inference / algorithm-architecture co-design | [Link](https://arxiv.org/abs/2608.15636) | — |
 
-## 🏛️ Classical / Historical · 504 canonical
+## 🏛️ Classical / Historical · 520 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -199,6 +229,7 @@
 | **Canonical** | **BS-Spec: BFP-Based Bit-Sharing for Self-Speculative LLM Decoding with LUT-Driven Mixed-Precision Acceleration** | arXiv | spec | [Link](https://arxiv.org/abs/2610.22877) | — |
 | **Canonical** | **DLite: History-free Speculative Decoding for Agentic AI** | arXiv | spec,agent | [Link](https://arxiv.org/abs/2610.23787) | — |
 | **Canonical** | **On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction** | arXiv | spec | [Link](https://arxiv.org/abs/2610.22543) | — |
+| **Canonical** | **TraceSpec: Understanding and Improving Speculative Decoding for LLM Agents** | arXiv | speculative decoding / agent inference | [Link](https://arxiv.org/abs/2610.41177) | — |
 | **Canonical** | **Trajectory-Triggered Sparse Collaborative Decoding** | arXiv |  | [Link](https://arxiv.org/abs/2610.23613) | — |
 | **Canonical** | **Bole: Efficient Tree Speculation for Hybrid-Attention Language Models** | arXiv / 90d targeted recall backfill | LLM serving / speculative decoding / hybrid attention / GPU kernel-runtime co-design | [Link](https://arxiv.org/abs/2608.01651) | — |
 | **Canonical** | **Accelerating CPU Speculative Decoding via Unified Graph Execution and Transactional KV Isolation** | arXiv 2026 | speculative decoding; CPU LLM serving | [Link](https://arxiv.org/abs/2610.28671) | — |
@@ -217,10 +248,12 @@
 | **Canonical** | **BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02800) | — |
 | **Canonical** | **BV Loss: Block Verification-Aware Loss for Block Diffusion Speculative Decoding** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2609.34832) | — |
 | **Canonical** | **Carryover Drafting: Recycling Rejected States for Speculative Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.14717) | — |
+| **Canonical** | **CASCADE: Context-Aware Relaxation for Speculative Image Decoding** | arXiv 2026 | image generation / speculative decoding | [Link](https://arxiv.org/abs/2605.07230) | — |
 | **Canonical** | **CAST: Cost-Aware Speculative Trees from One-Pass Block Drafters** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2610.00321) | — |
 | **Canonical** | **Conjugate Compilation: Self-Improving Agentic Co-Compilation for Speculative Decoding** | arXiv 2026 | Speculative decoding / compiler | [Link](https://arxiv.org/abs/2610.25012) | — |
 | **Canonical** | **Contextual Correction of Parallel Draftsfor Speculative Decoding** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2610.12570) | — |
 | **Canonical** | **D-Loop: Looped Diffusion Drafting for Speculative Decoding** | arXiv 2026 | speculative decoding | [Link](https://arxiv.org/abs/2610.06011) | — |
+| **Canonical** | **D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2611.06425) | — |
 | **Canonical** | **DARTree: Speculative Diffusion Decoding with Autoregressive Draft Trees** | arXiv 2026 | speculative decoding / diffusion language model acceleration | [Link](https://arxiv.org/abs/2608.13524) | — |
 | **Canonical** | **DAWN: Dependency-Aware Fast Inference for Diffusion LLMs** | arXiv 2026 | Diffusion LLM serving / dependency-aware parallel decoding | [Link](https://arxiv.org/abs/2602.06953) | — |
 | **Canonical** | **Decoupled Contrastive Decoding via Expert-Aligned Drafting** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2608.12913) | — |
@@ -240,6 +273,7 @@
 | **Canonical** | **ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2604.14626) | — |
 | **Canonical** | **EnvSched: Environment-Aware Scheduling for Rollout-Efficient Agent Reinforcement Learning** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2610.37609) | — |
 | **Canonical** | **Factorization-Guided Training and Inference for Diffusion-Drafted Speculative Decoding** | arXiv 2026 | speculative decoding serving | [Link](https://arxiv.org/abs/2610.23935) | — |
+| **Canonical** | **FactorSpec: Serving Exact Relational Constraints as Speculative Drafts** | arXiv 2026 | Speculative decoding / structured generation | [Link](https://arxiv.org/abs/2611.02297) | — |
 | **Canonical** | **Faster Block-Diffusion Serving with Distribution-Free Risk Guarantees** | arXiv 2026 | diffusion language model serving | [Link](https://arxiv.org/abs/2609.33887) | — |
 | **Canonical** | **Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs** | arXiv 2026 | diffusion LLM acceleration; KV cache | [Link](https://arxiv.org/abs/2609.26796) | — |
 | **Canonical** | **FlashMap: Flow Map Speculative Decoding** | arXiv 2026 | Speculative decoding / flow drafter | [Link](https://arxiv.org/abs/2610.24365) | — |
@@ -247,6 +281,7 @@
 | **Canonical** | **FOLD: Position-Free Far Memory with Local Order for Long-Context Speculative Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.20392) | — |
 | **Canonical** | **Free Draft-and-Verification: Toward Lossless Parallel Decoding for Diffusion Large Language Models** | arXiv 2026 | dLLM/speculative-parallel decoding | [Link](https://arxiv.org/abs/2510.00294) | — |
 | **Canonical** | **GDN Tree-Scan: Served Tree Verification for Recurrent-Hybrid Language Models** | arXiv 2026 | speculative/parallel decoding | [Link](https://arxiv.org/abs/2609.23900) | — |
+| **Canonical** | **Give the Drafter a Second Chance to Guess: Parallel Reconsideration for Speculative Decoding** | arXiv 2026 | Speculative decoding and drafter-side inference optimization | [Link](https://arxiv.org/abs/2611.05724) | — |
 | **Canonical** | **Greedy Multi-Path Block Verification for Faster Decoding in Speculative Sampling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2602.16961) | — |
 | **Canonical** | **GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed** | arXiv 2026 | multimodal,speculative_decoding,physical | [Link](https://arxiv.org/abs/2609.39600) | — |
 | **Canonical** | **GrowMTP: Can RL Grow Its Own Draft Head?** | arXiv 2026 | speculative_decoding,training_efficiency | [Link](https://arxiv.org/abs/2609.16648) | — |
@@ -255,6 +290,8 @@
 | **Canonical** | **Heartbeat Thinking: Speculative Reasoning and Tool Execution While Listening in Realtime Voice Agents** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.26233) | — |
 | **Canonical** | **HeteroReason: Heterogeneous FPGA-GPU Acceleration for Disaggregated Speculative Reasoning** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2609.28717) | — |
 | **Canonical** | **How to Speculate about Uncertainty in Agentic Coding? A Draft-Model Gate Method** | arXiv 2026 | efficient reasoning/agent systems / speculative methods / runtime gating / token cost | [Link](https://arxiv.org/abs/2609.05274) | — |
+| **Canonical** | **Hybrid Spark: Adaptive Speculative Decoding That Lets the Content Choose the Drafter** | arXiv 2026 | Adaptive speculative decoding for LLM serving | [Link](https://arxiv.org/abs/2611.05611) | — |
+| **Canonical** | **HybridSpec: Throughput-Aware Speculative Decoding for Hybrid GDN-MoE Models** | arXiv 2026 | speculative decoding / hybrid GDN-MoE verification | [Link](https://arxiv.org/abs/2611.04055) | — |
 | **Canonical** | **HyCo: Hybrid Drafting for Cost-Efficient Mobile-Cloud Speculative Decoding** | arXiv 2026 | spec,quant,gen,edge | [Link](https://arxiv.org/abs/2610.21436) | — |
 | **Canonical** | **HyperVAttention: Efficient Sparse Attention with Spatio-Temporal Clustering for Video Diffusion** | arXiv 2026 | video_diffusion_sparse_attention | [Link](https://arxiv.org/abs/2607.03012) | — |
 | **Canonical** | **Interpolated Policy Distillation: A Controllable Continuum Between Off-Policy and On-Policy Distillation** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2609.37170) | — |
@@ -295,6 +332,7 @@
 | **Canonical** | **Realtime-VLA FLASH: Speculative Inference Framework for Diffusion-based VLAs** | arXiv 2026 | VLA/WAM/Physical AI serving / speculative inference / diffusion action head / Triton kernels | [Link](https://arxiv.org/abs/2605.13778) | [Repo](https://github.com/dexmal/realtime-vla-flash) |
 | **Canonical** | **Reciprocal Guidance: Orchestrating Draft and Verify Budgets for Advancing the Diffusion-AR Self-Speculation Frontier** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34388) | — |
 | **Canonical** | **Recovering Off-Policy Supervision for Speculative Decoding** | arXiv 2026 | speculative_decoding,llm_serving | [Link](https://arxiv.org/abs/2609.38795) | — |
+| **Canonical** | **ReMaRL: Learning to Unmask and Remask in Frozen Diffusion Language Models** | arXiv 2026 | Diffusion acceleration; efficient reasoning; parallel decoding | [Link](https://arxiv.org/abs/2611.22576) | — |
 | **Canonical** | **Resource-Efficient Speculative Decoding for Long-Context LLM Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33184) | — |
 | **Canonical** | **Rethinking Soft Tokens for Parallel Decoding in Diffusion Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37391) | — |
 | **Canonical** | **RheoSampling: Resolving the One-Hot Dilemma in Stochastic Dynamic-Tree Speculative Decoding** | arXiv 2026 | speculative decoding | [Link](https://arxiv.org/abs/2609.21827) | — |
@@ -309,13 +347,17 @@
 | **Canonical** | **SchemaFill: Efficient LLM Tool Calling via Slot-Parallel Speculative Decoding** | arXiv 2026 | speculative decoding / agent serving | [Link](https://arxiv.org/abs/2610.07086) | — |
 | **Canonical** | **SchemaWeaver: Accelerating On-Device Mobile Agentic AI via Schema-Guided Parallel LLM Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17436) | — |
 | **Canonical** | **SEED: Self-Speculative Decoding via Implicit Encoder-Decoder** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36590) | — |
+| **Canonical** | **Seeing What Matters, Verifying What Pays: Load-Adaptive Speculative Decoding for Vision-Language Models** | arXiv 2026 | speculative decoding;MLLM serving;visual token efficiency | [Link](https://arxiv.org/abs/2611.01617) | — |
 | **Canonical** | **Shallow Queries, Mature Values: Depth-Asynchronous Self-Speculation for Looped Transformers** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2609.34538) | — |
 | **Canonical** | **SharpDraft: Accelerating Long-Context Speculative Decoding with Cardinality-Aware Query Scaling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05106) | — |
 | **Canonical** | **Simthesizer: An Agent-Driven Simulation Framework for LLM Serving Systems** | arXiv 2026 | LLM serving / serving simulator / agentic workloads / disaggregated serving / speculative decoding / KV cache | [Link](https://arxiv.org/abs/2608.24650) | [Repo](https://github.com/casys-kaist/Simthesizer) |
 | **Canonical** | **SP$^2$ec: Adaptive Self-Speculative Decoding for Vision-Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.18735) | — |
+| **Canonical** | **SP-MoE: Speculative Decoding and Prefetching for Accelerating MoE-based Model Inference** | arXiv 2026 | moe_speculative_decoding_and_expert_offloading | [Link](https://arxiv.org/abs/2510.10302) | — |
 | **Canonical** | **SpecFit: Not All Draft Tokens Cost the Same in Offloaded MoE Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.15417) | — |
 | **Canonical** | **SpecFold: Folding Multi-Branch Redundancy for Faster Speculative Decoding in Diffusion Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.04875) | — |
 | **Canonical** | **SPECMEM: Accelerating Agentic Tool Calling via Live Memory Management** | arXiv 2026 | Speculative decoding/agent serving | [Link](https://arxiv.org/abs/2610.31840) | — |
+| **Canonical** | **SpecOPD: Branch-Parallel On-Policy Distillation for Speculative Decoding** | arXiv 2026 | speculative_decoding_distillation | [Link](https://arxiv.org/abs/2611.02846) | — |
+| **Canonical** | **SpecPilot: Autonomous Algorithm Discovery and Systems Optimization for Speculative Decoding** | arXiv 2026 | Speculative decoding / autonomous systems optimization | [Link](https://arxiv.org/abs/2611.02501) | — |
 | **Canonical** | **Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading** | arXiv 2026 | llm_serving,spec,quant,moe,edge | [Link](https://arxiv.org/abs/2511.14102) | — |
 | **Canonical** | **SPECTRA: Adaptive Execution of Speculative Decoding on a Runtime-Reconfigurable Tiled Architecture** | arXiv 2026 | speculative decoding accelerator | [Link](https://arxiv.org/abs/2609.24847) | — |
 | **Canonical** | **Speculative Forcing for Efficient Autoregressive Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.22347) | — |
@@ -337,8 +379,10 @@
 | **Canonical** | **TriSpec: Ternary Speculative Decoding via Lightweight Proxy Verification** | arXiv 2026 | Speculative decoding / proxy verification | [Link](https://arxiv.org/abs/2601.23180) | — |
 | **Canonical** | **TS-DP: Reinforcement Speculative Decoding For Temporal Adaptive Diffusion Policy Acceleration** | arXiv 2026 | llm_serving,spec,gen,physical | [Link](https://arxiv.org/abs/2512.15773) | — |
 | **Canonical** | **Tsubame: Tree Replay for Diffusion-Based Speculative Decoding** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33652) | — |
+| **Canonical** | **TVP: TV is Almost All You Need for Speculative Decoding** | arXiv 2026 | speculative decoding;efficient reasoning | [Link](https://arxiv.org/abs/2611.00588) | — |
 | **Canonical** | **UBTree: Parallel Tree Drafting via Unigram and Bigram Models for Speculative Decoding** | arXiv 2026 | speculative_decoding,llm_serving | [Link](https://arxiv.org/abs/2609.39972) | — |
 | **Canonical** | **UniVer: A Unified Perspective for Multi-step and Multi-draft Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2605.04543) | — |
+| **Canonical** | **UpLoop: Upcycling Large Language Models with Gated Loop** | arXiv 2026 | speculative decoding; KV cache/long-context | [Link](https://arxiv.org/abs/2610.25004) | — |
 | **Canonical** | **ValuSpec: Plug-and-Play Candidate Valuation before Target Verification for Tree-Based Speculative Decoding** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2610.31338) | — |
 | **Canonical** | **Verify Before You Generate: Sketch-Guided Efficient Motion-Planning for Video Generation** | arXiv 2026 | sketch-based verification before expensive video generation | [Link](https://arxiv.org/abs/2511.17450) | — |
 | **Canonical** | **Verify Less, Evolve More: Training Idea-Level Critics for Verification-Efficient ML Evolving Agents** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.08993) | — |
@@ -346,7 +390,9 @@
 | **Canonical** | **VTAM: Efficient Visuo-Tactile World-Action Models for Contact-Rich Manipulation without Tactile Pretraining** | arXiv 2026 | physical_ai_wam_inference | [Link](https://arxiv.org/abs/2603.23481) | — |
 | **Canonical** | **WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models** | arXiv 2026 | speculative decoding / VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2608.08725) | — |
 | **Canonical** | **WaveFront Decoding: Parallelized Self-Speculative Decoding for Looped Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.23033) | — |
+| **Canonical** | **Weights That Stay: On-Chip Megakernels for Serial Heads in Speculative Decoding** | arXiv 2026 | speculative decoding;GPU kernels;LLM serving | [Link](https://arxiv.org/abs/2611.00506) | — |
 | **Canonical** | **When Parallel Drafter Meets Parallel Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2609.27396) | — |
+| **Canonical** | **When Should Diffusion Language Models Reconsider Their Commitments?** | arXiv 2026 | Diffusion language models / parallel decoding with selective token revision | [Link](https://arxiv.org/abs/2611.11551) | — |
 | **Canonical** | **When to Evict, Not What to Keep: Draft-Guided Eviction for Training-Free KV-Cache Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33334) | — |
 | **Canonical** | **Where Draft Trees Lose Target Mass: Exit-Guided Speculative Decoding** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2610.11750) | — |
 | **Canonical** | **WhiFlash: Accelerating Speculative Decoding with Token-Level Cross-Paradigm Routing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.07710) | — |

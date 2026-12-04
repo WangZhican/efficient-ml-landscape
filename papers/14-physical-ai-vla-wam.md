@@ -1,15 +1,525 @@
 # 14 · VLA / WAM / Physical AI
 
-> **1154 canonical papers** mapped here, plus a broader **1400-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1248 canonical papers** mapped here, plus a broader **1533-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 1400 tracked
+## 🆕 Latest 30 Days · 1533 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
+| **P1 · Watch** | **LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.06316) | — |
+| **P2 · Relevant** | **Agentic Policies: A Tutorial** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2612.06301) | — |
+| **P2 · Relevant** | **QAPT: Question-Aware Path Tracing for Vision-Language Models** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2612.06237) | — |
+| **P2 · Relevant** | **Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.06223) | — |
+| **P2 · Relevant** | **Pegasus: Probabilistic Performance Guarantees for On-Demand Provisioning of Service Compositions** | arXiv 2026 | llm_serving,agent | [Link](https://arxiv.org/abs/2612.06197) | — |
+| **P2 · Relevant** | **WAX: Grounding World-Action Representation for Cross-Embodiment Robot Learning** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2612.06185) | — |
+| **P2 · Relevant** | **RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model** | arXiv 2026 | physical_ai_action_generation,diffusion_flow | [Link](https://arxiv.org/abs/2612.06159) | — |
+| **P2 · Relevant** | **Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models** | arXiv 2026 | vla_wam_training,flow_matching | [Link](https://arxiv.org/abs/2612.06153) | — |
+| **P2 · Relevant** | **LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts** | arXiv 2026 | vla_physical_ai,policy_post_training | [Link](https://arxiv.org/abs/2612.06147) | — |
+| **P2 · Relevant** | **S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models** | arXiv 2026 | vla_physical_ai,multimodal_memory | [Link](https://arxiv.org/abs/2612.06133) | — |
+| **P1 · Watch** | **SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning** | arXiv 2026 | vla_wam_serving,diffusion_flow | [Link](https://arxiv.org/abs/2612.06090) | — |
+| **P2 · Relevant** | **An Efficient Autonomous Exploration Method based on Frontier and Space Division for Quadrotors** | arXiv 2026 | physical_ai_autonomous_exploration | [Link](https://arxiv.org/abs/2612.06079) | — |
+| **P2 · Relevant** | **Scaling Neural Network Verification with Distributed $αβ$-CROWN** | arXiv 2026 | distributed_ml_verification,gpu_acceleration | [Link](https://arxiv.org/abs/2612.06067) | — |
+| **P2 · Relevant** | **Autonomous Archery with a Humanoid Robot** | arXiv 2026 | physical_ai_humanoid_robotics | [Link](https://arxiv.org/abs/2612.06032) | — |
+| **P1 · Watch** | **Fast-RUA: Post-Training a Real-Time Robot-Use Agent** | arXiv 2026 | physical_ai_agent_runtime,efficient_reasoning | [Link](https://arxiv.org/abs/2612.06021) | — |
+| **P1 · Watch** | **Point Clustering Encoders** | arXiv 2026 | 3d_point_cloud_models,parameter_efficient_finetuning,adaptive_pruning | [Link](https://arxiv.org/abs/2612.06017) | — |
+| **P0 · Strong** | **DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models** | arXiv 2026 | vla_physical_ai,visual_token_compression | [Link](https://arxiv.org/abs/2612.06007) | — |
+| **P1 · Watch** | **ABot-World-0.5: Reliable Physical Intelligence via Scaling** | arXiv 2026 | world_model_serving,diffusion_flow,physical_ai | [Link](https://arxiv.org/abs/2612.05986) | — |
+| **P2 · Relevant** | **Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation** | arXiv 2026 | vla_wam_navigation,diffusion_flow | [Link](https://arxiv.org/abs/2612.05977) | — |
+| **P2 · Relevant** | **Next-WAM: Any-to-any World Action Model for Robotic Manipulation** | arXiv 2026 | vla_wam_serving | [Link](https://arxiv.org/abs/2612.05971) | — |
+| **P2 · Relevant** | **Quantity-Aware Planning and Grasping for Efficient Multi-Food Packing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2612.05857) | — |
+| **P2 · Relevant** | **Efficient Online Robotic Reinforcement Learning with Explicit Manifold Alignment** | arXiv 2026 | robotic_reinforcement_learning | [Link](https://arxiv.org/abs/2612.05844) | — |
+| **P2 · Relevant** | **Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures** | arXiv 2026 | vla_wam_benchmark | [Link](https://arxiv.org/abs/2612.05836) | — |
+| **P1 · Watch** | **ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors** | arXiv 2026 | vla_physical_ai,agent_runtime,on_demand_reasoning | [Link](https://arxiv.org/abs/2612.05833) | — |
+| **P2 · Relevant** | **Cosmos as a Few-Shot Robot Learner** | arXiv 2026 | vla_physical_ai,world_model_adaptation | [Link](https://arxiv.org/abs/2612.05803) | — |
+| **P2 · Relevant** | **Learning Task Completion: Unified Training for VLA and Egocentric Video** | arXiv 2026 | vla_physical_ai,streaming_video_training | [Link](https://arxiv.org/abs/2612.05789) | — |
+| **P0 · Strong** | **Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models** | arXiv 2026 | vla_wam_serving,efficient_reasoning,physical_ai | [Link](https://arxiv.org/abs/2612.05733) | — |
+| **P2 · Relevant** | **Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots** | arXiv 2026 | Embodied-intelligence roadmap | [Link](https://arxiv.org/abs/2612.05701) | — |
+| **P2 · Relevant** | **What Transfers to Action: Linking VLM Capabilities to VLA Performance** | arXiv 2026 | VLM-to-VLA capability transfer | [Link](https://arxiv.org/abs/2612.05699) | — |
+| **P2 · Relevant** | **Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.05666) | — |
+| **P2 · Relevant** | **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.05650) | — |
+| **P1 · Watch** | **One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.05638) | — |
+| **P0 · Strong** | **DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs** | arXiv 2026 | vla_wam_serving,multimodal_serving,token_pruning | [Link](https://arxiv.org/abs/2612.05634) | — |
+| **P2 · Relevant** | **Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.05625) | — |
+| **P2 · Relevant** | **Selecting Meaningful Images: The Importance of Global and Local Visual Cues in EQA** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.05580) | — |
+| **P2 · Relevant** | **Agentic Hill Climbing: Test-Time Policy Optimization for Robot Learning** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2612.05579) | — |
+| **P2 · Relevant** | **A Deep Learning Benchmark of Geometric Crack-Width Estimators for Concrete Inspection** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2612.05555) | — |
+| **P2 · Relevant** | **World as Interface: Unlocking Frontier Agents for Embodied Navigation through Interactive 3D Worlds** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.05553) | — |
+| **P2 · Relevant** | **NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation** | arXiv 2026 | multimodal | [Link](https://arxiv.org/abs/2612.05398) | — |
+| **P2 · Relevant** | **WBench-Long: Benchmarking Interactive World Models from Minute to Hour** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.05396) | — |
+| **P2 · Relevant** | **CLoSe-WAM: Closed-Loop Self-Correction for World-Action Driving Models** | arXiv 2026 | out_of_scope_screened | [Link](https://arxiv.org/abs/2612.05381) | — |
+| **P0 · Strong** | **Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control** | arXiv 2026 | Physical-AI world-model training efficiency | [Link](https://arxiv.org/abs/2612.05318) | — |
+| **P2 · Relevant** | **Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.05317) | — |
+| **P2 · Relevant** | **CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.05268) | — |
+| **P2 · Relevant** | **Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.05240) | — |
+| **P0 · Strong** | **CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies** | arXiv 2026 | vla_wam_serving,token_pruning,physical_ai | [Link](https://arxiv.org/abs/2612.05230) | — |
+| **P2 · Relevant** | **StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.05221) | — |
+| **P0 · Strong** | **SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding** | arXiv 2026 | vla_wam_serving,speculative_decoding,physical_ai | [Link](https://arxiv.org/abs/2612.05210) | — |
+| **P2 · Relevant** | **Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.05206) | — |
+| **P2 · Relevant** | **PalmEV: Edge AI for Confined-Space Navigation on a Palm-Sized Drone Using Monocular Embedded Event-Based Vision** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2612.05193) | — |
+| **P2 · Relevant** | **Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.05187) | — |
+| **P2 · Relevant** | **What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control** | arXiv 2026 | embodied_policy_memory | [Link](https://arxiv.org/abs/2612.05151) | — |
+| **P2 · Relevant** | **CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning** | arXiv 2026 | vla_execution_experience_retrieval | [Link](https://arxiv.org/abs/2612.05148) | — |
+| **P2 · Relevant** | **RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution** | arXiv 2026 | physical_ai_vla_wam_intervention_recovery | [Link](https://arxiv.org/abs/2612.05133) | — |
+| **P2 · Relevant** | **FWC-WAM: Learning Action-Relevant Perception from Future World Changes** | arXiv 2026 | world_action_model_perception_training | [Link](https://arxiv.org/abs/2612.05117) | — |
+| **P0 · Strong** | **JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models** | arXiv 2026 | vla_visual_token_and_patch_pruning | [Link](https://arxiv.org/abs/2612.05108) | — |
+| **P2 · Relevant** | **HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation** | arXiv 2026 | robotic_skill_retrieval_and_selection | [Link](https://arxiv.org/abs/2612.05107) | — |
+| **P2 · Relevant** | **EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos** | arXiv 2026 | egocentric_video_generation | [Link](https://arxiv.org/abs/2612.05088) | — |
+| **P2 · Relevant** | **A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming** | arXiv 2026 | robot_centric_streaming_for_robotics_simulation | [Link](https://arxiv.org/abs/2612.05073) | — |
+| **P2 · Relevant** | **CAMEO: Context-Aware Multimodal End-to-End Optimal Control** | arXiv 2026 | multimodal_robotic_optimal_control | [Link](https://arxiv.org/abs/2612.05069) | — |
+| **P2 · Relevant** | **PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision** | arXiv 2026 | high_speed_vla_control | [Link](https://arxiv.org/abs/2612.05027) | — |
+| **P2 · Relevant** | **Learning Reusable Actions from Demonstrations via Sparse Coding** | arXiv 2026 | sparse_reusable_robot_policy_adapters | [Link](https://arxiv.org/abs/2612.05023) | — |
+| **P2 · Relevant** | **Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents** | arXiv 2026 | open_weight_robot_agent_runtime | [Link](https://arxiv.org/abs/2612.05002) | — |
+| **P2 · Relevant** | **ToolCraft: Learning State-Changing Manipulation Skills For Robotic Tool Use** | arXiv 2026 | reusable_robotic_tool_use_skills | [Link](https://arxiv.org/abs/2612.04995) | — |
+| **P2 · Relevant** | **In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments** | arXiv 2026 | incremental_4d_scene_graph | [Link](https://arxiv.org/abs/2612.04994) | — |
+| **P2 · Relevant** | **System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots** | arXiv 2026 | autonomous_robot_inference_pipeline_survey | [Link](https://arxiv.org/abs/2612.04953) | — |
+| **P2 · Relevant** | **QUEST: Q-Learning for Uncertainty-Guided Efficient Search Teams** | arXiv 2026 | multi_robot_learned_search_planning | [Link](https://arxiv.org/abs/2612.04948) | — |
+| **P2 · Relevant** | **PingParty: Real-Time Coordination of Embodied Agent Teams** | arXiv 2026 | real_time_embodied_agent_benchmark | [Link](https://arxiv.org/abs/2612.04935) | — |
+| **P2 · Relevant** | **GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance** | arXiv 2026 | single_pass_robot_world_model | [Link](https://arxiv.org/abs/2612.04926) | — |
+| **P2 · Relevant** | **Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA** | arXiv 2026 | driving_vla_single_pass_refinement | [Link](https://arxiv.org/abs/2612.04922) | — |
+| **P2 · Relevant** | **Wayfarer: Expanding Explorable 3D Worlds via Consistency-Driven Image Generation** | arXiv 2026 | 3d_world_generation_with_consistency_reuse | [Link](https://arxiv.org/abs/2612.04915) | — |
+| **P2 · Relevant** | **PAT: A Local Physical Agent That Teaches Its Own VLA** | arXiv 2026 | local_physical_agent_vla_training | [Link](https://arxiv.org/abs/2612.04896) | — |
+| **P2 · Relevant** | **Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules** | arXiv 2026 | world_action_model_continual_learning | [Link](https://arxiv.org/abs/2612.04886) | — |
+| **P2 · Relevant** | **FERN: Fourier Evidential Regression Network for Robotic Information Gathering** | arXiv 2026 | robotic_information_gathering | [Link](https://arxiv.org/abs/2612.04879) | — |
+| **P0 · Strong** | **Flow Once, Act Many: Towards Zero-Step Flow Policies for Robot Manipulation** | arXiv 2026 | cached_flow_reuse_for_robot_policy_inference | [Link](https://arxiv.org/abs/2612.04832) | — |
+| **P2 · Relevant** | **Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair** | arXiv 2026 | robotic_repair_vla | [Link](https://arxiv.org/abs/2612.04796) | — |
+| **P2 · Relevant** | **Observability-Aware Surface-Driven Liver Navigation: Calibrated Per-Target Certificates and Sensing Decisions** | arXiv 2026 | observability_aware_surgical_navigation | [Link](https://arxiv.org/abs/2612.04794) | — |
+| **P2 · Relevant** | **Nostos: Towards Place Permanence in Interactive World Generation** | arXiv 2026 | streaming_world_model_memory | [Link](https://arxiv.org/abs/2612.04759) | — |
+| **P2 · Relevant** | **Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms** | arXiv 2026 | foundation_model_robotic_grasping | [Link](https://arxiv.org/abs/2612.04702) | — |
+| **P2 · Relevant** | **LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps** | arXiv 2026 | generative_robot_policy_steering | [Link](https://arxiv.org/abs/2612.04646) | — |
+| **P1 · Watch** | **WAMderer: Spatially Grounded World-Action Model for Coherent Traversals** | arXiv 2026 | Physical AI / world-action generation | [Link](https://arxiv.org/abs/2612.04359) | — |
+| **P1 · Watch** | **SomaWAM: Learning How the Body Meets the World** | arXiv 2026 | Physical AI / whole-body WAM | [Link](https://arxiv.org/abs/2612.04358) | — |
+| **P0 · Strong** | **AnyH: One Action-Chunking Policy for Any Execution Horizon** | arXiv 2026 | VLA/WAM/Physical AI; action-head/runtime; flow acceleration | [Link](https://arxiv.org/abs/2612.04360) | — |
+| **P2 · Relevant** | **Rover: Interaction-Preserving Video Reshooting** | arXiv 2026 | Video generation; Physical AI data generation | [Link](https://arxiv.org/abs/2612.04354) | — |
+| **P0 · Strong** | **Praxis-1: From Video Pretraining to Robot Control** | arXiv 2026 | Physical AI / WAM serving and video-action generation | [Link](https://arxiv.org/abs/2612.04352) | — |
+| **P0 · Strong** | **ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait** | arXiv 2026 | Physical AI / active perception runtime efficiency | [Link](https://arxiv.org/abs/2612.04350) | — |
+| **P1 · Watch** | **Rehearse Before You Act: Closed-Loop Scene Reconstruction for Robotic Manipulation** | arXiv 2026 | Physical AI / agentic robot runtime | [Link](https://arxiv.org/abs/2612.04330) | — |
+| **P0 · Strong** | **AfterMath: Predicting 3D World Motion from Human and Robot Actions** | arXiv 2026 | VLA/WAM/Physical AI; action-conditioned world models; diffusion acceleration | [Link](https://arxiv.org/abs/2612.04328) | — |
+| **P2 · Relevant** | **A Pilot of Robots' Last Exam** | arXiv 2026 | Physical AI benchmarks | [Link](https://arxiv.org/abs/2612.04318) | — |
+| **P2 · Relevant** | **OrthoSLAM: Aerial Localization and Mapping without a Surface Model** | arXiv 2026 | Physical AI perception infrastructure | [Link](https://arxiv.org/abs/2612.04261) | — |
+| **P1 · Watch** | **Synchro: Learning a Unified Video World Model with View-Time Autoregression** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.04228) | — |
+| **P2 · Relevant** | **DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.04225) | — |
+| **P2 · Relevant** | **CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation** | arXiv 2026 | vla_safety_critic | [Link](https://arxiv.org/abs/2612.04466) | — |
+| **P2 · Relevant** | **Compressing a Learned Quadruped Simulator: Accuracy over Long Rollouts and Cost on a CPU** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2612.04208) | — |
+| **P2 · Relevant** | **Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.04199) | — |
+| **P0 · Strong** | **Fast and Adaptive Visual Memory for Video and World Models** | arXiv 2026 | kv,gen,physical | [Link](https://arxiv.org/abs/2612.04174) | — |
+| **P2 · Relevant** | **VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2612.04142) | — |
+| **P1 · Watch** | **Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2612.04141) | — |
+| **P2 · Relevant** | **JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.04116) | — |
+| **P2 · Relevant** | **SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.04110) | — |
+| **P2 · Relevant** | **From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps** | arXiv 2026 | physical_ai_navigation_simulation_efficiency | [Link](https://arxiv.org/abs/2612.04066) | — |
+| **P2 · Relevant** | **PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation** | arXiv 2026 | multimodal,physical,physical_ai_robot_control_benchmark | [Link](https://arxiv.org/abs/2612.04051) | — |
+| **P2 · Relevant** | **Cog-WM LHMM: Long-Horizon Mobile Manipulation with Explicit Memory and Predictive Supervision** | arXiv 2026 | vla_physical_ai | [Link](https://arxiv.org/abs/2612.04008) | — |
+| **P1 · Watch** | **Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets Sharing Wi-Fi and an Edge GPU** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.03963) | — |
+| **P2 · Relevant** | **Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03961) | — |
+| **P1 · Watch** | **EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands** | arXiv 2026 | vla_physical_ai | [Link](https://arxiv.org/abs/2612.03948) | — |
+| **P2 · Relevant** | **Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.03897) | — |
+| **P1 · Watch** | **DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2612.03855) | — |
+| **P2 · Relevant** | **Action from a Reference Image** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.03827) | — |
+| **P2 · Relevant** | **Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03777) | — |
+| **P2 · Relevant** | **Action-aware visual steering for world-action models** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2612.03768) | — |
+| **P1 · Watch** | **ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation** | arXiv 2026 | multimodal,agent | [Link](https://arxiv.org/abs/2612.03729) | — |
+| **P1 · Watch** | **DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.03708) | — |
+| **P2 · Relevant** | **C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.03677) | — |
+| **P2 · Relevant** | **Noise-Space Safety Corrector for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03665) | — |
+| **P2 · Relevant** | **Complete3D: Unified 3D Scene Reconstruction and Completion** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.03578) | — |
+| **P0 · Strong** | **LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.03534) | — |
+| **P0 · Strong** | **SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03522) | — |
+| **P2 · Relevant** | **EPGS-World: Contactable Physical Gaussian Worlds for Real-Time Simulation of Robot Interaction with Elastoplastic Environments** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.03496) | — |
+| **P2 · Relevant** | **World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03472) | — |
+| **P0 · Strong** | **Efficient Multi-View 3D Perception by Dynamic Layer Selection (DLS3D)** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.03469) | — |
+| **P0 · Strong** | **MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.03426) | — |
+| **P2 · Relevant** | **UA-WAM: Unified Action Representation For World Action Model** | arXiv 2026 | physical,edge | [Link](https://arxiv.org/abs/2612.03374) | — |
+| **P2 · Relevant** | **AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03337) | — |
+| **P2 · Relevant** | **Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03325) | — |
+| **P2 · Relevant** | **RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03293) | — |
+| **P2 · Relevant** | **MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03290) | — |
+| **P2 · Relevant** | **Situated Learning: Grounding Actions in Task Context** | arXiv 2026 | multimodal,physical,edge | [Link](https://arxiv.org/abs/2612.03264) | — |
+| **P2 · Relevant** | **T2S-MPC: Real-Time Online Adaptive Model Predictive Control for Continuously Changing Dynamics** | arXiv 2026 | vla_physical_ai | [Link](https://arxiv.org/abs/2612.03242) | — |
+| **P2 · Relevant** | **Mid-JEPA: Learning Representations and Control through Multiscale Goal Decomposition** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.03235) | — |
+| **P2 · Relevant** | **Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.03213) | — |
+| **P2 · Relevant** | **Not Where You Think: Which Steps Matter to Robot Policies** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03212) | — |
+| **P1 · Watch** | **AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.03209) | — |
+| **P2 · Relevant** | **PACR: Physics-Aware Constraint Regularization for Bridging the Planning-to-Execution Gap in End-to-End Autonomous Driving** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.03194) | — |
+| **P0 · Strong** | **Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models** | arXiv 2026 | dist,multimodal,physical | [Link](https://arxiv.org/abs/2612.03186) | — |
+| **P2 · Relevant** | **Forecasting ROI-Local Sparse 3D Geometry with Rigid Annotation Proxies** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2612.03161) | — |
+| **P2 · Relevant** | **VLA-ED: View-Level Asymmetric Environmental Change Detection via Adaptive Gaussian Splatting and Probabilistic Mask Learning** | arXiv 2026 | sparse,physical | [Link](https://arxiv.org/abs/2612.03148) | — |
+| **P2 · Relevant** | **InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03110) | — |
+| **P2 · Relevant** | **Wander-VAG: Unified Video-Action-Geometry World Modeling for Causal Panoramic Exploration** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.03099) | — |
+| **P2 · Relevant** | **Batched Robot Collision Checking on a CGLA** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.03086) | — |
+| **P1 · Watch** | **SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models** | arXiv 2026 | llm_serving,moe,multimodal,physical | [Link](https://arxiv.org/abs/2612.03080) | — |
+| **P0 · Strong** | **On-Policy Distillation for Compact VLM Planners in Physical Harnesses** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2612.03077) | — |
+| **P1 · Watch** | **To Imagine Is to Decide: Post-Training World-Action Models with Hierarchical Credit Assignment** | arXiv 2026 | Physical AI / WAM training and action generation | [Link](https://arxiv.org/abs/2612.03011) | — |
+| **P2 · Relevant** | **AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment** | arXiv 2026 | VLA / WAM / Physical AI; edge inference | [Link](https://arxiv.org/abs/2612.03001) | — |
+| **P2 · Relevant** | **EnterCity: Observation-Grounded Generation of Enterable Cities with Shared BIM Interfaces** | arXiv 2026 | physical_ai_vla_simulation_environment | [Link](https://arxiv.org/abs/2612.02984) | — |
+| **P2 · Relevant** | **ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation** | arXiv 2026 | VLA / WAM / Physical AI runtime | [Link](https://arxiv.org/abs/2612.02981) | — |
+| **P2 · Relevant** | **ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis** | arXiv 2026 | 3D Gaussian splatting / Physical AI perception | [Link](https://arxiv.org/abs/2612.02961) | — |
+| **P1 · Watch** | **ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems** | arXiv 2026 | Physical AI / streaming agent runtime | [Link](https://arxiv.org/abs/2612.02952) | — |
+| **P1 · Watch** | **Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models** | arXiv 2026 | Physical AI / VLA inference efficiency | [Link](https://arxiv.org/abs/2612.02941) | — |
+| **P1 · Watch** | **What Does the Success Rate Hide? Auditing Open-Weight Code-as-Policy Benchmarks for Deployment** | arXiv 2026 | Physical AI / robot-agent serving and deployment evaluation | [Link](https://arxiv.org/abs/2612.02930) | — |
+| **P2 · Relevant** | **Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions** | arXiv 2026 | world_model_rl_planning | [Link](https://arxiv.org/abs/2612.02901) | — |
+| **P2 · Relevant** | **Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation** | arXiv 2026 | Physical AI / VLA validation infrastructure | [Link](https://arxiv.org/abs/2612.02878) | — |
+| **P2 · Relevant** | **RACE: Real-Time Adaptive Camera Calibration via Control Theory** | arXiv 2026 | Physical AI perception infrastructure | [Link](https://arxiv.org/abs/2612.02807) | — |
+| **P2 · Relevant** | **CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning** | arXiv 2026 | Diffusion / flow; Physical-AI action generation | [Link](https://arxiv.org/abs/2612.02746) | — |
+| **P2 · Relevant** | **Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving** | arXiv 2026 | VLA / WAM / Physical AI; model training | [Link](https://arxiv.org/abs/2612.02720) | — |
+| **P2 · Relevant** | **WASD: Writing Agents Steer Dreams** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.02446) | — |
+| **P2 · Relevant** | **InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning** | arXiv 2026 | agentic_robotics_training_efficiency | [Link](https://arxiv.org/abs/2612.04415) | — |
+| **P2 · Relevant** | **Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.02385) | — |
+| **P2 · Relevant** | **Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning** | arXiv 2026 | VLA / WAM / Physical AI; agent training | [Link](https://arxiv.org/abs/2612.02557) | — |
+| **P1 · Watch** | **Beyond the Average Velocity: Temporal Moments and a Legendre View of MeanFlow** | arXiv 2026 | vla_physical_ai | [Link](https://arxiv.org/abs/2612.02347) | — |
+| **P0 · Strong** | **SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation** | arXiv 2026 | VLA / WAM / Physical AI serving; action runtime | [Link](https://arxiv.org/abs/2612.02556) | — |
+| **P2 · Relevant** | **Velocity Re-estimation Amplifies Motion Forecasting Errors under Tracking Noise** | arXiv 2026 | physical_ai_motion_forecasting_robustness | [Link](https://arxiv.org/abs/2612.02303) | — |
+| **P2 · Relevant** | **GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots** | arXiv 2026 | agent,physical | [Link](https://arxiv.org/abs/2612.02290) | — |
+| **P2 · Relevant** | **Robot to Elicit Resilience Reflection for Individuals Living with Cognitive Decline** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.02262) | — |
+| **P2 · Relevant** | **SURaM: Simultaneous Urban and Radio Mapping with Commodity Smartphones** | arXiv 2026 | neural_urban_radio_mapping | [Link](https://arxiv.org/abs/2612.02258) | — |
+| **P1 · Watch** | **Lattice: From Tabular Foundation Models to General-Purpose Predictive Systems** | arXiv 2026 | tabular_foundation_models_predictive_inference | [Link](https://arxiv.org/abs/2612.02229) | — |
+| **P2 · Relevant** | **FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.02196) | — |
+| **P2 · Relevant** | **UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.02100) | — |
+| **P2 · Relevant** | **SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation** | arXiv 2026 | vla_physical_ai | [Link](https://arxiv.org/abs/2612.02078) | — |
+| **P0 · Strong** | **LeanWAM: Lean Imagination for Efficient World Action Model Training** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.02077) | — |
+| **P2 · Relevant** | **Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.02074) | — |
+| **P0 · Strong** | **CliffStop: How many steps do WAMs need?** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.02072) | — |
+| **P2 · Relevant** | **Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.02040) | — |
+| **P2 · Relevant** | **World Action Models Are Strong Semi-Supervised Imitation Learners** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.02020) | — |
+| **P2 · Relevant** | **Heracles: An AI-Enabled Hybrid Cyber Range for OT Security** | arXiv 2026 | physical_ai_industrial_ot_agent_runtime | [Link](https://arxiv.org/abs/2612.01987) | — |
+| **P2 · Relevant** | **Steering Policies with Emergent Registers** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.01958) | — |
+| **P2 · Relevant** | **CueBridge-WAM: Learning to Follow Human Demonstrations from Robot-Derived Task Contexts** | arXiv 2026 | vla_physical_ai | [Link](https://arxiv.org/abs/2612.01901) | — |
+| **P2 · Relevant** | **ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.01887) | — |
+| **P2 · Relevant** | **Diagnosing and Characterizing Actuator Latency and Estimation Mismatch in Low-Cost Servo-Actuated Quadruped Locomotion** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.01882) | — |
+| **P2 · Relevant** | **Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.01879) | — |
+| **P2 · Relevant** | **SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows** | arXiv 2026 | multimodal,physical,edge | [Link](https://arxiv.org/abs/2612.01851) | — |
+| **P2 · Relevant** | **Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.01845) | — |
+| **P0 · Strong** | **Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs** | arXiv 2026 | llm_serving,spec,multimodal,physical | [Link](https://arxiv.org/abs/2612.01806) | — |
+| **P2 · Relevant** | **Joint SAGIN Resource Allocation and Multi-Agent Path Finding for Digital-Twin-Supported Remote Robotic Applications** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.01788) | — |
+| **P2 · Relevant** | **Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2612.01746) | — |
+| **P0 · Strong** | **DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.01719) | — |
+| **P2 · Relevant** | **COMPASS: Physics-aware adaptive autonomy for particle accelerator commissioning** | arXiv 2026 | physical_ai_industrial_agent_runtime | [Link](https://arxiv.org/abs/2612.01675) | — |
+| **P2 · Relevant** | **AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling** | arXiv 2026 | llm_serving,physical,edge | [Link](https://arxiv.org/abs/2612.01672) | — |
+| **P2 · Relevant** | **Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data** | arXiv 2026 | kernel,physical | [Link](https://arxiv.org/abs/2612.01632) | — |
+| **P1 · Watch** | **PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.01586) | — |
+| **P2 · Relevant** | **PersonaRobotBench: A Benchmark for User-Preference Inference and Personalized Robot Execution** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.01475) | — |
+| **P1 · Watch** | **CoRe: Cooperative Refresh Games for Contact-Rich Visual Manipulation** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.01459) | — |
+| **P2 · Relevant** | **DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.01440) | — |
+| **P2 · Relevant** | **BioAVNav: Emulating Biological Multisensory Integration in a Hierarchical Framework for Audio-Visual Navigation** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.01439) | — |
+| **P2 · Relevant** | **DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.01427) | — |
+| **P2 · Relevant** | **LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.01416) | — |
+| **P0 · Strong** | **CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.01383) | — |
+| **P0 · Strong** | **OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding** | arXiv 2026 | agent,physical | [Link](https://arxiv.org/abs/2612.01380) | — |
+| **P0 · Strong** | **CoMeT-VLA: Towards Compact Driving Decisions through Trajectory Feedback** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2612.01352) | — |
+| **P2 · Relevant** | **GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.01342) | — |
+| **P2 · Relevant** | **Consecutive Action Chunks Generation for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.01298) | — |
+| **P2 · Relevant** | **SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.01225) | — |
+| **P2 · Relevant** | **FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.01211) | — |
+| **P0 · Strong** | **Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models** | arXiv 2026 | video_image_generation,diffusion_flow_acceleration,streaming_runtime | [Link](https://arxiv.org/abs/2612.01206) | — |
+| **P1 · Watch** | **BiWAM: A Lightweight Bimanual World-Action Model with Causal Interaction Modeling** | arXiv 2026 | vla_physical_ai,wam,bimanual_manipulation | [Link](https://arxiv.org/abs/2612.01138) | — |
+| **P2 · Relevant** | **DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.01123) | — |
+| **P1 · Watch** | **TouchMem: Improving Embodied Coding Agents with Tactile Memory** | arXiv 2026 | vla_physical_ai,agent_memory,tactile_memory,compression | [Link](https://arxiv.org/abs/2612.01109) | — |
+| **P0 · Strong** | **Contact-WAM: Unifying Geometry and Touch in World Action Models** | arXiv 2026 | vla_physical_ai,wam,action_head,flow_matching | [Link](https://arxiv.org/abs/2612.01086) | — |
+| **P2 · Relevant** | **GESTO: Can Robot Policies Act on What We Mean, Not Just What We Say?** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.01063) | — |
+| **P0 · Strong** | **Regularized Online Residual RL for High-Dimensional Action Chunks** | arXiv 2026 | vla_physical_ai,action_chunk_inference,async_runtime,cache | [Link](https://arxiv.org/abs/2612.01035) | — |
+| **P2 · Relevant** | **AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.01027) | — |
+| **P0 · Strong** | **SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching** | arXiv 2026 | vla_physical_ai,action_head,flow_matching,spiking_acceleration | [Link](https://arxiv.org/abs/2612.00997) | — |
+| **P0 · Strong** | **Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay** | arXiv 2026 | vla_physical_ai,edge_cloud,heterogeneous_inference | [Link](https://arxiv.org/abs/2612.00984) | — |
+| **P2 · Relevant** | **Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents** | arXiv 2026 | agent,physical | [Link](https://arxiv.org/abs/2612.00978) | — |
+| **P2 · Relevant** | **RoboSimReady: Can Coding Agents Construct Simulation from Real Observation for Robot Interaction?** | arXiv 2026 | vla_physical_ai | [Link](https://arxiv.org/abs/2612.00957) | — |
+| **P0 · Strong** | **Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks** | arXiv 2026 | physical_ai,autonomous_driving,spiking_acceleration | [Link](https://arxiv.org/abs/2612.00943) | — |
+| **P1 · Watch** | **RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory** | arXiv 2026 | multimodal_serving,online_visual_memory,edge | [Link](https://arxiv.org/abs/2612.00920) | — |
+| **P1 · Watch** | **Residual Ordered Action Tokenization** | arXiv 2026 | vla_physical_ai,action_tokenization,quantization,progressive_decoding | [Link](https://arxiv.org/abs/2612.00919) | — |
+| **P1 · Watch** | **DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation** | arXiv 2026 | vla_physical_ai,wam,dexterous_manipulation | [Link](https://arxiv.org/abs/2612.00916) | — |
+| **P0 · Strong** | **Honey, I Shrunk the Video Model: Ultra-Low-Memory Perception with Tapped Feature Delays** | arXiv 2026 | edge_hardware,streaming_vision,bounded_cache | [Link](https://arxiv.org/abs/2612.00818) | — |
+| **P2 · Relevant** | **WorldClave: Extending Enclave Boundaries to Devices for Trusted Robotic Workloads** | arXiv 2026 | Physical AI / trusted runtime | [Link](https://arxiv.org/abs/2612.00754) | — |
+| **P2 · Relevant** | **PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act** | arXiv 2026 | Physical AI / embodied agents | [Link](https://arxiv.org/abs/2612.00725) | — |
+| **P2 · Relevant** | **AI-Driven ADAS in Software-Defined Vehicles: Architectures, Safety Assurance, and Lifecycle Challenges** | arXiv 2026 | adas_architecture_and_safety_survey | [Link](https://arxiv.org/abs/2612.04397) | — |
+| **P0 · Strong** | **RONDO: Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving** | arXiv 2026 | Physical AI / Flow-VLA serving | [Link](https://arxiv.org/abs/2612.00673) | — |
+| **P2 · Relevant** | **Reciprocal World-Action Pretraining for Action-Only Control Across Embodiments** | arXiv 2026 | Physical AI / WAM | [Link](https://arxiv.org/abs/2612.00657) | — |
+| **P2 · Relevant** | **Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation** | arXiv 2026 | Physical AI / tactile robotics | [Link](https://arxiv.org/abs/2612.00636) | — |
+| **P2 · Relevant** | **Linearize the World: A Linear-Quadratic Control Framework for World Models** | arXiv 2026 | world models and model-based control | [Link](https://arxiv.org/abs/2612.00552) | — |
+| **P2 · Relevant** | **AdjointMimic: Hybrid Physics-Neural Adjoints for Generalizable Musculoskeletal Motion Imitation** | arXiv 2026 | Physical-AI policy training efficiency | [Link](https://arxiv.org/abs/2612.00517) | — |
+| **P1 · Watch** | **Self-Improving AI Agents on Heterogeneous Edge-Cloud Hardware: Fundamentals, Framework, and Case Study** | arXiv 2026 | Physical AI / edge-cloud / low-bit runtime | [Link](https://arxiv.org/abs/2612.00510) | — |
+| **P0 · Strong** | **Policy-Drift-Aware Cognitive Scheduling of Self-Improving Agents for Shared Wi-Fi Networks** | arXiv 2026 | Physical AI / edge-cloud agent runtime | [Link](https://arxiv.org/abs/2612.00500) | — |
+| **P2 · Relevant** | **Tactile-Based Robotic Object Manipulation: From Contact Perception and Sensorimotor Learning to Embodied Tactile Intelligence** | arXiv 2026 | Physical AI / tactile robotics | [Link](https://arxiv.org/abs/2612.00432) | — |
+| **P2 · Relevant** | **iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation** | arXiv 2026 | Physical AI / VLA data infrastructure | [Link](https://arxiv.org/abs/2612.00389) | — |
+| **P2 · Relevant** | **WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency** | arXiv 2026 | world-model evaluation and reliability | [Link](https://arxiv.org/abs/2612.00270) | — |
+| **P2 · Relevant** | **Recoverability-Constrained Reach-Avoid Reinforcement Learning (R3L)** | arXiv 2026 | safe reinforcement learning | [Link](https://arxiv.org/abs/2612.00249) | — |
+| **P2 · Relevant** | **Large Language and Vision-Language Models as World Models: A Survey** | arXiv 2026 | Physical AI / world models survey | [Link](https://arxiv.org/abs/2612.00190) | — |
+| **P2 · Relevant** | **ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation** | arXiv 2026 | Physical AI / robot policy adaptation | [Link](https://arxiv.org/abs/2612.00146) | — |
+| **P2 · Relevant** | **World Turing Machine: Learning Read-Write Memory for 3D Worlds** | arXiv 2026 | Physical AI / 3D world models | [Link](https://arxiv.org/abs/2612.00140) | — |
+| **P2 · Relevant** | **SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors** | arXiv 2026 | Physical AI / robot manipulation infrastructure | [Link](https://arxiv.org/abs/2612.00125) | — |
+| **P0 · Strong** | **LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control** | arXiv 2026 | embodied_world_model_acceleration | [Link](https://arxiv.org/abs/2611.41903) | — |
+| **P2 · Relevant** | **Vision in the Era of Agents: Toward Recursive Self-Improvement** | arXiv 2026 | EFFICIENT_AGENT_SYSTEMS; MULTIMODAL_VISUAL_AGENTS | [Link](https://arxiv.org/abs/2611.41879) | — |
+| **P2 · Relevant** | **Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation** | arXiv 2026 | robotic_agent_harness_generation | [Link](https://arxiv.org/abs/2611.41846) | — |
+| **P2 · Relevant** | **Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?** | arXiv 2026 | small_model_spatial_reasoning | [Link](https://arxiv.org/abs/2611.41807) | — |
+| **P0 · Strong** | **ASAP: Arbitrary-Step Safe Planning with MeanFlow and Control Barrier Functions** | arXiv 2026 | diffusion/flow acceleration | [Link](https://arxiv.org/abs/2611.41794) | — |
+| **P2 · Relevant** | **Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections** | arXiv 2026 | vla_robot_transfer_calibration | [Link](https://arxiv.org/abs/2611.41730) | — |
+| **P2 · Relevant** | **Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering** | arXiv 2026 | embodied_navigation_world_model | [Link](https://arxiv.org/abs/2611.41729) | — |
+| **P1 · Watch** | **WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception** | arXiv 2026 | agent,physical | [Link](https://arxiv.org/abs/2611.41697) | — |
+| **P2 · Relevant** | **Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41679) | — |
+| **P2 · Relevant** | **RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.41672) | — |
+| **P2 · Relevant** | **Training-Time Partial Visual Evidence in World-Action Models: An Empirical Study** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.41666) | — |
+| **P0 · Strong** | **RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.41658) | — |
+| **P2 · Relevant** | **HoloMotion-2 Technical Report** | arXiv 2026 | moe,physical | [Link](https://arxiv.org/abs/2611.41643) | — |
+| **P2 · Relevant** | **MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41642) | — |
+| **P2 · Relevant** | **Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41640) | — |
+| **P2 · Relevant** | **SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41634) | — |
+| **P2 · Relevant** | **Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.41627) | — |
+| **P0 · Strong** | **Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models** | arXiv 2026 | llm_serving,quant,kernel,multimodal,physical | [Link](https://arxiv.org/abs/2611.41603) | — |
+| **P2 · Relevant** | **Interpreting Driving World Models with Spatial Block-Sparse Features** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.41523) | — |
+| **P2 · Relevant** | **DINO-WAM: What Matters for Compact World-Action Learning in Visual Feature Space** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.41489) | — |
+| **P2 · Relevant** | **VRBench: Offline Evaluation of Robotic Manipulation Ability of VLMs** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41460) | — |
+| **P2 · Relevant** | **Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.41455) | — |
+| **P2 · Relevant** | **AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2611.41434) | — |
+| **P2 · Relevant** | **Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41406) | — |
+| **P2 · Relevant** | **Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.41351) | — |
+| **P2 · Relevant** | **ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41252) | — |
+| **P2 · Relevant** | **Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41246) | — |
+| **P1 · Watch** | **SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.41225) | — |
+| **P1 · Watch** | **Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.41170) | — |
+| **P1 · Watch** | **Dexify: Dexterous Hand-Object Retargeting Made Easy with a Differentiable World Model** | arXiv 2026 | physical_ai_data_generation_efficiency | [Link](https://arxiv.org/abs/2611.41056) | — |
+| **P2 · Relevant** | **TAO: Tracking-Aware Optimization for Camera Placement in Urban Scenes** | arXiv 2026 | vla_wam_physical_ai_serving;robot_camera_control | [Link](https://arxiv.org/abs/2611.41029) | — |
+| **P2 · Relevant** | **A Multimodal Data-Collection Framework Linking Avatar-Centric Observations and Operator-Centric Signals Through a Whole-Body Android Avatar** | arXiv 2026 | multimodal_serving | [Link](https://arxiv.org/abs/2611.41022) | — |
+| **P2 · Relevant** | **Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges** | arXiv 2026 | Physical AI / robotics survey | [Link](https://arxiv.org/abs/2612.00082) | — |
+| **P2 · Relevant** | **Abstractions for Scaling Reinforcement Learning in JAX** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.41000) | — |
+| **P2 · Relevant** | **Coarse Intent, Fine Physics: Returning Latent Forecasts to a Planning Agent** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.40988) | — |
+| **P1 · Watch** | **RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling** | arXiv 2026 | vla_runtime_scheduling | [Link](https://arxiv.org/abs/2611.40946) | — |
+| **P2 · Relevant** | **RoboGrade: Measuring Robotic Execution Quality Beyond Binary Success** | arXiv 2026 | quant,multimodal,physical,edge | [Link](https://arxiv.org/abs/2611.40931) | — |
+| **P2 · Relevant** | **Access Control for Agentic AI: From Permissions to Effects** | arXiv 2026 | efficient_reasoning_agent_systems;agent_runtime_infrastructure | [Link](https://arxiv.org/abs/2611.40914) | — |
+| **P1 · Watch** | **RetrACER: Multi-Session Navigation Memory for Efficient Lifelong Spatio-Temporal Reasoning** | arXiv 2026 | physical_ai_streaming_memory | [Link](https://arxiv.org/abs/2611.40911) | — |
+| **P2 · Relevant** | **GWMDriveVLA: A Comprehensive Benchmark for Driving Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.40897) | — |
+| **P2 · Relevant** | **GRAF-VLA: Gradient-Weighted Relevance Attribution for Flow-Matching Vision-Language-Action Models** | arXiv 2026 | llm_serving,multimodal,physical | [Link](https://arxiv.org/abs/2611.40869) | — |
+| **P2 · Relevant** | **Deploying Embodied Model with Online Residual Imitation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.40852) | — |
+| **P2 · Relevant** | **PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.40807) | — |
+| **P2 · Relevant** | **AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.40798) | — |
+| **P0 · Strong** | **MOSAIC-VLA: Merged Visual Tokens Need Their Weight Back** | arXiv 2026 | vla_token_merging | [Link](https://arxiv.org/abs/2611.40787) | — |
+| **P1 · Watch** | **RoboVerify: A Self-Verification Framework for Agentic Robotics** | arXiv 2026 | robot_agent_runtime | [Link](https://arxiv.org/abs/2611.40769) | — |
+| **P1 · Watch** | **GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos** | arXiv 2026 | wam_action_generation | [Link](https://arxiv.org/abs/2611.40739) | — |
+| **P2 · Relevant** | **FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry** | arXiv 2026 | out_of_scope_screened | [Link](https://arxiv.org/abs/2611.40722) | — |
+| **P2 · Relevant** | **VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.40705) | — |
+| **P2 · Relevant** | **EZCAM: Data, Benchmark, and Policy for Embodied Photography** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.40699) | — |
+| **P1 · Watch** | **Bridging the Modality Gap in KV-Cache Communication via Visually Conditioned Planning** | arXiv 2026 | multimodal_kv_cache_communication | [Link](https://arxiv.org/abs/2611.40679) | — |
+| **P1 · Watch** | **Efficient Transport-Driven Dynamic Safety Fields for Predictive Control** | arXiv 2026 | physical_ai_realtime_runtime | [Link](https://arxiv.org/abs/2611.40638) | — |
+| **P2 · Relevant** | **ActTrail: Action-Faithful Video World Modeling with Predicted Point Trajectories** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.40621) | — |
+| **P2 · Relevant** | **Gravis: Embodied-Native Pretraining for Generalizable World Action Models** | arXiv 2026 | physical,edge | [Link](https://arxiv.org/abs/2611.40617) | — |
+| **P2 · Relevant** | **GeoRecall: Streaming Spatial Reasoning through Cross-Level Geometry and Historical Evidence Re-reading** | arXiv 2026 | kv,multimodal | [Link](https://arxiv.org/abs/2611.40597) | — |
+| **P0 · Strong** | **DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes** | arXiv 2026 | few_step_driving_video_generation | [Link](https://arxiv.org/abs/2611.40556) | — |
+| **P2 · Relevant** | **Towards Agentic Embodied Intelligence** | arXiv 2026 | physical_ai_survey | [Link](https://arxiv.org/abs/2611.40518) | — |
+| **P2 · Relevant** | **DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping** | arXiv 2026 | physical_ai_embedded_localization_runtime | [Link](https://arxiv.org/abs/2611.40511) | — |
+| **P1 · Watch** | **T4CT: Learning to Act from Test-Time Associative Memory** | arXiv 2026 | vla_associative_memory_flow_action | [Link](https://arxiv.org/abs/2611.40505) | — |
+| **P1 · Watch** | **SVA-WAM: Learning Future Representations for World Action Models via Subgoals and Visual-Action** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.40464) | — |
+| **P0 · Strong** | **PruneCheck: Closed-Loop Selection for Safe Pruning of Vision-Language-Action Policies** | arXiv 2026 | vla_pruning | [Link](https://arxiv.org/abs/2611.40453) | — |
+| **P1 · Watch** | **Myodyssey: A Muscle-Driven Motion Generalist Trained through a Differentiable Musculoskeletal World Model** | arXiv 2026 | physical_ai_policy_training | [Link](https://arxiv.org/abs/2611.40448) | — |
+| **P0 · Strong** | **Streaming Visual Memory for Generative World-Action Models** | arXiv 2026 | wam_streaming_memory | [Link](https://arxiv.org/abs/2611.40433) | — |
+| **P0 · Strong** | **RoboMATCH: Monitoring-Augmented Task and Control Hierarchy for Adaptive Multi-Timescale Coordination in Generalist Robot Manipulation** | arXiv 2026 | multi_timescale_vla_runtime | [Link](https://arxiv.org/abs/2611.40428) | — |
+| **P2 · Relevant** | **PhysiOmniDuplex-Bench: A Benchmark for Embodied Interactive Agents in Real-World Physical Environments** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.40424) | — |
+| **P2 · Relevant** | **FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos** | arXiv 2026 | robot_policy_adaptation | [Link](https://arxiv.org/abs/2611.40406) | — |
+| **P2 · Relevant** | **ELite++: Efficient Lifelong LiDAR Mapping via Window-Based Registration and Voxel Ratio Maps** | arXiv 2026 | physical_ai_lidar_mapping_runtime | [Link](https://arxiv.org/abs/2611.40365) | — |
+| **P0 · Strong** | **Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations** | arXiv 2026 | physical_ai_policy_runtime | [Link](https://arxiv.org/abs/2611.40331) | — |
+| **P2 · Relevant** | **AIRoA MoMa: A Fleet-Scale Platform for Mobile-Manipulation Data Collection, Conversion, and VLA Pre-Training** | arXiv 2026 | mobile_manipulation_data_infrastructure | [Link](https://arxiv.org/abs/2611.40310) | — |
+| **P1 · Watch** | **Deploying and Optimizing SmolVLA Base on AMD XDNA 2** | arXiv 2026 | smolvla_npu_deployment | [Link](https://arxiv.org/abs/2612.04387) | — |
+| **P2 · Relevant** | **WorldAug: Augmenting Robot Demonstrations through Physical-World Randomization and Controlled Perturbations** | arXiv 2026 | physical_robot_data_generation | [Link](https://arxiv.org/abs/2611.40282) | — |
+| **P2 · Relevant** | **Rethinking Planning Recovery in Quantized Latent World Models** | arXiv 2026 | physical_ai_quantization | [Link](https://arxiv.org/abs/2611.40265) | — |
+| **P2 · Relevant** | **Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking** | arXiv 2026 | humanoid_policy_runtime | [Link](https://arxiv.org/abs/2611.40248) | — |
+| **P2 · Relevant** | **QuadArm-VLA: Shaping Vision-Language-Action Systems for General Quadrupedal Whole-Body Loco-Manipulation** | arXiv 2026 | quadruped_vla | [Link](https://arxiv.org/abs/2611.40244) | — |
+| **P2 · Relevant** | **Synthetic-to-Real Imagery Substitution and Augmentation for Multispectral Landmine Detection** | arXiv 2026 | synthetic_data_for_edge_detection | [Link](https://arxiv.org/abs/2611.40200) | — |
+| **P2 · Relevant** | **Supervised End-to-End Driving on Public Roads: Data, Reproducible Validation, and Human Supervision** | arXiv 2026 | vla_wam_physical_ai_serving;learned_policy_deployment | [Link](https://arxiv.org/abs/2611.40178) | — |
+| **P0 · Strong** | **GAMMA: Gaussian Mixture Model Autoencoder for LiDAR Reconstruction** | arXiv 2026 | efficient_lidar_perception | [Link](https://arxiv.org/abs/2611.40139) | — |
+| **P2 · Relevant** | **LiquidMPPI: Liquid Neural Networks for Model-Based Control of Aerial Robots** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.40124) | — |
+| **P2 · Relevant** | **Learning to Probe LLM-Generated Controllers Online with Conformally Regularized Data Sampling** | arXiv 2026 | robot_controller_validation | [Link](https://arxiv.org/abs/2611.40112) | — |
+| **P1 · Watch** | **An Empirical Study of Data-Loading Bottlenecks (and Non-Bottlenecks) in Robotic Imitation Learning** | arXiv 2026 | robot_imitation_training_data_pipeline | [Link](https://arxiv.org/abs/2611.40047) | — |
+| **P2 · Relevant** | **Hamilton-Jacobi Networks: Unifying Conserved-Quantity Discovery and Symplectic Trajectory Prediction** | arXiv 2026 | vla_wam_physical_ai_serving;world_model_dynamics | [Link](https://arxiv.org/abs/2611.40029) | — |
+| **P1 · Watch** | **Encoder-only Efficient UAV Control and Obstacle Avoidance through Environmental Dynamics and Epistemic Surprisal** | arXiv 2026 | uav_edge_control | [Link](https://arxiv.org/abs/2611.40010) | — |
+| **P2 · Relevant** | **SuperDyn: Preserving Thin Structures in Superquadric Decompositions of Deforming Objects** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.39972) | — |
+| **P2 · Relevant** | **From Actions to Reactions: Learning Instrument-Conditioned Tissue Geometry for Surgical World Modeling** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.39936) | — |
+| **P2 · Relevant** | **Semantically Disentangled Attention for Multi-Camera Road Segmentation under Missing Camera Conditions** | arXiv 2026 | multi_camera_road_segmentation | [Link](https://arxiv.org/abs/2611.39878) | — |
+| **P2 · Relevant** | **Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation** | arXiv 2026 | vla_motion_anticipation | [Link](https://arxiv.org/abs/2611.39834) | — |
+| **P0 · Strong** | **Sharing Structure, Not Decisions: Batched Incremental Potential Contact for Robot Rollouts** | arXiv 2026 | gpu_accelerated_robot_simulation | [Link](https://arxiv.org/abs/2611.39802) | — |
+| **P2 · Relevant** | **Behavior Generation for the Real World: A Tutorial on AICON** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.39746) | — |
+| **P0 · Strong** | **Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models** | arXiv 2026 | parameter_efficient_vla_rl | [Link](https://arxiv.org/abs/2611.39685) | — |
+| **P2 · Relevant** | **SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining** | arXiv 2026 | compact_vla_architecture | [Link](https://arxiv.org/abs/2611.39682) | — |
+| **P1 · Watch** | **EmbodiedBrain: 3D Visual Harness for Embodied Agents** | arXiv 2026 | embodied_agent_runtime_memory | [Link](https://arxiv.org/abs/2611.39655) | — |
+| **P2 · Relevant** | **DFM-WAM: Discrete Flow Matching World-Action Models from Pretraining to Post-Training** | arXiv 2026 | discrete_flow_wam | [Link](https://arxiv.org/abs/2611.39651) | — |
+| **P2 · Relevant** | **Trading Sensing for Structure: Sparse IMU-EMG Fingertip Force Estimation via Neuro-inspired Structured Modeling** | arXiv 2026 | compact_wearable_force_estimation | [Link](https://arxiv.org/abs/2611.39611) | — |
+| **P2 · Relevant** | **GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation** | arXiv 2026 | mobile_manipulation_intent_inference | [Link](https://arxiv.org/abs/2611.39597) | — |
+| **P2 · Relevant** | **RigRecast: Large-Baseline Re-observation of Dynamic Driving Scenes** | arXiv 2026 | 4d_driving_scene_reconstruction | [Link](https://arxiv.org/abs/2611.39573) | — |
+| **P2 · Relevant** | **Data-Driven Multi-Rate Predictive Control with Echo State Networks for Safe Production Maximisation of a Subsea Electrical Submersible Pump: From Historical Data to Field Deployment** | arXiv 2026 | vla_wam_physical_ai_serving;learned_control_deployment | [Link](https://arxiv.org/abs/2611.39568) | — |
+| **P2 · Relevant** | **AWAM-0: Agentic World Action Model for Embodied Intelligence** | arXiv 2026 | agentic_wam | [Link](https://arxiv.org/abs/2611.39553) | — |
+| **P2 · Relevant** | **FoLaSim: A Form-Law Twin Simulator for Dynamics Understanding in World Action Models** | arXiv 2026 | world_action_model_evaluation | [Link](https://arxiv.org/abs/2611.39527) | — |
+| **P2 · Relevant** | **Sight: Anchoring Execution Intent in Robotic Policies** | arXiv 2026 | robotic_policy_execution_grounding | [Link](https://arxiv.org/abs/2611.39515) | — |
+| **P2 · Relevant** | **Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies** | arXiv 2026 | physical_ai_dataset | [Link](https://arxiv.org/abs/2611.39508) | — |
+| **P0 · Strong** | **$\nabla$PO: Ultra-Efficient Policy Optimization Through Environment Gradients** | arXiv 2026 | physical_ai_policy_training | [Link](https://arxiv.org/abs/2611.39503) | — |
+| **P2 · Relevant** | **LoGo: Look-to-Go via Task-Aware Active Perception for End-to-End Legged Mobility** | arXiv 2026 | legged_robot_active_perception | [Link](https://arxiv.org/abs/2611.39475) | — |
+| **P1 · Watch** | **SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs** | arXiv 2026 | lifelong_vla_action_experts | [Link](https://arxiv.org/abs/2611.39458) | — |
+| **P2 · Relevant** | **Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard** | arXiv 2026 | vla_safety_evaluator_audit | [Link](https://arxiv.org/abs/2611.39445) | — |
+| **P2 · Relevant** | **SE-JEPA: Self-Evolving Latent World Models** | arXiv 2026 | continual_jepa_world_models | [Link](https://arxiv.org/abs/2611.39434) | — |
+| **P2 · Relevant** | **RoboAgentLab: A Taxonomy and Open Research Platform for Agentic Robotics Across Acting, Building, and Evolving** | arXiv 2026 | agentic_robotics_runtime_platform | [Link](https://arxiv.org/abs/2611.39431) | — |
+| **P2 · Relevant** | **Decodable Targets but Incorrect Actions: Improving Sequencing Generalization of a VLA Policy with Sharpness-Aware Fine-Tuning** | arXiv 2026 | vla_policy_finetuning_generalization | [Link](https://arxiv.org/abs/2611.39429) | — |
+| **P2 · Relevant** | **Online World-Model-Boosted Planning for Multi-Agent Quadruped Soccer** | arXiv 2026 | multi_robot_world_model_rl | [Link](https://arxiv.org/abs/2611.39423) | — |
+| **P1 · Watch** | **GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies** | arXiv 2026 | parameter_efficient_vla_adaptation | [Link](https://arxiv.org/abs/2611.39395) | — |
+| **P2 · Relevant** | **UAV-CinePilot: Can Embodied Foundation Models Master Autonomous Aerial Cinematography?** | arXiv 2026 | uav_embodied_policy_benchmark | [Link](https://arxiv.org/abs/2611.39384) | — |
+| **P0 · Strong** | **Recursive Self-Models for Efficient and Long-Horizon JEPA Planning** | arXiv 2026 | efficient_jepa_planning | [Link](https://arxiv.org/abs/2611.39342) | — |
+| **P2 · Relevant** | **Lifted Bellman Linear Programming over Action Chunks for Steering VLA Policies** | arXiv 2026 | vla_action_chunk_planning | [Link](https://arxiv.org/abs/2611.39337) | — |
+| **P2 · Relevant** | **Dynamics-Informed Adaptive Offline RL for Real-Time Tokamak Plasma Control** | arXiv 2026 | vla_wam_physical_ai_serving;real_time_offline_rl_control | [Link](https://arxiv.org/abs/2611.39335) | — |
+| **P1 · Watch** | **TrackWAM: Learning Predictive Dynamics for Embodied Visual Tracking** | arXiv 2026 | world_action_tracking | [Link](https://arxiv.org/abs/2611.39292) | — |
+| **P2 · Relevant** | **VeloLoop: Mixture-of-Loops Observation Encoders for Flow-Matching Manipulation Policies** | arXiv 2026 | flow_matching_vla | [Link](https://arxiv.org/abs/2611.39287) | — |
+| **P2 · Relevant** | **Nav3R: Streaming Scene Reconstruction for Embodied Understanding and Navigation** | arXiv 2026 | embodied_streaming_memory | [Link](https://arxiv.org/abs/2611.39285) | — |
+| **P2 · Relevant** | **Label-free Self-repair of Visual Fragility in World Action Models** | arXiv 2026 | world_action_model_robustness | [Link](https://arxiv.org/abs/2611.39284) | — |
+| **P1 · Watch** | **A Case of Mistaken Identity: Repairing Consequence Identity in World Action Models** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.39268) | — |
+| **P2 · Relevant** | **STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World** | arXiv 2026 | physical_ai_agent_simulation | [Link](https://arxiv.org/abs/2611.39251) | — |
+| **P2 · Relevant** | **Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction** | arXiv 2026 | robot_action_flow_steering | [Link](https://arxiv.org/abs/2611.39249) | — |
+| **P2 · Relevant** | **Beyond the Task: What Patterns Do Multimodal Agents Pick Up While Doing Their Job?** | arXiv 2026 | multimodal_agent_memory_benchmark | [Link](https://arxiv.org/abs/2611.39243) | — |
+| **P0 · Strong** | **ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation** | arXiv 2026 | action_sensitive_scene_pruning | [Link](https://arxiv.org/abs/2611.39215) | — |
+| **P2 · Relevant** | **ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video** | arXiv 2026 | humanoid_agentic_runtime | [Link](https://arxiv.org/abs/2611.39194) | — |
+| **P1 · Watch** | **RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts** | arXiv 2026 | robot_agent_memory | [Link](https://arxiv.org/abs/2611.39179) | — |
+| **P2 · Relevant** | **Grounded Deliberations Help Multi-Robot Teams Collaborate on High-Stakes Tasks** | arXiv 2026 | multi_robot_agent_reasoning | [Link](https://arxiv.org/abs/2611.39127) | — |
+| **P0 · Strong** | **ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation** | arXiv 2026 | quantized_vln_edge | [Link](https://arxiv.org/abs/2611.39103) | — |
+| **P1 · Watch** | **Fast Plasticity Recalibrates a Frozen World Model** | arXiv 2026 | efficient_world_model_adaptation | [Link](https://arxiv.org/abs/2611.39073) | — |
+| **P2 · Relevant** | **O-STaR: Open-Vocabulary Object Search through Spatio-Temporal Reasoning on Furniture-Anchored Scene Graphs** | arXiv 2026 | embodied_agent_scene_graph_search | [Link](https://arxiv.org/abs/2611.39028) | — |
+| **P2 · Relevant** | **RTWM: Real-Trace World Models for Multi-UAV Edge Computing Networks** | arXiv 2026 | uav_edge_world_model | [Link](https://arxiv.org/abs/2611.39025) | — |
+| **P2 · Relevant** | **From Robot Execution Traces to Monitoring Graphs: Combining VLMs and LLMs for Interpretable Skill Monitoring** | arXiv 2026 | robot_skill_monitoring_runtime | [Link](https://arxiv.org/abs/2611.39018) | — |
+| **P2 · Relevant** | **LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture** | arXiv 2026 | autonomous_driving_world_model | [Link](https://arxiv.org/abs/2611.38945) | — |
+| **P2 · Relevant** | **BioAgent-World: Interactive Digital Twins for Scalable Robot Skill Learning** | arXiv 2026 | robot_skill_learning_digital_twins | [Link](https://arxiv.org/abs/2611.38930) | — |
+| **P2 · Relevant** | **Closed-form Action Projection for Constrained World Model Planning in Robotics** | arXiv 2026 | robot_action_constraint_runtime | [Link](https://arxiv.org/abs/2611.38921) | — |
+| **P2 · Relevant** | **KV-SLAM: Real-Time SLAM via Flexible KV Caching** | arXiv 2026 | Physical AI / SLAM runtime cache | [Link](https://arxiv.org/abs/2612.00050) | — |
+| **P2 · Relevant** | **LeMémoire: Memory-Conditioned JEPA World Models for Planning in Changing Worlds** | arXiv 2026 | memory_conditioned_world_model | [Link](https://arxiv.org/abs/2611.38780) | — |
+| **P2 · Relevant** | **Short--Long Memory Cooperation for Streaming Scene Reconstruction** | arXiv 2026 | embodied_scene_memory | [Link](https://arxiv.org/abs/2611.38765) | — |
+| **P2 · Relevant** | **Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning** | arXiv 2026 | continual_vla_policy_learning | [Link](https://arxiv.org/abs/2611.38725) | — |
+| **P0 · Strong** | **Behavior-Flow Q-Gradient Transport: Selection-Free One-Step Flow-Map Policies** | arXiv 2026 | single_step_flow_action_generation | [Link](https://arxiv.org/abs/2611.38710) | — |
+| **P2 · Relevant** | **DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.38699) | — |
+| **P1 · Watch** | **PaletteSim: Fast Multi-Engine Neural Simulation** | arXiv 2026 | robot_learning_simulation | [Link](https://arxiv.org/abs/2611.38697) | — |
+| **P2 · Relevant** | **PAWN: Progress-Aware World Action Models for UAV Vision-and-Language Navigation** | arXiv 2026 | uav_world_action_model | [Link](https://arxiv.org/abs/2611.38696) | — |
+| **P2 · Relevant** | **Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation** | arXiv 2026 | vla_evaluation_protocol | [Link](https://arxiv.org/abs/2611.38676) | — |
+| **P2 · Relevant** | **ExecHMR: Transition-Aware Recovery of Robot-Executable Human Motion with Bidirectional Alignment** | arXiv 2026 | single_pass_robot_motion_prediction | [Link](https://arxiv.org/abs/2611.38651) | — |
+| **P1 · Watch** | **Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision** | arXiv 2026 | local_executable_robot_agent_runtime | [Link](https://arxiv.org/abs/2611.38632) | — |
+| **P2 · Relevant** | **InterScenes: A Multimodal Interaction-Evolution Dataset for VLA Evaluation and Safety Validation in Automated Driving** | arXiv 2026 | physical_ai_dataset | [Link](https://arxiv.org/abs/2611.38619) | — |
+| **P2 · Relevant** | **Hold Before You Step: The Information Requirement of In-Place Push Recovery on Force-Sensorless Humanoids** | arXiv 2026 | humanoid_push_recovery | [Link](https://arxiv.org/abs/2611.38538) | — |
+| **P2 · Relevant** | **MobileCopilot: A Domain-Specific Language Framework for Agentic Mobile Robot Design** | arXiv 2026 | agentic_robot_design_compiler | [Link](https://arxiv.org/abs/2611.38523) | — |
+| **P2 · Relevant** | **Vision Pretraining for Efficient Online Reinforcement Learning** | arXiv 2026 | sample_efficient_visual_reinforcement_learning | [Link](https://arxiv.org/abs/2611.38518) | — |
+| **P2 · Relevant** | **Sharing Corrections across Tasks: A Study of Generalizable Action Editing for Pretrained Robot Policies** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.38517) | — |
+| **P2 · Relevant** | **Learning Capability Boundaries of Vehicle Perception under Adverse Weather** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.38516) | — |
+| **P1 · Watch** | **BFA-WAM: Bridging Future Motion and Robot Action Generation** | arXiv 2026 | wam_action_generation | [Link](https://arxiv.org/abs/2611.38496) | — |
+| **P2 · Relevant** | **Multitask Adaptation of World Model with Capabilities Retention** | arXiv 2026 | physical_ai_world_model_adaptation | [Link](https://arxiv.org/abs/2611.38492) | — |
+| **P0 · Strong** | **Tiny Dreamer: Lightweight World Models for RGB UAV Control** | arXiv 2026 | embodied_world_model_edge | [Link](https://arxiv.org/abs/2611.38471) | — |
+| **P2 · Relevant** | **FireGround: Benchmarking Embodied Decision-Making in Dynamic Residential Fires** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.38438) | — |
+| **P0 · Strong** | **ReflexMem: Fast, Verified Memory for Agentic Vision-Language-Action Policies** | arXiv 2026 | vla_streaming_memory | [Link](https://arxiv.org/abs/2611.38435) | — |
+| **P2 · Relevant** | **SafeCasa: A Benchmark Dataset for Physical Safety in Household Robotic Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.38430) | — |
+| **P2 · Relevant** | **Patronus: A Hybrid-Modular Neuro-Symbolic Architecture for Agentic Driving in Long-Tail Scenarios** | arXiv 2026 | physical_ai_runtime_infrastructure | [Link](https://arxiv.org/abs/2611.38400) | — |
+| **P0 · Strong** | **Less Noise, More Motion: Revisiting Human Motion Diffusion** | arXiv 2026 | diffusion/flow acceleration | [Link](https://arxiv.org/abs/2611.38246) | — |
+| **P2 · Relevant** | **Perception Modules Meet End-to-End Driving** | arXiv 2026 | driving_visual_token_representation | [Link](https://arxiv.org/abs/2611.38219) | — |
+| **P2 · Relevant** | **Learning Geometry-Aware Spatio-Temporal Representations for Depth-Enhanced Visual Relocalization** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.38215) | — |
+| **P1 · Watch** | **RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation** | arXiv 2026 | vla_action_runtime | [Link](https://arxiv.org/abs/2611.38170) | — |
+| **P1 · Watch** | **CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation** | arXiv 2026 | Compact VLA architectures and Physical-AI deployment | [Link](https://arxiv.org/abs/2611.37948) | — |
+| **P0 · Strong** | **Pisco Sour: Blending Distillation and Demonstrations for End-to-End Driving** | arXiv 2026 | Physical-AI driving policy distillation | [Link](https://arxiv.org/abs/2611.37909) | — |
+| **P0 · Strong** | **Parvulus: A 10M-Scale World Action Model for Robot Manipulation** | arXiv 2026 | Physical AI and efficient WAM inference | [Link](https://arxiv.org/abs/2611.37870) | — |
+| **P2 · Relevant** | **ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision** | arXiv 2026 | humanoid action generation and flow policies | [Link](https://arxiv.org/abs/2611.37854) | — |
+| **P1 · Watch** | **Metric-VLA: Closing the Loop Between 3D Object Pose and Action** | arXiv 2026 | Physical-AI VLA pose-conditioned action generation | [Link](https://arxiv.org/abs/2611.37830) | — |
+| **P1 · Watch** | **Beyond Decoupled Control: Rethinking Whole-Body Navigation for Humanoid Robots** | arXiv 2026 | Humanoid VLA and whole-body action generation | [Link](https://arxiv.org/abs/2611.37799) | — |
+| **P2 · Relevant** | **Bridging Stability and Flexibility in Deformable Object Robotics Grasping across FEM, SPH and Spring-Regularized SPH Models** | arXiv 2026 | physical_ai_robotics_simulation_runtime | [Link](https://arxiv.org/abs/2611.37740) | — |
+| **P2 · Relevant** | **Reinforcement Learning for VLAs Requires Updating Only a Single Layer** | arXiv 2026 | VLA parameter-efficient adaptation | [Link](https://arxiv.org/abs/2611.37735) | — |
+| **P1 · Watch** | **M-WAM: Motion-Centric World Action Model** | arXiv 2026 | WAM motion representation and training/runtime efficiency | [Link](https://arxiv.org/abs/2611.37674) | — |
+| **P2 · Relevant** | **Exposure-Window Online Occupancy Calibration and Learned Backups for Safe Navigation Among Moving Obstacles** | arXiv 2026 | Physical-AI navigation runtime and learned safety filters | [Link](https://arxiv.org/abs/2611.37657) | — |
+| **P2 · Relevant** | **How Much Has Embodied AI Progressed? A Meta-Analysis on Robot Manipulation Benchmarks vs. VLA, WAM, and LLM Agents** | arXiv 2026 | VLA/WAM benchmark landscape | [Link](https://arxiv.org/abs/2611.37509) | — |
+| **P0 · Strong** | **CoptV2X: Coupling-Aware Bilevel Optimization for V2X Perception Model Compression and Backend Scheduling** | arXiv 2026 | Physical-AI perception compression and edge scheduling | [Link](https://arxiv.org/abs/2611.37501) | — |
+| **P2 · Relevant** | **PseudoWorld: 3D Pseudo-Supervision for Semantic Occupancy World Models** | arXiv 2026 | Physical-AI sparse world models | [Link](https://arxiv.org/abs/2611.37459) | — |
+| **P2 · Relevant** | **CMC-WAM: Causal Mechanism Coupling for World Action Models** | arXiv 2026 | WAM architecture and action/world coupling | [Link](https://arxiv.org/abs/2611.37450) | — |
+| **P0 · Strong** | **Geometry-Aware Keyframe Selection for Efficient Gaussian Splatting SLAM** | arXiv 2026 | Efficient 3DGS SLAM and embodied perception | [Link](https://arxiv.org/abs/2611.37444) | — |
+| **P2 · Relevant** | **LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model** | arXiv 2026 | multimodal embodied decision models | [Link](https://arxiv.org/abs/2611.37375) | — |
+| **P2 · Relevant** | **On the Design, Control, and Experimental Evaluation of a Soft, VLM-Driven Reconfigurable Shock-Absorbing Exoskeleton for UAVs** | arXiv 2026 | UAV Physical-AI perception and safety | [Link](https://arxiv.org/abs/2611.37358) | — |
+| **P0 · Strong** | **What Remains and What Is Missing? Learning Point Cloud Semantic Representations for Partial Observations** | arXiv 2026 | parameter-efficient 3D perception for robotics | [Link](https://arxiv.org/abs/2611.37348) | — |
+| **P1 · Watch** | **Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G** | arXiv 2026 | Physical AI cloud-edge VLM serving | [Link](https://arxiv.org/abs/2611.37337) | — |
+| **P2 · Relevant** | **MoVelo: World-Grounded Human Motion Recovery with Feedback from Conditional Velocity Field** | arXiv 2026 | Online 3D human motion reconstruction | [Link](https://arxiv.org/abs/2611.37331) | — |
+| **P2 · Relevant** | **Seeing or Guessing? An Empirical Study of Spatial Bias in Vision-Language Models via Counterfactuals** | arXiv 2026 | embodied_vlm_evaluation | [Link](https://arxiv.org/abs/2611.38120) | — |
+| **P2 · Relevant** | **DR2-MPPI: Distributionally Robust Risk-Aware Model Predictive Path Integral Control** | arXiv 2026 | Physical-AI planning and control runtime | [Link](https://arxiv.org/abs/2611.37322) | — |
+| **P2 · Relevant** | **What Transfers in Navigation? Scaling Across Embodiments with Shared and Corrective Experience** | arXiv 2026 | Physical-AI world-action models | [Link](https://arxiv.org/abs/2611.37301) | — |
+| **P2 · Relevant** | **ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos** | arXiv 2026 | Physical-AI data curation for VLA pretraining | [Link](https://arxiv.org/abs/2611.37282) | — |
+| **P1 · Watch** | **Contact Is Not Capture: Benchmarking and Learning Stable Acquisition of Free-Floating Objects in Space** | arXiv 2026 | Physical-AI VLA action inference and stale-observation handling | [Link](https://arxiv.org/abs/2611.37278) | — |
+| **P1 · Watch** | **VimRobo: Empowering Spatio-Temporal Reasoning over Long-Horizon Embodied Experience via In-Context Scene Relation Reconstruction** | arXiv 2026 | Physical-AI memory and long-horizon agent reasoning | [Link](https://arxiv.org/abs/2611.37268) | — |
+| **P0 · Strong** | **Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models** | arXiv 2026 | Physical AI, MoT sparsity, and policy serving | [Link](https://arxiv.org/abs/2611.37247) | — |
+| **P1 · Watch** | **Long-horizon Compositional Manipulation via Meta-Network Dynamic Adaptation** | arXiv 2026 | parameter-efficient VLA adaptation and action execution | [Link](https://arxiv.org/abs/2611.37211) | — |
+| **P2 · Relevant** | **Zero to Hero: 6DoF Pose Estimation Through Cross-Domain Hard Ensemble Distillation** | arXiv 2026 | Physical-AI pose estimation distillation | [Link](https://arxiv.org/abs/2611.37182) | — |
+| **P2 · Relevant** | **Imagination Needs the Right History: World-Action Models versus VLAs for Long-Horizon Dexterous Bimanual Manipulation** | arXiv 2026 | Physical AI deployment and WAM/VLA evaluation | [Link](https://arxiv.org/abs/2611.37173) | — |
+| **P0 · Strong** | **EngineTailor: Minimal Complete Inference Engines for Agent-Driven Optimization** | arXiv 2026 | Inference engines, edge serving, and embodied inference | [Link](https://arxiv.org/abs/2611.37129) | — |
+| **P2 · Relevant** | **A Prior Knowledge-Based Deep Reinforcement Learning Method Enhancing Autonomous Guidewire Navigation Training Effect for Endovascular Surgeries** | arXiv 2026 | Physical-AI control and sample-efficient training | [Link](https://arxiv.org/abs/2611.37128) | — |
+| **P1 · Watch** | **TEEM: Task-Guided Event Evidence Memory for Long-Horizon Manipulation** | arXiv 2026 | VLA event memory and long-horizon manipulation | [Link](https://arxiv.org/abs/2611.37109) | — |
+| **P2 · Relevant** | **AETHER: An Autonomous-driving Evaluation Testbed with High-fidelity Environment Reconstruction** | arXiv 2026 | Physical-AI evaluation and simulation infrastructure | [Link](https://arxiv.org/abs/2611.37062) | — |
+| **P1 · Watch** | **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** | arXiv 2026 | Physical-AI humanoid action-head modeling | [Link](https://arxiv.org/abs/2611.37025) | — |
+| **P1 · Watch** | **Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation** | arXiv 2026 | Physical-AI VLA stage coordination and streaming agents | [Link](https://arxiv.org/abs/2611.37013) | — |
+| **P2 · Relevant** | **Who and Where Am I? Embodied Cognition-Aware Humanoid Agents** | arXiv 2026 | Physical-AI humanoid agents | [Link](https://arxiv.org/abs/2611.37012) | — |
+| **P1 · Watch** | **World-R0: A Unified Representation for World Modeling** | arXiv 2026 | World models and multimodal generation representations | [Link](https://arxiv.org/abs/2611.37003) | — |
+| **P2 · Relevant** | **AeroGLIDER: Hierarchical Graph Reinforcement Learning for Joint Task Offloading and Resource Allocation in HAPS-UAV-IoT Networks** | arXiv 2026 | Edge-cloud task offloading and resource allocation | [Link](https://arxiv.org/abs/2611.36975) | — |
+| **P2 · Relevant** | **FReSH: Feed-Forward Joint Reconstruction of Scene-Hand from Uncalibrated Sparse Videos** | arXiv 2026 | Embodied perception and causal video memory | [Link](https://arxiv.org/abs/2611.36957) | — |
+| **P2 · Relevant** | **GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization** | arXiv 2026 | Physical-AI world-model alignment | [Link](https://arxiv.org/abs/2611.36926) | — |
+| **P0 · Strong** | **Learning Decomposed Visibility for Efficient Active Exploration of Cluttered Scenes** | arXiv 2026 | Physical-AI active perception and planning acceleration | [Link](https://arxiv.org/abs/2611.36923) | — |
+| **P1 · Watch** | **PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents** | arXiv 2026 | Agentic simulation-asset generation and Physical-AI infrastructure | [Link](https://arxiv.org/abs/2611.36896) | — |
+| **P1 · Watch** | **FlashRFCL: Demonstration-Efficient Sparse Reward RL via Reverse-Forward Curriculum Learning in High-Throughput GPU Simulation** | arXiv 2026 | Physical-AI training and high-throughput simulation | [Link](https://arxiv.org/abs/2611.36860) | — |
+| **P2 · Relevant** | **SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence** | arXiv 2026 | Embodied agent benchmark | [Link](https://arxiv.org/abs/2611.36849) | — |
+| **P1 · Watch** | **SAGE-3D: Semantic-Aware 3D Representations for Generalizable Vision-Language-Action Models** | arXiv 2026 | VLA action-head architecture and training efficiency | [Link](https://arxiv.org/abs/2611.36815) | — |
+| **P0 · Strong** | **SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models** | arXiv 2026 | Physical-AI WAM serving and one-step action generation | [Link](https://arxiv.org/abs/2611.36798) | — |
+| **P2 · Relevant** | **ARGUS: Agentic Reasoning over Grounded, Unified Semantics for Autonomous Vehicle Networks** | arXiv 2026 | autonomous vehicle edge-agent networking | [Link](https://arxiv.org/abs/2611.36793) | — |
+| **P1 · Watch** | **How Force Enters Matters: FiLM Conditioning for Behavior-Cloned VLA Policies** | arXiv 2026 | Physical-AI VLA force-conditioned action generation | [Link](https://arxiv.org/abs/2611.36786) | — |
+| **P2 · Relevant** | **SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence** | arXiv 2026 | Physical-AI scientific-world simulation | [Link](https://arxiv.org/abs/2611.36784) | — |
+| **P1 · Watch** | **MotionMEM: Self-Supervised Motion Tokens as Memory for Vision-Language-Action Policies** | arXiv 2026 | VLA motion memory and token-efficient context | [Link](https://arxiv.org/abs/2611.36715) | — |
+| **P2 · Relevant** | **LEAF: Do Agent-as-Policy Robots Notice and Fix Their Own Failures?** | arXiv 2026 | Physical-AI agent recovery and runtime memory | [Link](https://arxiv.org/abs/2611.36670) | — |
+| **P1 · Watch** | **Multi-Robot Coordination via Stochastic Dynamic Games with Strategic Decentralized Sparse Estimation** | arXiv 2026 | Physical-AI sparse sensing and multi-robot coordination | [Link](https://arxiv.org/abs/2611.36620) | — |
+| **P2 · Relevant** | **LunarGloc: Direct Lunar Global Localization with Renderer in the Loop** | arXiv 2026 | space robotics localization | [Link](https://arxiv.org/abs/2611.36614) | — |
+| **P2 · Relevant** | **LEAP: Lean as Policy for Verifiable Robot Control** | arXiv 2026 | Physical-AI verified action execution | [Link](https://arxiv.org/abs/2611.36564) | — |
+| **P0 · Strong** | **Fresh, Not Full: Closed-Loop Latent Prediction for Cooperative Perception over Real C-V2X Links** | arXiv 2026 | cooperative perception and edge-cloud feature communication | [Link](https://arxiv.org/abs/2611.36561) | — |
+| **P2 · Relevant** | **Peeled Depth as a Unified Action Interface for Dexterous World Models** | arXiv 2026 | Physical-AI dexterous world models | [Link](https://arxiv.org/abs/2611.36535) | — |
+| **P1 · Watch** | **ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent** | arXiv 2026 | agentic inference and KV-cache runtime | [Link](https://arxiv.org/abs/2611.36517) | — |
+| **P2 · Relevant** | **EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory** | arXiv 2026 | Embodied MLLM evaluation and memory | [Link](https://arxiv.org/abs/2611.36464) | — |
+| **P1 · Watch** | **Information Value-Based Communications for Remote Inference over Wireless Networks** | arXiv 2026 | Physical-AI remote inference and task-oriented communication | [Link](https://arxiv.org/abs/2611.36456) | — |
+| **P2 · Relevant** | **Do Navigation VLA Models Ground What They Are Told? An Empirical Audit of Landmark-Vision Alignment in VLN** | arXiv 2026 | Physical-AI VLA grounding and evaluation | [Link](https://arxiv.org/abs/2611.36423) | — |
+| **P2 · Relevant** | **RoboExpand: A Real2Sim2Real Data Engine with Agentic Reconstruction and Multi-View Video Generation** | arXiv 2026 | Physical-AI data generation and sim-to-real | [Link](https://arxiv.org/abs/2611.36418) | — |
+| **P2 · Relevant** | **POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception** | arXiv 2026 | Physical-AI perception and control | [Link](https://arxiv.org/abs/2611.36413) | — |
+| **P2 · Relevant** | **ArtReveal: Articulated Object Generation with Progressive Updates to Newly Revealed Structure** | arXiv 2026 | embodied 3D asset generation | [Link](https://arxiv.org/abs/2611.36394) | — |
+| **P2 · Relevant** | **Foveation: Past, Present, and Future** | arXiv 2026 | foveated machine perception survey | [Link](https://arxiv.org/abs/2611.36381) | — |
+| **P2 · Relevant** | **HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction** | arXiv 2026 | Physical-AI hand perception | [Link](https://arxiv.org/abs/2611.36369) | — |
+| **P0 · Strong** | **SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models** | arXiv 2026 | Physical AI and asynchronous WAM serving | [Link](https://arxiv.org/abs/2611.36361) | — |
+| **P0 · Strong** | **ChangeWAM: Bidirectional Change Guidance for World-Action Models** | arXiv 2026 | Physical-AI WAM serving and action-generation efficiency | [Link](https://arxiv.org/abs/2611.36356) | — |
+| **P0 · Strong** | **BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving** | arXiv 2026 | Physical-AI world models and real-time diffusion acceleration | [Link](https://arxiv.org/abs/2611.36334) | — |
+| **P0 · Strong** | **Ternary Vision Encoders Without the Straight-Through Estimator: Toward Onboard Robot Perception** | arXiv 2026 | Physical-AI vision-encoder quantization and model compression | [Link](https://arxiv.org/abs/2611.36328) | — |
+| **P2 · Relevant** | **EnRealWorld: 4D World Creation as Agentic Engineering** | arXiv 2026 | Physical-AI world-model environment construction | [Link](https://arxiv.org/abs/2611.36327) | — |
+| **P1 · Watch** | **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference** | arXiv 2026 | Physical AI edge inference evaluation | [Link](https://arxiv.org/abs/2611.36267) | — |
+| **P1 · Watch** | **HuScale: Scalable Task-Level Data Generation for Humanoid Loco-Manipulation with KeypointVLA** | arXiv 2026 | Humanoid VLA data generation and training infrastructure | [Link](https://arxiv.org/abs/2611.36260) | — |
+| **P1 · Watch** | **Looped-WAM: Efficient Robotic Manipulation via Looped World Action Modeling** | arXiv 2026 | Physical AI and compute-adaptive WAMs | [Link](https://arxiv.org/abs/2611.36219) | — |
+| **P1 · Watch** | **DiNBV-Grasp: Real-Time, Distance-Aware Two-Stage Next-Best-View Planning for Robotic Grasping** | arXiv 2026 | Physical AI perception and real-time grasp planning | [Link](https://arxiv.org/abs/2611.36201) | — |
+| **P0 · Strong** | **Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models** | arXiv 2026 | Flow-matching world models and fast Physical-AI planning | [Link](https://arxiv.org/abs/2611.36153) | — |
+| **P2 · Relevant** | **Grasping in the Dark with In-Hand Proximity: Integrating and Verifying a New Modality in VLAs** | arXiv 2026 | Physical-AI multimodal sensing | [Link](https://arxiv.org/abs/2611.36143) | — |
+| **P2 · Relevant** | **Origami as a Real-Image Benchmark for Procedural State-Transition Reasoning** | arXiv 2026 | embodied manipulation benchmark | [Link](https://arxiv.org/abs/2611.36124) | — |
+| **P1 · Watch** | **Reconsolidatable Streaming 3D Reconstruction** | arXiv 2026 | Streaming 3D reconstruction and KV-cache management | [Link](https://arxiv.org/abs/2611.36099) | — |
+| **P2 · Relevant** | **LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction** | arXiv 2026 | world-model evaluation and Physical-AI memory | [Link](https://arxiv.org/abs/2611.36088) | — |
+| **P0 · Strong** | **TrailBlazer-R: Speculative Decoding for Autoregressive Vision-Language-Action Models in Robotics** | arXiv 2026 | VLA/WAM serving and speculative action decoding | [Link](https://arxiv.org/abs/2611.36064) | — |
+| **P0 · Strong** | **Speculative Action Generation for World Action Models** | arXiv 2026 | Physical AI, WAM/VLA action generation | [Link](https://arxiv.org/abs/2611.36009) | — |
+| **P2 · Relevant** | **Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation** | arXiv 2026 | Physical-AI streaming agent orchestration | [Link](https://arxiv.org/abs/2611.35981) | — |
+| **P0 · Strong** | **NibbleFlow: Sign-Exponent-Mantissa Refinement for 4-Bit Optical Flow** | arXiv 2026 | 4-bit edge vision and optical-flow acceleration | [Link](https://arxiv.org/abs/2611.35978) | — |
+| **P2 · Relevant** | **RevolveVLN: Evolving Egocentric Memory towards Spatial Intelligence in Vision-Language Navigation** | arXiv 2026 | Physical-AI navigation and streaming spatial memory | [Link](https://arxiv.org/abs/2611.35950) | — |
+| **P2 · Relevant** | **Models Matter: Physical Interaction Effects Reveal the Necessary Model Structure for Reliable Contact-Rich Manipulation Learning** | arXiv 2026 | Physical-AI contact-rich manipulation | [Link](https://arxiv.org/abs/2611.35929) | — |
+| **P1 · Watch** | **Scene-aware Navigation with Spatial Memory** | arXiv 2026 | Physical-AI scene memory and edge navigation | [Link](https://arxiv.org/abs/2611.35914) | — |
+| **P1 · Watch** | **Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training** | arXiv 2026 | VLA recurrent memory and bounded-cost action planning | [Link](https://arxiv.org/abs/2611.35793) | — |
+| **P2 · Relevant** | **AngularFM: Flow Matching on Joint Circles for Robot Manipulation** | arXiv 2026 | Physical-AI action generation and flow matching | [Link](https://arxiv.org/abs/2611.35721) | — |
+| **P2 · Relevant** | **Trust to Teach: Intra-IMU Spectral Encoding and Cross-IMU Mutual Learning for Inertial Odometry** | arXiv 2026 | Embodied inertial perception | [Link](https://arxiv.org/abs/2611.35719) | — |
+| **P2 · Relevant** | **From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model** | arXiv 2026 | Agent systems and world-model execution | [Link](https://arxiv.org/abs/2611.35702) | — |
+| **P1 · Watch** | **Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision-Language-Action Models** | arXiv 2026 | Physical AI and VLA visual-token allocation | [Link](https://arxiv.org/abs/2611.35694) | — |
+| **P1 · Watch** | **Endogenous and Exogenous Memory for World Action Models** | arXiv 2026 | WAM memory and long-horizon action serving | [Link](https://arxiv.org/abs/2611.35690) | — |
+| **P0 · Strong** | **MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory** | arXiv 2026 | Physical-AI memory and efficient VLA decision inference | [Link](https://arxiv.org/abs/2611.35688) | — |
+| **P2 · Relevant** | **Boundary Fragility in Chunked Robot Manipulation and Post-Training** | arXiv 2026 | Physical AI action generation robustness | [Link](https://arxiv.org/abs/2611.35684) | — |
+| **P1 · Watch** | **SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice** | arXiv 2026 | WAM action-head and modality-efficient inference | [Link](https://arxiv.org/abs/2611.35609) | — |
+| **P2 · Relevant** | **What Transfers in Robot Learning? Taxonomy and Evidence from Domain Randomization to VLA Models** | arXiv 2026 | Physical-AI transfer learning survey | [Link](https://arxiv.org/abs/2611.35605) | — |
+| **P1 · Watch** | **SGMR: Learning Sparse Geometric Motion Representations for Robust Robotic Manipulation** | arXiv 2026 | Physical-AI sparse representation and action generation | [Link](https://arxiv.org/abs/2611.35591) | — |
+| **P2 · Relevant** | **Beyond Success: Quantifying Demonstration Quality in Learning from Demonstration** | arXiv 2026 | Physical-AI data quality and learning from demonstration | [Link](https://arxiv.org/abs/2611.35578) | — |
+| **P1 · Watch** | **Information Value-Driven Neurosymbolic Scheduling for Wireless Physical AI Inference** | arXiv 2026 | Physical-AI remote inference and cloud-edge scheduling | [Link](https://arxiv.org/abs/2611.35533) | — |
+| **P0 · Strong** | **FloatGate: Contact-Risk-Aware Visual Updates for Free-Floating Capture in Simulated Spacecraft Cabins** | arXiv 2026 | Physical-AI visual-update budgeting and cache scheduling | [Link](https://arxiv.org/abs/2611.35521) | — |
+| **P1 · Watch** | **SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices** | arXiv 2026 | Physical-AI cloud-edge post-training | [Link](https://arxiv.org/abs/2611.35507) | — |
+| **P1 · Watch** | **APLaW-V2X: Asynchronous Persistent Latent Worlds for Cooperative Generative Planning** | arXiv 2026 | Physical-AI world models and bandwidth-efficient V2X | [Link](https://arxiv.org/abs/2611.35487) | — |
+| **P2 · Relevant** | **RoboTrack: Point Tracking for Real-World Robotic Manipulation** | arXiv 2026 | Physical-AI point tracking and perception | [Link](https://arxiv.org/abs/2611.35306) | — |
+| **P2 · Relevant** | **GeoSCope: Grounded, Stable and Controllable Driving World Models** | arXiv 2026 | grounded_driving_world_models | [Link](https://arxiv.org/abs/2611.41463) | — |
+| **P2 · Relevant** | **Time-Optimal Cooperative Manipulation of Heavy Objects with Dual-Arm Robots** | arXiv 2026 | Physical-AI real-time trajectory planning | [Link](https://arxiv.org/abs/2611.35243) | — |
+| **P2 · Relevant** | **Combining Admissible Velocity Propagation with Atlas-RRT for Kinodynamic Motion Planning on Constraint Manifolds** | arXiv 2026 | Physical-AI kinodynamic planning | [Link](https://arxiv.org/abs/2611.35232) | — |
+| **P1 · Watch** | **J3PA: A Predictive Approach to Self-Supervised 3D Representation Learning on Point Clouds** | arXiv 2026 | Physical-AI LiDAR foundation models and adaptive inference budgets | [Link](https://arxiv.org/abs/2611.35165) | — |
+| **P1 · Watch** | **What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models** | arXiv 2026 | VLA action assessment and data-efficient pretraining | [Link](https://arxiv.org/abs/2611.35161) | — |
+| **P2 · Relevant** | **Metric 4D Modeling for Embodied Perception** | arXiv 2026 | Physical-AI 4D perception | [Link](https://arxiv.org/abs/2611.35119) | — |
 | **P2 · Relevant** | **DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34936) | — |
 | **P2 · Relevant** | **MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2611.34932) | — |
+| **P0 · Strong** | **EponaX: Recipes for Training and Deploying World-Action Models in the Real World** | arXiv 2026 | Physical-AI world-action serving and onboard inference | [Link](https://arxiv.org/abs/2611.35081) | — |
 | **P2 · Relevant** | **Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34914) | — |
 | **P2 · Relevant** | **RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34864) | — |
 | **P2 · Relevant** | **Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss** | arXiv 2026 | agent_runtime | [Link](https://arxiv.org/abs/2611.34818) | — |
@@ -97,6 +607,7 @@
 | **P1 · Watch** | **MemAnchorWorld: A Sparse World Model with Horizon-Conditioned Memory Retrieval for Autonomous Driving** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.32745) | — |
 | **P1 · Watch** | **AG-WAM: Attention-Guided World Action Model for Accurate and Efficient Robot Manipulation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32722) | — |
 | **P0 · Strong** | **Seeing to Drive on a Single Board: Attention-Free Depth for Onboard Robot Navigation** | arXiv 2026 | efficient_attention,physical_ai | [Link](https://arxiv.org/abs/2611.32718) | — |
+| **P1 · Watch** | **Semidefinite Programming for Cold-Start GNSS Doppler-Based Alignment: A Comparison with Nonlinear Least Squares** | arXiv 2026 | Physical-AI navigation and low-latency sensor fusion | [Link](https://arxiv.org/abs/2611.32715) | — |
 | **P2 · Relevant** | **Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32705) | — |
 | **P2 · Relevant** | **DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.32665) | — |
 | **P2 · Relevant** | **GeoSurge: Geometry-Grounded Multimodal Reasoning for Auditable Liver Resection Planning** | arXiv 2026 | multimodal surgical planning | [Link](https://arxiv.org/abs/2611.32657) | — |
@@ -229,6 +740,7 @@
 | **P0 · Strong** | **Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models** | arXiv 2026 | quant,multimodal,physical | [Link](https://arxiv.org/abs/2611.30178) | — |
 | **P0 · Strong** | **Resource-Aware VLA-MPC Co-Location for Efficient Embodied AI** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30177) | — |
 | **P2 · Relevant** | **Confidently Lost: Silent Failure and Edge Deployment of Dense Visual SLAM under Photon Starvation** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.30173) | — |
+| **P2 · Relevant** | **Hidden Hazards: Placement-Controlled Camera Degradation and Training-Free Temporal Repair for Driving VLA Models** | arXiv 2026 | physical_ai_vla_inference_robustness | [Link](https://arxiv.org/abs/2611.38009) | — |
 | **P2 · Relevant** | **LeadVLA: Learning Follower-Aware Route Execution for Robot Leading** | arXiv 2026 | multimodal_serving | [Link](https://arxiv.org/abs/2611.30149) | — |
 | **P2 · Relevant** | **RMR-VLA: Recurrent Memory Reasoning for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.30145) | — |
 | **P2 · Relevant** | **AxE: Benchmarking Agent-Environment Generalization of Video World Models via Grounded Events** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2611.30120) | — |
@@ -566,6 +1078,7 @@
 | **P2 · Relevant** | **DreamFAR: Real-Time and Long-Horizon Interaction with Diverse Objects** | arXiv 2026 | Physical AI; world models; video generation | [Link](https://arxiv.org/abs/2611.22001) | — |
 | **P1 · Watch** | **Weight-space programming for tractor guidance controller: large language models natively write neural network weights that steer a real tractor** | arXiv 2026 | Physical AI; action-head and control runtime | [Link](https://arxiv.org/abs/2611.21958) | — |
 | **P1 · Watch** | **GridDriver: On-Board BEV-Based Language Planning and Reasoning** | arXiv 2026 | Physical AI; VLA serving; onboard driving inference | [Link](https://arxiv.org/abs/2611.21924) | — |
+| **P2 · Relevant** | **Flash ALOHA: Learning Fast and Precise Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving; action-head/flow/diffusion | [Link](https://arxiv.org/abs/2611.21919) | — |
 | **P1 · Watch** | **WM-Quant: Rollout-Aware Post-Training Quantization for JEPA-Style World Models** | arXiv 2026 | Physical AI; world models; quantization; action planning | [Link](https://arxiv.org/abs/2611.21882) | — |
 | **P0 · Strong** | **AR-WAM: efficient streaming world-action modeling for autonomous driving** | arXiv 2026 | Physical AI; WAM serving; streaming agents; temporal cache reuse | [Link](https://arxiv.org/abs/2611.21851) | — |
 | **P2 · Relevant** | **ARC-2: Continuous Compliance Through Delta Management** | arXiv 2026 | autonomous-system continuous compliance | [Link](https://arxiv.org/abs/2611.21811) | — |
@@ -636,6 +1149,7 @@
 | **P2 · Relevant** | **Semantics First, Pixels Later: Mission-Driven Event Streams for Drone Video over Bandwidth-Starved Links** | arXiv 2026 | semantic_event_streams_for_drone_edge_cloud | [Link](https://arxiv.org/abs/2611.19463) | — |
 | **P1 · Watch** | **Prepare Lighter and Faster for Open-Vocabulary Queries: A Query-Wise 3D Segmenter for Gaussian Splatting** | arXiv 2026 | efficient_open_vocabulary_3dgs_segmentation | [Link](https://arxiv.org/abs/2611.19429) | — |
 | **P2 · Relevant** | **SplatFlow3D: Learning Scene Flow via 3D Motion Feature Splatting** | arXiv 2026 | efficient_3d_scene_flow_perception | [Link](https://arxiv.org/abs/2611.19409) | — |
+| **P2 · Relevant** | **$Q$-Drive: A Hybrid Quantum-Classical Control Framework for Nonlinear Vehicular Dynamics** | arXiv 2026 | physical_ai_control | [Link](https://arxiv.org/abs/2611.19405) | — |
 | **P2 · Relevant** | **Long-Horizon Causal Inertial Odometry in Multistory Buildings** | arXiv 2026 | physical_ai_long_horizon_cache | [Link](https://arxiv.org/abs/2611.19387) | — |
 | **P2 · Relevant** | **RETR: A Structure-Preserving RGB-Event Transformer for Robust 3D Lane Detection** | arXiv 2026 | physical_ai_event_camera_perception | [Link](https://arxiv.org/abs/2611.19358) | [Repo](https://github.com/duskswell/RETR) |
 | **P2 · Relevant** | **MARS: Dynamic Routing of Reinforcement-Learned Atomic Skills for Multi-Stage Robotic Manipulation** | arXiv 2026 | physical_ai_robot_skill_routing | [Link](https://arxiv.org/abs/2611.19324) | — |
@@ -991,425 +1505,44 @@
 | **P2 · Relevant** | **Open-HumanScale: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.06817) | — |
 | **P2 · Relevant** | **ConDR: Conservative Reachability through Neural Hamilton-Jacobi Subsolutions** | arXiv 2026 | adjacent_ml_research:cs.LG,cs.RO,cs.SY,eess.SY | [Link](https://arxiv.org/abs/2611.06802) | — |
 | **P0 · Strong** | **VA-TDM: A Unified View for Improving Few-Step Diffusion Models by Velocity Adversarial Distillation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2611.06796) | — |
-| **P2 · Relevant** | **PyRUA-REAL: Robot Exploration and Adaptive Learning through RSI in the Real World** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.06768) | — |
-| **P2 · Relevant** | **Dexterous Robotic Hands in the Foundation-Model Era: A Full-Stack Survey of Hardware, Data, Cross-Embodiment Transfer, Learning, and Evaluation** | arXiv 2026 | llm_serving;edge | [Link](https://arxiv.org/abs/2611.06724) | — |
-| **P0 · Strong** | **Where Is VLA Inference Time Spent? Bottlenecks and Optimization Interactions Across GPUs** | arXiv 2026 | llm_serving;quant;sparse;multimodal;physical | [Link](https://arxiv.org/abs/2611.06710) | — |
-| **P2 · Relevant** | **Detecting Silent Action-Interface Mismatch with Calibrated Relational World Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.06653) | — |
-| **P1 · Watch** | **Uncertainty-Driven Efficient Communication for UAV-Based Collaborative Perception** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.06635) | — |
-| **P0 · Strong** | **flash-comm: Self-Synchronizing Collective Communication for LLM Decoding** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.06634) | — |
-| **P0 · Strong** | **SpikePose: Lightweight Video Human Pose Estimation** | arXiv 2026 | video_image_generation | [Link](https://arxiv.org/abs/2611.06594) | — |
-| **P2 · Relevant** | **MKD2World: A Typed Spatial MarkDown World Model For Web Agents** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.06544) | — |
-| **P0 · Strong** | **HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning** | arXiv 2026 | llm_serving;edge | [Link](https://arxiv.org/abs/2611.06513) | — |
-| **P0 · Strong** | **CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation** | arXiv 2026 | llm_serving;kv | [Link](https://arxiv.org/abs/2611.06501) | — |
-| **P0 · Strong** | **Tools Need Not Speak in Text: Latent Context Compression for Agents** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.06500) | — |
-| **P2 · Relevant** | **Robocasa-Mem: Benchmarking Environment and Process Memory in Long-Horizon Mobile Manipulation** | arXiv 2026 | llm_serving;physical | [Link](https://arxiv.org/abs/2611.06475) | — |
-| **P2 · Relevant** | **$A^3$-VLA: Automatic Perception-Guided Attention Alignment for Robot Manipulation** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.06447) | — |
-| **P2 · Relevant** | **TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics** | arXiv 2026 | physical_ai_runtime | [Link](https://arxiv.org/abs/2611.06442) | — |
-| **P0 · Strong** | **D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2611.06425) | — |
-| **P0 · Strong** | **NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation** | arXiv 2026 | kv;quant;gen | [Link](https://arxiv.org/abs/2611.06377) | — |
-| **P2 · Relevant** | **Bug2Scenario: Root-Cause-Preserving Test Scenario Amplification for Autonomous Driving Software** | arXiv 2026 | physical_ai_runtime | [Link](https://arxiv.org/abs/2611.06229) | — |
-| **P2 · Relevant** | **CoSafe: Cooperative Runtime Safety Assurance for Mixed-Traffic Autonomous Driving** | arXiv 2026 | physical_ai_runtime | [Link](https://arxiv.org/abs/2611.06204) | — |
-| **P2 · Relevant** | **Beyond Terminal Constraints: Reliable Robot Control with Learned Safe Sets** | arXiv 2026 | Physical-AI runtime and robot-control efficiency | [Link](https://arxiv.org/abs/2611.06196) | — |
-| **P1 · Watch** | **Can Astra Solve RoboMME without Breaking the Bank?** | arXiv 2026 | multimodal;physical | [Link](https://arxiv.org/abs/2611.06184) | — |
-| **P0 · Strong** | **Chiron: Cache Management Empowered by LLM Intelligence for AI Workloads** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2611.06179) | — |
-| **P0 · Strong** | **SafeStart: Mitigating the Overlooked Safety Cost of Active Expert Reduction in MoE LLM Serving** | arXiv 2026 | llm_serving;moe | [Link](https://arxiv.org/abs/2611.06147) | — |
-| **P0 · Strong** | **PTQ4SAM3: Semantics-Preserving Post-Training Quantization for Segment Anything Model 3** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.06143) | — |
-| **P0 · Strong** | **Accelerating Long-Context Decoding in Large-Scale Hybrid LLMs Without Retraining** | arXiv 2026 | kv;sparse | [Link](https://arxiv.org/abs/2611.06133) | — |
-| **P0 · Strong** | **Ab Initio Accuracy Beyond the Cutoff: Distributed Message-Passing Equivariant Attention at Tens-of-Millions-of-Atom Scale** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.06122) | — |
-| **P2 · Relevant** | **3D Pose Estimation in Projection Space via Pixel-level Visible Light Communication** | arXiv 2026 | Physical AI / aerial-robot perception | [Link](https://arxiv.org/abs/2611.06121) | — |
-| **P2 · Relevant** | **ReactWorld: Structuring Interaction Responses for Embodied Video Generation** | arXiv 2026 | llm_serving;gen;physical | [Link](https://arxiv.org/abs/2611.06120) | — |
-| **P0 · Strong** | **Shallow Encoding Emits Deep Memories** | arXiv 2026 | llm_serving;kv;agent | [Link](https://arxiv.org/abs/2611.06084) | — |
-| **P0 · Strong** | **TauLang: A Language and Compiler for Space-Time Programming on Statically Scheduled Accelerators** | arXiv 2026 | llm_serving;kernel | [Link](https://arxiv.org/abs/2611.06079) | — |
-| **P0 · Strong** | **UniCompress: From Multi-LoRA Experts to One Compact Model for Edge Intelligence** | arXiv 2026 | quant;multimodal;physical;edge | [Link](https://arxiv.org/abs/2611.06075) | — |
-| **P2 · Relevant** | **Touch\'{e}World tech report : Towards Online Unified Camera--Hand Exploration in Generative Worlds** | arXiv 2026 | physical;edge | [Link](https://arxiv.org/abs/2611.06061) | — |
-| **P0 · Strong** | **vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference** | arXiv 2026 | llm_serving;moe;dist | [Link](https://arxiv.org/abs/2611.06057) | — |
-| **P0 · Strong** | **RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models** | arXiv 2026 | sparse;multimodal | [Link](https://arxiv.org/abs/2611.06047) | — |
-| **P0 · Strong** | **Phantom: Temporal Caching for Diffusion Models** | arXiv 2026 | quant;sparse;gen | [Link](https://arxiv.org/abs/2611.06019) | — |
-| **P2 · Relevant** | **ChanSFormer: A Channel Agnostic Vision Transformer for Multi-Channel Cell Painting Images** | arXiv 2026 | llm_serving;edge | [Link](https://arxiv.org/abs/2611.06015) | — |
-| **P2 · Relevant** | **5G NR Sensing of Robotic Arm Motion in Indoor Factory Environments** | arXiv 2026 | robotic-arm sensing | [Link](https://arxiv.org/abs/2611.28053) | — |
-| **P2 · Relevant** | **Ray-Tracing-Based Dynamic Channel Sounding With Autoregressive Wi-Fi CSI Prediction** | arXiv 2026 | Physical AI / wireless sensing | [Link](https://arxiv.org/abs/2611.05970) | — |
-| **P2 · Relevant** | **InterSim: Innovative Intersection Digital Twins for Human-in-the-Loop Driving Simulation** | arXiv 2026 | Physical AI / driving simulation | [Link](https://arxiv.org/abs/2611.05968) | — |
-| **P2 · Relevant** | **LumiTac: Compact, High-Rate Six-Axis Optical Tactile Sensing for Human-Robot Interaction** | arXiv 2026 | Physical AI; tactile sensing; embedded inference | [Link](https://arxiv.org/abs/2611.05936) | — |
-| **P2 · Relevant** | **GRASP: Gradient-Guided Sampling for Contact-Rich Physics-Based Motion Retargeting** | arXiv 2026 | Physical-AI action generation and robot motion | [Link](https://arxiv.org/abs/2611.05754) | — |
-| **P2 · Relevant** | **$\mathcal{C}^\infty$ Smooth Trajectory Planning with Application to Soft Robots** | arXiv 2026 | Physical AI / soft-robot trajectory planning | [Link](https://arxiv.org/abs/2611.05615) | — |
-| **P2 · Relevant** | **From Autonomous Agents to Cognitive Symbionts: Toward AI-Augmented Human Intelligence** | arXiv 2026 | streaming agents and personal runtime | [Link](https://arxiv.org/abs/2611.05376) | — |
-| **P2 · Relevant** | **PolicyIK: High-Precision Inverse Kinematics for Robot Arms with Reinforcement Learning** | arXiv 2026 | robot_inverse_kinematics | [Link](https://arxiv.org/abs/2611.05372) | — |
-| **P2 · Relevant** | **Visibility-Aware Reference Generation for Benchmarking Visual 3D Reconstruction in Vegetation-Rich Environments** | arXiv 2026 | 3d_reconstruction_benchmark | [Link](https://arxiv.org/abs/2611.05361) | — |
-| **P2 · Relevant** | **GSCV++: Lightweight 3D Gaussian Splatting Sequence Compression via Standard Video Codecs** | arXiv 2026 | 3dgs_sequence_compression | [Link](https://arxiv.org/abs/2611.05359) | — |
-| **P1 · Watch** | **Adversarial Speculative Reasoning Improves Long Horizon Agents** | arXiv 2026 | speculative_decoding_reasoning | [Link](https://arxiv.org/abs/2611.05345) | — |
-| **P2 · Relevant** | **PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data** | arXiv 2026 | robot_data_collection_agent | [Link](https://arxiv.org/abs/2611.05320) | — |
-| **P1 · Watch** | **MDSKILL: Learning to Internalize Skill Memory through Multi-View Distillation for Efficient Dynamic Agent Self-Evolution** | arXiv 2026 | agent_memory_distillation | [Link](https://arxiv.org/abs/2611.05313) | — |
-| **P1 · Watch** | **You don't need long context** | arXiv 2026 | long_context_compaction | [Link](https://arxiv.org/abs/2611.05306) | — |
-| **P1 · Watch** | **Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems** | arXiv 2026 | model_policy_routing | [Link](https://arxiv.org/abs/2611.05275) | — |
-| **P1 · Watch** | **Going Deeper With Memories** | arXiv 2026 | language_model_multiscale_compression | [Link](https://arxiv.org/abs/2611.05255) | — |
-| **P1 · Watch** | **Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs** | arXiv 2026 | vla_gradient_routing | [Link](https://arxiv.org/abs/2611.05249) | — |
-| **P2 · Relevant** | **Reality and Perceptual Gaps in Expressive Swarm Robotics** | arXiv 2026 | swarm_robotics_deployment | [Link](https://arxiv.org/abs/2611.05244) | — |
-| **P2 · Relevant** | **PadLoc: Training-Free Floor-Plan Localization by Sparse Geometric Matching** | arXiv 2026 | floorplan_localization | [Link](https://arxiv.org/abs/2611.05172) | — |
-| **P0 · Strong** | **Asynchronous Robot Policies** | arXiv 2026 | asynchronous_vla_inference | [Link](https://arxiv.org/abs/2611.05155) | — |
-| **P1 · Watch** | **Creating Power Flexibility in Datacenters via Query Routing** | arXiv 2026 | datacenter_query_routing_energy | [Link](https://arxiv.org/abs/2611.05148) | — |
-| **P2 · Relevant** | **WayTrace: A Map-to-Language-to-Trace Hierarchy for Embodied Urban Navigation** | arXiv 2026 | embodied_navigation | [Link](https://arxiv.org/abs/2611.05129) | — |
-| **P2 · Relevant** | **SurgTransfer: Multi-Step Latent Action Modeling for Action Transfer in Surgical World Model** | arXiv 2026 | Surgical world models and latent action transfer | [Link](https://arxiv.org/abs/2611.05443) | — |
-| **P0 · Strong** | **LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models** | arXiv 2026 | vla_quantization_benchmark | [Link](https://arxiv.org/abs/2611.05093) | — |
-| **P2 · Relevant** | **Sparse Anchors for Visual Multi-Session Registration in Changing Environments** | arXiv 2026 | visual_localization | [Link](https://arxiv.org/abs/2611.05084) | — |
-| **P2 · Relevant** | **CRONOS: Benchmarking Non-Episodic Reinforcement Learning for Robotic Manipulation** | arXiv 2026 | non_episodic_vla_rl_benchmark | [Link](https://arxiv.org/abs/2611.05080) | — |
-| **P1 · Watch** | **Trajectory Evaluation via Rollout-Free World Model for End-to-end Autonomous Driving** | arXiv 2026 | rollout_free_world_model | [Link](https://arxiv.org/abs/2611.05072) | — |
-| **P2 · Relevant** | **FloMo: 3D Scene Flow as a World Action Model Intermediate for Learning from Human Video** | arXiv 2026 | world_action_scene_flow | [Link](https://arxiv.org/abs/2611.05062) | — |
-| **P2 · Relevant** | **Haptic Shared Control for Multi-Robot Systems** | arXiv 2026 | multi_robot_haptic_control | [Link](https://arxiv.org/abs/2611.05027) | — |
-| **P1 · Watch** | **HiLo-WAM: Decoupling Long-Horizon Task Evolution and Local Dynamics in World Action Models** | arXiv 2026 | world_action_model_efficiency | [Link](https://arxiv.org/abs/2611.05023) | — |
-| **P1 · Watch** | **Throughput-Optimal Control of Distributed Computing Networks for Service DAGs** | arXiv 2026 | distributed_service_dag_scheduling | [Link](https://arxiv.org/abs/2611.05007) | — |
-| **P2 · Relevant** | **LLMs as MDP Designers: A Dependency-Aware Agentic Framework for Automated Robot Policy Generation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04974) | — |
-| **P2 · Relevant** | **Caging Vision-Language Navigation for Legged Robots via Barrier-Certified Safety Architecture** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04972) | — |
-| **P2 · Relevant** | **TraceRouter++: Causal Semantic Routing Realignment via Optimal Transport** | arXiv 2026 | llm_serving;multimodal | [Link](https://arxiv.org/abs/2611.04878) | — |
-| **P2 · Relevant** | **Trusting Imagined Futures: Auditing Imagined Rewards for VLA Post-Training** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04873) | — |
-| **P1 · Watch** | **PrimeSim: A Generalist World Model Simulator from Large-Scale Cross-Embodiment Demonstrations** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04870) | — |
-| **P2 · Relevant** | **Coordinating Humanoid Loco-Manipulation through Action-Conditioned Latent Foresight** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04839) | — |
-| **P2 · Relevant** | **HTCE: Homeomorphism-inspired Topological Cross-Scene Experience Canonicalization and Reuse for Object Navigation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04836) | — |
-| **P2 · Relevant** | **Plug-and-Play Sensor Evolution in Software-Defined Vehicles through Asset Administration Shells** | arXiv 2026 | Physical-AI edge runtime and sensor onboarding | [Link](https://arxiv.org/abs/2611.23298) | — |
-| **P2 · Relevant** | **Cycle WAM: Coupling Action and Video through Cycle Consistency** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04711) | — |
-| **P2 · Relevant** | **CLARA: A Cognitively-Driven Clarification Framework for Grounding Ambiguous Requests** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04708) | — |
-| **P2 · Relevant** | **Multi-Path Mamba Diffusion for 3D Point Cloud Semantic Scene Completion** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04583) | — |
-| **P2 · Relevant** | **CANDO: Conservative Action-Noise Directional Optimization for Residual Reinforcement Learning** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04543) | — |
-| **P0 · Strong** | **Future Representation Distillation for Imagination-Free World Action Models** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04527) | — |
-| **P2 · Relevant** | **Action Intent as a Bridge: Transferring Manipulation Knowledge from Human-Centric Videos to Robots** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04522) | — |
-| **P2 · Relevant** | **Spatial Memory for AR Glasses: Hierarchical Visual Acquisition and Source-Linked Recall** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04494) | — |
-| **P2 · Relevant** | **Physical Diffusion Policy via MPM-Guided 3D Gaussian Simulation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04493) | — |
-| **P2 · Relevant** | **Hybrid Particle-Voxel Dynamics for Multimodal 3D World Simulation** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04492) | — |
-| **P2 · Relevant** | **All-For-One: Distilling Visual Foundation Models to a Fast, Memory-Efficient Visuomotor Policy** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04485) | — |
-| **P1 · Watch** | **Aero-VPA: Few-Step Flow-Matching Control over Non-Reconstructive JEPA Latents for Agile Flight on Edge Hardware** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04392) | — |
-| **P2 · Relevant** | **Human-to-Robot Transfer via Bridging Representation and Action Space in VLAs** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04391) | — |
-| **P2 · Relevant** | **Embodied AI for Scientific Discovery: From Physical Action to Scientific Evidence** | arXiv 2026 | Physical AI for scientific discovery review | [Link](https://arxiv.org/abs/2611.04371) | — |
-| **P2 · Relevant** | **RAFT: Reasoning-Aligned Fine-Tuning Improves Robustness of VLA Post-Training** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04368) | — |
-| **P2 · Relevant** | **ReSMap: Recasting Satellite Priors for Robust and Accurate Online HD Map Construction** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04352) | — |
-| **P2 · Relevant** | **Integrating Machine Learning and Uncertainty Quantification for Real-Time Decision-Making in Digital Twins: A System-Centric Review and Perspective** | arXiv 2026 | system-centric ML digital twins review | [Link](https://arxiv.org/abs/2611.04269) | — |
-| **P2 · Relevant** | **AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04241) | — |
-| **P2 · Relevant** | **DualWorldBench: Can Agents Plan Deliveries across Symbolic and Grounded Worlds?** | arXiv 2026 | embodied_multimodal_agent_benchmark | [Link](https://arxiv.org/abs/2611.04228) | — |
-| **P2 · Relevant** | **DiMuRe: Diagnosis-Guided Multilevel Recovery for Robotic Task Execution** | arXiv 2026 | Physical AI agent runtime recovery and VLA execution | [Link](https://arxiv.org/abs/2611.04226) | — |
-| **P1 · Watch** | **Mamba3R: Fixed-Capacity Selective State Memory for Long-Sequence 3D Reconstruction** | arXiv 2026 | fixed-capacity state memory for streaming 3D reconstruction | [Link](https://arxiv.org/abs/2611.04221) | — |
-| **P2 · Relevant** | **Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs** | arXiv 2026 | Physical AI VLA action-channel safety diagnostics | [Link](https://arxiv.org/abs/2611.04166) | — |
-| **P2 · Relevant** | **Online Hamilton-Jacobi Reachability Onboard the Robot Control Loop: A Real-Time GPU Solver for Safety-Critical Autonomy** | arXiv 2026 | Physical AI GPU safety runtime / reachability solver | [Link](https://arxiv.org/abs/2611.04096) | — |
-| **P2 · Relevant** | **MABEL: An Open Anthropomorphic Mobile Bimanual Platform for Teleoperation and Learning** | arXiv 2026 | open mobile bimanual robot-learning platform | [Link](https://arxiv.org/abs/2611.04083) | — |
-| **P2 · Relevant** | **Compression Forcing: Hierarchical History Tokenization Enables Flexible World Models** | arXiv | world_model_history_compression | [Link](https://arxiv.org/abs/2611.04028) | — |
-| **P2 · Relevant** | **A Practical Causal Framework for Autonomous Mobile Robots: From Simulation to Real-World Human Environments** | arXiv 2026 | onboard causal adaptation for autonomous mobile robots | [Link](https://arxiv.org/abs/2611.04027) | — |
-| **P2 · Relevant** | **Physical Experience Builds Continual Spatial World Models** | arXiv 2026 | Physical AI / continual spatial world models | [Link](https://arxiv.org/abs/2611.04016) | — |
-| **P2 · Relevant** | **Physics-Informed Identification of Tensegrity Prestress across Taut-Slack Transitions** | arXiv 2026 | Physical AI / structural system identification | [Link](https://arxiv.org/abs/2611.04007) | — |
-| **P2 · Relevant** | **Controlling Action-Head Co-Adaptation to VLM Representation Anisotropy** | arXiv 2026 | VLA action-head interface co-adaptation | [Link](https://arxiv.org/abs/2611.04006) | — |
-| **P2 · Relevant** | **Rapid Mean-Field Formation Transport with a Shared-Representation Neural Fokker-Planck Controller** | arXiv 2026 | low-online-cost neural controller for multi-agent physical systems | [Link](https://arxiv.org/abs/2611.03981) | — |
-| **P2 · Relevant** | **Self-governed access control in open robot swarms using a blockchain-based DAO** | arXiv 2026 | Physical AI / open robot-swarm runtime governance | [Link](https://arxiv.org/abs/2611.03975) | — |
-| **P2 · Relevant** | **Self-Consistent Neural Control: Learning Trajectories for Implicit Equilibrium** | arXiv 2026 | Physical AI neural control with efficient adjoint trajectory learning | [Link](https://arxiv.org/abs/2611.03885) | — |
-| **P1 · Watch** | **RoboScope Kit: Unified Interfaces for Fast and Scalable Embodied-AI Evaluation** | arXiv 2026 | Physical AI evaluation runtime and VLA benchmark infrastructure | [Link](https://arxiv.org/abs/2611.03850) | — |
-| **P2 · Relevant** | **A Tutorial on Shape Servoing of Deformable Objects-Part II: Advanced Concepts** | arXiv 2026 | Physical AI / deformable-object manipulation | [Link](https://arxiv.org/abs/2611.03825) | — |
-| **P1 · Watch** | **AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data** | arXiv 2026 | cross-embodiment VLA from handheld demonstrations | [Link](https://arxiv.org/abs/2611.03815) | — |
-| **P2 · Relevant** | **EgoActionBench: Benchmarking Dense Action Captioning for Egocentric Human Videos** | arXiv 2026 | Physical AI / egocentric action understanding benchmark | [Link](https://arxiv.org/abs/2611.03646) | — |
-| **P2 · Relevant** | **Isekai3D SDG: A Platform for Diverse Synthetic Gameplay Visual Data** | arXiv 2026 | Physical AI / world-model synthetic data | [Link](https://arxiv.org/abs/2611.03626) | — |
-| **P1 · Watch** | **D&A: Decoupling Description and Assessment Enables VLMs as Zero-Shot Robotic Reward Models** | arXiv 2026 | Physical AI / VLM robotic reward inference | [Link](https://arxiv.org/abs/2611.03622) | — |
-| **P2 · Relevant** | **3D-BBDA: Backpropagation-Free Black-Box Domain Adaptation for Robust 3D Point Cloud Recognition** | arXiv 2026 | 3D point-cloud adaptation / gradient-free learning | [Link](https://arxiv.org/abs/2611.03588) | — |
-| **P1 · Watch** | **TAMPAgent: Agentic Belief-Space Planning for Mobile Manipulation** | arXiv 2026 | Physical AI / belief-space mobile manipulation | [Link](https://arxiv.org/abs/2611.03584) | — |
-| **P1 · Watch** | **Seeing Through the Illusion: Test-Time Scaling for World Action Models** | arXiv 2026 | Physical AI / world-action-model inference-time scaling | [Link](https://arxiv.org/abs/2611.03585) | — |
-| **P2 · Relevant** | **A Bayesian Framework for Safe Optimal Control of Unknown Systems from Input-Output Data** | arXiv 2026 | safe learning-based control | [Link](https://arxiv.org/abs/2611.03466) | — |
-| **P2 · Relevant** | **Evaluating Depth-Augmented Visual Features for Cross-Dataset Lunar Traversability Estimation** | arXiv 2026 | Physical AI / lunar traversability | [Link](https://arxiv.org/abs/2611.03430) | — |
-| **P2 · Relevant** | **Myoelectric Control for Upper-Limb Exoskeletons: A Decoder-Shaper-Controller Framework, Design Guidelines, and Future Directions** | arXiv 2026 | Physical AI / exoskeleton control | [Link](https://arxiv.org/abs/2611.03418) | — |
-| **P2 · Relevant** | **VagueBench: Benchmarking the Robustness of Embodied Agents on Ambient Context Illusions** | arXiv 2026 | Physical AI embodied-agent robustness benchmark | [Link](https://arxiv.org/abs/2611.03765) | — |
-| **P2 · Relevant** | **MoSoLoco: Monocular 3D Human Localization through Visual Latent Features and Social Context** | arXiv 2026 | Physical AI / lightweight 3D human localization | [Link](https://arxiv.org/abs/2611.03189) | — |
-| **P2 · Relevant** | **FineCraft: Enhancing VLA Models for Fine-Grained Manipulation** | arXiv 2026 | Physical AI / VLA fine-grained manipulation | [Link](https://arxiv.org/abs/2611.03163) | — |
-| **P2 · Relevant** | **VLALagBench: Understanding When and Why VLA Inference Latency Matters** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2611.03103) | — |
-| **P2 · Relevant** | **PlanContext: Benchmarking In-Context Driving Decision-Making** | arXiv 2026 | physical_ai_driving_context_benchmark;end_to_end_driving | [Link](https://arxiv.org/abs/2611.03067) | — |
-| **P2 · Relevant** | **Swarm Choreography Made Simple: Superposed Guiding Vector Fields for Rigid Formation Path Following** | arXiv 2026 | multi_robot_coordination | [Link](https://arxiv.org/abs/2611.03016) | — |
-| **P2 · Relevant** | **SyncHeC: Markerless Spatio-Temporal Hand-Eye Calibration via Differentiable Rendering and Continuous-Time Joint Optimization** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2611.02999) | — |
-| **P2 · Relevant** | **RESONATE: a Real Social Navigation Testbed for Autonomous Service Robots** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2611.02937) | — |
-| **P2 · Relevant** | **Design and Experimental Validation of the Separation and Deployment System for the CHERI Lunar Micro-Rovers** | arXiv 2026 | lunar micro-rover deployment | [Link](https://arxiv.org/abs/2611.02872) | — |
-| **P2 · Relevant** | **Scaling Action-Free Video Latent Prediction for Transferable Representations in End-to-End Autonomous Driving** | arXiv 2026 | physical_ai_vla_representation;video_latent_prediction;autonomous_driving | [Link](https://arxiv.org/abs/2611.02853) | — |
-| **P2 · Relevant** | **Beyond Policy Patches: Distilling RL Specialists into Vision-Language-Action Policies** | arXiv 2026 | vla_distillation | [Link](https://arxiv.org/abs/2611.02777) | — |
-| **P0 · Strong** | **Rose: Efficient Embodied RL through Graph Optimization and GPU Compute Resource Control** | arXiv 2026 | embodied_rl_gpu_runtime | [Link](https://arxiv.org/abs/2611.02705) | — |
-| **P2 · Relevant** | **Visuo-tactile Diffusion Policy for Robotic Manipulation with Auxiliary Tactile Dynamics Prediction** | arXiv 2026 | physical_ai_diffusion_policy | [Link](https://arxiv.org/abs/2611.02677) | — |
-| **P0 · Strong** | **HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation** | arXiv 2026 | vla_memory_efficiency | [Link](https://arxiv.org/abs/2611.02660) | — |
-| **P0 · Strong** | **W2A: Distilling World Priors into Action Models for Real-Time Robotic Control** | arXiv 2026 | Physical AI / action-model distillation | [Link](https://arxiv.org/abs/2611.02600) | — |
-| **P2 · Relevant** | **Camera-Free Object Discovery and Interaction with GazeTags** | arXiv 2026 | Physical AI / low-power wearable sensing | [Link](https://arxiv.org/abs/2611.02599) | — |
-| **P2 · Relevant** | **Sequential Recovery Updates for Learned Controllers under Successful-Trajectory Preservation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.02555) | — |
-| **P2 · Relevant** | **Energy-Based Policy Orchestration** | arXiv 2026 | Physical AI / policy orchestration | [Link](https://arxiv.org/abs/2611.02546) | — |
-| **P2 · Relevant** | **INTERACT: Learning Interaction-Aware World Dynamics from Driving Videos for Autonomous Driving** | arXiv 2026 | physical_ai_action_conditioned_world_model | [Link](https://arxiv.org/abs/2611.02526) | — |
-| **P2 · Relevant** | **Cumulative and Audited Guardrail Tool Evolution for LLM Agent Safety** | arXiv 2026 | efficient reasoning/agent systems; VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.02516) | — |
-| **P2 · Relevant** | **Neuro Inspired Robotics: What Robot Learning Can Borrow from the Sensorimotor Brain** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2611.02510) | — |
-| **P0 · Strong** | **Fast-Slow Evolutionary Occupancy Prediction via Controlled Dynamics** | arXiv 2026 | Physical AI / fast-slow occupancy prediction | [Link](https://arxiv.org/abs/2611.02499) | — |
-| **P2 · Relevant** | **RoboColosseum: Evaluating Physical Intelligence at Scale In-The-Wild** | arXiv 2026 | Physical AI / distributed VLA evaluation | [Link](https://arxiv.org/abs/2611.02497) | — |
-| **P2 · Relevant** | **End-to-End Stability of Online Active Learning in Large-Scale Neural Systems** | arXiv 2026 | stability theory for online active learning in neural systems | [Link](https://arxiv.org/abs/2611.02488) | — |
-| **P2 · Relevant** | **Gnomon4D: Learning Where and When to Focus for Geometric Motion-Grounded World-Action Modeling** | arXiv 2026 | physical_ai_wam | [Link](https://arxiv.org/abs/2611.02474) | — |
-| **P0 · Strong** | **MirrorComm: A Communication-Efficient Cooperative Perception Framework via Mirrored World Models** | arXiv 2026 | Physical AI / cooperative-perception communication | [Link](https://arxiv.org/abs/2611.02405) | — |
-| **P2 · Relevant** | **Late Autumn: LLM Agents Specialize a General Multi-Robot Planner for One Warehouse** | arXiv 2026 | Agentic systems / multi-robot planning | [Link](https://arxiv.org/abs/2611.02391) | — |
-| **P0 · Strong** | **SVD-Prune: Spectral Vision Token Pruning under Extreme Compression** | arXiv 2026 | VLM/VLA token compression | [Link](https://arxiv.org/abs/2611.02284) | — |
-| **P2 · Relevant** | **When Delay Meets Drift: Physical Safety of Robot Foundation Models Is a Cross-Layer Problem** | arXiv 2026 | Physical AI / cross-layer safety | [Link](https://arxiv.org/abs/2611.02101) | — |
-| **P2 · Relevant** | **Local Solution Repair for Multi-Agent Pickup and Delivery** | arXiv 2026 | Physical AI / multi-agent planning | [Link](https://arxiv.org/abs/2611.02090) | — |
-| **P0 · Strong** | **Scene-Adaptive Readout and Decoding in Diffusion Driving VLAs** | arXiv 2026 | Physical AI / diffusion-VLA decoding | [Link](https://arxiv.org/abs/2611.02076) | — |
-| **P2 · Relevant** | **Do Embodied VLMs Actually Use Their Scene-Graph Memory?** | arXiv 2026 | Physical AI / embodied VLM memory | [Link](https://arxiv.org/abs/2611.02056) | — |
-| **P2 · Relevant** | **Answering Without Arriving: An Evidence Audit for Embodied Question Answering** | arXiv 2026 | Embodied agent evidence evaluation | [Link](https://arxiv.org/abs/2611.01958) | — |
-| **P2 · Relevant** | **Spade-SLAM: Sparse Correspondence Anchors for Dense Self-Supervised Visual SLAM** | arXiv 2026 | Visual SLAM / self-supervised training | [Link](https://arxiv.org/abs/2611.01937) | — |
-| **P2 · Relevant** | **TriPhysBench: Evaluating Physical Intelligence for Embodied Agents** | arXiv 2026 | Physical AI benchmark and tool policy | [Link](https://arxiv.org/abs/2611.01934) | — |
-| **P2 · Relevant** | **Geometric Morphology Learning: Empowering Foundation Models from Structure to Spacetime Intelligence** | arXiv 2026 | Geometric foundation models for action | [Link](https://arxiv.org/abs/2611.01932) | — |
-| **P2 · Relevant** | **Online Active Learning Architecture for Safety-Critical Control Systems** | arXiv 2026 | online active learning architecture for safety-critical control | [Link](https://arxiv.org/abs/2611.01907) | — |
-| **P1 · Watch** | **OpenNWM: A Generalist Navigation World Model with Latent Action Pretraining** | arXiv 2026 | Physical AI / navigation world models | [Link](https://arxiv.org/abs/2611.01844) | — |
-| **P1 · Watch** | **Domain-Aware Hierarchical Federated Learning for UAV Swarms Across Heterogeneous Environments** | arXiv 2026 | distributed training;edge/cloud | [Link](https://arxiv.org/abs/2611.01812) | — |
-| **P1 · Watch** | **From Ambiguous Tickets to Ranked Hypotheses: Multi-Agent Root-Cause Analysis for Autonomous Heavy-Vehicle Software** | arXiv 2026 | Physical-AI agent runtime and telemetry efficiency | [Link](https://arxiv.org/abs/2611.23294) | — |
-| **P2 · Relevant** | **Teleoperation System for Service Robots using Virtual Reality Headset and Pose Estimation** | arXiv 2026 | robot_teleoperation_pose_estimation | [Link](https://arxiv.org/abs/2611.01759) | — |
-| **P0 · Strong** | **ODE Policy: Robot Learning via Action Dynamics, Not Actions** | arXiv 2026 | Physical AI;action-head;flow/diffusion | [Link](https://arxiv.org/abs/2611.01729) | — |
-| **P0 · Strong** | **Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence** | arXiv 2026 | Physical AI;world models;streaming inference;KV cache | [Link](https://arxiv.org/abs/2611.01677) | — |
-| **P2 · Relevant** | **GatedVLA with Camera-Based Emergency Braking: AlpaSim E2E Closed Loop Challenge Technical Report** | arXiv 2026 | Physical AI;VLA/WAM | [Link](https://arxiv.org/abs/2611.01663) | — |
-| **P2 · Relevant** | **SCOUT: Planning under Occlusion via Object-Centric World Model Rollouts** | arXiv 2026 | Physical AI;world models;robot planning | [Link](https://arxiv.org/abs/2611.01600) | — |
-| **P2 · Relevant** | **Dual Path Following for an Aerial Manipulator Under State and Input Constraints via Transverse Feedback Linearization** | arXiv 2026 | aerial_manipulator_classical_control | [Link](https://arxiv.org/abs/2611.01442) | — |
-| **P0 · Strong** | **Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control** | arXiv 2026 | Physical AI;VLA serving;KV cache;admission control | [Link](https://arxiv.org/abs/2611.01404) | — |
-| **P2 · Relevant** | **RadPose: ISAC-based RF 3D Human Pose Estimation** | arXiv 2026 | Physical AI;edge/cloud | [Link](https://arxiv.org/abs/2611.01400) | — |
-| **P0 · Strong** | **Same Path, Less Time: Training-Free Fast Execution of Vision-Language-Action Models under Inference Latency** | arXiv 2026 | Physical AI;VLA serving;action execution | [Link](https://arxiv.org/abs/2611.01390) | — |
-| **P0 · Strong** | **DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving** | arXiv 2026 | One-step generative trajectory planning | [Link](https://arxiv.org/abs/2611.01283) | — |
-| **P1 · Watch** | **Vision-Language Models Are Joint Denoisers in Robotic Action Generation** | arXiv 2026 | Physical AI;action-head;diffusion | [Link](https://arxiv.org/abs/2611.01215) | — |
-| **P2 · Relevant** | **Robust Safety Assurance for Robotic Swarms Using Decentralized Collision Verification** | arXiv 2026 | Physical AI;runtime/infra | [Link](https://arxiv.org/abs/2611.01081) | — |
-| **P2 · Relevant** | **Hi-CoLA: High Confidence Lower Bound Approximation Based Reinforcement Learning for Flex-Route Transit Operation Control** | arXiv 2026 | efficient reasoning;Physical AI | [Link](https://arxiv.org/abs/2611.01071) | — |
-| **P0 · Strong** | **Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference** | arXiv 2026 | Physical AI;edge systems;runtime scheduling | [Link](https://arxiv.org/abs/2611.01067) | — |
-| **P2 · Relevant** | **Appointed-Time Fault-Tolerant Fast Terminal Sliding Control for UAVs with a Tracking Error-Based Disturbance Observer** | arXiv 2026 | Physical AI;runtime/infra | [Link](https://arxiv.org/abs/2611.01061) | — |
-| **P2 · Relevant** | **pico-WAM: Evaluating Counterfactual Prediction and Planning Error in a Compact World Action Model** | arXiv 2026 | Compact WAM planning diagnostics | [Link](https://arxiv.org/abs/2611.01039) | — |
-| **P0 · Strong** | **Leap-VLA: High-Rate Robot Control from a Low-Rate VLM Backbone** | arXiv 2026 | Physical AI;VLA;cache reuse;flow action head | [Link](https://arxiv.org/abs/2611.01011) | — |
-| **P2 · Relevant** | **Task-Specialized Language-Conditioned Models for Fine-Grained Robotic Manipulation** | arXiv 2026 | Physical AI;VLA/WAM | [Link](https://arxiv.org/abs/2611.00955) | — |
-| **P2 · Relevant** | **Why Koopman Structure Does Not Help Differentiable World Models for Humanoid Whole-Body Tracking** | arXiv 2026 | Physical AI;world models | [Link](https://arxiv.org/abs/2611.00951) | — |
-| **P2 · Relevant** | **Answer Correction with Verifiable Rewards: A Gemma-Family Study of Multi-View Driving QA** | arXiv 2026 | Physical AI;multimodal/MLLM serving | [Link](https://arxiv.org/abs/2611.00828) | — |
-| **P2 · Relevant** | **The MASSIMAL Dataset: UAV Hyperspectral Images and Ground Truth Observations for Coastal Habitat Mapping in Norway** | arXiv 2026 | UAV hyperspectral perception dataset | [Link](https://arxiv.org/abs/2611.00763) | — |
-| **P2 · Relevant** | **Old Is Not False: Valid-Time Memory for Interactive Video World Models** | arXiv 2026 | Physical AI;video world models;memory | [Link](https://arxiv.org/abs/2611.00758) | — |
-| **P1 · Watch** | **SceneBound: How Much Should a Streaming 3D Reconstruction Model Remember?** | arXiv 2026 | Physical AI;KV cache;streaming agent | [Link](https://arxiv.org/abs/2611.00756) | — |
-| **P2 · Relevant** | **MOST: Memory of Object States and Task Progress for Long-Horizon Mobile Manipulation** | arXiv 2026 | Physical AI;VLA/WAM;streaming agent | [Link](https://arxiv.org/abs/2611.00734) | — |
-| **P0 · Strong** | **STEER: Route-Aware Adaptive Reasoning for Autonomous Driving** | arXiv 2026 | Physical AI;efficient reasoning;VLA | [Link](https://arxiv.org/abs/2611.00718) | — |
-| **P2 · Relevant** | **PREM: Prediction-Regulated Memory for Robot Manipulation** | arXiv 2026 | Physical AI;VLA/WAM;memory | [Link](https://arxiv.org/abs/2611.00634) | — |
-| **P2 · Relevant** | **Learning from an Imitable Teacher: Competition Solution for the MetaFine Challenge** | arXiv 2026 | Physical AI;VLA/WAM | [Link](https://arxiv.org/abs/2611.00615) | — |
-| **P2 · Relevant** | **Editing the Goal: Per-Token SAE Steering and Its Depth Limits in $\pi_{0.5}$** | arXiv 2026 | Physical AI;VLA/WAM | [Link](https://arxiv.org/abs/2611.00602) | — |
-| **P2 · Relevant** | **X-World 1.6: Building Controllable Virtual Cities with World Models** | arXiv 2026 | Physical AI;world models;video generation | [Link](https://arxiv.org/abs/2611.00596) | — |
-| **P2 · Relevant** | **3D Neural Rendering for Automated Ultrasonic Laser Scans** | arXiv 2026 | Physical AI;3D neural rendering | [Link](https://arxiv.org/abs/2611.00527) | — |
-| **P0 · Strong** | **Reflex: Fast Robot Policy Serving by Reusing and Correcting Past Actions** | arXiv 2026 | Physical AI;robot policy serving;action cache | [Link](https://arxiv.org/abs/2611.00524) | — |
-| **P2 · Relevant** | **WorldSketch: Sketching World Models for Zero-Shot Mobile Manipulation** | arXiv 2026 | Physical AI;agentic robotics;token efficiency | [Link](https://arxiv.org/abs/2611.00513) | — |
-| **P2 · Relevant** | **MESSPa: A Multi-modal Embodiment Stimulation Shoulder Pad for Preserving the Sense of Agency in a Detachable Robotic Arm** | arXiv 2026 | Physical AI / wearable robotics | [Link](https://arxiv.org/abs/2611.00509) | — |
-| **P1 · Watch** | **FieldRT: Reconfigurable Architecture from Geometric Sensitivity to Streaming Acceleration** | arXiv 2026 | edge/cloud;heterogeneous AI;hardware accelerators | [Link](https://arxiv.org/abs/2611.00476) | — |
-| **P2 · Relevant** | **CalVLA: Shaping Native Confidence in Vision-Language-Action Policies with Outcome Supervision** | arXiv 2026 | Physical AI;VLA confidence | [Link](https://arxiv.org/abs/2611.00394) | — |
-| **P2 · Relevant** | **SPARK: Self-Correcting Embodied Memory via Physical Re-Observation** | arXiv 2026 | Physical AI;streaming agent;memory | [Link](https://arxiv.org/abs/2611.00344) | — |
-| **P2 · Relevant** | **Catenary Visibility: A Geometric Framework for Planning with Tethered Robots** | arXiv 2026 | Physical AI / tethered robot planning | [Link](https://arxiv.org/abs/2611.00324) | — |
-| **P1 · Watch** | **Spectral and Conformal: Neural Network Methods for Calibrated Trajectory Prediction and Control-Point Intervals** | arXiv 2026 | Physical AI;edge/cloud;runtime | [Link](https://arxiv.org/abs/2611.00231) | — |
-| **P1 · Watch** | **RoboArchitect: Automating the Design of Robotic Agents with Persistent Memory** | arXiv 2026 | efficient reasoning/agent systems; VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.42141) | — |
-| **P2 · Relevant** | **Anchor 1: Precise and Stable Humanoid Control for Whole-Body Manipulation** | arXiv 2026 | Physical AI;VLA/WAM | [Link](https://arxiv.org/abs/2611.00193) | — |
-| **P0 · Strong** | **CausalWAM: Learning the Causes of Actions in World Action Models** | arXiv 2026 | VLA/WAM/Physical AI; sparsity/pruning; action-head optimization | [Link](https://arxiv.org/abs/2610.42096) | — |
-| **P0 · Strong** | **REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control** | arXiv | Physical AI runtime / asynchronous control | [Link](https://arxiv.org/abs/2610.42053) | — |
-| **P2 · Relevant** | **A Neural Network Approach towards Real-Time Knot Point Density Estimates for the Nonlinear Quadrotor** | arXiv 2026 | Physical AI; efficient trajectory representation | [Link](https://arxiv.org/abs/2610.42027) | — |
-| **P1 · Watch** | **Nexus-VLA: Bridging Human and Robot Experiences via a Shared Hierarchical Semantic Latent Space** | arXiv | human-to-robot transfer / VLA | [Link](https://arxiv.org/abs/2610.42021) | — |
-| **P2 · Relevant** | **FoAViS: Analyzing Learned Fixation Strategies in a Foveated Active Vision System** | arXiv 2026 | efficient vision; active perception | [Link](https://arxiv.org/abs/2610.41987) | — |
-| **P2 · Relevant** | **Suspended-Fabric Robotic Manipulation Surfaces: Modelling, Design Space, and Multimodular Extensio** | arXiv 2026 | Physical AI / robotic manipulation systems | [Link](https://arxiv.org/abs/2610.41982) | — |
-| **P1 · Watch** | **When Does Test-Time Search Help World Action Models? An Empirical Audit of Candidate Selection and Simulator Integrity** | arXiv 2026 | VLA/WAM serving; sparsity/pruning; efficient reasoning | [Link](https://arxiv.org/abs/2610.41970) | — |
-| **P2 · Relevant** | **Sensorium: An Open-Source Multimodal Data Collection and Curation Library for Embodied Surgical AI** | arXiv 2026 | Physical AI; multimodal data infrastructure | [Link](https://arxiv.org/abs/2610.41946) | — |
-| **P2 · Relevant** | **Adaptive Coverage Algorithms for Mobile Ad Hoc Networks in Dynamic Worlds** | arXiv 2026 | multi-agent mobile coverage | [Link](https://arxiv.org/abs/2610.41936) | — |
-| **P2 · Relevant** | **Learning to Live: A Step Toward Lifelong Embodied Intelligence** | arXiv 2026 | Physical AI;streaming agent;runtime | [Link](https://arxiv.org/abs/2611.00180) | — |
-| **P2 · Relevant** | **META-Robot: Self-Cognition and Capability Scaling in Agentic Robots** | arXiv 2026 | physical_ai_streaming_agent | [Link](https://arxiv.org/abs/2610.41868) | — |
-| **P2 · Relevant** | **When the Simulator Fails, Not the Policy: Auditing Contact Artifacts in Simulated Robot Benchmarks** | arXiv 2026 | VLA/WAM/Physical AI runtime and evaluation | [Link](https://arxiv.org/abs/2610.41857) | — |
-| **P0 · Strong** | **SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion** | arXiv 2026 | VLA/WAM/Physical AI serving; efficient agent systems | [Link](https://arxiv.org/abs/2610.41844) | — |
-| **P2 · Relevant** | **Integrating Low-Thrust Transfer Dynamics into POMDP Planning for On-Orbit Servicing** | arXiv 2026 | robotic planning and physical-AI servicing | [Link](https://arxiv.org/abs/2610.41839) | — |
-| **P2 · Relevant** | **6G-Enabled Cooperative Connected and Automated Mobility: Are We There Yet?** | arXiv 2026 | edge/cloud/heterogeneous AI systems; Physical AI | [Link](https://arxiv.org/abs/2610.41836) | — |
-| **P2 · Relevant** | **AuroraWorld: Structured 4D World Modeling for Exo-to-Ego Video Generation in Robot Manipulation** | arXiv 2026 | Physical AI;world models;video generation | [Link](https://arxiv.org/abs/2611.00177) | — |
-| **P2 · Relevant** | **Higher-Order Kinematic Derivatives for Aspect-Preserving Real-Time Numerical Inverse Kinematics** | arXiv 2026 | Physical AI runtime/robot motion planning | [Link](https://arxiv.org/abs/2610.41752) | — |
-| **P2 · Relevant** | **Flexibility-Aware Robotic Manipulation: Deformation Estimation, Kinematics, and Control via Distributed Inertial Measurement** | arXiv 2026 | robotic manipulation and control | [Link](https://arxiv.org/abs/2610.41702) | — |
-| **P2 · Relevant** | **When the Past Shapes Action: Understanding Embodied Memory** | arXiv | embodied memory / Physical AI survey | [Link](https://arxiv.org/abs/2610.41688) | — |
-| **P1 · Watch** | **GPU-accelerated Incremental Euclidean Distance Transform for Online Motion Planning of Mobile Robots** | arXiv | GPU motion planning / Physical AI | [Link](https://arxiv.org/abs/2610.41667) | — |
-| **P0 · Strong** | **$\nabla$Mimic: Ultra-Efficient Humanoid Control with Differentiable Simulation** | arXiv | differentiable simulation / humanoid training | [Link](https://arxiv.org/abs/2610.41654) | — |
-| **P0 · Strong** | **Direct Action-Manifold Modeling for Efficient and Robust Bimanual Manipulation** | arXiv | action-head / flow acceleration | [Link](https://arxiv.org/abs/2610.41643) | — |
-| **P2 · Relevant** | **Chance-Constrained Inspection Viewpoint Sequencing for On-Orbit Servicing via Safe Reinforcement Learning** | arXiv 2026 | Physical AI / safe reinforcement learning for spacecraft servicing | [Link](https://arxiv.org/abs/2610.41639) | — |
-| **P0 · Strong** | **RTPolicy: Real-Time (32.9 Hz) Multi-View Visuomotor Policy for Robotic Manipulation on Edge Devices** | arXiv 2026 | VLA/WAM serving; action-head/flow/diffusion; edge AI | [Link](https://arxiv.org/abs/2610.41625) | — |
-| **P2 · Relevant** | **VLA Policies Do Not Know When Not to Act: Unintended Task Execution and Start Suppression** | arXiv | VLA safety / start suppression | [Link](https://arxiv.org/abs/2610.41609) | — |
-| **P1 · Watch** | **DrawSplat: Atlanta World-Guided Implicit Gaussian SLAM for Indoor Reconstruction** | arXiv 2026 | 3DGS/SLAM; efficient perception; Physical AI | [Link](https://arxiv.org/abs/2610.41602) | — |
-| **P2 · Relevant** | **A complete analytical characterization of optimal collision-free motion for two robots** | arXiv 2026 | Physical AI / analytical collision-free multi-robot motion planning | [Link](https://arxiv.org/abs/2610.41558) | — |
-| **P2 · Relevant** | **Contact-based optimization for collision-free motion planning for a million robots** | arXiv 2026 | Physical AI runtime/robot motion planning | [Link](https://arxiv.org/abs/2610.41548) | — |
-| **P0 · Strong** | **FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations** | arXiv 2026 | efficient training; VLA/WAM/Physical AI | [Link](https://arxiv.org/abs/2610.41540) | — |
-| **P0 · Strong** | **SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models** | arXiv | VLA quantization / Physical AI serving | [Link](https://arxiv.org/abs/2610.41408) | — |
-| **P1 · Watch** | **HIPC: Humanoid Iterative Planning and Control via Goal-Conditioned Motion Closure** | arXiv 2026 | VLA/WAM/Physical AI; action generation; runtime | [Link](https://arxiv.org/abs/2610.41334) | — |
-| **P1 · Watch** | **Learning from Physical Experience:Context-Space Adaptation for Robotic Manipulation** | arXiv 2026 | efficient reasoning/agent systems; VLA/WAM/Physical AI | [Link](https://arxiv.org/abs/2610.41320) | — |
-| **P2 · Relevant** | **TRACE: Target-State Risk-Aligned Conditional Execution for Embodied Tracking** | arXiv 2026 | VLA/WAM/Physical AI serving; runtime | [Link](https://arxiv.org/abs/2610.41275) | — |
-| **P2 · Relevant** | **MEMIG: Self-evolving Memory Construction for Antibody Optimization** | arXiv 2026 | efficient reasoning/agent systems; Physical AI-adjacent scientific optimization | [Link](https://arxiv.org/abs/2610.41245) | — |
-| **P0 · Strong** | **TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents** | arXiv 2026 | VLA/WAM/Physical AI; efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2610.41216) | — |
-| **P2 · Relevant** | **Capability-Conditioned Graph Control Barrier Functions for Zero-Shot Safe Navigation of Heterogeneous Mobile Robot Teams** | arXiv 2026 | VLA/WAM/Physical AI runtime; heterogeneous systems | [Link](https://arxiv.org/abs/2610.41214) | — |
-| **P1 · Watch** | **FlowMoDE: Coarse-to-fine Flow Matching for Detail-aware Sim-to-Real Monocular Depth Estimation** | arXiv 2026 | diffusion/flow acceleration; Physical AI perception | [Link](https://arxiv.org/abs/2610.41190) | — |
-| **P2 · Relevant** | **ROSTrans: Empirically Benchmarking LLMs for ROS1-to-ROS2 Migration** | arXiv 2026 | Physical AI; efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2610.41168) | — |
-| **P1 · Watch** | **Communication-Efficient Private Federated Reinforcement Learning with Post-Quantum Authentication for Vehicular Networks** | arXiv | communication-efficient federated RL / edge | [Link](https://arxiv.org/abs/2610.41055) | — |
-| **P2 · Relevant** | **Veloxity: Towards Memory-Safe UAV Embedded Firmware using the Rust Programming Language** | arXiv 2026 | UAV embedded autonomy infrastructure | [Link](https://arxiv.org/abs/2610.41053) | — |
-| **P2 · Relevant** | **Dreams Are Cheaper Than Flights: Curated World-Model Data Improves Aerial Detection** | arXiv 2026 | video/image generation; Physical AI training data | [Link](https://arxiv.org/abs/2610.41030) | — |
-| **P2 · Relevant** | **Density-Guided Bootstrap Boundaries for Latent World-Model Reinforcement Learning** | arXiv 2026 | efficient_reasoning_agent_systems;world_model_rl;sample_efficiency;physical_control | [Link](https://arxiv.org/abs/2610.41022) | — |
-| **P0 · Strong** | **CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control** | arXiv 2026 | GPU kernel/DSL/compilers; distributed/heterogeneous AI; Physical AI | [Link](https://arxiv.org/abs/2610.41021) | — |
-| **P1 · Watch** | **STAR: Steering Action Representations during Inference** | arXiv | training-free VLA inference | [Link](https://arxiv.org/abs/2610.41009) | — |
-| **P0 · Strong** | **UFMF: Radar-Guided Kinematic Priors for Real-Time 4D Occupancy Forecasting** | arXiv 2026 | multimodal serving; efficient perception; Physical AI | [Link](https://arxiv.org/abs/2610.40947) | — |
-| **P0 · Strong** | **Let LiDAR Decide Where to Look: Geometry-Measured Token Selection for Efficient Sparse Latent World Models** | arXiv | sparse world models / autonomous driving | [Link](https://arxiv.org/abs/2610.40935) | — |
-| **P2 · Relevant** | **Confidence-Modulated Safety Filtering for End-to-End Policies** | arXiv 2026 | VLA/WAM/Physical AI runtime | [Link](https://arxiv.org/abs/2610.40922) | — |
-| **P2 · Relevant** | **Frozen in Time: How a Physics Foundation Model Forgets Under Sim-to-Real Adaptation** | arXiv 2026 | Physical AI; foundation-model adaptation | [Link](https://arxiv.org/abs/2610.40857) | — |
-| **P2 · Relevant** | **EgoHSI3R: Online 4D Hand-Scene Interaction Reconstruction from Egocentric Video** | arXiv 2026 | VLA/WAM/Physical AI; multimodal systems | [Link](https://arxiv.org/abs/2610.40832) | — |
-| **P2 · Relevant** | **From Teleoperation to Long-Horizon Dexterity: Evaluating Visuomotor Skills and Offline Proxies for Dexterous Manipulation** | arXiv 2026 | VLA/WAM/Physical AI | [Link](https://arxiv.org/abs/2610.40828) | — |
-| **P2 · Relevant** | **SwapBot: Tool-Centric Robot Manipulation via Interchangeable End-Effectors and Tactile Sensing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40646) | — |
-| **P0 · Strong** | **world2vec: Mechanistic world models through latent dynamics learning** | arXiv 2026 | compact world models; efficient control; latent dynamics | [Link](https://arxiv.org/abs/2610.40637) | — |
-| **P2 · Relevant** | **SymAnt: Grounding Long-Horizon Action Anticipation with Adaptable Symbolic Priors** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40632) | — |
-| **P1 · Watch** | **L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.40614) | — |
-| **P2 · Relevant** | **Fight World Model: Customizable Combat through Visual Interaction Proxies** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.40607) | — |
-| **P2 · Relevant** | **Gym-Anything for Robotics: Scaling physical simulations with digital agents** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.40565) | — |
-| **P2 · Relevant** | **A Tutorial on Shape Servoing of Deformable Objects-Part I: Fundamentals** | arXiv 2026 | deformable-object shape servoing | [Link](https://arxiv.org/abs/2610.40559) | — |
-| **P2 · Relevant** | **BURGER: Benchmarking and Understanding Robotic Generalization via Embodied Drawing** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.40532) | — |
-| **P2 · Relevant** | **CrossWeave: Cross-Modal Scene and Instance Retrieval from Sparse 2D-3D Alignment** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.40525) | — |
 | **P0 · Strong** | **Zetta: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence** | Fresh / preprint | Physical AI / embodied runtime | [Link](https://arxiv.org/abs/2608.16590) | — |
-| **P2 · Relevant** | **ZeroVLN: Learning to Navigate without Supervised Fine-Tuning of the VLM Brain** | Fresh / preprint | VLA/WAM and Physical AI | [Link](https://arxiv.org/abs/2611.26414) | — |
-| **P2 · Relevant** | **Zero-Query Transferable Pretend Benign Attacks with Amortized Online Generation for Cooperative Perception** | arXiv 2026 | cooperative_perception_security | [Link](https://arxiv.org/abs/2611.09256) | — |
-| **P0 · Strong** | **Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting** | arXiv 2026 | physical_ai_world_model_serving;streaming_4d_occupancy;incremental_state_update | [Link](https://arxiv.org/abs/2611.30573) | — |
-| **P2 · Relevant** | **WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration** | arXiv 2026 | diffusion-policy robot reinforcement learning | [Link](https://arxiv.org/abs/2611.34043) | — |
-| **P1 · Watch** | **When to Refine: Selective Search for Frozen Visual World Models** | arXiv 2026 | Physical AI planning and adaptive inference-time compute | [Link](https://arxiv.org/abs/2611.24470) | — |
-| **P2 · Relevant** | **When Does Latent Prediction Error Support Physical Surprise Claims in Video World Models?** | arXiv 2026 | Physical AI;world-model evaluation | [Link](https://arxiv.org/abs/2611.01815) | — |
-| **P2 · Relevant** | **When Do Better Visual World Models Make Better Plans? Decision-Aligned Selection for Latent Planning** | arXiv 2026 | world_model_action_selection | [Link](https://arxiv.org/abs/2611.28919) | — |
-| **P2 · Relevant** | **What World Model Does Active Object Search Need? A Study under Imperfect Detection** | arXiv 2026 | Physical-AI active perception and world models | [Link](https://arxiv.org/abs/2611.15689) | — |
-| **P2 · Relevant** | **What Test-Time Training Corrects in Latent World Models? A Slow-Fast Approach** | arXiv 2026 | physical_ai_world_model | [Link](https://arxiv.org/abs/2611.29453) | — |
-| **P2 · Relevant** | **What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion** | arXiv 2026 | physical_ai_motion_world_model | [Link](https://arxiv.org/abs/2611.29759) | — |
-| **P2 · Relevant** | **WanderBench: Can World Models Explore Dynamic Worlds from Video?** | arXiv 2026 | Physical AI / video world-model exploration benchmark | [Link](https://arxiv.org/abs/2611.12557) | — |
-| **P2 · Relevant** | **VoiceGuard: An Audio-Native LLM-VLA Pipeline for Wheelchair-Mounted Assistive Manipulation** | arXiv 2026 | On-device LLM-VLA interaction and assistive manipulation | [Link](https://arxiv.org/abs/2611.19984) | — |
-| **P2 · Relevant** | **VivaWorld: Long-Horizon Video World Model With Compositional 3D Priors** | arXiv 2026 | physical_ai_video_world_model | [Link](https://arxiv.org/abs/2611.33591) | — |
-| **P2 · Relevant** | **Visibility-Aware Task and Motion Planning with Task-Centric Perception** | arXiv 2026 | physical_ai_agent_memory | [Link](https://arxiv.org/abs/2611.16213) | — |
-| **P2 · Relevant** | **VeriTouch: Verified Visuo-Tactile World Models that Improve Robot Policy Learning** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.30572) | — |
-| **P2 · Relevant** | **Value Forcing: Aligning Return Distributions at All Noise Levels** | arXiv 2026 | robotics-RL-value-learning | [Link](https://arxiv.org/abs/2611.02160) | — |
-| **P2 · Relevant** | **Uncovering the Blind Spots of OKS-mAP: A Unified Protocol for Occlusion, Joint-Angle, and Temporal Evaluation of 2D Pose Estimators** | arXiv 2026 | physical_ai_pose_evaluation | [Link](https://arxiv.org/abs/2611.12911) | — |
-| **P2 · Relevant** | **Two Actions from One State: Fork Futures Teach JEPA World Models to Compare** | arXiv 2026 | physical_ai_world_model | [Link](https://arxiv.org/abs/2611.28350) | — |
-| **P2 · Relevant** | **TriMedium: A Cross-Medium Simulator for Embodied Networking Across Air-Ground-Sea** | arXiv 26 | embodied air-ground-sea networking | [Link](https://arxiv.org/abs/2611.04763) | — |
-| **P2 · Relevant** | **Towards Reliable VLM Judges: State-Conditional Invariance and Presentation-Aware Diagnostics** | arXiv 2026 | VLM judge reliability for embodied tasks | [Link](https://arxiv.org/abs/2611.13596) | — |
-| **P2 · Relevant** | **Towards Pose-Robust Few-Shot Vision-Language-Action Models** | arXiv 2026 | VLA robustness and deployment | [Link](https://arxiv.org/abs/2611.24360) | — |
-| **P2 · Relevant** | **Towards end-to-end co-design for one-shot printable task-specific soft robots** | arXiv 2026 | soft_robot_physical_ai_codesign | [Link](https://arxiv.org/abs/2611.03216) | — |
-| **P2 · Relevant** | **Toward Uncertainty-Aware, Physics-Grounded Human World Models** | arXiv 2026 | Physical AI / uncertainty-aware human world models | [Link](https://arxiv.org/abs/2611.03428) | — |
-| **P2 · Relevant** | **Tiresias: Towards Language-Conditioned World Models** | arXiv 2026 | Physical AI / language-conditioned world models and diffusion policies | [Link](https://arxiv.org/abs/2611.10392) | — |
-| **P2 · Relevant** | **Time-to-Goal: Learned Temporal Metrics for Long-Horizon Planning with JEPA World Models** | arXiv 2026 | JEPA world-model planning for navigation and manipulation | [Link](https://arxiv.org/abs/2611.05847) | — |
-| **P2 · Relevant** | **The Sense Paradigm for World Models** | arXiv 2026 | predictor_free_latent_world_models | [Link](https://arxiv.org/abs/2611.19796) | — |
-| **P2 · Relevant** | **The Flip Test: Video World Models Fail to Learn the World State** | arXiv 2026 | physical_ai_world_model_evaluation | [Link](https://arxiv.org/abs/2611.19822) | — |
-| **P2 · Relevant** | **Testing World Models on Actions They Have Never Seen: Held-Out Plans, Forecast Accuracy and Price Rules in Retail** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.22537) | — |
-| **P2 · Relevant** | **Task Convergent Flow Matching for Generative Robotics** | arXiv 2026 | Physical-AI flow-matching policy inference and action-chunk refinement | [Link](https://arxiv.org/abs/2611.22609) | — |
-| **P2 · Relevant** | **Symmetry-Aware Surrogate-Assisted Testing of UAVs** | arXiv 2026 | physical_ai_validation | [Link](https://arxiv.org/abs/2611.08012) | — |
-| **P1 · Watch** | **Supply Geometry, Learn Execution: Screw Attention for Zero-Shot Policy Transfer in Robot Manipulation** | arXiv 2026 | Physical_AI;robot_manipulation;action_policy;cross_embodiment_transfer | [Link](https://arxiv.org/abs/2611.32797) | — |
-| **P2 · Relevant** | **Successive Convexification in Learned World Models for Safe Offline Planning** | arXiv 2026 | sample_efficient_world_model_planning | [Link](https://arxiv.org/abs/2611.19466) | — |
-| **P2 · Relevant** | **StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model** | arXiv 2026 | Interactive video world models | [Link](https://arxiv.org/abs/2611.24408) | — |
-| **P2 · Relevant** | **Stand-In Effects and Pooling Amplification: Design-Based Tests of Whether Biological World Models Use Actions** | arXiv 2026 | Physical AI;world-model evaluation | [Link](https://arxiv.org/abs/2611.01666) | — |
-| **P2 · Relevant** | **SPICE: Stochastic Policy for Interaction in Cluttered Environments** | arXiv 2026 | physical_ai_tactile_diffusion_policy | [Link](https://arxiv.org/abs/2611.23585) | — |
-| **P2 · Relevant** | **Spectrally Routed Diffusion Policy for Multi-Task Robotic Manipulation** | arXiv 2026 | Physical-AI diffusion policy / low-rank expert routing | [Link](https://arxiv.org/abs/2611.04477) | — |
-| **P0 · Strong** | **SparseWAM: Driving World-Action Models are Worth 16 Register Tokens** | arXiv 2026 | Physical AI / sparse world-action models | [Link](https://arxiv.org/abs/2611.00044) | — |
-| **P2 · Relevant** | **Skill-JEPA: Learning Planner-Aligned Action Spaces for World Models** | arXiv 2026 | world models and action planning | [Link](https://arxiv.org/abs/2611.26825) | — |
-| **P1 · Watch** | **Simulator-as-Proxy World Model for Robot Manipulation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32786) | — |
-| **P2 · Relevant** | **SimFusion: Multi-Fidelity Simulation-based Testing of Automated Driving Systems** | arXiv 2026 | physical_ai_simulation_testing | [Link](https://arxiv.org/abs/2611.34202) | — |
-| **P2 · Relevant** | **ShoWorld: Shape-Faithful Multi-Hypothesis Occupancy World Model** | arXiv 2026 | Autonomous-driving world models | [Link](https://arxiv.org/abs/2611.24457) | — |
-| **P2 · Relevant** | **Shades of Success: Evaluating Manipulation Quality from Object-Centric Constraints** | arXiv 2026 | embodied-task-quality | [Link](https://arxiv.org/abs/2611.01250) | — |
-| **P2 · Relevant** | **Roz: A Taste Test for World Model Latents** | arXiv 2026 | Physical AI;world-model evaluation | [Link](https://arxiv.org/abs/2611.00612) | — |
+| **P2 · Relevant** | **WorldPrism: 3D Consistency for Video World Models via Bidirectional Cross-Space Verification** | arXiv 2026 | video_world_model_3d_consistency | [Link](https://arxiv.org/abs/2612.04777) | — |
+| **P2 · Relevant** | **World Models on Segmentation Features enable Mask-Guided Planning** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.01651) | — |
+| **P2 · Relevant** | **UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains** | arXiv 2026 | uncertainty_aware_legged_robot_world_model | [Link](https://arxiv.org/abs/2612.04822) | — |
+| **P1 · Watch** | **The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences** | arXiv 26 | action_flow | [Link](https://arxiv.org/abs/2612.05956) | — |
+| **P2 · Relevant** | **SparTrack3D: Spatial Attention Distributions for Robust Tracking in 3D** | arXiv 2026 | physical_ai,3d_perception,efficient_attention | [Link](https://arxiv.org/abs/2612.01257) | — |
+| **P2 · Relevant** | **ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.01237) | — |
+| **P2 · Relevant** | **Selective Wireless Edge for Embodied Intelligence** | arXiv 2026 | cloud_edge_heterogeneous_runtime; physical_ai | [Link](https://arxiv.org/abs/2612.00574) | — |
 | **P0 · Strong** | **Role-Conditioned Sub-Token Routing for Efficient Vision-Language-Action Policies** | Fresh / preprint | VLA efficiency / KV compression / sub-token routing | [Link](https://arxiv.org/abs/2608.18410) | — |
-| **P2 · Relevant** | **RoboProbe: Benchmarking Physical Plausibility of Robot World Models** | arXiv 2026 | multimodal,agent,physical | [Link](https://arxiv.org/abs/2611.32152) | — |
-| **P2 · Relevant** | **Right Ranking, Wrong Scale: Reproducing the Robotic World Model's Dynamics Model and Testing the Uncertainty of Its Follow-up** | arXiv 2026 | physical-ai/world-model reliability | [Link](https://arxiv.org/abs/2611.02699) | — |
-| **P2 · Relevant** | **RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments** | arXiv 2026 | Embodied agent skill synthesis and zero-runtime-LLM execution | [Link](https://arxiv.org/abs/2611.31894) | — |
-| **P2 · Relevant** | **Render the Robot, Generate the World: One Video World Model Across Embodiments** | arXiv 2026 | Physical AI and video world models | [Link](https://arxiv.org/abs/2611.24925) | — |
-| **P1 · Watch** | **Remember What Changes the Odds: Critic-Gated Event Memory for Long-Horizon Manipulation** | arXiv 2026 | physical_ai_streaming_agent_memory | [Link](https://arxiv.org/abs/2611.16386) | — |
-| **P1 · Watch** | **Reliability-aware AI Agent Execution in Collaborative Edge Computing: A World Model Approach** | arXiv 2026 | physical,edge | [Link](https://arxiv.org/abs/2611.32520) | — |
+| **P2 · Relevant** | **RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.03019) | — |
+| **P1 · Watch** | **Relation-Mediated Attention for Cross-Modal Information Transfer** | arXiv 2026 | Multimodal models; robotic manipulation; VLA/WAM; cross-modal attention | [Link](https://arxiv.org/abs/2612.04108) | — |
+| **P2 · Relevant** | **Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation** | arXiv 2026 | robot manipulation and diffusion action generation | [Link](https://arxiv.org/abs/2612.02433) | — |
+| **P2 · Relevant** | **ReKAP: Residual Koopman Adaptation of Pretrained World Models** | arXiv 2026 | online world-model adaptation | [Link](https://arxiv.org/abs/2612.00711) | — |
 | **P0 · Strong** | **Reflex: Enabling Fast and Predictive Vision-Language-Action Models for Reaction-Critical Manipulation** | Fresh / preprint | fast VLA runtime / reaction-critical manipulation | [Link](https://arxiv.org/abs/2608.14379) | — |
-| **P2 · Relevant** | **ReactDrive: Self-Reactive Driving World Model** | arXiv 2026 | Physical AI driving world models | [Link](https://arxiv.org/abs/2611.27024) | — |
-| **P1 · Watch** | **Progress Predicts Policy** | arXiv 2026 | language-conditioned robot action generation and action-head simplification | [Link](https://arxiv.org/abs/2611.22491) | — |
-| **P2 · Relevant** | **Preference-Augmented Distributional Reinforcement Learning for Risk-Sensitive Navigation** | arXiv 2026 | Risk-sensitive autonomous navigation | [Link](https://arxiv.org/abs/2611.09932) | — |
-| **P2 · Relevant** | **Prediction or Persistence? What Future-Prediction Scores Miss About World Models** | arXiv 2026 | Physical-AI world-model evaluation | [Link](https://arxiv.org/abs/2611.15082) | — |
-| **P0 · Strong** | **Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models** | arXiv 2026 | early-exit looped models and action-head efficiency | [Link](https://arxiv.org/abs/2611.33722) | — |
-| **P2 · Relevant** | **PointPilot: Unified Robotic Manipulation via Object-Centric 3D Point Flow Prediction** | arXiv 2026 | Point-flow robotic manipulation / embodied action generation | [Link](https://arxiv.org/abs/2611.02930) | — |
-| **P2 · Relevant** | **Point Dynamics as Proxy for Robotic World Models** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.25946) | — |
-| **P2 · Relevant** | **PhysRF-WorldJEPA: Transforming Heterogeneous Large Language Models into Manifold-Decoupled Millimeter-Wave Radar World Models** | arXiv 2026 | physical,edge | [Link](https://arxiv.org/abs/2611.32113) | — |
-| **P2 · Relevant** | **PhysForce: Physics-aware Force Control for Interactive Video World Model** | arXiv 2026 | Physical AI interactive world models | [Link](https://arxiv.org/abs/2611.27164) | — |
-| **P2 · Relevant** | **PCTac: Mechanochromic Photonic-Crystal Tactile Sensor for Dexterous Manipulation** | arXiv 2026 | tactile sensing for diffusion-policy manipulation | [Link](https://arxiv.org/abs/2611.12383) | — |
-| **P0 · Strong** | **PanDWM: Panoramic 4D Driving World Models** | arXiv 2026 | fast_4d_driving_world_model_generation | [Link](https://arxiv.org/abs/2611.19857) | — |
-| **P2 · Relevant** | **One Policy, Many Bodies: Cooperative Human-Object Interaction with Heterogeneous Teams** | arXiv 2026 | physical_ai_heterogeneous_embodiments;cooperative_policy | [Link](https://arxiv.org/abs/2611.30312) | — |
-| **P2 · Relevant** | **One Latent World for Heterogeneous LiDARs: A Scan Pattern Agnostic 4D World Model via Direct Ray Decoding** | arXiv 2026 | physical_ai_lidar_world_model | [Link](https://arxiv.org/abs/2611.30007) | — |
-| **P2 · Relevant** | **OmniAct: One Policy, One Million Embodiments** | arXiv 2026 | Cross-embodiment flow-matching robot foundation policy | [Link](https://arxiv.org/abs/2611.33158) | — |
-| **P2 · Relevant** | **ObjectWorld: Scaling Object-Centric World Models with A Large-Scale 3D Full-Object Flow Dataset** | arXiv 2026 | Physical AI / object-centric 3D flow world models | [Link](https://arxiv.org/abs/2611.11085) | — |
-| **P2 · Relevant** | **Non-penetrating World Models** | arXiv 2026 | Physical AI world-model safety runtime | [Link](https://arxiv.org/abs/2611.27963) | — |
-| **P2 · Relevant** | **Neural Fidelity Calibration: Turning Field Anomalies into Simulation Fine-Tuning** | arXiv 2026 | physical_ai_world_model;conditional_flow_matching;robot_runtime_adaptation | [Link](https://arxiv.org/abs/2611.28260) | — |
+| **P2 · Relevant** | **Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.04158) | — |
+| **P2 · Relevant** | **PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.04049) | — |
 | **P0 · Strong** | **NebulaVLA: A Dual-Frequency Vision-Language-Action Model With Guide Action for Robotic Manipulation** | Fresh / preprint | VLA efficient inference | [Link](https://arxiv.org/abs/2608.16503) | — |
-| **P2 · Relevant** | **MRBench: Benchmarking Physical Necessity Reasoning in Heterogeneous Multi-Robot Manipulation** | arXiv 2026 | Heterogeneous multi-robot physical-necessity benchmark | [Link](https://arxiv.org/abs/2611.32803) | — |
-| **P2 · Relevant** | **Moving Horizon Estimation and Constrained Model Predictive Control for Balancing a Wheel-Legged Robot Under Unknown Disturbances** | arXiv 2026 | physical_ai_robot_control | [Link](https://arxiv.org/abs/2611.04357) | — |
-| **P2 · Relevant** | **MotoVerse: A Benchmark for Predictive Perception of Motorized Two-Wheelers in Dense Unstructured Traffic** | arXiv 26 | predictive perception for two-wheelers | [Link](https://arxiv.org/abs/2611.06007) | — |
-| **P2 · Relevant** | **Motion-guided Contrastive Regularization For Latent World Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.06901) | — |
-| **P1 · Watch** | **Motion Conditioned World Modeling for Embodied Visual Tracking** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32900) | — |
-| **P2 · Relevant** | **Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.34435) | — |
-| **P1 · Watch** | **MoRE: Mixture-of-Experts for Multi-Physics Robotic World Models** | arXiv 2026 | physical_ai_moe_world_model | [Link](https://arxiv.org/abs/2611.25336) | — |
-| **P2 · Relevant** | **MESA: An Evaluation Framework for Compositional, Semantic, and Spatial Generalization in Robotics** | arXiv 26 | robot policy generalization benchmark | [Link](https://arxiv.org/abs/2611.05567) | — |
-| **P0 · Strong** | **MAC-v2: Long-horizon model-based value expansion from pixels** | arXiv 26 | efficient latent world-model reasoning | [Link](https://arxiv.org/abs/2611.07245) | — |
-| **P2 · Relevant** | **Library of Hands: Fix the Hands, Not the World Model** | arXiv 2026 | physical_ai_runtime_control_adaptation | [Link](https://arxiv.org/abs/2611.12678) | — |
-| **P1 · Watch** | **Learning World Models through Contrastive Identification of Actions** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32776) | — |
-| **P2 · Relevant** | **Learning What Actions Change: Action Effect Matching for Dynamics-Faithful World Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.25980) | — |
-| **P2 · Relevant** | **Learning Robotic World Models with Semantic and Visual Feedback** | arXiv 2026 | robotic world models / embodied learning | [Link](https://arxiv.org/abs/2611.07850) | — |
-| **P2 · Relevant** | **Learning from Incomplete Actions: Interval Motion Supervision for Vision-Language-Action Policies** | arXiv 2026 | vla_action_head_flow_matching_training | [Link](https://arxiv.org/abs/2611.27171) | — |
-| **P2 · Relevant** | **Learning a Food World Model That Predicts the Next State from Production Data** | arXiv 2026 | physical_ai_robot_world_model | [Link](https://arxiv.org/abs/2611.28319) | — |
-| **P1 · Watch** | **Latent Barrier Steering: Hierarchical Safety for Generative Planning** | arXiv 2026 | flow-matching robot action planning | [Link](https://arxiv.org/abs/2611.13227) | — |
-| **P1 · Watch** | **Knowing What You Carry: Scalable Physics-Anchored World Models for Robotic Planning with Liquid Payloads** | arXiv 2026 | physical_ai_gpu_world_model_runtime | [Link](https://arxiv.org/abs/2611.28387) | — |
-| **P2 · Relevant** | **JointGV: Structure-Aware Correction of Visual World Models with Parallel Graph Dynamics for Long-Horizon Modeling** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.22543) | — |
-| **P2 · Relevant** | **Jev with Foresight: Safe Language-Guided Autonomous Driving via a Language World Model** | arXiv 2026 | Autonomous-driving language world models | [Link](https://arxiv.org/abs/2611.05448) | — |
-| **P2 · Relevant** | **JEPA4R: Embodied JEPA World Models with 4D Point Planning** | arXiv 2026 | physical_ai_world_model | [Link](https://arxiv.org/abs/2611.19771) | — |
-| **P1 · Watch** | **JEPA Dots: Dual-Latent World Model for Language-Guided Robot Control** | arXiv 2026 | Physical AI; VLA; action generation; world models | [Link](https://arxiv.org/abs/2611.24062) | — |
-| **P2 · Relevant** | **Inner Product Regularization for Imitation Learning** | arXiv 26 | Physical AI / imitation-learning robustness / diffusion policy data efficiency | [Link](https://arxiv.org/abs/2611.17159) | — |
-| **P2 · Relevant** | **How Reliable Are Object Detection Models Beyond Clear Weather? A Deployment-Oriented Robustness Study for Autonomous Driving** | arXiv 2026 | physical_ai_autonomous_driving_perception_robustness | [Link](https://arxiv.org/abs/2611.00071) | — |
-| **P2 · Relevant** | **How Many Demonstrations Does a VLA Need? On the Sample Efficiency of VLA Finetuning** | arXiv 2026 | VLA adaptation efficiency | [Link](https://arxiv.org/abs/2611.09964) | — |
-| **P2 · Relevant** | **How Latent Transition Geometry Matters for Planning in World Models** | arXiv 2026 | physical_ai_world_model_planning | [Link](https://arxiv.org/abs/2611.30064) | — |
-| **P2 · Relevant** | **HIVE-Bench: Evaluating Patch-Level Visual Representations for Egocentric Robot Manipulation** | arXiv 2026 | physical_ai_egocentric_policy_training;patch_level_visual_representation;flow_matching | [Link](https://arxiv.org/abs/2611.30813) | — |
-| **P2 · Relevant** | **HandWorldBench: A Unified Benchmark for Hand-Centric World Models** | arXiv 2026 | Physical AI and dexterous-hand world models | [Link](https://arxiv.org/abs/2611.24731) | — |
+| **P2 · Relevant** | **MoK: A Mixture of Koopman Operators for Learning Visuomotor Policies** | arXiv 2026 | visuomotor policy representation | [Link](https://arxiv.org/abs/2612.00968) | — |
+| **P1 · Watch** | **MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering** | arXiv 2026 | vla_inference; diffusion_flow_action_generation; embodied_cache | [Link](https://arxiv.org/abs/2612.00519) | — |
+| **P2 · Relevant** | **Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies** | arXiv 2026 | action_flow; physical_ai_runtime_infrastructure | [Link](https://arxiv.org/abs/2612.02664) | — |
+| **P0 · Strong** | **HiDi: Long-Horizon World Model Pretraining in High-Dimensional Semantic Space** | arXiv 2026 | efficient_long_horizon_driving_world_model | [Link](https://arxiv.org/abs/2612.04834) | — |
 | **P0 · Strong** | **HAF: Adapting Generalist VLAs to Humanoid Whole-Body Loco-manipulation via Hierarchical Action Flow and Spectral Latent RL** | Fresh / preprint | VLA / humanoid efficient adaptation | [Link](https://arxiv.org/abs/2608.16837) | — |
-| **P0 · Strong** | **GVT3D: Gesture-Vision-Text Token Enrichment for 3D Embodied Reference Understanding** | arXiv 2026 | Physical-AI multimodal perception / point-cloud foveation and compute reduction | [Link](https://arxiv.org/abs/2611.04422) | — |
-| **P1 · Watch** | **GSBR: Geometric Support Behavior Regularization for Online RL** | arXiv 2026 | Physical-AI policy learning / online RL throughput and sample efficiency | [Link](https://arxiv.org/abs/2611.05295) | — |
-| **P2 · Relevant** | **Grounded in Contact: Reducing Floating and Interpenetration Artifacts with Multimodal Skill-Effect Models** | arXiv 2026 | physical_ai_action_effect_model;multimodal_manipulation;flow_matching | [Link](https://arxiv.org/abs/2611.29662) | — |
-| **P2 · Relevant** | **Ground Your Steps: Optimizing Sampling Schedules in Flow Matching Robot Policies** | arXiv 2026 | flow-matching robot action sampling | [Link](https://arxiv.org/abs/2611.34148) | — |
-| **P2 · Relevant** | **Grasping the Future: Joint 3D Hand-Object Forecasting From Internet Videos** | arXiv 2026 | 3D hand-object action forecasting | [Link](https://arxiv.org/abs/2611.12879) | — |
-| **P2 · Relevant** | **Grasp-Taxonomy Conditioning as a Mode Switch for Dexterous Grasping of Climbing Holds** | arXiv 2026 | 3D diffusion policy for dexterous grasping | [Link](https://arxiv.org/abs/2611.12017) | — |
-| **P2 · Relevant** | **Grana: Compositional Reward Modeling for Long-Horizon Robot Manipulation** | arXiv 2026 | physical_ai_reward_model | [Link](https://arxiv.org/abs/2611.24926) | — |
-| **P1 · Watch** | **GPWM: Modeling the World as 3D Particle Motion** | arXiv 26 | generative physical world model | [Link](https://arxiv.org/abs/2611.08338) | — |
-| **P2 · Relevant** | **Game-Enhanced Embodied Learning with Event and Foresight Pretraining** | arXiv 2026 | InternVLA embodied pretraining | [Link](https://arxiv.org/abs/2611.13819) | — |
-| **P2 · Relevant** | **FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping** | arXiv 2026 | physical_ai_dexterous_grasping;cross_embodiment_policy | [Link](https://arxiv.org/abs/2611.29195) | — |
-| **P2 · Relevant** | **From Video to Digital Twin: An Exploratory Study of World Models and Gaussian Splatting on In-the-Wild Video** | arXiv 2026 | Physical AI / video-to-digital-twin and 3D Gaussian Splatting | [Link](https://arxiv.org/abs/2611.10013) | — |
-| **P0 · Strong** | **From Prediction to Action: Learning Physical Context for Deformable Linear Object Manipulation** | arXiv 2026 | Physical-AI action inference | [Link](https://arxiv.org/abs/2611.14274) | — |
-| **P2 · Relevant** | **From Human Videos to Bimanual Dexterous Manipulation Data: Confidence-Guided RL Refinement of Video Priors** | arXiv 2026 | Physical-AI demonstration generation and diffusion-policy training data | [Link](https://arxiv.org/abs/2611.21908) | — |
-| **P2 · Relevant** | **Foundation Pareto Flow Policy for Multi-Objective Reinforcement Learning** | arXiv 2026 | Diffusion-transformer flow policies for continuous robotic control | [Link](https://arxiv.org/abs/2611.19825) | — |
-| **P2 · Relevant** | **FlowRow: Learning Navigation Behaviors in Agricultural Environments with Long-Horizon Goal-Conditioned Flow Matching Policies** | arXiv 2026 | Flow-matching action generation for agricultural robot navigation | [Link](https://arxiv.org/abs/2611.21035) | — |
-| **P2 · Relevant** | **FlowBench: Counterfactual Imagination Training for Spatial Intelligence** | arXiv 2026 | Physical-AI world model / VLM training data and evaluation | [Link](https://arxiv.org/abs/2611.03937) | — |
+| **P0 · Strong** | **GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning** | arXiv 2026 | physical_ai_inference_acceleration | [Link](https://arxiv.org/abs/2612.05871) | — |
+| **P2 · Relevant** | **From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03548) | — |
+| **P0 · Strong** | **FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching** | arXiv 26 | action_flow | [Link](https://arxiv.org/abs/2612.05279) | — |
 | **P0 · Strong** | **FlashDrive: Flash Vision-Language-Action Inference for Autonomous Driving** | Fresh / preprint | full-stack VLA inference acceleration | [Link](https://arxiv.org/abs/2608.12932) | — |
-| **P2 · Relevant** | **Explicitly capturing demonstrator multi-modality for distillation into diffusion policies** | arXiv 2026 | Physical AI / diffusion-policy multimodal action distillation | [Link](https://arxiv.org/abs/2611.10949) | — |
-| **P2 · Relevant** | **EvoTER: Evolving Embodied Agents via Tool-Use Experience and Reflection** | arXiv 2026 | embodied_agent_tool_runtime_skill_evolution | [Link](https://arxiv.org/abs/2611.27797) | — |
-| **P2 · Relevant** | **Evolve in Panorama, Render in View: Panoramic World State Evolution for Video World Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.22733) | — |
-| **P2 · Relevant** | **Every Camera Grows Up: Camera-Height Regression in Interactive Video World Models** | arXiv 2026 | Physical AI; video world models; embodied simulation | [Link](https://arxiv.org/abs/2611.21782) | — |
-| **P1 · Watch** | **EMMA: Efficient and Effective Cooperative Multi-Modal Analytics over Embodied AI Data** | arXiv 2026 | embodied-AI multimodal analytics runtime | [Link](https://arxiv.org/abs/2611.33765) | — |
-| **P2 · Relevant** | **EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming** | arXiv 26 | Physical AI / cross-embodiment manipulation / multimodal policy training | [Link](https://arxiv.org/abs/2611.16728) | — |
-| **P2 · Relevant** | **EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances** | arXiv 2026 | Humanoid VLA training-data collection efficiency | [Link](https://arxiv.org/abs/2611.32260) | — |
-| **P2 · Relevant** | **Efficient Learning of Differentiable MPC Policies on the GPU via Smoothed ADMM and First-Order Reinforcement Learning** | arXiv 2026 | Physical AI / GPU-parallel MPC training | [Link](https://arxiv.org/abs/2611.09937) | — |
+| **P0 · Strong** | **Exploration through Splicing** | arXiv 26 | vla_wam,streaming_world | [Link](https://arxiv.org/abs/2612.06076) | — |
+| **P2 · Relevant** | **Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs** | arXiv 26 | cloud_edge | [Link](https://arxiv.org/abs/2612.01472) | — |
+| **P2 · Relevant** | **EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning** | arXiv 2026 | autonomous-driving world models | [Link](https://arxiv.org/abs/2612.00716) | — |
 | **P0 · Strong** | **EcoVLA: Energy-Efficient Device-Edge Co-Inference for Vision-Language-Action Models under Real-Time Constraints** | Fresh / preprint | VLA device-edge co-inference / energy-aware runtime | [Link](https://arxiv.org/abs/2608.15502) | — |
-| **P1 · Watch** | **DynaMimic: A Physics-Informed World Model for Humanoid Motion Tracking** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2611.32944) | — |
-| **P2 · Relevant** | **DuoWM:Integrating Dual 6-DoF Visual Flows into Action-Conditioned Drone World Model** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.33779) | — |
-| **P1 · Watch** | **Duo: Towards Spatiotemporal Action Coordination in Bimanual Policies** | arXiv 2026 | Bimanual action-token granularity and compute-accuracy trade-off | [Link](https://arxiv.org/abs/2611.32108) | — |
-| **P2 · Relevant** | **Duo: A Reciprocal World Model for Full-Duplex Interaction** | arXiv 2026 | Streaming audiovisual world models | [Link](https://arxiv.org/abs/2611.15131) | — |
-| **P2 · Relevant** | **Driving World Models Move the Camera, Not the Scene** | arXiv 2026 | Physical-AI driving world models | [Link](https://arxiv.org/abs/2611.15260) | — |
-| **P2 · Relevant** | **DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?** | arXiv 2026 | physical_ai_world_model_evaluation | [Link](https://arxiv.org/abs/2611.29275) | — |
-| **P2 · Relevant** | **DreamTour: Layout Steering for Training-Free World Exploration** | arXiv 2026 | video diffusion and world-model camera control | [Link](https://arxiv.org/abs/2611.33378) | — |
-| **P2 · Relevant** | **Does Validation Loss Predict Real-Robot Success? Evidence from Four Imitation-Learning Policies on a Low-Cost Arm** | arXiv 2026 | real-robot-policy-evaluation | [Link](https://arxiv.org/abs/2611.00283) | — |
-| **P2 · Relevant** | **Does the Action Matter? Probing Action-Conditioned Semantic Forecasting as a World Model for Autonomous Driving** | arXiv 2026 | Action-conditioned world models for autonomous driving | [Link](https://arxiv.org/abs/2611.24840) | — |
-| **P0 · Strong** | **Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading** | arXiv 2026 | parameter-efficient VLA policy editing | [Link](https://arxiv.org/abs/2611.11894) | — |
-| **P2 · Relevant** | **Disentangling Visual Dynamics for World Model Planning** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32228) | — |
-| **P0 · Strong** | **Detector-Integrated Multi-Cue Association for Occlusion-Aware UAV Multi-Object Tracking** | arXiv 2026 | edge/cloud;heterogeneous AI;GPU kernels | [Link](https://arxiv.org/abs/2611.00105) | — |
-| **P2 · Relevant** | **Decision Transformer with Task-Aware Representations for Offline Meta-Reinforcement Learning** | arXiv 2026 | Physical-AI / offline meta-RL / shared-backbone parameter sharing | [Link](https://arxiv.org/abs/2611.04010) | — |
-| **P2 · Relevant** | **CriticJEPA: World Models Are Better Critics Than Optimizers** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.32357) | — |
-| **P2 · Relevant** | **Correct Robots Before They Make Mistakes: Proactive Human-in-the-Loop Intervention via Preference Learning** | arXiv 2026 | Physical-AI action policy and diffusion/VLA post-training | [Link](https://arxiv.org/abs/2611.05667) | — |
-| **P0 · Strong** | **Conditional Optimal Transport and Triangular Maps for Imitation Learning** | arXiv 2026 | physical_ai_action_generation_acceleration | [Link](https://arxiv.org/abs/2611.19815) | — |
-| **P2 · Relevant** | **Comparing Each Generation with Independent Siblings Gives Video World Model Post-Training a Proper Objective for Outcome Frequencies** | arXiv 2026 | Video world-model post-training | [Link](https://arxiv.org/abs/2611.24512) | — |
-| **P2 · Relevant** | **Coherent Moment Propagation: Epistemic Uncertainty for Pre-trained Robot Policies** | arXiv 2026 | robot_policy_flow_diffusion_inference_uncertainty | [Link](https://arxiv.org/abs/2611.26855) | — |
-| **P2 · Relevant** | **Co-World Model for Human-Video-to-Robot Transfer via Co-Constructed Shared Latent Dynamics** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.34302) | — |
-| **P2 · Relevant** | **Certify, Then Select: Viability-Aware Runtime Steering of Frozen Diffusion Policies** | arXiv 2026 | Runtime safety and viability for frozen diffusion action policies | [Link](https://arxiv.org/abs/2611.19047) | — |
-| **P2 · Relevant** | **CARE-Drive: Coupled Alternating Refinement for Ego-trajectories** | arXiv 2026 | physical_ai_vla_action_refinement | [Link](https://arxiv.org/abs/2611.15360) | — |
-| **P2 · Relevant** | **Can Visual World Models See Force?** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2611.34422) | — |
-| **P2 · Relevant** | **Camera equalisation of an 11.5x drop in environmental illuminance: four imitation-learning policies on an SO-101 arm** | arXiv 2026 | robot-policy deployment robustness | [Link](https://arxiv.org/abs/2611.13810) | — |
-| **P2 · Relevant** | **Bradley-Terry Training Can Distort Outcome Probabilities of Initially Accurate Language World Models** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.25594) | — |
-| **P2 · Relevant** | **Beyond the Camera: A Tri-Modal Driving World Model for Future RGB, Thermal, and LiDAR Forecasting in Adverse Weather** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2611.22669) | — |
-| **P2 · Relevant** | **Behavioral Denoising: A New Perspective on Nonlinear Behavioral Control Inspired by Closed-Form Diffusion Policies** | arXiv 2026 | Diffusion-policy action generation and behavioral control | [Link](https://arxiv.org/abs/2611.19712) | — |
-| **P1 · Watch** | **Atomic Policy: Composing Atomic Manipulation Skills with Agentic Reasoning** | arXiv 2026 | physical_ai_agentic_manipulation | [Link](https://arxiv.org/abs/2611.32813) | — |
-| **P1 · Watch** | **Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations** | arXiv 2026 | Long-horizon robot in-context learning and bounded demonstration context | [Link](https://arxiv.org/abs/2611.32353) | — |
-| **P2 · Relevant** | **Alignment Drives Reuse: Learning Generalizable Robot-Use Agents from Heterogeneous Experience** | arXiv 2026 | robot_agent_skill_reuse_multi_embodiment | [Link](https://arxiv.org/abs/2611.26376) | — |
+| **P2 · Relevant** | **DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.01411) | — |
+| **P2 · Relevant** | **Decodable, Not Transferable: Latent Actions Across Worlds** | arXiv 26 | streaming_world | [Link](https://arxiv.org/abs/2612.06101) | — |
+| **P2 · Relevant** | **CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models** | arXiv 2026 | agent,physical | [Link](https://arxiv.org/abs/2612.03058) | — |
+| **P2 · Relevant** | **BOLT: Behavior Mode Learning Without Retraining Controllers for Heterogeneous Robots in Highly Unstructured Environments** | arXiv 2026 | physical_ai_policy; heterogeneous_robot_runtime | [Link](https://arxiv.org/abs/2612.03153) | — |
+| **P0 · Strong** | **AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression** | arXiv 26 | streaming_world | [Link](https://arxiv.org/abs/2612.05524) | — |
 | **P0 · Strong** | **Algorithm-Architecture Co-Design for Efficient VLA Inference via Speculative Inference and Verification** | Fresh / preprint | VLA speculative inference / algorithm-architecture co-design | [Link](https://arxiv.org/abs/2608.15636) | — |
-| **P2 · Relevant** | **AFTER: A World Model with Adaptive Fast--Slow Timescales for Error-Driven Retention** | arXiv 2026 | Physical-AI world models | [Link](https://arxiv.org/abs/2611.15215) | — |
-| **P2 · Relevant** | **AegisBench: Auditing Aerial Search-and-Rescue Person Detection Under the Conditions It Is Deployed In** | arXiv 2026 | Physical AI / aerial search-and-rescue robustness | [Link](https://arxiv.org/abs/2611.00077) | — |
-| **P2 · Relevant** | **Action Transfer Across Character Body Plans in Latent-Action World Models: An Empirical Study of Animated Characters** | arXiv 2026 | Physical AI / latent-action world-model transfer across embodiments | [Link](https://arxiv.org/abs/2611.10523) | — |
-| **P2 · Relevant** | **Action Representation for Spatial Generalization in Robot World Models** | arXiv 2026 | Physical AI / robot world-model action representations | [Link](https://arxiv.org/abs/2611.11869) | — |
-| **P2 · Relevant** | **A Plan or an Adversarial Example? A Round-Trip Check for Latent World Models** | arXiv 2026 | Physical AI world-model planning | [Link](https://arxiv.org/abs/2611.27124) | — |
-| **P2 · Relevant** | **A four-view smartphone video dataset of a robot-held flexible strip, with camera poses and a 3D LaGSplat baseline** | arXiv 2026 | robotic_3dgs_world_model_adjacent | [Link](https://arxiv.org/abs/2611.09959) | — |
-| **P2 · Relevant** | **$TF^2$-Steering: Action Refinement with Tactile Forecasts and Feedback via Velocity-Field Steering** | arXiv 2026 | Tactile-conditioned action refinement / velocity-field steering | [Link](https://arxiv.org/abs/2611.01483) | — |
 
-## 🏛️ Classical / Historical · 937 canonical
+## 🏛️ Classical / Historical · 1009 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -1436,11 +1569,16 @@
 | **Canonical** | **VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model** | AAAI 2026 | gpu_kernel_compiler; multimodal_mllm; physical_ai | [Link](https://ojs.aaai.org/index.php/AAAI/article/view/38931) | — |
 | **Canonical** | **MIRTH : Mutual-Information Reasoning with Temporal Hubs for Vision-Language-Action Agents** | ACL 2026 | VLA/WAM/Physical AI serving | [Link](https://aclanthology.org/2026.acl-long.1016/) | — |
 | **Canonical** | **E lastic F low: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation** | ACL 2026 Findings | Physical-AI/VLA action-generation acceleration | [Link](https://aclanthology.org/2026.findings-acl.1186/) | — |
+| **Canonical** | **$\nabla$Mimic: Ultra-Efficient Humanoid Control with Differentiable Simulation** | arXiv | differentiable simulation / humanoid training | [Link](https://arxiv.org/abs/2610.41654) | — |
 | **Canonical** | **ASSCG: Just-Right Gating over Chattering for Fast-Slow LLM Planning in Autonomous Driving** | arXiv | efficient reasoning/agent systems; VLA/WAM/Physical AI serving; runtime/infra; cloud-edge | [Link](https://arxiv.org/abs/2606.25509) | — |
+| **Canonical** | **Direct Action-Manifold Modeling for Efficient and Robust Bimanual Manipulation** | arXiv | action-head / flow acceleration | [Link](https://arxiv.org/abs/2610.41643) | — |
 | **Canonical** | **LADY: Linear Attention for Autonomous Driving Efficiency without Transformers** | arXiv | VLA/WAM/Physical AI serving; efficient attention; cloud-edge; runtime/infra | [Link](https://arxiv.org/abs/2512.15038) | — |
+| **Canonical** | **Let LiDAR Decide Where to Look: Geometry-Measured Token Selection for Efficient Sparse Latent World Models** | arXiv | sparse world models / autonomous driving | [Link](https://arxiv.org/abs/2610.40935) | — |
 | **Canonical** | **MambaAct: Efficient Mamba Action Experts for Flow-Matching Vision-Language-Action Models** | arXiv | multimodal,physical | [Link](https://arxiv.org/abs/2610.22951) | — |
 | **Canonical** | **OccRWKV: Rethinking Efficient 3D Semantic Occupancy Prediction with Linear Complexity** | arXiv | VLA/WAM/Physical AI serving; 3D scene perception; efficient attention; runtime/infra | [Link](https://arxiv.org/abs/2409.19987) | — |
+| **Canonical** | **REA: A Routed Embodied Agent Runtime for Asynchronous Brain-Cerebellum Control** | arXiv | Physical AI runtime / asynchronous control | [Link](https://arxiv.org/abs/2610.42053) | — |
 | **Canonical** | **RWKV-edge: Deeply Compressed RWKV for Resource-Constrained Devices** | arXiv | quantization; model compression; edge/cloud/heterogeneous AI systems; Physical AI edge deployment | [Link](https://arxiv.org/abs/2412.10856) | — |
+| **Canonical** | **SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models** | arXiv | VLA quantization / Physical AI serving | [Link](https://arxiv.org/abs/2610.41408) | — |
 | **Canonical** | **A Motion-Aware Vector Quantization Framework with Centroid Reuse for Efficient VLA Inference** | arXiv / 90d targeted recall backfill | VLA / Physical AI / quantization / accelerator co-design | [Link](https://arxiv.org/abs/2607.24148) | — |
 | **Canonical** | **TSM: Temporal Shift Module for Efficient Video Understanding** | arXiv 18 | video understanding acceleration,edge AI,Physical AI perception | [Link](https://arxiv.org/abs/1811.08383) | [Repo](https://hanlab.mit.edu/projects/tsm) |
 | **Canonical** | **Point-Voxel CNN for Efficient 3D Deep Learning** | arXiv 19 | Physical AI serving,edge AI,sparsity,GPU kernels | [Link](https://arxiv.org/abs/1907.03739) | [Repo](https://hanlab.mit.edu/projects/pvcnn) |
@@ -1453,6 +1591,8 @@
 | **Canonical** | **A Data-Driven Distributed Control Scheme: Learning Multi-Objective Agent-Based MPC for Path-Tracking** | arXiv 2026 | vla_wam_physical_ai_serving | [Link](https://arxiv.org/abs/2609.12142) | — |
 | **Canonical** | **A Scene Language Model for Open-Vocabulary Scene Mapping** | arXiv 2026 | physical_ai_scene_memory | [Link](https://arxiv.org/abs/2609.21400) | — |
 | **Canonical** | **A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model** | arXiv 2026 | VLA/WAM/Physical AI serving / adaptive early exit / flow action-head acceleration | [Link](https://arxiv.org/abs/2604.05672) | [Repo](https://github.com/ATeam-Research/A1) |
+| **Canonical** | **Ab Initio Accuracy Beyond the Cutoff: Distributed Message-Passing Equivariant Attention at Tens-of-Millions-of-Atom Scale** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2611.06122) | — |
+| **Canonical** | **Accelerating Long-Context Decoding in Large-Scale Hybrid LLMs Without Retraining** | arXiv 2026 | kv;sparse | [Link](https://arxiv.org/abs/2611.06133) | — |
 | **Canonical** | **Accelerating Optimization over Graphs of Convex Sets via Neural Network Approximations** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2608.15440) | [Repo](https://neural-gcs.github.io/) |
 | **Canonical** | **Accelerating Rectified Flow Models via Trajectory-Aware Caching** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2605.16789) | — |
 | **Canonical** | **Accelerating VLA Inference with Perturbation Informed Execution** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.19656) | — |
@@ -1473,6 +1613,7 @@
 | **Canonical** | **Align, Then Correct: Training-Free Two-Stage Low-Rank Compensation for Extremely Quantized Large Language Models** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.08164) | — |
 | **Canonical** | **Aligned Delta-Triplane Transformers as Occupancy World Models** | arXiv 2026 | efficient world models; video/image generation; autonomous driving | [Link](https://arxiv.org/abs/2503.07338) | — |
 | **Canonical** | **Alignment-Guided Flow Transformer for Efficient Vision-Language-Action Policy Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34467) | — |
+| **Canonical** | **Amortizing Object-Trajectory Tracking with a Differentiable Contact World Model** | arXiv 2026 | VLA/WAM/Physical AI serving; distributed training/inference | [Link](https://arxiv.org/abs/2611.39343) | — |
 | **Canonical** | **Anatomy of a Closed-Loop Collapse: A Causal Case Study of a Compressed VLA Policy** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.23048) | — |
 | **Canonical** | **Anchor3R: Streaming 3D Reconstruction with Transient Anchors for Long-Horizon Visual Mapping** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2606.05035) | [Repo](https://github.com/polar-explorer/Anchor3R) |
 | **Canonical** | **Annotation-Driven Migration of CUDA Programs to Tenstorrent Blackhole** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.02658) | — |
@@ -1481,6 +1622,7 @@
 | **Canonical** | **AquaWAM: A Dynamics-aware World Action Model for Underwater Embodied Agents** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33299) | — |
 | **Canonical** | **ArborSplat: Online Semantic Gaussian Splatting SLAM for Orchards** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.26315) | — |
 | **Canonical** | **Artic-O: End-to-End Articulated Object Reconstruction via Latent Geometry Learning** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2606.21938) | — |
+| **Canonical** | **Asynchronous Robot Policies** | arXiv 2026 | asynchronous_vla_inference | [Link](https://arxiv.org/abs/2611.05155) | — |
 | **Canonical** | **ATI-VLA: Action-Centric Predictive Vision-Language-Action Models via Actionable Alignment Then Adaptive Injection** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.01741) | — |
 | **Canonical** | **AutoPruner: Agentic Depth Pruning for Vision-Language-Action Models** | arXiv 2026 | VLA model pruning | [Link](https://arxiv.org/abs/2610.23880) | — |
 | **Canonical** | **Batched Speech Decisions Without Decoding: Single-Token Supervision Lets a Frozen LLM Hear Beyond the Transcript** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.02638) | — |
@@ -1496,8 +1638,10 @@
 | **Canonical** | **CASE: Cost-Aware Stopping for Efficient Long-Video Agents** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.05400) | — |
 | **Canonical** | **Catch Me If You Can: Real-Time Feedback Denoising for Responsive VLAs** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.21022) | — |
 | **Canonical** | **Causal Forcing++: Scalable Few-Step Autoregressive Diffusion Distillation for Real-Time Interactive Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.15141) | — |
+| **Canonical** | **CausalWAM: Learning the Causes of Actions in World Action Models** | arXiv 2026 | VLA/WAM/Physical AI; sparsity/pruning; action-head optimization | [Link](https://arxiv.org/abs/2610.42096) | — |
 | **Canonical** | **CentriQ: Calibration-Free Quantization of Diffusion Transformers via Exact Mean Centering** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06260) | — |
 | **Canonical** | **CHASE-VLA: Post-Training Quantization Framework for Vision-Language-Action Models with Chunk-Aware Scale Estimation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02666) | — |
+| **Canonical** | **Chiron: Cache Management Empowered by LLM Intelligence for AI Workloads** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2611.06179) | — |
 | **Canonical** | **Clean: Second-order LLM Training at Linear Memory Cost via Nyström Sketching** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.04204) | — |
 | **Canonical** | **CLFTv2: Efficient Camera-LiDAR Fusion for Semantic Segmentation via Hierarchical Feature Pyramids** | arXiv 2026 | VLA/WAM/Physical AI / multimodal perception / efficient attention / edge inference | [Link](https://arxiv.org/abs/2609.09881) | — |
 | **Canonical** | **CoAdapt: An LLM-based Framework for Adaptive Collaborative Perception in IIoT Robotic Swarms** | arXiv 2026 | physical_ai,edge_cloud,distributed_inference | [Link](https://arxiv.org/abs/2609.16852) | — |
@@ -1508,13 +1652,17 @@
 | **Canonical** | **Compressing History into Memory: Distilling Transformers into Recurrent Transformers** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2606.21562) | — |
 | **Canonical** | **Computational Onboard Data Management for Heterogeneous Autonomous Vehicle Streams** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2511.19453) | — |
 | **Canonical** | **CondenseVLA: Learnable History Condensation for Efficient Multi-Frame VLA** | arXiv 2026 | Physical AI / VLA history compression | [Link](https://arxiv.org/abs/2610.25927) | — |
+| **Canonical** | **Conditional Optimal Transport and Triangular Maps for Imitation Learning** | arXiv 2026 | physical_ai_action_generation_acceleration | [Link](https://arxiv.org/abs/2611.19815) | — |
 | **Canonical** | **Conditional Trajectory Peaks: Single-Pass Multimodal Policies over Action Chunks** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06104) | — |
 | **Canonical** | **Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2610.32102) | — |
 | **Canonical** | **CQDC-Warp: GPU-Accelerated Differentiable Quasi-Dynamic Simulation for Contact-Rich Manipulation** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.21349) | — |
 | **Canonical** | **CRAX: Fast Safe Reinforcement Learning Benchmarking** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2606.20376) | — |
+| **Canonical** | **CRESiST: Self-Enhancing Explorative Policy Learning for Simultaneous Speech Translation** | arXiv 2026 | llm_serving;kv | [Link](https://arxiv.org/abs/2611.06501) | — |
 | **Canonical** | **CtrlCache: Accelerating Interactive Video World Models with Control-Aware Caching** | arXiv 2026 | video/image generation acceleration; diffusion/flow acceleration; Physical AI/WAM | [Link](https://arxiv.org/abs/2610.08777) | — |
+| **Canonical** | **CuPIQP: A Batched and Differentiable QP Solver on GPUs for Robot Learning and Control** | arXiv 2026 | GPU kernel/DSL/compilers; distributed/heterogeneous AI; Physical AI | [Link](https://arxiv.org/abs/2610.41021) | — |
 | **Canonical** | **CusADi2: Latency-Optimized Batch Computation of Robot Kinematics, Jacobians, and Hessians on the GPU** | arXiv 2026 | Physical AI / batched GPU kinematics and derivatives | [Link](https://arxiv.org/abs/2610.25476) | — |
 | **Canonical** | **D$^2$-VLA: Dual-Memory Dual-Frequency Vision-Language-Action Model For Long Dynamic Manipulation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34792) | — |
+| **Canonical** | **D3D: Decoupled Diffusion Drafting for Asynchronous Speculative Decoding** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2611.06425) | — |
 | **Canonical** | **DART-ES: Difficulty-Aware Reweighting and Targeted Replay for Fine-Tuning LLMs with Evolution Strategies** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06993) | — |
 | **Canonical** | **De-Diffusing WAMs: Action-Sufficient Direct Prediction for Robot Control** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.28122) | — |
 | **Canonical** | **Decide Before You Look: Learning Which Retrieved Memories Deserve Pixels** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.07984) | — |
@@ -1527,15 +1675,18 @@
 | **Canonical** | **DeltaWAM: Delta World Action Models for Bimanual Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.28811) | — |
 | **Canonical** | **Dense Coverage, Sparse Refinement: Byte-Constrained Cooperative Perception** | arXiv 2026 | edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2609.29456) | — |
 | **Canonical** | **Dense to MoE Adaptation for Compact Vision Language Action Policies** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.16503) | — |
+| **Canonical** | **Detector-Integrated Multi-Cue Association for Occlusion-Aware UAV Multi-Object Tracking** | arXiv 2026 | edge/cloud;heterogeneous AI;GPU kernels | [Link](https://arxiv.org/abs/2611.00105) | — |
 | **Canonical** | **DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.15570) | — |
 | **Canonical** | **DiffWAM: A Fast and Efficient Navigation World Action Model** | arXiv 2026 | physical,gen,vla | [Link](https://arxiv.org/abs/2609.39763) | — |
 | **Canonical** | **DirtyMoCap: Robust Motion Capture from Unconstrained Markers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19927) | — |
 | **Canonical** | **Discrete Forcing: Infusing Discrete Guidance into Continuous Denoising for Few-Step Action Experts** | arXiv 2026 | physical,vla,flow,diffusion | [Link](https://arxiv.org/abs/2609.39526) | — |
 | **Canonical** | **Distillation for Efficient Multitask Manipulation Policies via Conditional Flow Matching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28107) | — |
+| **Canonical** | **Distilling Instructions into Weights: Closed-Form Edits Fix a Robot Policy's Misreading** | arXiv 2026 | parameter-efficient VLA policy editing | [Link](https://arxiv.org/abs/2611.11894) | — |
 | **Canonical** | **Distributed Model-Based Diffusion For Scalable Multi-Robot Trajectory Optimization** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2607.20992) | — |
 | **Canonical** | **Do I Need the Cloud? Uncertainty-Aware Step-Level Handoff for Small Language Model Agents** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.07816) | — |
 | **Canonical** | **DR-MPC: Fast and Feasible Dynamics-Relaxed Model-Predictive Control for Legged Locomotion** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.20035) | — |
 | **Canonical** | **Drift-Based Policy Optimization: Native One-Step Policy Learning for Online Robot Control** | arXiv 2026 | one-step generative action inference | [Link](https://arxiv.org/abs/2604.03540) | — |
+| **Canonical** | **DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving** | arXiv 2026 | One-step generative trajectory planning | [Link](https://arxiv.org/abs/2611.01283) | — |
 | **Canonical** | **DriftingVLA: Native One-Step Vision-Language-Action Generation via Per-Dimension Temporal Drifting** | arXiv 2026 | VLA/WAM/Physical AI serving / action-head acceleration | [Link](https://arxiv.org/abs/2608.29749) | — |
 | **Canonical** | **DriftOPD: Sequence-Level Reverse-KL Distillation for One-Step VLA Policies** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2610.00317) | — |
 | **Canonical** | **DriftWorld: Fast World Modeling through Drifting** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2607.15065) | — |
@@ -1555,10 +1706,12 @@
 | **Canonical** | **Enhancing Deep Reinforcement Learning for Robotic Motion Planning via Task Decomposition** | arXiv 2026 | efficient-physical-ai-rl-training | [Link](https://arxiv.org/abs/2610.35494) | — |
 | **Canonical** | **EquiGQNet: Fast Grasp Quality Evaluation via Shared Equivariant Point Cloud Encoding** | arXiv 2026 | VLA/WAM/Physical AI serving / grasp planning / shared scene encoding | [Link](https://arxiv.org/abs/2609.07145) | [Repo](https://equigqnet.github.io/) |
 | **Canonical** | **eRLT: Efficient VLA Reinforcement Learning via Action-Relevant Token Routing** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2610.00913) | — |
+| **Canonical** | **Escaping the One-Step Trap: Temporal Shortcuts and Stopped-Option Semigroups for Jumpy World Models** | arXiv 2026 | VLA/WAM/Physical AI serving; action-head/flow/diffusion | [Link](https://arxiv.org/abs/2611.38266) | — |
 | **Canonical** | **ESP: Energy-Score Policy for One-Step Multimodal Action Generation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.07696) | — |
 | **Canonical** | **Event-Frame Fusion for Inter-Frame Segmentation via Event-Guided Motion** | arXiv 2026 | edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2609.22500) | — |
 | **Canonical** | **FASA: Feedback-Aware Sampling Adaptation for Efficient Diffusion-Based VLA Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19475) | — |
 | **Canonical** | **Fast and Stable Triangular Inversion for Delta-Rule Linear Transformers** | arXiv 2026 | kv;attn;edge | [Link](https://arxiv.org/abs/2605.21325) | — |
+| **Canonical** | **Fast-Slow Evolutionary Occupancy Prediction via Controlled Dynamics** | arXiv 2026 | Physical AI / fast-slow occupancy prediction | [Link](https://arxiv.org/abs/2611.02499) | — |
 | **Canonical** | **Fast-VLA: You Only Think Once for Robot Manipulation** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2610.21389) | — |
 | **Canonical** | **Fast-WAM: Do World Action Models Need Test-time Future Imagination?** | arXiv 2026 | VLA/WAM/Physical AI serving / world-action model inference / test-time video elimination | [Link](https://arxiv.org/abs/2603.16666) | [Repo](https://yuantianyuan01.github.io/FastWAM/) |
 | **Canonical** | **FastBEVFusion: Simple Multi-Modal Fusion for 3D Object Detection at 50 FPS** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37153) | — |
@@ -1570,6 +1723,7 @@
 | **Canonical** | **Fewer Steps, Better Actions: Rethinking Flow-Matching Inference for VLA Policies** | arXiv 2026 | VLA/WAM/Physical AI serving / flow-matching inference | [Link](https://arxiv.org/abs/2609.21216) | — |
 | **Canonical** | **Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.01939) | — |
 | **Canonical** | **FIVE-VLA: Fast and EffectIVE Autonomous Driving with Recurrent Action Memory** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.18623) | — |
+| **Canonical** | **flash-comm: Self-Synchronizing Collective Communication for LLM Decoding** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.06634) | — |
 | **Canonical** | **Flash-OPD: Fast On-Policy Distillation** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06105) | — |
 | **Canonical** | **Flash-WAM: Modality-Aware Distillation for World Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.05254) | — |
 | **Canonical** | **FLASH: Efficient Visuomotor Policy via Sparse Sampling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.15492) | — |
@@ -1582,6 +1736,7 @@
 | **Canonical** | **FLINT: Fast Lightweight Inference for Traversability** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.26857) | — |
 | **Canonical** | **FLORA: An Open Model Suite for Scaling Robotics Data Engines** | arXiv 2026 | Physical AI data-engine systems | [Link](https://arxiv.org/abs/2610.31779) | — |
 | **Canonical** | **Flow as Flow: Modeling Robot Velocity Fields as Probability Velocity Fields for Flow-Based Object Manipulation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.23090) | — |
+| **Canonical** | **FOCUS: First-Order Control Using Optimal Transport Supervision for Imitation from Observations** | arXiv 2026 | efficient training; VLA/WAM/Physical AI | [Link](https://arxiv.org/abs/2610.41540) | — |
 | **Canonical** | **FoldQuantVLA: Native Low-Bit Quantization of Vision-Language-Action Models via Consistent Folding** | arXiv 2026 | VLA quantization/Physical AI | [Link](https://arxiv.org/abs/2609.24433) | — |
 | **Canonical** | **Following a Unique Path: A Fast Certifier Applied to Outlier-Robust Pose Registration** | arXiv 2026 | VLA/WAM/Physical AI serving / robotic perception / optimization runtime | [Link](https://arxiv.org/abs/2609.03222) | — |
 | **Canonical** | **FORTE: Forecasting Occupancy for Spatiotemporal Risk-Aware Planning in Dynamic Environments** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.39305) | — |
@@ -1593,8 +1748,10 @@
 | **Canonical** | **Frequency-Enhanced Token Caching for Efficient Streaming VLN Models** | arXiv 2026 | frequency-aware token caching for streaming VLN | [Link](https://arxiv.org/abs/2604.24391) | — |
 | **Canonical** | **FRESHLATENT: Channel-Aware Latent Adaptation for Resource-Constrained Embodied VLM Perception** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30629) | — |
 | **Canonical** | **From Mono to Stereo: Accelerating Binocular Gaussian Splatting via Reprojection and Selective Patching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30741) | — |
+| **Canonical** | **From Prediction to Action: Learning Physical Context for Deformable Linear Object Manipulation** | arXiv 2026 | Physical-AI action inference | [Link](https://arxiv.org/abs/2611.14274) | — |
 | **Canonical** | **From Prediction to Decision: World-Model-Guided Action Selection for Continuous Pile Excavation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.15382) | — |
 | **Canonical** | **FrugalEvo: Towards Cost-Aware LLM-Guided Program Evolution** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.03675) | — |
+| **Canonical** | **Future Representation Distillation for Imagination-Free World Action Models** | arXiv 2026 | physical_ai_vla_wam | [Link](https://arxiv.org/abs/2611.04527) | — |
 | **Canonical** | **Gaussian Distillation of Flow Policies** | arXiv 2026 | physical_ai_action_flow_acceleration | [Link](https://arxiv.org/abs/2610.40271) | — |
 | **Canonical** | **GaussianCaR: Gaussian Splatting for Efficient Camera-Radar Fusion** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2602.08784) | — |
 | **Canonical** | **GaussianDream++: Efficient 3D Gaussian World Modeling for Robotic Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving / efficient 3D world modeling | [Link](https://arxiv.org/abs/2608.25659) | — |
@@ -1605,17 +1762,22 @@
 | **Canonical** | **GloVLA: Let Geometry Move and Local VLA Interact for Robust Object-Centric Manipulation in Unstructured Environments** | arXiv 2026 | VLA/WAM/Physical AI serving / hybrid control / inference reduction | [Link](https://arxiv.org/abs/2609.06256) | [Repo](https://glovla-project.github.io/) |
 | **Canonical** | **Goal-Oriented Communications for Physical AI: Design and Testbed** | arXiv 2026 | physical_ai_cloud_edge | [Link](https://arxiv.org/abs/2609.15895) | — |
 | **Canonical** | **GPU-resident Execution for Timing-predictable Sensor Processing Systems** | arXiv 2026 | vla_physical_ai_serving | [Link](https://arxiv.org/abs/2610.13809) | — |
+| **Canonical** | **GRCA: Fast Geometrically Modeled Emitter-Centric Ray-Casting Acceleration in Highly Dynamic LiDAR Simulation** | arXiv 2026 | Physical-AI LiDAR simulation acceleration | [Link](https://arxiv.org/abs/2605.10457) | — |
 | **Canonical** | **GroundAnything: Reconciling Parallel Decoding with Precise Visual Grounding at Flash Speed** | arXiv 2026 | multimodal,speculative_decoding,physical | [Link](https://arxiv.org/abs/2609.39600) | — |
 | **Canonical** | **GUI-JEPA: Candidate-Conditioned JEPA Latents as a Fast Action Policy for Mobile GUI Agents** | arXiv 2026 | efficient_agent_inference | [Link](https://arxiv.org/abs/2610.36877) | — |
+| **Canonical** | **GVT3D: Gesture-Vision-Text Token Enrichment for 3D Embodied Reference Understanding** | arXiv 2026 | Physical-AI multimodal perception / point-cloud foveation and compute reduction | [Link](https://arxiv.org/abs/2611.04422) | — |
 | **Canonical** | **H3DNAS: Hardware-Aware ONNX-Native 3D Point Cloud Model Compression** | arXiv 2026 | edge/cloud/heterogeneous AI systems / sparsity-pruning / deployment compiler | [Link](https://arxiv.org/abs/2609.02684) | [Repo](https://github.com/ClarityLab-Org/h3dnas) |
 | **Canonical** | **HALO-WA: Hybrid-Attention Latent-Guided Online Reinforcement Learning for World-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2607.04265) | — |
 | **Canonical** | **HapticWAM: Distilling Imagined Touch into a World-Action Model without Inference-Time Tactile Sensing** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.23888) | — |
 | **Canonical** | **Hardware-Accelerated Instance Segmentation for Resource-Constrained Space Robotics with Criticality Analysis** | arXiv 2026 | VLA/WAM/Physical AI serving / edge accelerator / quantization / reliable robotics inference | [Link](https://arxiv.org/abs/2609.02219) | — |
+| **Canonical** | **HELIX: HEterogeneous LLM Inference with FleXible and Fine-Grained Partitioning** | arXiv 2026 | llm_serving;edge | [Link](https://arxiv.org/abs/2611.06513) | — |
+| **Canonical** | **HeLM: Hierarchical Explicit Language Memory for Non-Markovian Manipulation** | arXiv 2026 | vla_memory_efficiency | [Link](https://arxiv.org/abs/2611.02660) | — |
 | **Canonical** | **HERON: Real-Time Obstacle-Aware Reachability Maps for Mobile Manipulators** | arXiv 2026 | Embedded neural reachability / robot runtime | [Link](https://arxiv.org/abs/2610.38233) | — |
 | **Canonical** | **HexVIO: Towards All-Day Stereo-Inertial Tracking Through Commodity DSPs** | arXiv 2026 | VLA/WAM/Physical AI / edge-cloud heterogeneous AI systems | [Link](https://arxiv.org/abs/2610.03283) | — |
 | **Canonical** | **HiRAD: A Flexible Large-Scale AGV Routing System** | arXiv 2026 | VLA/WAM/Physical AI / real-time multi-agent routing / hierarchical RL / edge control | [Link](https://arxiv.org/abs/2609.09752) | — |
 | **Canonical** | **History-Conditioned Spatio-Temporal Visual Token Pruning for Efficient Vision-Language Navigation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.06480) | — |
 | **Canonical** | **HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2610.05739) | — |
+| **Canonical** | **HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours** | arXiv 2026 | MoE systems/accelerators | [Link](https://arxiv.org/abs/2611.39976) | — |
 | **Canonical** | **Honeycomb-Surfels: Compact Hexagonal Primitives for Efficient Scene Rendering and Reconstruction** | arXiv 2026 | 3dgs_rendering_acceleration | [Link](https://arxiv.org/abs/2610.37668) | — |
 | **Canonical** | **HOPHY: A Hierarchical Hypergraph Representation for Off-Road Path and Mission Planning** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.20694) | — |
 | **Canonical** | **How Much Planning Is Enough? Reducing Search and Computation in World-Model Planning** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.08350) | — |
@@ -1626,6 +1788,7 @@
 | **Canonical** | **If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2610.32941) | — |
 | **Canonical** | **Imagine the Future, Internalize the Gist: Efficient VLA Reasoning via Internalized Spatiotemporal Imagination** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02626) | — |
 | **Canonical** | **IMLE-VLA: Fast Single-Step Action Generation for Vision-Language-Action Policies** | arXiv 2026 | VLA/WAM/Physical AI serving / action head / single-step generation | [Link](https://arxiv.org/abs/2609.10915) | — |
+| **Canonical** | **Implicit Drifting Policy: One-Step Action Generation via Conditional Expert Geometry** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2606.01098) | — |
 | **Canonical** | **InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds** | arXiv 2026 | VLA/WAM/Physical AI / GPU systems / robotics training | [Link](https://arxiv.org/abs/2609.09821) | [Repo](https://scripter36.github.io/InstantMimic/) |
 | **Canonical** | **IronViT: Toward Efficient Generalist Visual Representation Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.29252) | — |
 | **Canonical** | **JaxAHT: A JAX-Based Library for Ad Hoc Teamwork** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.13716) | — |
@@ -1638,10 +1801,12 @@
 | **Canonical** | **Know When to Escalate: Critic-Guided Adaptive Execution for Cloud-Local Embodied Agents** | arXiv 2026 | physical_ai_cloud_edge_serving | [Link](https://arxiv.org/abs/2610.30587) | — |
 | **Canonical** | **Knowing When to Stop: Adaptive Action Chunking via Internal Cross-Attention Dynamics in VLAs** | arXiv 2026 | VLA/WAM/Physical AI serving / adaptive action execution | [Link](https://arxiv.org/abs/2609.00908) | — |
 | **Canonical** | **KV-PRM: Efficient Process Reward Modeling via KV-Cache Transfer for Multi-Agent Test-Time Scaling** | arXiv 2026 | llm_serving;kv | [Link](https://arxiv.org/abs/2607.09153) | — |
+| **Canonical** | **LaGarNet: Latent World Models for Quasi-Static Pick-and-Place Garment Flattening** | arXiv 2026 | Physical-AI world models and efficient action planning | [Link](https://arxiv.org/abs/2611.37632) | — |
 | **Canonical** | **LangStreet: Persistent Language Fields for Anchor-Decoded Street Gaussians** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.11616) | — |
 | **Canonical** | **Latent-Centroid Steering: Single-Pass Classifier-Free Guidance for Command-Aligned Autonomous Driving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2608.00237) | — |
 | **Canonical** | **LatentQuant: Preserving the Policy-Facing Latent Contract under NVFP4 VAE Quantization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.03959) | — |
 | **Canonical** | **Later Is Better: Token Reduction for ViTs Under Distribution Shift** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.07758) | — |
+| **Canonical** | **Leap-VLA: High-Rate Robot Control from a Low-Rate VLM Backbone** | arXiv 2026 | Physical AI;VLA;cache reuse;flow action head | [Link](https://arxiv.org/abs/2611.01011) | — |
 | **Canonical** | **Learned Image Compression for Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.16253) | — |
 | **Canonical** | **Learning 4D Geometric Priors for Inference-Efficient World Action Models** | arXiv 2026 | VLA/WAM/Physical AI / inference-efficient world-action model / geometry distillation | [Link](https://arxiv.org/abs/2607.05468) | — |
 | **Canonical** | **Learning from Fleet Experience: A Collective Learning Paradigm for Robots** | arXiv 2026 | Physical AI / fleet learning infrastructure | [Link](https://arxiv.org/abs/2610.25736) | — |
@@ -1660,6 +1825,7 @@
 | **Canonical** | **Long-WAM: Scaling the Context of World-Action Models** | arXiv 2026 | physical_ai,wam_serving,streaming,edge | [Link](https://arxiv.org/abs/2610.10528) | — |
 | **Canonical** | **Looking Back to Move Forward: Temporal Verification for Generative Robot Policies** | arXiv 2026 | vla,flow_matching,action_verification | [Link](https://arxiv.org/abs/2609.39038) | — |
 | **Canonical** | **Loop-Free Inverse Reinforcement Learning via Sequential Value Recovery with Q-Score Matching** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2609.38955) | — |
+| **Canonical** | **LoopQ: Fair, Closed-Loop Evaluation of Quantized Vision-Language-Action Models** | arXiv 2026 | vla_quantization_benchmark | [Link](https://arxiv.org/abs/2611.05093) | — |
 | **Canonical** | **Macro-Operator Generation and Predicate Selection for TAMP Operator Learning** | arXiv 2026 | efficient reasoning/agent systems;Physical AI | [Link](https://arxiv.org/abs/2608.23629) | — |
 | **Canonical** | **MapLightning: Online Vectorized HD Map Construction with 1D Map Tokens** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.01905) | — |
 | **Canonical** | **MARS: Systematic Multi-Level Acceleration for World Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17141) | — |
@@ -1677,6 +1843,7 @@
 | **Canonical** | **MINERVA: How Small Can a Manipulation Policy Be and Still Solve LIBERO?** | arXiv 2026 | VLA/WAM/Physical AI / compact policy / deployment efficiency | [Link](https://arxiv.org/abs/2609.03715) | — |
 | **Canonical** | **MiniWAM: Learning Compact Future Targets for Efficient World-Action Modeling** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2610.12194) | — |
 | **Canonical** | **MINT: A Unified Model for World-Space Camera and Hand Motion Estimation from Scalable Egocentric Pipeline Supervision** | arXiv 2026 | VLA/WAM/Physical AI serving / egocentric perception / unified inference | [Link](https://arxiv.org/abs/2609.04958) | — |
+| **Canonical** | **MirrorComm: A Communication-Efficient Cooperative Perception Framework via Mirrored World Models** | arXiv 2026 | Physical AI / cooperative-perception communication | [Link](https://arxiv.org/abs/2611.02405) | — |
 | **Canonical** | **mjorbit: A Simulation Framework for Space Robotics** | arXiv 2026 | VLA/WAM/Physical AI serving / robotics runtime / GPU simulation | [Link](https://arxiv.org/abs/2609.08010) | [Repo](https://johnzhang3.github.io/mjorbit/) |
 | **Canonical** | **Modality-Autoregressive World-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.17524) | — |
 | **Canonical** | **Modality-Decoupled Federated Learning for Privacy-Preserving Embodied Intelligence in 6G** | arXiv 2026 | VLA/WAM/Physical AI / distributed training / edge-cloud / communication compression | [Link](https://arxiv.org/abs/2609.09591) | — |
@@ -1688,6 +1855,7 @@
 | **Canonical** | **MT-WAM: Reorienting the One-Pass Predictive Representation Toward Action Generation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.21474) | — |
 | **Canonical** | **NAC: Neural Action Codec for Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.21372) | — |
 | **Canonical** | **NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.04722) | — |
+| **Canonical** | **NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation** | arXiv 2026 | kv;quant;gen | [Link](https://arxiv.org/abs/2611.06377) | — |
 | **Canonical** | **Native Action-Prior Learning from Videos for World Action Models** | arXiv 2026 | VLA/WAM/Physical AI / world action models | [Link](https://arxiv.org/abs/2610.03391) | — |
 | **Canonical** | **NativeMEM: Native Memory Compression for Long-Horizon Robotic Manipulation** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2607.06678) | — |
 | **Canonical** | **NavGPT-3: Harnessing Context in a Hierarchical Navigation Runtime** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.10787) | — |
@@ -1700,10 +1868,13 @@
 | **Canonical** | **Object-Centric Conditioning for Visuomotor Flow Matching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.24155) | — |
 | **Canonical** | **OCH3R: Object-Centric Holistic 3D Reconstruction** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2605.13018) | — |
 | **Canonical** | **OCTN: Neural OCT Representations for Robot-Guided Precision Intervention** | arXiv 2026 | VLA/WAM/Physical AI serving / edge/GPU runtime / robot-guided intervention | [Link](https://arxiv.org/abs/2609.06810) | [Repo](https://raprakashvi.github.io/octn) |
+| **Canonical** | **ODE Policy: Robot Learning via Action Dynamics, Not Actions** | arXiv 2026 | Physical AI;action-head;flow/diffusion | [Link](https://arxiv.org/abs/2611.01729) | — |
 | **Canonical** | **One Token Per Frame: Reconsidering Visual Bandwidth in World Models for VLA Policy** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.07931) | — |
+| **Canonical** | **One-Step World Models for Multi-Modal Goal Navigation** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2601.12277) | — |
 | **Canonical** | **OneFixer: High-Quality and Consistent One-Step Autoregressive 3DGS Refinement for Driving Scenes** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.32175) | — |
 | **Canonical** | **OntoPlan: An Ontology-Grounded Scene Representation and Agentic Framework for Scalable Robot Task Planning** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.07649) | — |
 | **Canonical** | **OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation** | arXiv 2026 | Onboard VLA / aerial Physical AI | [Link](https://arxiv.org/abs/2610.39287) | — |
+| **Canonical** | **OpenSPM: Transferable Spatial Pose Memory and Flow-Matching Control for Robotic Manipulation** | arXiv 2026 | Physical-AI flow-matching action-head serving | [Link](https://arxiv.org/abs/2606.29936) | — |
 | **Canonical** | **Optimizing Winograd Convolution on ARMv8 processors** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2411.16152) | — |
 | **Canonical** | **OrigaMIG: MIG-Aware VM Placement with a Neighborhood-Restricted BILP and Live Migration** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06646) | — |
 | **Canonical** | **Ostrich: Taking Large Strides Through Stiff Contact in Differentiable Dynamics** | arXiv 2026 | VLA/WAM/Physical AI serving / GPU simulation / differentiable dynamics | [Link](https://arxiv.org/abs/2609.08800) | — |
@@ -1711,20 +1882,25 @@
 | **Canonical** | **OxyGen: Unified KV Cache Management for VLA Inference under Multi-Task Parallelism** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.14371) | — |
 | **Canonical** | **PACE: Perceived-Latency-Aware Cascading Service Routing and Filler Control for QoE-Efficient Retrieval-Augmented Dialogue Serving** | arXiv 2026 | LLM serving / RAG serving / Physical AI cloud-edge runtime / dialogue systems | [Link](https://arxiv.org/abs/2609.10372) | — |
 | **Canonical** | **PACT-VLA: Speculative Action-Chunk Verification with Pre-Commit Observations** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.28019) | — |
+| **Canonical** | **PanDWM: Panoramic 4D Driving World Models** | arXiv 2026 | fast_4d_driving_world_model_generation | [Link](https://arxiv.org/abs/2611.19857) | — |
 | **Canonical** | **Parallel Predictive World Models for Accurate and Efficient Long-Horizon Planning** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.08627) | — |
 | **Canonical** | **PathTime-VLA: Path-Time Decoupling for Factorized Post-Training of Vision-Language-Action Policies** | arXiv 2026 | multimodal,gen,physical | [Link](https://arxiv.org/abs/2610.11771) | — |
 | **Canonical** | **PERSIST: Who-What-When Memory Across Sessions for Full-Duplex Spoken Dialogue** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.07725) | — |
+| **Canonical** | **Phantom: Temporal Caching for Diffusion Models** | arXiv 2026 | quant;sparse;gen | [Link](https://arxiv.org/abs/2611.06019) | — |
 | **Canonical** | **PhysMamba: Selective State Space Models as Learned Articulated Body Simulators** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.04014) | — |
 | **Canonical** | **PhysVGGT: Feed-Forward Dense Physical Property Estimation from A Single Image** | arXiv 2026 | physical_ai_fast_perception | [Link](https://arxiv.org/abs/2609.18920) | — |
 | **Canonical** | **PIVOT: Perception-aware Independent Viewpoint Online Optimization** | arXiv 2026 | Efficient ML systems / Physical AI | [Link](https://arxiv.org/abs/2609.19510) | — |
 | **Canonical** | **PLANING: A Loosely Coupled Triangle-Gaussian Framework for Streaming 3D Reconstruction** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2601.22046) | — |
+| **Canonical** | **Planning as Likelihood Evaluation: A Score-Based Theory of Joint-Embedding World Models** | arXiv 2026 | VLA/WAM/Physical AI serving; efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2611.39990) | — |
 | **Canonical** | **Planning in 8 Tokens: A Compact Discrete Tokenizer for Latent World Model** | arXiv 2026 | physical_ai_world_model_planning | [Link](https://arxiv.org/abs/2603.05438) | — |
+| **Canonical** | **Practice Makes Fluent: Learning to Use Earlier Predictions in Looped Models** | arXiv 2026 | early-exit looped models and action-head efficiency | [Link](https://arxiv.org/abs/2611.33722) | — |
 | **Canonical** | **Predict Before You Deploy: Offline Prediction of Quantization-Induced Task Degradation for World Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19441) | — |
 | **Canonical** | **Premover: Fast Vision-Language-Action Control via Early Execution During Instruction Delivery** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.12160) | — |
 | **Canonical** | **PrismPlan: A Shared GPU Substrate for Motion Planning Across Paradigms** | arXiv 2026 | Physical AI GPU planning infrastructure | [Link](https://arxiv.org/abs/2610.23884) | — |
 | **Canonical** | **Probabilistic Scene Graphs: Hierarchical Representation and Real-time System** | arXiv 2026 | Efficient ML systems / Physical AI | [Link](https://arxiv.org/abs/2609.23144) | — |
 | **Canonical** | **ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.17850) | — |
 | **Canonical** | **Progress Probes $P^2$: Lightweight Runtime Monitoring for Vision-Language-Action Models** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2610.31613) | — |
+| **Canonical** | **PTQ4SAM3: Semantics-Preserving Post-Training Quantization for Segment Anything Model 3** | arXiv 2026 | quant | [Link](https://arxiv.org/abs/2611.06143) | — |
 | **Canonical** | **PV-WM: A Heterogeneous Micro-Macro World Model for Articulated Pedestrian-Vehicle Co-Rollout** | arXiv 2026 | VLA/WAM/Physical AI serving / world model / efficient rollout | [Link](https://arxiv.org/abs/2609.07328) | — |
 | **Canonical** | **Q-VGM: Q-Guided Value-Gradient Matching for Offline-to-Online RL of Flow-Matching VLA Policies** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2606.08015) | — |
 | **Canonical** | **Q-WAM: 4-Bit Quantization of World Action Models with Action-Subspace Protection** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33269) | — |
@@ -1745,6 +1921,7 @@
 | **Canonical** | **Reduced Cartesian Kinetostatics for Tendon-Driven Continuum Robots: Residual-Stabilized Full-Shape Propagation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.31771) | — |
 | **Canonical** | **Reducing Temporal Redundancy for Efficient Vision-Language-Action Inference** | arXiv 2026 | Physical AI; VLA inference; temporal redundancy; visual token reuse; diffusion action acceleration | [Link](https://arxiv.org/abs/2607.12287) | — |
 | **Canonical** | **Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by AI** | arXiv 2026 | edge/cloud/heterogeneous AI systems / Physical AI accelerator | [Link](https://arxiv.org/abs/2608.26418) | — |
+| **Canonical** | **Reflex: Fast Robot Policy Serving by Reusing and Correcting Past Actions** | arXiv 2026 | Physical AI;robot policy serving;action cache | [Link](https://arxiv.org/abs/2611.00524) | — |
 | **Canonical** | **Reinforcement Learning for Real-Time Vision-Language-Action Policies** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.18207) | — |
 | **Canonical** | **RelateAnything: Real-Time Open-Vocabulary Relation Prediction From Any Inputs** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.12552) | — |
 | **Canonical** | **Remember What You Did: Action-History Memory with Dual-Expert Denoising for Long-Horizon Vision-Language-Action Policies** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37307) | — |
@@ -1757,29 +1934,40 @@
 | **Canonical** | **Rethinking Video Autoencoders for Interactive World Models** | arXiv 2026 | physical,gen,multimodal | [Link](https://arxiv.org/abs/2610.30129) | — |
 | **Canonical** | **Retriever: Composing the Perception-Reasoning-Action Loop for Long-Horizon Manipulation** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2607.17213) | — |
 | **Canonical** | **RFPO: Rectified Flow Policy Optimization for Embodied Control** | arXiv 2026 | physical_ai,flow_action_head,vla_inference | [Link](https://arxiv.org/abs/2610.10453) | — |
+| **Canonical** | **RI-Prune: Relation and Information Aware Visual Token Pruning for Multi-Image Vision-Language Models** | arXiv 2026 | sparse;multimodal | [Link](https://arxiv.org/abs/2611.06047) | — |
+| **Canonical** | **Ripple: Deadline-Aware CPU-GPU Sharing for Embodied Inference** | arXiv 2026 | Physical AI;edge systems;runtime scheduling | [Link](https://arxiv.org/abs/2611.01067) | — |
 | **Canonical** | **rMuscle: Robotic Muscle Memory for Efficient Vision-Language-Action Model Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19104) | — |
 | **Canonical** | **RoboGPU: Accelerating GPU Collision Detection for Robotics** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2603.01517) | [Repo](https://ubc-aamodt-group.github.io/robogpu/) |
 | **Canonical** | **Rolling-WAM: World Action Models with Rolling Imagination** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30247) | — |
+| **Canonical** | **Rose: Efficient Embodied RL through Graph Optimization and GPU Compute Resource Control** | arXiv 2026 | embodied_rl_gpu_runtime | [Link](https://arxiv.org/abs/2611.02705) | — |
+| **Canonical** | **RTPolicy: Real-Time (32.9 Hz) Multi-View Visuomotor Policy for Robotic Manipulation on Edge Devices** | arXiv 2026 | VLA/WAM serving; action-head/flow/diffusion; edge AI | [Link](https://arxiv.org/abs/2610.41625) | — |
 | **Canonical** | **RynnValue: Scaling Robotic Value Foundation Models with Temporal Distance** | arXiv 2026 | physical_ai,robot_learning,inference_guidance | [Link](https://arxiv.org/abs/2608.09853) | — |
 | **Canonical** | **Safe Streaming Flow Planning by Aligning Sampling Dynamics with Execution Dynamics** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.03132) | — |
 | **Canonical** | **SafeFlow: Real-Time Text-Driven Humanoid Whole-Body Control via Physics-Guided Rectified Flow and Selective Safety Gating** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.23983) | — |
+| **Canonical** | **SafeStart: Mitigating the Overlooked Safety Cost of Active Expert Reduction in MoE LLM Serving** | arXiv 2026 | llm_serving;moe | [Link](https://arxiv.org/abs/2611.06147) | — |
 | **Canonical** | **SAFTER: Safety-Aware Filtering Through Explicit Recoverability for Robust Reinforcement Learning under Distribution Shift** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.29149) | — |
+| **Canonical** | **Same Path, Less Time: Training-Free Fast Execution of Vision-Language-Action Models under Inference Latency** | arXiv 2026 | Physical AI;VLA serving;action execution | [Link](https://arxiv.org/abs/2611.01390) | — |
 | **Canonical** | **SAVTrack: Selective Vote Aggregation for Reliability-Aware Point Cloud Tracking** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.16662) | — |
 | **Canonical** | **ScaffoldM3C: A Multimodal Sequential Monte Carlo Framework for Generative Stable Construction Planning** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.00487) | — |
 | **Canonical** | **Scalable Edge-assisted Fusion and Path Prediction for Connected Autonomous Vehicles** | arXiv 2026 | VLA/WAM/Physical AI serving / edge-cloud heterogeneous AI / connected autonomous vehicles | [Link](https://arxiv.org/abs/2609.04364) | — |
 | **Canonical** | **Scaling Nonlinear Optimization: Many Problems One GPU** | arXiv 2026 | gpu_kernel_compiler | [Link](https://arxiv.org/abs/2606.26341) | — |
 | **Canonical** | **Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation** | arXiv 2026 | physical_ai_training_system | [Link](https://arxiv.org/abs/2609.21767) | — |
 | **Canonical** | **ScanSTL: Parallel Robustness Evaluation for Signal Temporal Logic** | arXiv 2026 | GPU kernel/DSL/compilers | [Link](https://arxiv.org/abs/2610.07346) | — |
+| **Canonical** | **Scene-Adaptive Readout and Decoding in Diffusion Driving VLAs** | arXiv 2026 | Physical AI / diffusion-VLA decoding | [Link](https://arxiv.org/abs/2611.02076) | — |
 | **Canonical** | **Scene-Adaptive VLA: Efficient Autonomous Driving via Dynamic Layer Routing** | arXiv 2026 | Physical AI / dynamic layer routing | [Link](https://arxiv.org/abs/2610.24590) | — |
 | **Canonical** | **SceneMosaic: Efficient and Diverse Simulation-Ready Scene Generation via Hybrid Agentic Layout Evolution** | arXiv 2026 | VLA/WAM/Physical AI serving / simulation infrastructure / agentic generation | [Link](https://arxiv.org/abs/2609.05594) | [Repo](https://github.com/rxjfighting/SceneMosaic) |
+| **Canonical** | **SCOPE: Skeleton Graph-Based Computation-Efficient Framework for Autonomous UAV Exploration** | arXiv 2026 | Physical-AI UAV exploration and efficient planning | [Link](https://arxiv.org/abs/2602.22707) | — |
 | **Canonical** | **SearchJev: A Fast and Calibrated System-1 Model for Search Agents** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.05107) | — |
 | **Canonical** | **Seeing Fast and Slow: Bimodal 3D Scene Graphs for Open-set Tasks** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2605.31067) | — |
 | **Canonical** | **Selecting Long-Horizon Trajectories for Reliable and Efficient Terminal-Agent Training** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.05831) | — |
 | **Canonical** | **Selective Critique for Cost-Aware LLM Agents in Long-Horizon Decision Making** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.07335) | — |
 | **Canonical** | **Self-Distilling Future Video Representations for World Action Models** | arXiv 2026 | physical_ai_wam_action_head | [Link](https://arxiv.org/abs/2610.30320) | — |
+| **Canonical** | **Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control** | arXiv 2026 | Physical AI;VLA serving;KV cache;admission control | [Link](https://arxiv.org/abs/2611.01404) | — |
+| **Canonical** | **Shallow Encoding Emits Deep Memories** | arXiv 2026 | llm_serving;kv;agent | [Link](https://arxiv.org/abs/2611.06084) | — |
 | **Canonical** | **SharedKV-BT: Node-Local Typed Decisions for Behavior-Tree Agents** | arXiv 2026 | efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2610.07327) | — |
 | **Canonical** | **SHIFT: Surface-aware High-speed Integration For TSDFs** | arXiv 2026 | VLA/WAM/Physical AI serving / robotic mapping / memory-efficient runtime | [Link](https://arxiv.org/abs/2609.06547) | — |
 | **Canonical** | **Simple Agentic Memory for Generalist Robot Policies** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36595) | — |
+| **Canonical** | **SketchMate: Agentic Geometric Reasoning for Zero-Shot Precision Insertion** | arXiv 2026 | VLA/WAM/Physical AI serving; efficient agent systems | [Link](https://arxiv.org/abs/2610.41844) | — |
 | **Canonical** | **SkipVLA: Skipping VLA Steps with Classical Planning for Fast Robot Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.20648) | — |
 | **Canonical** | **SlackDrive: Reclaiming Runtime Slack for Adaptive Driving Inference** | arXiv 2026 | WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.28064) | — |
 | **Canonical** | **SLIP-VLA: Single-Step Latent Imagination for Policy Learning in Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33575) | — |
@@ -1793,19 +1981,24 @@
 | **Canonical** | **Sparse Planning in Visual World Models via Cost Gradients** | arXiv 2026 | sparse,gen,physical,edge | [Link](https://arxiv.org/abs/2610.10274) | — |
 | **Canonical** | **Sparse Video Generation Propels Real-World Beyond-the-View Vision-Language Navigation** | arXiv 2026 | Sparse future-video generation for navigation | [Link](https://arxiv.org/abs/2602.05827) | — |
 | **Canonical** | **Sparse-WAM: Accelerating World Action Models via Action-Guided Sparse Imagination** | arXiv 2026 | physical,gen,sparse | [Link](https://arxiv.org/abs/2609.38984) | — |
+| **Canonical** | **SparseWAM: Driving World-Action Models are Worth 16 Register Tokens** | arXiv 2026 | Physical AI / sparse world-action models | [Link](https://arxiv.org/abs/2611.00044) | — |
 | **Canonical** | **SpectralCache: Accelerating Diffusion-Based World Models via Spectral Feature Caching** | arXiv 2026 | VLA/WAM/Physical AI / world-model acceleration / caching | [Link](https://arxiv.org/abs/2610.02660) | — |
+| **Canonical** | **SpikePose: Lightweight Video Human Pose Estimation** | arXiv 2026 | video_image_generation | [Link](https://arxiv.org/abs/2611.06594) | — |
 | **Canonical** | **SpikingVLA: Asynchronous Spiking Vision-Language-Action Models** | arXiv 2026 | llm_serving,multimodal,physical,edge | [Link](https://arxiv.org/abs/2610.09710) | — |
 | **Canonical** | **SplineWAM: Adaptive Action Horizons for World Action Models via B-Spline Representations** | arXiv 2026 | physical,wam,llm_serving | [Link](https://arxiv.org/abs/2609.39873) | — |
 | **Canonical** | **StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.07756) | — |
 | **Canonical** | **Stateless Language Agents: Scaling Long-Horizon Automated Research** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.07625) | — |
 | **Canonical** | **StateMem: Single-State Residual Memory with Adaptive Inference for Vision-Language-Action Policies** | arXiv 2026 | VLA/Physical AI serving; cache reuse | [Link](https://arxiv.org/abs/2609.22684) | — |
+| **Canonical** | **STEER: Route-Aware Adaptive Reasoning for Autonomous Driving** | arXiv 2026 | Physical AI;efficient reasoning;VLA | [Link](https://arxiv.org/abs/2611.00718) | — |
 | **Canonical** | **SteerQuant: Steering Quantization Error with Action-Guided Scaling in World-Action Models** | arXiv 2026 | physical,quant,gen | [Link](https://arxiv.org/abs/2609.39056) | — |
 | **Canonical** | **Streaming-WAM: Action-Conditioned World-Action Model for Asynchronous Robot Manipulation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.28927) | — |
 | **Canonical** | **StreamTTT: Reconciling Real-Time Perception and Long-Term Memory in Streaming VLMs** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2608.13416) | [Repo](https://github.com/zeyun-zhong/StreamTTT) |
 | **Canonical** | **SV-WAM: An Efficient Surround-View World-Action Model for End-to-End Autonomous Driving** | arXiv 2026 | VLA/WAM/Physical AI / world-action model / efficient deployment | [Link](https://arxiv.org/abs/2609.03602) | — |
+| **Canonical** | **SVD-Prune: Spectral Vision Token Pruning under Extreme Compression** | arXiv 2026 | VLM/VLA token compression | [Link](https://arxiv.org/abs/2611.02284) | — |
 | **Canonical** | **TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2608.25798) | — |
 | **Canonical** | **TARC: Time-Adaptive Robotic Control** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2510.23176) | — |
 | **Canonical** | **Task-Oriented Communications for Edge-Assisted Multi-View Localization** | arXiv 2026 | edge_cloud | [Link](https://arxiv.org/abs/2609.35173) | — |
+| **Canonical** | **TauLang: A Language and Compiler for Space-Time Programming on Statically Scheduled Accelerators** | arXiv 2026 | llm_serving;kernel | [Link](https://arxiv.org/abs/2611.06079) | — |
 | **Canonical** | **Teaching Diffusion to Speculate Left-to-Right** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2606.11552) | — |
 | **Canonical** | **Text-Vision Synergistic Token Caching: A Training-Free Framework for Efficient Vision-Language-Action Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34319) | — |
 | **Canonical** | **TFTrack: A Template-Free Framework for Efficient 3D Point Cloud Tracking** | arXiv 2026 | VLA/WAM/Physical AI serving / efficient perception / 3D tracking | [Link](https://arxiv.org/abs/2609.07738) | — |
@@ -1820,8 +2013,10 @@
 | **Canonical** | **TIDAL: Temporally Interleaved Diffusion and Action Loop for High-Frequency VLA Control** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2601.14945) | — |
 | **Canonical** | **Tight Learned Event-Inertial Odometry (TLEIO): a Transformer-Based Architecture for End-to-End Motion from Event Streams** | arXiv 2026 | efficient-physical-ai-odometry | [Link](https://arxiv.org/abs/2610.33356) | — |
 | **Canonical** | **TileLens: Efficiently Using Large-Granularity Memory Systems with Transparent Two-Dimensional Memory Layout** | arXiv 2026 | llm_serving;kernel | [Link](https://arxiv.org/abs/2607.04031) | — |
+| **Canonical** | **TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents** | arXiv 2026 | VLA/WAM/Physical AI; efficient reasoning/agent systems | [Link](https://arxiv.org/abs/2610.41216) | — |
 | **Canonical** | **TinySDP: Real Time Semidefinite Optimization for Certifiable and Agile Edge Robotics** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2605.13748) | — |
 | **Canonical** | **TIO-Former: Ultra-Lightweight 6-Directional ToF-Inertial Odometry for Nano-UAVs via a Streaming Causal Transformer** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.17198) | — |
+| **Canonical** | **Tools Need Not Speak in Text: Latent Context Compression for Agents** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2611.06500) | — |
 | **Canonical** | **Toward Real-Time VLAs: Stage-Aware Two-Step Flow Denoising and System-Level Evaluation** | arXiv 2026 | physical,vla,diffusion | [Link](https://arxiv.org/abs/2609.39822) | — |
 | **Canonical** | **Towards Efficient Robotic Manipulation Models with Self-Recursive Pruning** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.08555) | — |
 | **Canonical** | **TP-JSCC: Efficient Token Pruning and Joint Source-Channel Coding for LVLMs-based 3D-VQA in Cloud-Edge Collaboration** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35489) | — |
@@ -1832,7 +2027,9 @@
 | **Canonical** | **TRIAGE: Efficient Vision-Language-Action Inference Needs Both Reuse and Pruning** | arXiv 2026 | llm_serving,sparse,multimodal,physical | [Link](https://arxiv.org/abs/2610.34519) | — |
 | **Canonical** | **Triggering Generalist Reasoning via Predictive Uncertainty for Dual-System VLA** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05025) | — |
 | **Canonical** | **TS-DP: Reinforcement Speculative Decoding For Temporal Adaptive Diffusion Policy Acceleration** | arXiv 2026 | llm_serving,spec,gen,physical | [Link](https://arxiv.org/abs/2512.15773) | — |
+| **Canonical** | **UFMF: Radar-Guided Kinematic Priors for Real-Time 4D Occupancy Forecasting** | arXiv 2026 | multimodal serving; efficient perception; Physical AI | [Link](https://arxiv.org/abs/2610.40947) | — |
 | **Canonical** | **UltraLight Luma: A Novel Edge-Deployable Perception Network for Crop-Row Segmentation in Agricultural Robotics** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.11764) | — |
+| **Canonical** | **UniCompress: From Multi-LoRA Experts to One Compact Model for Edge Intelligence** | arXiv 2026 | quant;multimodal;physical;edge | [Link](https://arxiv.org/abs/2611.06075) | — |
 | **Canonical** | **Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising** | arXiv 2026 | VLA/WAM/Physical AI / asynchronous denoising / efficient action decoding | [Link](https://arxiv.org/abs/2604.26694) | — |
 | **Canonical** | **UNIVERSE: Unified Video Action Models for Autonomous Driving with Flexible Mask-Modulated Modality Generation** | arXiv 2026 | Unified video-action models | [Link](https://arxiv.org/abs/2607.05133) | — |
 | **Canonical** | **UNREAL: Unifying Retrieval and Long-Context with a Single Model** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.08463) | — |
@@ -1841,6 +2038,7 @@
 | **Canonical** | **Vault: One-Step Latent Generation with Positive-Anchored Rewards for Autonomous Driving** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2606.06219) | — |
 | **Canonical** | **Velox: Spatial Memory Makes World Models Efficient** | arXiv 2026 | kv,attn,physical | [Link](https://arxiv.org/abs/2610.22311) | — |
 | **Canonical** | **Verti-WM: A Physics-Aided Exteroceptive World Model for Off-Road Reinforcement Learning** | arXiv 2026 | physical_ai | [Link](https://arxiv.org/abs/2609.23118) | — |
+| **Canonical** | **vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference** | arXiv 2026 | llm_serving;moe;dist | [Link](https://arxiv.org/abs/2611.06057) | — |
 | **Canonical** | **Visual Orchestration Tax in Agentic VLM Pipelines: Auditing and Certifying Visual Evidence Reuse** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.08170) | — |
 | **Canonical** | **VLA-ACL: Action-Consistent Visual Token Pruning for Efficient Vision-Language-Action Models** | arXiv 2026 | VLA/WAM/Physical AI serving; sparsity/pruning | [Link](https://arxiv.org/abs/2610.08133) | [Repo](https://github.com/du-owen/VLA-ACL) |
 | **Canonical** | **VLA-HWBench: Where the Time Goes When VLA Models Run on Edge Hardware** | arXiv 2026 | llm_serving,quant,kernel,physical | [Link](https://arxiv.org/abs/2610.34717) | — |
@@ -1853,6 +2051,7 @@
 | **Canonical** | **VLAQuantBench: Closed-Loop Evaluation of Post-Training Quantization for Vision-Language-Action Models** | arXiv 2026 | VLA quantization/Physical AI | [Link](https://arxiv.org/abs/2609.25376) | — |
 | **Canonical** | **vLLM-Omni Technical Report: A Unified Serving Runtime for Omni-Modality Generation** | arXiv 2026 | llm_serving,gen,edge | [Link](https://arxiv.org/abs/2610.09307) | — |
 | **Canonical** | **VTAM: Efficient Visuo-Tactile World-Action Models for Contact-Rich Manipulation without Tactile Pretraining** | arXiv 2026 | physical_ai_wam_inference | [Link](https://arxiv.org/abs/2603.23481) | — |
+| **Canonical** | **W2A: Distilling World Priors into Action Models for Real-Time Robotic Control** | arXiv 2026 | Physical AI / action-model distillation | [Link](https://arxiv.org/abs/2611.02600) | — |
 | **Canonical** | **WA-SpecDec: World-Aware Speculative Decoding for Vision-Language-Action Models** | arXiv 2026 | speculative decoding / VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2608.08725) | — |
 | **Canonical** | **WakeKV: Reactive, Reversible KV Residency for Heads That Change Their Minds** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.02713) | — |
 | **Canonical** | **WAM-Cache: Staleness-Bounded KV Reuse for Efficient World Action Models** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2610.11401) | — |
@@ -1868,6 +2067,7 @@
 | **Canonical** | **When One Step Is Enough: An Empirical Study of Euler Integration in Flow-Matching Policies** | arXiv 2026 | llm_serving,multimodal,gen,physical | [Link](https://arxiv.org/abs/2610.30735) | — |
 | **Canonical** | **When Successful Memories Mislead Embodied Agents:Memory Adaption For Task-Conditioned Execution** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.35808) | — |
 | **Canonical** | **When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05719) | — |
+| **Canonical** | **Where Is VLA Inference Time Spent? Bottlenecks and Optimization Interactions Across GPUs** | arXiv 2026 | llm_serving;quant;sparse;multimodal;physical | [Link](https://arxiv.org/abs/2611.06710) | — |
 | **Canonical** | **Whole-Body UMI: Transferring UMI Manipulation Skills to Humanoid Whole-Body Manipulation via Real-Time Motion Generation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.22829) | — |
 | **Canonical** | **WindINR: Latent-State INR for Fast Local Wind Query and Correction in Complex Terrain** | arXiv 2026 | efficient-scientific-ml-wind-query | [Link](https://arxiv.org/abs/2605.09511) | — |
 | **Canonical** | **WISE: World-model-guided Imagination Scheduling for Efficient Post-training of Vision-Language-Action Models** | arXiv 2026 | VLA/WAM/Physical AI / world-model scheduling / efficient post-training | [Link](https://arxiv.org/abs/2609.03681) | — |
@@ -1875,9 +2075,12 @@
 | **Canonical** | **World Tokens: Enhancing Embodied Policies with Training-Time World Modeling** | arXiv 2026 | VLA/WAM/Physical AI serving / efficient embodied inference | [Link](https://arxiv.org/abs/2608.09730) | — |
 | **Canonical** | **World-Calibrated Proposal-to-Action Flow for Vision-Language-Action Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02323) | — |
 | **Canonical** | **World-Language-Action Model for Unified World Modeling, Language Reasoning, and Action Synthesis** | arXiv 2026 | VLA/WAM/Physical AI serving / world-action model / efficient inference / runtime | [Link](https://arxiv.org/abs/2606.05979) | [Repo](https://github.com/SJTU-DENG-Lab/WLA) |
+| **Canonical** | **world2vec: Mechanistic world models through latent dynamics learning** | arXiv 2026 | compact world models; efficient control; latent dynamics | [Link](https://arxiv.org/abs/2610.40637) | — |
 | **Canonical** | **WorldBridge: Bridging Video and Action for Task Generalization in World Action Models** | arXiv 2026 | VLA/WAM/Physical AI; action-head/flow/diffusion | [Link](https://arxiv.org/abs/2610.40748) | — |
 | **Canonical** | **WorldCast: Distributed Multiplayer World Models** | arXiv 2026 | gen,physical,edge | [Link](https://arxiv.org/abs/2610.12412) | — |
 | **Canonical** | **WorldToken: Time-First Sequence Modeling for Robotic Imitation Learning** | arXiv 2026 | physical,vla,long_context,efficient_architecture | [Link](https://arxiv.org/abs/2608.22591) | — |
+| **Canonical** | **Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occupancy Forecasting** | arXiv 2026 | physical_ai_world_model_serving;streaming_4d_occupancy;incremental_state_update | [Link](https://arxiv.org/abs/2611.30573) | — |
+| **Canonical** | **Xiaomi Auto World Model 2.0: Causal World Models for Real-World Driving and Embodied Intelligence** | arXiv 2026 | Physical AI;world models;streaming inference;KV cache | [Link](https://arxiv.org/abs/2611.01677) | — |
 | **Canonical** | **Yggdrasil: a Layer-First 3D Scene Graph for Real-Time Querying** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.38640) | — |
 | **Canonical** | **You Only Convert Twice: Ozaki Scheme II for Chained Tensor Mode Products** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.05059) | — |
 | **Canonical** | **Zeva-Ego: Egocentric Mid-Training with In-Context Causal Learning for Robot Manipulation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.24411) | — |
@@ -1911,6 +2114,7 @@
 | **Canonical** | **FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications** | arXiv 26 | streaming_world | [Link](https://arxiv.org/abs/2607.18171) | — |
 | **Canonical** | **Flex-$π$: A Multi-Stream World-Action Model with Compute Flexibility** | arXiv 26 | vla_wam | [Link](https://arxiv.org/abs/2608.10860) | — |
 | **Canonical** | **FlowPilot: Real-Time World-Action Modeling for Agile UAV Navigation** | arXiv 26 | vla_wam | [Link](https://arxiv.org/abs/2608.00635) | — |
+| **Canonical** | **FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion** | arXiv 26 | action-flow inference acceleration / humanoid policy serving | [Link](https://arxiv.org/abs/2611.41600) | — |
 | **Canonical** | **FutureRTC: Real-Time Robot Execution with Anticipatory-Conditioned Action Chunking** | arXiv 26 | vla_wam | [Link](https://arxiv.org/abs/2607.24008) | — |
 | **Canonical** | **G$^2$SR: Geometric Methods for Fast and Memory-Efficient Gaussian-based Surface Reconstruction** | arXiv 26 | physical_ai_3d_reconstruction | [Link](https://arxiv.org/abs/2607.14470) | — |
 | **Canonical** | **Generative World Renderer at the Speed of Play** | arXiv 26 | streaming_world | [Link](https://arxiv.org/abs/2607.18703) | — |
@@ -1926,6 +2130,7 @@
 | **Canonical** | **Latent Bridge: Feature Delta Prediction for Efficient Dual-System Vision-Language-Action Model Inference** | arXiv 26 | physical_ai_vla_serving | [Link](https://arxiv.org/abs/2605.02739) | — |
 | **Canonical** | **Learning Language-Conditioned Traversability Representations for Adaptive Visual Navigation** | arXiv 26 | action_flow | [Link](https://arxiv.org/abs/2610.11622) | — |
 | **Canonical** | **Light Interaction: Training-Free Inference Acceleration for Interactive Video World Models** | arXiv 26 | interactive world-model serving / diffusion cache / sparse attention / Triton | [Link](https://arxiv.org/abs/2605.31158) | — |
+| **Canonical** | **MAC-v2: Long-horizon model-based value expansion from pixels** | arXiv 26 | efficient latent world-model reasoning | [Link](https://arxiv.org/abs/2611.07245) | — |
 | **Canonical** | **Mamba-based Selective State Space Modeling Improves the Accuracy-Complexity Tradeoff of SmolVLA Vision-Language-Action Experts** | arXiv 26 | vla_wam | [Link](https://arxiv.org/abs/2608.21407) | — |
 | **Canonical** | **MVPruner: Dynamic Token Pruning for Accelerating Multi-view Vision-Language Models in Autonomous Driving** | arXiv 26 | Physical AI driving MLLM / adaptive visual pruning | [Link](https://arxiv.org/abs/2606.27660) | — |
 | **Canonical** | **NavCMPO: Critic-Guided MeanFlow Policy Optimization for Adaptive Navigation** | arXiv 26 | cloud_edge | [Link](https://arxiv.org/abs/2607.14643) | — |
@@ -2351,7 +2556,7 @@
 | **Canonical** | **TLS-RWKV: Real-Time Online Action Detection with Temporal Label Smoothing** | Fresh / preprint | Physical AI perception; streaming action detection; edge inference | [Link](https://link.springer.com/article/10.1007/s11063-024-11540-0) | — |
 | **Canonical** | **VisualClaw: A Real-Time, Personalized Agent for the Physical World** | Fresh / preprint | Streaming multimodal agents and edge inference | [Link](https://arxiv.org/abs/2606.16295) | — |
 
-## 🛡️ Protected historical P1 watch · 1861
+## 🛡️ Protected historical P1 watch · 1932
 
 [Browse the permanent Physical AI watch archive](PHYSICAL_AI_PROTECTED_WATCH.md) · [JSON](../data/physical_ai_protected_watch_archive.json)
 
