@@ -1,11 +1,11 @@
 {
   "unique_papers": 9491,
-  "latest_30d_tracked_total": 5399,
-  "latest_30d_quality_gated": 1131,
-  "latest_30d_watchlist": 780,
-  "physical_ai_protected_historical_watch": 1932,
-  "latest_30d_relevant_low_priority": 3488,
-  "classical_papers": 8360,
+  "latest_30d_tracked_total": 5168,
+  "latest_30d_quality_gated": 1092,
+  "latest_30d_watchlist": 726,
+  "physical_ai_protected_historical_watch": 1947,
+  "latest_30d_relevant_low_priority": 3350,
+  "classical_papers": 8399,
   "latest_strong": 45,
   "papers_with_primary_link": 9462,
   "papers_with_verified_code_link": 713,
@@ -32,7 +32,7 @@
   "venue_mandatory_universe": 43,
   "venue_active_round": 13,
   "venue_active_round_checked": 27,
-  "venue_active_round_status": "IN_PROGRESS_NONZERO",
-  "source_date_beijing": "2026-12-05",
-  "updated_at_beijing": "2026-12-05T02:07:05+08:00"
+  "venue_active_round_status": "IN_PROGRESS_NONZERO_TRUE_MISS",
+  "source_date_beijing": "2026-12-06",
+  "updated_at_beijing": "2026-12-06T08:20:08+08:00"
 }

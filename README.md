@@ -54,11 +54,11 @@
 | Metric | Current public view |
 |---|---:|
 | **Quality-gated unique papers** | **9491** |
-| **Latest 30-day tracked total** | **5399** |
-| **Latest 30-day quality-gated papers** | **1131** |
-| **Latest watchlist** | **780** |
-| **Latest relevant low-priority** | **3488** |
-| **Classical / historical papers** | **8360** |
+| **Latest 30-day tracked total** | **5168** |
+| **Latest 30-day quality-gated papers** | **1092** |
+| **Latest watchlist** | **726** |
+| **Latest relevant low-priority** | **3350** |
+| **Classical / historical papers** | **8399** |
 | **Papers with resolved primary-source links** | **9462** |
 | **Latest strong papers** | **45** |
 | **Research directions** | **15** |

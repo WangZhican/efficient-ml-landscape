@@ -3129,6 +3129,28 @@
     ]
   },
   {
+    "title": "VFlash: Fast, Accurate Visual Planning via Flash Primitive Decoding",
+    "venue": "arXiv 2026",
+    "topic": "vla_visual_primitive_decoding",
+    "arxiv": "2611.08449",
+    "doi": "",
+    "official_id": "arXiv:2611.08449",
+    "paper_url": "https://arxiv.org/abs/2611.08449",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official first-party arXiv abstract review: a lightweight drafter jointly predicts structured visual primitives for robot trajectories in one forward pass, a promising alternative to coordinate-by-coordinate VLA decoding. This is directly relevant to a covered efficiency direction, but the abstract leaves an important measurement, generality, or hardware-validation question open; retain for focused follow-up rather than treating it as confirmed strong.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Speculative Decoding",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "VersaCamVLA: Camera-Configurable VLA Policies for Robotic Manipulation",
     "venue": "arXiv 2026",
     "topic": "multimodal,gen,physical",
@@ -8318,6 +8340,28 @@
     ]
   },
   {
+    "title": "Spatial-UMI-Dream: Scaling World Action Models with Metric Geometry for UMI Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "Protected Physical AI / World Action Models",
+    "arxiv": "2611.07229",
+    "doi": "",
+    "official_id": "arXiv:2611.07229",
+    "paper_url": "https://arxiv.org/abs/2611.07229",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Spatial-UMI-Dream is a 5B spatial World Action Model pretrained on 605 hours of RGB-D UMI data, jointly predicting future RGB, metric depth, and actions, with cross-embodiment and real-robot results. It is a high-value WAM architecture and benchmark contribution within the protected Physical-AI scope; retain for full-paper review, while noting that the abstract does not claim serving acceleration.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "SparseNav: Instruction-conditioned Sparse Semantic Perception for Training-Free Vision-Language Navigation",
     "venue": "arXiv 2026",
     "topic": "",
@@ -10188,6 +10232,30 @@
     "is_latest_30d": false,
     "directions": [
       "Distributed Training / Inference",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "SCALE: Real-Time Latent Communication for Cyber-Physical Agents",
+    "venue": "arXiv 2026",
+    "topic": "cyber_physical_agent_communication",
+    "arxiv": "2611.08390",
+    "doi": "",
+    "official_id": "arXiv:2611.08390",
+    "paper_url": "https://arxiv.org/abs/2611.08390",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official first-party arXiv abstract review: real-time latent communication reduces redundant information exchange for cyber-physical agents, matching the protected cloud-edge and streaming-agent infrastructure scope. This is directly relevant to a covered efficiency direction, but the abstract leaves an important measurement, generality, or hardware-validation question open; retain for focused follow-up rather than treating it as confirmed strong.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Distributed Training / Inference",
+      "Efficient Reasoning / Agents",
+      "Edge / Cloud / Heterogeneous AI",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -14362,6 +14430,28 @@
       "Distributed Training / Inference",
       "Multimodal / MLLM Serving",
       "Edge / Cloud / Heterogeneous AI",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Q-OIL: Optimistic Exploration in Learning from Human Interventions",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_vla_intervention_learning",
+    "arxiv": "2611.08576",
+    "doi": "",
+    "official_id": "arXiv:2611.08576",
+    "paper_url": "https://arxiv.org/abs/2611.08576",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Q-OIL improves learning from human interventions, reports 10–50% higher success in simulation and real robots, and improves pretrained VLAs on bimanual tasks. This is a high-value Physical-AI/VLA learning lead; retain for reading, while noting the contribution is policy-learning efficiency rather than inference-serving acceleration.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
       "VLA / WAM / Physical AI"
     ]
   },
@@ -20559,6 +20649,30 @@
     ]
   },
   {
+    "title": "Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "vla_serving_runtime",
+    "arxiv": "2611.08577",
+    "doi": "",
+    "official_id": "arXiv:2611.08577",
+    "paper_url": "https://arxiv.org/abs/2611.08577",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "The VLA system includes asynchronous action-chunk merging under variable inference latency and an event-driven persistent-task agent. This is a high-value Physical-AI serving/runtime lead, although the abstract does not isolate an efficiency gain or accelerator contribution.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "Multimodal / MLLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "MEgoVista: Multi-view Ego-aware Motion Estimation for Metric 4D Hands and Head in the Wild",
     "venue": "arXiv 2026",
     "topic": "physical_ai_egocentric_motion_gpu_pipeline",
@@ -23455,6 +23569,28 @@
     ]
   },
   {
+    "title": "Latent RL Priors for Data-Efficient Dexterous Manipulation",
+    "venue": "arXiv 2026",
+    "topic": "robot_flow_action_decoder",
+    "arxiv": "2611.08458",
+    "doi": "",
+    "official_id": "arXiv:2611.08458",
+    "paper_url": "https://arxiv.org/abs/2611.08458",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official first-party arXiv abstract review: a reusable flow-matching action decoder is distilled from privileged RL and reused for visual dexterous manipulation, directly adjacent to Physical-AI action-head efficiency. This is directly relevant to a covered efficiency direction, but the abstract leaves an important measurement, generality, or hardware-validation question open; retain for focused follow-up rather than treating it as confirmed strong.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Latent Generative Solvers for Generalizable Long-Term Physics Simulation",
     "venue": "arXiv 2026",
     "topic": "physical_ai",
@@ -23819,6 +23955,28 @@
     ]
   },
   {
+    "title": "La-JEPA: Compact Robot Policies with Latent World Modeling",
+    "venue": "arXiv 2026",
+    "topic": "compact_robot_policy",
+    "arxiv": "2611.08156",
+    "doi": "",
+    "official_id": "arXiv:2611.08156",
+    "paper_url": "https://arxiv.org/abs/2611.08156",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official first-party arXiv abstract review: latent world modeling is used to build compact robot policies and a reusable flow-style action decoder, a promising Physical-AI model-size and action-generation direction. This is directly relevant to a covered efficiency direction, but the abstract leaves an important measurement, generality, or hardware-validation question open; retain for focused follow-up rather than treating it as confirmed strong.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "La Agente Óptima: Towards Agentic Self-Driving Laboratories",
     "venue": "arXiv 2026",
     "topic": "VLA/WAM/Physical AI serving / autonomous experimentation / conditional agent invocation",
@@ -23950,6 +24108,28 @@
     "directions": [
       "GPU Kernel / DSL / Compiler",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Kinematic Hypothesis Context: Embodiment-Conditioned Learned Video Coding for Bandwidth-Limited Robot Policy Uplinks",
+    "venue": "arXiv 2026",
+    "topic": "Physical AI / cloud-edge机器人视频上行",
+    "arxiv": "2611.07411",
+    "doi": "",
+    "official_id": "arXiv:2611.07411",
+    "paper_url": "https://arxiv.org/abs/2611.07411",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "该工作针对远程VLA机器人相机上行带宽瓶颈，利用机器人运动状态构造零码率条件并改进学习视频编码；报告23.9%码率下降及真实闭环策略成功率提升，直接覆盖Physical AI cloud-edge/streaming链路，值得高优先级跟踪。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -26407,6 +26587,27 @@
     ]
   },
   {
+    "title": "GuidedWAM: Training-Free Energy Guidance for World Action Models in Autonomous Driving",
+    "venue": "arXiv 2026",
+    "topic": "wam_energy_guidance",
+    "arxiv": "2611.07912",
+    "doi": "",
+    "official_id": "arXiv:2611.07912",
+    "paper_url": "https://arxiv.org/abs/2611.07912",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official first-party arXiv abstract review: training-free energy guidance improves frozen world-action models with less than ten percent added sampling time, a high-value action-generation and runtime tradeoff. This is directly relevant to a covered efficiency direction, but the abstract leaves an important measurement, generality, or hardware-validation question open; retain for focused follow-up rather than treating it as confirmed strong.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "Guided Distillation and Risk Adaptive Evolution for Multi-Robot Navigation",
     "venue": "AAAI 2026",
     "topic": "llm_serving",
@@ -28636,6 +28837,29 @@
     ]
   },
   {
+    "title": "From Pixels to Actions - Towards Native Vision-Language-Action Policies",
+    "venue": "arXiv 2026",
+    "topic": "multimodal;physical",
+    "arxiv": "2611.06918",
+    "doi": "",
+    "official_id": "arXiv:2611.06918",
+    "paper_url": "https://arxiv.org/abs/2611.06918",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "WATCHLIST_HIGH_VALUE: The first-party abstract is materially relevant to an active efficient-ML or protected Physical-AI direction, but the current evidence is narrower, benchmark-led, early-stage, or less conclusive than the strong tier; retain for follow-up rather than discard. Paper: From Pixels to Actions - Towards Native Vision-Language-Action Policies. Official arXiv abstract evidence: Vision-language-action models are typically built on a simple premise: perception is first compressed by visual encoders, and action reasoning begins only afterwards. Yet manipulation often hinges on precisely the visual signals most vulnerable to this abstraction, e.g., local geometry, boundaries, depth, and subtle state changes. This raises a fundamental question: should action policies inherit a fixed visual endpoint, or directly access evolving visual computation? We introduce NEO-VLA, a structurally encoder-fr",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Multimodal / MLLM Serving",
+      "Efficient Reasoning / Agents",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "From Passive Execution to Active Exploration: Agentic Embodied Manipulation in Realistic Environments",
     "venue": "arXiv 2026",
     "topic": "",
@@ -30546,6 +30770,28 @@
     ]
   },
   {
+    "title": "Failure Prediction and Classification in Vision-Language-Action Models Via Calibrated Latent Probing",
+    "venue": "arXiv 2026",
+    "topic": "vla_runtime_failure_monitor",
+    "arxiv": "2611.08425",
+    "doi": "",
+    "official_id": "arXiv:2611.08425",
+    "paper_url": "https://arxiv.org/abs/2611.08425",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official first-party arXiv abstract review: a lightweight latent probe detects VLA failures early with bounded false alarms and minimal inference overhead, directly matching protected Physical-AI runtime monitoring. This is directly relevant to a covered efficiency direction, but the abstract leaves an important measurement, generality, or hardware-validation question open; retain for focused follow-up rather than treating it as confirmed strong.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Multimodal / MLLM Serving",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "FailPatch: Failure Residual Patching for Vision-Language-Action Models",
     "venue": "arXiv 2026",
     "topic": "",
@@ -31356,6 +31602,29 @@
       "Multimodal / MLLM Serving",
       "Diffusion / Flow Acceleration",
       "VLA / WAM / Physical AI"
+    ]
+  },
+  {
+    "title": "Energy-Aware Open-Vocabulary Detection Scheduling for Low-Power Robotic Autonomy",
+    "venue": "arXiv 2026",
+    "topic": "robot_edge_runtime_scheduling",
+    "arxiv": "2611.07663",
+    "doi": "",
+    "official_id": "arXiv:2611.07663",
+    "paper_url": "https://arxiv.org/abs/2611.07663",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official first-party arXiv abstract review: energy-aware open-vocabulary detection scheduling reports fewer detector calls and lower power for robotic autonomy, directly relevant to protected edge-runtime efficiency. This is directly relevant to a covered efficiency direction, but the abstract leaves an important measurement, generality, or hardware-validation question open; retain for focused follow-up rather than treating it as confirmed strong.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "LLM Serving",
+      "VLA / WAM / Physical AI",
+      "Edge / Cloud / Heterogeneous AI"
     ]
   },
   {
@@ -33841,6 +34110,29 @@
     ]
   },
   {
+    "title": "DMuon: Scaling Matrix Optimizers in Data Parallelism with Topology-Aware Matrix Ownership and Communication",
+    "venue": "arXiv 2026",
+    "topic": "Distributed training / optimizer systems",
+    "arxiv": "2611.07084",
+    "doi": "",
+    "official_id": "arXiv:2611.07084",
+    "paper_url": "https://arxiv.org/abs/2611.07084",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": false,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Official abstract describes matrix-granular ownership, sparse readiness-driven collectives and topology-aware communication for FSDP/HSDP, including LLM and VLA workloads; retain as a high-value distributed-training systems candidate pending full-paper validation.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Sparsity / Pruning",
+      "Distributed Training / Inference",
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "DM$^3$-Nav: Decentralized Multi-Agent Multimodal Multi-Object Semantic Navigation",
     "venue": "arXiv 2026",
     "topic": "physical_ai,edge,navigation",
@@ -35687,6 +35979,27 @@
     ]
   },
   {
+    "title": "CS-Pi: Constraint-Satisfying Flow Policy Sampling",
+    "venue": "arXiv 2026",
+    "topic": "physical_ai_flow_policy_inference",
+    "arxiv": "2611.08654",
+    "doi": "",
+    "official_id": "arXiv:2611.08654",
+    "paper_url": "https://arxiv.org/abs/2611.08654",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "CS-Pi combines projection and rejection for constraint-satisfying flow-matching action sampling without retraining; it improves safe success on a 7-DoF manipulation task and on a zero-shot Franka deployment. This is a high-value Physical-AI/action-flow inference paper, although its primary contribution is safety/plausibility rather than a measured latency or FLOP reduction.",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "VLA / WAM / Physical AI"
+    ]
+  },
+  {
     "title": "CrossScope: A Role-Asymmetric World Model for Joint Dual-Scope Surgical Video Prediction",
     "venue": "arXiv 26",
     "topic": "streaming_world",
@@ -36767,6 +37080,29 @@
       "Sparsity / Pruning",
       "VLA / WAM / Physical AI",
       "Edge / Cloud / Heterogeneous AI"
+    ]
+  },
+  {
+    "title": "Concertina: Embodying Manipulation and Cognition in One Diffusion Vision-Language Model",
+    "venue": "arXiv 2026",
+    "topic": "VLA action-head / diffusion动作生成",
+    "arxiv": "2611.07513",
+    "doi": "",
+    "official_id": "arXiv:2611.07513",
+    "paper_url": "https://arxiv.org/abs/2611.07513",
+    "code_url": "",
+    "formal_class": "WATCH",
+    "physical_ai": true,
+    "decision": "WATCH",
+    "tracking_tier": "P1 · Watch",
+    "why": "Concertina把连续动作token和扩散式动作块生成融入共享VLM骨干，避免独立action expert并将动作投影参数降至0.21%；在LIBERO等任务给出较强成功率，但尚无推理延迟/能耗对比，作为VLA action-head与diffusion架构的高价值观察。",
+    "published_at": "",
+    "updated_at": "",
+    "is_latest_30d": false,
+    "directions": [
+      "Multimodal / MLLM Serving",
+      "Diffusion / Flow Acceleration",
+      "VLA / WAM / Physical AI"
     ]
   },
   {
