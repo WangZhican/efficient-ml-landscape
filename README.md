@@ -23,8 +23,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Papers-9491-7c3aed?style=for-the-badge" alt="9491 papers" />
-  <img src="https://img.shields.io/badge/Primary%20Links-9462-059669?style=for-the-badge" alt="9462 primary links" />
+  <img src="https://img.shields.io/badge/Papers-9562-7c3aed?style=for-the-badge" alt="9562 papers" />
+  <img src="https://img.shields.io/badge/Primary%20Links-9533-059669?style=for-the-badge" alt="9533 primary links" />
   <img src="https://img.shields.io/badge/Research%20Tracks-15-2563eb?style=for-the-badge" alt="15 research tracks" />
   <img src="https://img.shields.io/badge/Physical%20AI-Protected-f59e0b?style=for-the-badge" alt="Physical AI protected" />
 </p>
@@ -53,13 +53,13 @@
 
 | Metric | Current public view |
 |---|---:|
-| **Quality-gated unique papers** | **9491** |
-| **Latest 30-day tracked total** | **5168** |
-| **Latest 30-day quality-gated papers** | **1092** |
-| **Latest watchlist** | **726** |
-| **Latest relevant low-priority** | **3350** |
-| **Classical / historical papers** | **8399** |
-| **Papers with resolved primary-source links** | **9462** |
+| **Quality-gated unique papers** | **9562** |
+| **Latest 30-day tracked total** | **1756** |
+| **Latest 30-day quality-gated papers** | **362** |
+| **Latest watchlist** | **242** |
+| **Latest relevant low-priority** | **1152** |
+| **Classical / historical papers** | **9200** |
+| **Papers with resolved primary-source links** | **9533** |
 | **Latest strong papers** | **45** |
 | **Research directions** | **15** |
 | **Venue/source labels represented** | **46** |

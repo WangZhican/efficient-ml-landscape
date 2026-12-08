@@ -1,101 +1,13 @@
 # 07 · MoE Systems / Accelerators
 
-> **471 canonical papers** mapped here, plus a broader **116-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **476 canonical papers** mapped here, plus a broader **46-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 116 tracked
+## 🆕 Latest 30 Days · 46 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
-| **P2 · Relevant** | **Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training** | arXiv 2026 | moe,gen | [Link](https://arxiv.org/abs/2612.05807) | — |
-| **P2 · Relevant** | **CORE: Counterfactual Robust Expert Learning for Backdoor-Resilient Continual Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2612.05185) | — |
-| **P2 · Relevant** | **Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models** | arXiv 2026 | medical_vlm_moe_fairness | [Link](https://arxiv.org/abs/2612.05130) | — |
-| **P0 · Strong** | **ScaleWeave: Unified 2D Scaling for Large Model Training in Scale-up Domains** | arXiv 2026 | large_model_distributed_training_scaling | [Link](https://arxiv.org/abs/2612.04762) | — |
-| **P0 · Strong** | **MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2612.03838) | — |
-| **P1 · Watch** | **HealthRouter: Routing Each Image to the Right Collection of Expert Models** | arXiv 2026 | quant,moe | [Link](https://arxiv.org/abs/2612.03678) | — |
-| **P1 · Watch** | **Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2612.03361) | — |
-| **P2 · Relevant** | **HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation** | arXiv 2026 | moe,edge | [Link](https://arxiv.org/abs/2612.03257) | — |
-| **P1 · Watch** | **SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models** | arXiv 2026 | llm_serving,moe,multimodal,physical | [Link](https://arxiv.org/abs/2612.03080) | — |
-| **P1 · Watch** | **PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching** | arXiv 2026 | MoE systems / accelerators; LLM serving | [Link](https://arxiv.org/abs/2612.02987) | — |
-| **P0 · Strong** | **SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming** | arXiv 2026 | Distributed training / MoE systems | [Link](https://arxiv.org/abs/2612.02689) | — |
-| **P0 · Strong** | **Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning** | arXiv 2026 | quant,moe | [Link](https://arxiv.org/abs/2612.02448) | — |
-| **P2 · Relevant** | **AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2612.02354) | — |
-| **P0 · Strong** | **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding** | arXiv 2026 | spec,sparse,moe | [Link](https://arxiv.org/abs/2612.01990) | — |
-| **P1 · Watch** | **Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models** | arXiv 2026 | sparse,moe | [Link](https://arxiv.org/abs/2612.01722) | — |
-| **P2 · Relevant** | **Xing-Audio4.0-ASR Technical Report** | arXiv 2026 | spec,moe | [Link](https://arxiv.org/abs/2612.01575) | — |
-| **P1 · Watch** | **Preserving Optimizer Updates When Experts Move in MoE Training** | arXiv 2026 | moe_systems,distributed_training,optimizer_migration | [Link](https://arxiv.org/abs/2612.01222) | — |
-| **P0 · Strong** | **Scaling Mixture-of-Experts Image Generators with Better Representations** | arXiv 2026 | MoE systems/accelerators | [Link](https://arxiv.org/abs/2611.41781) | — |
-| **P2 · Relevant** | **Time to Ground: Can GUI Grounding Match Human Efficiency?** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2611.41659) | — |
-| **P2 · Relevant** | **HoloMotion-2 Technical Report** | arXiv 2026 | moe,physical | [Link](https://arxiv.org/abs/2611.41643) | — |
-| **P0 · Strong** | **InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2611.41324) | — |
-| **P1 · Watch** | **Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory** | arXiv 2026 | multimodal_moe_kv_memory | [Link](https://arxiv.org/abs/2611.40926) | — |
-| **P0 · Strong** | **Cost-Aware cHBM-Array Accelerator for LLM Decoding** | arXiv 2026 | llm_decode_memory_accelerator | [Link](https://arxiv.org/abs/2611.40808) | — |
-| **P0 · Strong** | **Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference** | arXiv 2026 | moe_inference_scheduling | [Link](https://arxiv.org/abs/2611.40668) | — |
-| **P2 · Relevant** | **Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects** | arXiv 2026 | moe_systems_accelerators | [Link](https://arxiv.org/abs/2611.40384) | — |
-| **P0 · Strong** | **Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections** | arXiv 2026 | communication_efficient_moe_optimizer | [Link](https://arxiv.org/abs/2611.39929) | — |
-| **P1 · Watch** | **SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs** | arXiv 2026 | lifelong_vla_action_experts | [Link](https://arxiv.org/abs/2611.39458) | — |
-| **P0 · Strong** | **Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management** | arXiv 2026 | gpu_pim_reasoning_inference | [Link](https://arxiv.org/abs/2611.38943) | — |
-| **P0 · Strong** | **RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures** | arXiv 2026 | LLM quantization and MoE inference | [Link](https://arxiv.org/abs/2611.37751) | — |
-| **P1 · Watch** | **ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference** | arXiv 2026 | Diffusion and MoE inference | [Link](https://arxiv.org/abs/2611.36930) | — |
-| **P0 · Strong** | **Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models** | arXiv 2026 | Diffusion-language-model and MoE serving | [Link](https://arxiv.org/abs/2611.36634) | — |
-| **P0 · Strong** | **KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models** | arXiv 2026 | MoE sparsity and serving systems | [Link](https://arxiv.org/abs/2611.36547) | — |
-| **P1 · Watch** | **Grouped Mixture-of-Experts** | arXiv 2026 | MoE architecture and distributed systems | [Link](https://arxiv.org/abs/2611.36205) | — |
-| **P1 · Watch** | **EvoMoSkill: Evolving a Mixture-of-Skills for LLM Agents** | arXiv 2026 | LLM agent skill routing and memory | [Link](https://arxiv.org/abs/2611.35621) | — |
-| **P2 · Relevant** | **MoEXViz: Interactive Visualizations of Sparse Mixture-of-Experts** | arXiv 2026 | MoE systems observability | [Link](https://arxiv.org/abs/2611.35407) | — |
-| **P2 · Relevant** | **LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?** | arXiv 2026 | kv,moe | [Link](https://arxiv.org/abs/2611.34821) | — |
-| **P0 · Strong** | **PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving** | arXiv 2026 | llm_serving,kv,quant,moe,kernel,dist,edge | [Link](https://arxiv.org/abs/2611.34615) | — |
-| **P0 · Strong** | **MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices** | arXiv 2026 | quant,moe,edge | [Link](https://arxiv.org/abs/2611.33981) | — |
-| **P0 · Strong** | **DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2611.33952) | — |
-| **P0 · Strong** | **DiT2MoE: Learnable Non-Exclusive MoEfication for Diffusion Transformers** | arXiv 2026 | diffusion_moe_acceleration | [Link](https://arxiv.org/abs/2611.38039) | — |
-| **P0 · Strong** | **RankCast: Phase-Aware Rank Balancing in MoE Serving** | arXiv 2026 | moe_serving | [Link](https://arxiv.org/abs/2611.33542) | — |
-| **P0 · Strong** | **Breaking Routing And Inter-device Dependencies in Mixture-of-Experts** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32572) | — |
-| **P0 · Strong** | **Inference-Aware Congestion Control for Distributed MoE Inference** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2611.32083) | — |
-| **P0 · Strong** | **Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32057) | — |
-| **P0 · Strong** | **RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2611.31869) | — |
-| **P0 · Strong** | **FN-Prune: Training-Free Expert Pruning with Finite RMSNorm Perturbations** | arXiv 2026 | moe_systems;sparsity_pruning;llm_compression | [Link](https://arxiv.org/abs/2611.31747) | — |
-| **P0 · Strong** | **GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems** | arXiv 2026 | moe_systems;quantization;llm_serving | [Link](https://arxiv.org/abs/2611.31737) | — |
-| **P0 · Strong** | **DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers** | arXiv 2026 | moe,gen | [Link](https://arxiv.org/abs/2611.30844) | — |
-| **P1 · Watch** | **WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce** | arXiv 2026 | multimodal_mllm_serving;moe_systems_accelerators;llm_serving | [Link](https://arxiv.org/abs/2611.30662) | — |
-| **P0 · Strong** | **GC-MoE K3: A Green-Context Role Graph for Latent Mixture-of-Experts Decode** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2611.30542) | — |
-| **P0 · Strong** | **Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution** | arXiv 2026 | moe_systems_accelerators;efficient_reasoning_agent_systems;hardware_architecture | [Link](https://arxiv.org/abs/2611.29901) | — |
-| **P2 · Relevant** | **HME-PFD: Heterogeneous Mixture-of-Experts Privileged Feature Distillation** | arXiv 2026 | moe_systems_accelerators;quantization | [Link](https://arxiv.org/abs/2611.29094) | — |
-| **P0 · Strong** | **One Million Tokens in 20GB: Calibration-Free 2-Bit SRFT KV-Cache Compression for Looped MoE Inference on Apple Silicon** | arXiv 2026 | quantization;kv_cache_long_context;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29092) | — |
-| **P0 · Strong** | **CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE** | arXiv 2026 | moe_systems_accelerators;speculative_decoding | [Link](https://arxiv.org/abs/2611.28550) | — |
-| **P1 · Watch** | **Coupled Dynamical System for Sparsemax Attention** | arXiv 2026 | efficient_attention;moe_systems_accelerators;hardware_architecture | [Link](https://arxiv.org/abs/2611.28534) | — |
-| **P0 · Strong** | **Evaluating Prompting Strategies for Zero-Shot Multilingual Aspect-Based Sentiment Analysis with Large Language Models** | arXiv 2026 | llm_serving;efficient_reasoning_agent_systems;moe_systems_accelerators | [Link](https://arxiv.org/abs/2611.27807) | — |
-| **P0 · Strong** | **Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels** | arXiv 2026 | routing-adaptive warp scheduling for MoE megakernels | [Link](https://arxiv.org/abs/2611.27765) | — |
-| **P1 · Watch** | **DPMA: Learning to Compress Mixture-of-Experts Models** | arXiv 2026 | MoE compression and deployment | [Link](https://arxiv.org/abs/2611.27759) | — |
-| **P1 · Watch** | **Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild** | arXiv 2026 | MoE inference efficiency and multilingual serving | [Link](https://arxiv.org/abs/2611.27673) | — |
-| **P0 · Strong** | **IsoMoE: Placement-Invariant Hybrid CPU-GPU MoE Inference with Lossless 12-bit Experts** | arXiv 2026 | heterogeneous CPU-GPU MoE inference | [Link](https://arxiv.org/abs/2611.27604) | — |
-| **P1 · Watch** | **Beam Model Technical Report** | arXiv 2026 | MoE_inference_systems | [Link](https://arxiv.org/abs/2611.26358) | — |
-| **P0 · Strong** | **VR-SparseQuant: Accurate FP4 Quantization with 2:4 Sparsity on Vera Rubin** | arXiv 2026 | fp4_sparse_moe_acceleration | [Link](https://arxiv.org/abs/2611.25717) | — |
-| **P2 · Relevant** | **Game-Theoretic Data Allocation for Expert Specialization and Routing** | arXiv 2026 | MoE_expert_routing | [Link](https://arxiv.org/abs/2611.25167) | — |
-| **P1 · Watch** | **Clover-35B-A3B-Preview Technical Report** | arXiv 2026 | moe;gen | [Link](https://arxiv.org/abs/2611.24636) | — |
-| **P0 · Strong** | **Harvesting Expert-Parallel Bubbles for Fine-Tuning** | arXiv 2026 | llm_serving;moe;kernel;dist | [Link](https://arxiv.org/abs/2611.24496) | — |
-| **P1 · Watch** | **A Fast, Programmable GPU-to-CPU Invocation Layer for GPU-Initiated Communication** | arXiv 2026 | llm_serving;moe;kernel;edge | [Link](https://arxiv.org/abs/2611.23848) | — |
-| **P0 · Strong** | **MoMoVL: Modality-Aware Adaptive Compression for On-Device Sparsely-Activated Vision-Language Models** | arXiv 2026 | multimodal serving; MoE quantization; edge AI | [Link](https://arxiv.org/abs/2611.23695) | — |
-| **P2 · Relevant** | **AllotNet: an Interpretable Mixture-of-Experts Choice Model for Moral Judgement in Humanitarian Aid Allocation, Validated against a Planted Synthetic Population** | arXiv 2026 | moe_systems_accelerators;quantization;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.23474) | — |
-| **P0 · Strong** | **QDA: Closed-Loop LLM Quantization Design with Agents** | arXiv 2026 | LLM quantization; MoE inference | [Link](https://arxiv.org/abs/2611.23388) | — |
-| **P2 · Relevant** | **OVET-Consensus: Rank-Preserving Counterfactual Event Verification for Video Moment Grounding** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2611.22637) | — |
-| **P0 · Strong** | **JET: Just-Enough Exploration Tuning for Efficient Tool-Calling Agents in Repository-Level Question Answering** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2611.22539) | — |
-| **P0 · Strong** | **Communicate the Change: Efficient Expert Parallelism via Activation Compression** | arXiv 2026 | MoE systems; distributed training and inference; communication compression | [Link](https://arxiv.org/abs/2611.22215) | — |
-| **P1 · Watch** | **TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks** | arXiv 2026 | Distributed training/inference; MoE; speculative decoding; agent runtime; heterogeneous chips | [Link](https://arxiv.org/abs/2611.22115) | — |
-| **P0 · Strong** | **The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler** | arXiv 2026 | Diffusion acceleration; MoE systems; quantized decoding; edge inference | [Link](https://arxiv.org/abs/2611.21852) | — |
-| **P1 · Watch** | **K2-Horizon: A Frontier Fleet of Open Source Language Models** | arXiv 2026 | llm_moe_serving_diffusion_decoding | [Link](https://arxiv.org/abs/2611.21003) | — |
-| **P0 · Strong** | **ProSE: Probing Reconstruction Error for Semantic-guided Expert Skipping in MoE-MLLMs** | arXiv 2026 | moe_mllm_expert_skipping | [Link](https://arxiv.org/abs/2611.20885) | — |
-| **P2 · Relevant** | **Partial Gating Improves Language Modeling in MoE Transformers** | arXiv 2026 | MoE systems/accelerators; sparsity/pruning | [Link](https://arxiv.org/abs/2611.20663) | — |
-| **P1 · Watch** | **GEAR$^2$: Pruned Experts Live On through Gated Reuse of Activated Experts and a Missing-Mass Residual** | arXiv 2026 | moe_expert_pruning_reuse | [Link](https://arxiv.org/abs/2611.20616) | — |
-| **P1 · Watch** | **Reasoning Again with a Quarter of the Experts: Retry First, Then Train** | arXiv 2026 | moe_expert_pruning_quantization_recovery | [Link](https://arxiv.org/abs/2611.20419) | — |
-| **P0 · Strong** | **CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs** | arXiv 2026 | On-device MoE inference | [Link](https://arxiv.org/abs/2611.20119) | — |
-| **P2 · Relevant** | **Multimodal AI in Healthcare: Review of Vision-Language Foundation Models for Real-World Medical Applications** | arXiv 2026 | 医疗 VLM/MLLM 与计算瓶颈综述 | [Link](https://arxiv.org/abs/2611.19958) | — |
-| **P0 · Strong** | **DiffWAM: Learning World Action Model from Consecutive Visual Difference** | arXiv 2026 | physical_ai_wam_moe_inference | [Link](https://arxiv.org/abs/2611.19904) | — |
-| **P2 · Relevant** | **IA-MoE: An Intensity-Aware Mixture of Experts for DNN Inference** | arXiv 2026 | Edge-cloud DNN inference | [Link](https://arxiv.org/abs/2611.19669) | — |
-| **P0 · Strong** | **Chimera: A Configurable LLM Decode Accelerator Architecture with Compute-Memory-Floorplan Co-Design for HBM-Equipped Multi-Die FPGAs** | arXiv 2026 | LLM serving; accelerator architecture; heterogeneous memory systems | [Link](https://arxiv.org/abs/2611.21677) | — |
-| **P0 · Strong** | **PMR: MoE Routing with Shared Prototypes and Congestion Pricing** | arXiv 2026 | MoE routing and load balancing | [Link](https://arxiv.org/abs/2611.19413) | — |
-| **P0 · Strong** | **Supercharging Olmo-core for Efficient and Scalable MoE Training** | arXiv 2026 | Large-scale MoE training systems | [Link](https://arxiv.org/abs/2611.18956) | — |
-| **P2 · Relevant** | **CoPre-MoE: Consolidating and Preserving MoE for Multimodal Continual Instruction Tuning** | arXiv 2026 | moe-training | [Link](https://arxiv.org/abs/2611.18417) | — |
-| **P0 · Strong** | **Fuse-All MoE Inference Kernel with Load Balancing on TPUs** | arXiv 2026 | moe-serving | [Link](https://arxiv.org/abs/2611.17857) | — |
 | **P0 · Strong** | **Broadcast, Don't Replicate: Eliminating Weight HBM in Datacenter LLM Serving** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.17097) | — |
 | **P2 · Relevant** | **Lara Mini Base: Language Diversity as a Resource, Not a Trade-off** | arXiv 2026 | Sparse-MoE multilingual model | [Link](https://arxiv.org/abs/2611.16956) | — |
 | **P0 · Strong** | **ZONOS3-Mini Technical Report** | arXiv 2026 | edge inference; MoE; TTS | [Link](https://arxiv.org/abs/2611.16525) | — |
@@ -112,20 +24,38 @@
 | **P1 · Watch** | **Autonomous Continual Learning and Knowledge Transfer via Cortex-Inspired Neural Assemblies** | arXiv 2026 | sparse_moe_continual_learning | [Link](https://arxiv.org/abs/2611.11717) | — |
 | **P0 · Strong** | **InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure** | arXiv 2026 | Distributed LLM training / agentic infrastructure optimization | [Link](https://arxiv.org/abs/2611.11558) | — |
 | **P0 · Strong** | **Ostinato: Fast CPU-GPU MoE Inference for Local Agents via Resident Experts in Every Forward Pass** | arXiv 2026 | Local-agent serving / CPU-GPU MoE inference | [Link](https://arxiv.org/abs/2611.11533) | — |
-| **P0 · Strong** | **A Per-Step Load-Balancing Engine for Expert-Parallel MoE Serving** | arXiv 2026 | MoE serving / per-step expert load balancing / accelerator microarchitecture | [Link](https://arxiv.org/abs/2611.11402) | — |
-| **P0 · Strong** | **OOM: Offload-Optimized Full-Parameter MoE Training via Memory-Execution Co-Design** | arXiv 2026 | Distributed MoE training / host-GPU memory-execution co-design | [Link](https://arxiv.org/abs/2611.11364) | — |
-| **P1 · Watch** | **When Is High-Bandwidth Flash Cost-Effective for LLM Inference?** | arXiv 2026 | LLM inference infrastructure / high-bandwidth flash and GPU capacity economics | [Link](https://arxiv.org/abs/2611.11036) | — |
-| **P1 · Watch** | **Anatomy-Activated Mixture-of-Experts for 3D Medical Vision-Language Pre-training** | arXiv 2026 | coarse_grained_patch_level_moe_routing | [Link](https://arxiv.org/abs/2611.10960) | — |
-| **P0 · Strong** | **Detent: Batch-Invariant LLM Serving and RL Rollouts at Near-Stock Speed** | arXiv 2026 | Deterministic LLM serving / reproducible RL rollouts | [Link](https://arxiv.org/abs/2611.10611) | — |
-| **P0 · Strong** | **Multi-GPU MoE Inference with Adaptive Expert Offloading** | arXiv 2026 | MoE serving / multi-GPU CPU-GPU expert offloading | [Link](https://arxiv.org/abs/2611.10219) | — |
-| **P0 · Strong** | **ISER-MoE: Dynamic In-Switch Replication of Hot Experts for Load Balancing in Expert-Parallel** | arXiv 2026 | moe_expert_parallel_serving | [Link](https://arxiv.org/abs/2611.09008) | — |
+| **P2 · Relevant** | **Xing-Audio4.0-ASR Technical Report** | arXiv 2026 | spec,moe | [Link](https://arxiv.org/abs/2612.01575) | — |
+| **P0 · Strong** | **WeaveProfiler: Automated Intra-Kernel GPU Profiling for Modern AI Workloads** | arXiv 2026 | gpu_kernel_profiling_and_optimization | [Link](https://arxiv.org/abs/2612.06990) | — |
 | **P0 · Strong** | **TEMPO: Makespan-Aware Expert-Parallel Load Balancing Across Memory- and Compute-Bound Regimes** | Fresh / preprint | MoE expert-parallel load balancing / serving | [Link](https://arxiv.org/abs/2608.13057) | — |
+| **P1 · Watch** | **Stabilizing Zeroth-Order Fine-Tuning of Mixture-of-Experts via One-Sided Estimation and Expert Replay** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2612.03361) | — |
+| **P0 · Strong** | **SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming** | arXiv 2026 | Distributed training / MoE systems | [Link](https://arxiv.org/abs/2612.02689) | — |
+| **P2 · Relevant** | **Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization** | arXiv 2026 | quantization_behavior_analysis | [Link](https://arxiv.org/abs/2612.06673) | — |
+| **P0 · Strong** | **Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning** | arXiv 2026 | quant,moe | [Link](https://arxiv.org/abs/2612.02448) | — |
+| **P0 · Strong** | **ScaleWeave: Unified 2D Scaling for Large Model Training in Scale-up Domains** | arXiv 2026 | large_model_distributed_training_scaling | [Link](https://arxiv.org/abs/2612.04762) | — |
+| **P1 · Watch** | **SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models** | arXiv 2026 | llm_serving,moe,multimodal,physical | [Link](https://arxiv.org/abs/2612.03080) | — |
+| **P0 · Strong** | **RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding** | arXiv 2026 | spec,sparse,moe | [Link](https://arxiv.org/abs/2612.01990) | — |
+| **P1 · Watch** | **Preserving Optimizer Updates When Experts Move in MoE Training** | arXiv 2026 | moe_systems,distributed_training,optimizer_migration | [Link](https://arxiv.org/abs/2612.01222) | — |
+| **P1 · Watch** | **PACER: Accelerating Mixture-of-Experts LLM Inference on High Bandwidth Flash Memory via Resource-Aware Expert Prefetching and Caching** | arXiv 2026 | MoE systems / accelerators; LLM serving | [Link](https://arxiv.org/abs/2612.02987) | — |
+| **P2 · Relevant** | **One Model Does Not Fit All Attacks: Sparse Expert Specialization for IEEE 802.11 Intrusion Detection** | arXiv 2026 | sparse_moe_conditional_computation | [Link](https://arxiv.org/abs/2612.07101) | — |
+| **P2 · Relevant** | **Normative Anatomical Modelling for Fair Glaucoma Diagnosis in Vision-Language Models** | arXiv 2026 | medical_vlm_moe_fairness | [Link](https://arxiv.org/abs/2612.05130) | — |
+| **P0 · Strong** | **MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2612.03838) | — |
+| **P2 · Relevant** | **Lens-MoRE: Unified Image Generation and Editing with Sparse-to-Dense Post-Training** | arXiv 2026 | moe,gen | [Link](https://arxiv.org/abs/2612.05807) | — |
+| **P1 · Watch** | **Learning Token-Population Geometry for Sparse Mixture-of-Experts** | arXiv 2026 | sparse_moe_population_geometry_routing | [Link](https://arxiv.org/abs/2612.07026) | — |
+| **P1 · Watch** | **Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models** | arXiv 2026 | sparse,moe | [Link](https://arxiv.org/abs/2612.01722) | — |
+| **P0 · Strong** | **KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models** | arXiv 2026 | energy_efficient_moe_routing | [Link](https://arxiv.org/abs/2612.06719) | — |
+| **P2 · Relevant** | **HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation** | arXiv 2026 | moe,edge | [Link](https://arxiv.org/abs/2612.03257) | — |
+| **P1 · Watch** | **HealthRouter: Routing Each Image to the Right Collection of Expert Models** | arXiv 2026 | quant,moe | [Link](https://arxiv.org/abs/2612.03678) | — |
+| **P2 · Relevant** | **From Expert Paths to Task Failure: Visual Backdoors in MoE Robot Policies** | arXiv 2026 | physical_ai_vla_moe_policy_security | [Link](https://arxiv.org/abs/2612.07000) | — |
 | **P0 · Strong** | **FreeToken: Efficient Edge-Native MoE Serving with Bandwidth-Adaptive Execution** | Fresh / preprint | edge MoE serving | [Link](https://arxiv.org/abs/2608.16157) | — |
+| **P0 · Strong** | **Fast and Slow Thinking in AI** | arXiv 2026 | adaptive_compute_moe | [Link](https://arxiv.org/abs/2612.06928) | — |
+| **P0 · Strong** | **Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference** | arXiv 2026 | moe_inference_runtime | [Link](https://arxiv.org/abs/2612.06435) | — |
 | **P0 · Strong** | **Every Expert Counts: ExactMoE for Memory-Efficient W4A16 Inference** | Fresh / preprint | MoE memory-efficient W4A16 inference / GPU slot cache | [Link](https://arxiv.org/abs/2608.15383) | — |
 | **P0 · Strong** | **DeaMoE: Efficient MoE Structure for Fast Small-Batch Decoding** | Fresh / preprint | MoE architecture / small-batch decoding | [Link](https://arxiv.org/abs/2608.14385) | — |
+| **P2 · Relevant** | **CORE: Counterfactual Robust Expert Learning for Backdoor-Resilient Continual Learning** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2612.05185) | — |
 | **P0 · Strong** | **Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths** | Fresh / preprint | MoE serving / high-bandwidth flash architecture | [Link](https://arxiv.org/abs/2608.14333) | — |
+| **P2 · Relevant** | **AutoCon: A Multi-Agent System for Autonomous Clinical Model Post-Training** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2612.02354) | — |
 
-## 🏛️ Classical / Historical · 404 canonical
+## 🏛️ Classical / Historical · 452 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -168,9 +98,11 @@
 | **Canonical** | **3D-MoE: Complementarity-Guided Hardware-Software Co-Design for MoE Decode on 3D-Stacked NMP** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.26991) | — |
 | **Canonical** | **3D-MoE: Towards Spatial Intelligence with Mixture-of-Experts for 3D Reasoning and Action Generation** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2501.16698) | — |
 | **Canonical** | **A Multi-Engine Dataflow for MoE Decoding on Scratchpad-Based Tensor Accelerators** | arXiv 2026 | MoE systems/accelerators / hardware architecture | [Link](https://arxiv.org/abs/2609.21137) | — |
+| **Canonical** | **A Per-Step Load-Balancing Engine for Expert-Parallel MoE Serving** | arXiv 2026 | MoE serving / per-step expert load balancing / accelerator microarchitecture | [Link](https://arxiv.org/abs/2611.11402) | — |
 | **Canonical** | **Accelerating MoE Training through Expert Placement and Replica Coordination** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.14798) | — |
 | **Canonical** | **Accelerating Offloading-Based MoE Inference by Interleaving Concurrent Requests** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2611.04794) | — |
 | **Canonical** | **ACE: Adapter Consolidation across Experts for Parameter-Efficient Fine-Tuning of MoE LLMs** | arXiv 2026 | MoE systems/accelerators / distributed training / PEFT | [Link](https://arxiv.org/abs/2609.06072) | [Repo](https://github.com/UbiquitousAILab/ACE) |
+| **Canonical** | **Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference** | arXiv 2026 | moe_inference_scheduling | [Link](https://arxiv.org/abs/2611.40668) | — |
 | **Canonical** | **Adaptive Inverted-Index Routing for Granular Mixtures-of-Experts** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.04952) | — |
 | **Canonical** | **AFORE: Attention-FFN Disaggregation with Overlapped Reconfiguration of Experts** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.03203) | — |
 | **Canonical** | **AIMER: Calibration-Free Task-Agnostic MoE Expert Pruning** | arXiv 2026 | MoE systems; model compression | [Link](https://arxiv.org/abs/2603.18492) | — |
@@ -184,25 +116,36 @@
 | **Canonical** | **BaseRT: Advancing Best-in-Class LLM Inference with Apple M5 Neural Accelerators** | arXiv 2026 | edge/on-device LLM inference; Apple M5 neural accelerators; Metal 4 tensor kernels; MoE; attention | [Link](https://arxiv.org/abs/2607.19438) | [Repo](https://github.com/basecompute/baseRT) |
 | **Canonical** | **BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.14643) | — |
 | **Canonical** | **BitsMoE: Cost-Aware Bit Allocation in Spectral Space for MoE LLM Quantization** | arXiv 2026 | MoE quantization | [Link](https://arxiv.org/abs/2606.00079) | — |
+| **Canonical** | **Breaking Routing And Inter-device Dependencies in Mixture-of-Experts** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32572) | — |
 | **Canonical** | **BrownoutMoE: Learning Structure-Aware Expert Grouping for Adaptive Mixture-of-Experts Model Serving** | arXiv 2026 | MoE serving and expert placement | [Link](https://arxiv.org/abs/2607.04164) | — |
 | **Canonical** | **CalibCause: A Quality-Gated, Interpretable and Calibrated Deep Learning Framework for Diabetic Retinopathy Grading** | arXiv 2026 | quantization/model compression; heterogeneous edge AI | [Link](https://arxiv.org/abs/2610.40699) | — |
 | **Canonical** | **CascadeEP: Asynchronous Expert Execution for MoE Prefill under Attention Imbalance** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33252) | — |
 | **Canonical** | **Cascadia: Resident 975B MoE Inference on Eleven AI PCs** | arXiv 2026 | MoE systems/accelerators; edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2610.07219) | — |
+| **Canonical** | **CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE** | arXiv 2026 | moe_systems_accelerators;speculative_decoding | [Link](https://arxiv.org/abs/2611.28550) | — |
+| **Canonical** | **CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs** | arXiv 2026 | On-device MoE inference | [Link](https://arxiv.org/abs/2611.20119) | — |
 | **Canonical** | **Channel Selection for Mixture-of-Experts Decoding Needs No Calibration Data** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.37386) | — |
+| **Canonical** | **Chimera: A Configurable LLM Decode Accelerator Architecture with Compute-Memory-Floorplan Co-Design for HBM-Equipped Multi-Die FPGAs** | arXiv 2026 | LLM serving; accelerator architecture; heterogeneous memory systems | [Link](https://arxiv.org/abs/2611.21677) | — |
 | **Canonical** | **Chiron: Cache Management Empowered by LLM Intelligence for AI Workloads** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2611.06179) | — |
 | **Canonical** | **CIERA: Cross-Iteration Exponent Reuse for Lossless Allgather in Sharded MoE Training** | arXiv 2026 | MoE systems/accelerators / distributed training / lossless allgather compression | [Link](https://arxiv.org/abs/2609.04609) | — |
 | **Canonical** | **CIPHER-MoE: Balancing Efficiency and Routing Fidelity in Trillion-Scale MoE Training** | arXiv 2026 | MoE systems/accelerators / distributed training | [Link](https://arxiv.org/abs/2610.05744) | — |
 | **Canonical** | **Cobalt: Leveraging Expert Co-activation for Efficient Distributed MoE Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36959) | — |
+| **Canonical** | **Communicate the Change: Efficient Expert Parallelism via Activation Compression** | arXiv 2026 | MoE systems; distributed training and inference; communication compression | [Link](https://arxiv.org/abs/2611.22215) | — |
 | **Canonical** | **Compass-v3: Scaling Domain-Specific LLMs for Multilingual E-Commerce in Southeast Asia** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2509.09121) | — |
+| **Canonical** | **Cost-Aware cHBM-Array Accelerator for LLM Decoding** | arXiv 2026 | llm_decode_memory_accelerator | [Link](https://arxiv.org/abs/2611.40808) | — |
 | **Canonical** | **CRISP: Co-designing Pruning and Scheduling for Efficient MoE Inference on Edge Servers** | arXiv 2026 | llm_serving,sparse,moe,edge | [Link](https://arxiv.org/abs/2610.37442) | — |
 | **Canonical** | **DecoMoE: Decoupling Visual Propagation and Expert Computation for Efficient Multimodal MoE Inference** | arXiv 2026 | multimodal,moe,llm_serving | [Link](https://arxiv.org/abs/2609.38823) | — |
 | **Canonical** | **DeepInfer-Mac: Running a 750B-Class MoE on a 24 GB Laptop** | arXiv 2026 | llm_serving,quant | [Link](https://arxiv.org/abs/2610.36564) | — |
 | **Canonical** | **Democratizing MoE inference on commodity GPUs with CoMoE** | arXiv 2026 | llm_serving,moe,dist,gen | [Link](https://arxiv.org/abs/2610.09424) | — |
 | **Canonical** | **Dense to MoE Adaptation for Compact Vision Language Action Policies** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.16503) | — |
 | **Canonical** | **DepthGraft: Structural Regularization through Hierarchical Cross-Layer KV Reconstruction** | arXiv 2026 | kv_cache | [Link](https://arxiv.org/abs/2611.03142) | — |
+| **Canonical** | **Detent: Batch-Invariant LLM Serving and RL Rollouts at Near-Stock Speed** | arXiv 2026 | Deterministic LLM serving / reproducible RL rollouts | [Link](https://arxiv.org/abs/2611.10611) | — |
 | **Canonical** | **DIET: Deletion-response Expert Trimming for Video Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37829) | — |
+| **Canonical** | **DiffWAM: Learning World Action Model from Consecutive Visual Difference** | arXiv 2026 | physical_ai_wam_moe_inference | [Link](https://arxiv.org/abs/2611.19904) | — |
+| **Canonical** | **DiT2MoE: Learnable Non-Exclusive MoEfication for Diffusion Transformers** | arXiv 2026 | diffusion_moe_acceleration | [Link](https://arxiv.org/abs/2611.38039) | — |
+| **Canonical** | **DuoMI: Dual Mutual Information Regularization for Expert Reuse in Looped Transformers** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2611.33952) | — |
 | **Canonical** | **DuoRate: Two-Rate Per-Expert Precision Allocation for Mixture-of-Experts Serving** | arXiv 2026 | moe_systems_accelerators | [Link](https://arxiv.org/abs/2610.13328) | — |
 | **Canonical** | **DuplexTune: Coupled-State Replay for Memory-Efficient Mixture-of-Experts Adaptation** | arXiv 2026 | MoE systems;memory-efficient training | [Link](https://arxiv.org/abs/2610.36009) | — |
+| **Canonical** | **DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers** | arXiv 2026 | moe,gen | [Link](https://arxiv.org/abs/2611.30844) | — |
 | **Canonical** | **Dynamic Expert Pruning for Multi-Agent Systems** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02951) | — |
 | **Canonical** | **Dynamic Expert Quantization for Scalable Mixture-of-Experts Inference** | arXiv 2026 | MoE systems/accelerators / quantization / LLM serving / runtime | [Link](https://arxiv.org/abs/2511.15015) | — |
 | **Canonical** | **Dynamic Expert Sharing: Decoupling Memory from Parallelism in Mixture-of-Experts Diffusion LLMs** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2602.00879) | — |
@@ -213,17 +156,24 @@
 | **Canonical** | **ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving** | arXiv 2026 | speculative_decoding | [Link](https://arxiv.org/abs/2604.14626) | — |
 | **Canonical** | **Epoch: Compiling Diffusion Blocks for Sparse MoE Serving** | arXiv 2026 | MoE systems/accelerators / diffusion language model serving / compiler-runtime | [Link](https://arxiv.org/abs/2609.09748) | — |
 | **Canonical** | **EStream: Fast and Memory-Efficient MoE Prefill through Expert Virtualization on Mobile NPUs** | arXiv 2026 | edge AI systems / MoE serving / mobile NPU / expert virtualization | [Link](https://arxiv.org/abs/2609.06551) | — |
+| **Canonical** | **Evaluating Prompting Strategies for Zero-Shot Multilingual Aspect-Based Sentiment Analysis with Large Language Models** | arXiv 2026 | llm_serving;efficient_reasoning_agent_systems;moe_systems_accelerators | [Link](https://arxiv.org/abs/2611.27807) | — |
 | **Canonical** | **Exact Quantile Balancing and Load-Error Injection for Mixture-of-Experts** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28053) | — |
 | **Canonical** | **Experts Exhibit Structured Redundancy: Structure-Preserving Expert Pruning for Mixture-of-Experts Large Language Models** | arXiv 2026 | MoE systems; sparsity/pruning | [Link](https://arxiv.org/abs/2610.41236) | — |
 | **Canonical** | **FastEEP: Fast Intra-Instance Elastic Scaling for Expert-Parallel MoE Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.18451) | — |
 | **Canonical** | **Fine-Grained Units, Flat Decisions: Hierarchical Micro-Expert Pruning for Mixture-of-Experts Models** | arXiv 2026 | MoE pruning / serving | [Link](https://arxiv.org/abs/2610.25717) | — |
 | **Canonical** | **FlashMoE: Reducing SSD I/O Bottlenecks via ML-Based Cache Replacement for Mixture-of-Experts Inference on Edge Devices** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2601.17063) | — |
 | **Canonical** | **Flattening Every Memory Peak in Long-Context Mixture-of-Experts Training** | arXiv 2026 | moe_training_memory | [Link](https://arxiv.org/abs/2609.14306) | — |
+| **Canonical** | **FN-Prune: Training-Free Expert Pruning with Finite RMSNorm Perturbations** | arXiv 2026 | moe_systems;sparsity_pruning;llm_compression | [Link](https://arxiv.org/abs/2611.31747) | — |
 | **Canonical** | **Foundry: Template-Based CUDA Graph Context Materialization for Fast LLM Serving Cold Start** | arXiv 2026 | LLM serving / CUDA graph / cold-start / autoscaling | [Link](https://arxiv.org/abs/2604.06664) | — |
+| **Canonical** | **Fuse-All MoE Inference Kernel with Load Balancing on TPUs** | arXiv 2026 | moe-serving | [Link](https://arxiv.org/abs/2611.17857) | — |
+| **Canonical** | **GC-MoE K3: A Green-Context Role Graph for Latent Mixture-of-Experts Decode** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2611.30542) | — |
 | **Canonical** | **GC-MoE: Overlapping Expert-Parallel Token Dispatch with FP8/FP4 Grouped GEMM via CUDA Green Contexts** | arXiv 2026 | MoE expert-parallel FP8/FP4 inference kernels | [Link](https://arxiv.org/abs/2611.04222) | — |
+| **Canonical** | **Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s** | arXiv 2026 | llm_serving,moe,dist | [Link](https://arxiv.org/abs/2611.32057) | — |
+| **Canonical** | **GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems** | arXiv 2026 | moe_systems;quantization;llm_serving | [Link](https://arxiv.org/abs/2611.31737) | — |
 | **Canonical** | **GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling** | arXiv 2026 | LLM quantization / 1-3 bit scalar PTQ / kernel-compatible deployment / MoE compression | [Link](https://arxiv.org/abs/2604.18556) | [Repo](https://github.com/IST-DASLab/GSQ) |
 | **Canonical** | **HAPMoE: Heterogeneity-Aware Automatic Parallelism Planning for Mixture-of-Experts Models Training** | arXiv 2026 | moe,distributed_training,heterogeneous | [Link](https://arxiv.org/abs/2609.39350) | — |
 | **Canonical** | **Hardware-Native Joint Sparse-Quantization for Trillion-Scale Mixture-of-Experts** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.02241) | — |
+| **Canonical** | **Harvesting Expert-Parallel Bubbles for Fine-Tuning** | arXiv 2026 | llm_serving;moe;kernel;dist | [Link](https://arxiv.org/abs/2611.24496) | — |
 | **Canonical** | **HBF Sucks? A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving** | arXiv 2026 | LLM serving / KV cache / heterogeneous memory and storage | [Link](https://arxiv.org/abs/2608.11668) | — |
 | **Canonical** | **HDA-MoE: Hybrid Parallelism and Dynamic, Adaptive Scheduling for Mixture-of-Experts with 3D Near-Memory Processing** | arXiv 2026 | MoE systems/accelerators / 3D near-memory processing / hybrid parallelism / runtime scheduling | [Link](https://arxiv.org/abs/2609.08682) | — |
 | **Canonical** | **Heddle: Learning Structural Templates for Parallelism Planning on Heterogeneous GPU Clusters** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34244) | — |
@@ -234,9 +184,15 @@
 | **Canonical** | **HybridSpec: Throughput-Aware Speculative Decoding for Hybrid GDN-MoE Models** | arXiv 2026 | speculative decoding / hybrid GDN-MoE verification | [Link](https://arxiv.org/abs/2611.04055) | — |
 | **Canonical** | **ID Balancing: Stable Training of Extremely Sparse MoE via PID-Based Load Control** | arXiv 2026 | moe_systems,distributed_training | [Link](https://arxiv.org/abs/2609.39137) | — |
 | **Canonical** | **INC-MoE: Overlapping In-Network Collectives and Expert Computation for Expert-Parallel Mixture-of-Experts Inference** | arXiv 2026 | other | [Link](https://arxiv.org/abs/2610.36339) | — |
+| **Canonical** | **Inference-Aware Congestion Control for Distributed MoE Inference** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2611.32083) | — |
 | **Canonical** | **InferOpt: Constrained Multi-Objective Search for LLM Inference Configurations** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.04473) | — |
+| **Canonical** | **InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2611.41324) | — |
 | **Canonical** | **Integer-Exact Microscaling: Running MXFP4 Language Models on INT8 Matrix Units** | arXiv 2026 | quantization;heterogeneous accelerators;MoE | [Link](https://arxiv.org/abs/2611.00486) | — |
+| **Canonical** | **ISER-MoE: Dynamic In-Switch Replication of Hot Experts for Load Balancing in Expert-Parallel** | arXiv 2026 | moe_expert_parallel_serving | [Link](https://arxiv.org/abs/2611.09008) | — |
+| **Canonical** | **IsoMoE: Placement-Invariant Hybrid CPU-GPU MoE Inference with Lossless 12-bit Experts** | arXiv 2026 | heterogeneous CPU-GPU MoE inference | [Link](https://arxiv.org/abs/2611.27604) | — |
 | **Canonical** | **ITC-MoE: Importance-guided Token-aware Compression for MoE Diffusion Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.01296) | — |
+| **Canonical** | **JET: Just-Enough Exploration Tuning for Efficient Tool-Calling Agents in Repository-Level Question Answering** | arXiv 2026 | moe_systems | [Link](https://arxiv.org/abs/2611.22539) | — |
+| **Canonical** | **KEEP: Dynamic Expert Sparsification for Mixture-of-Experts Models** | arXiv 2026 | MoE sparsity and serving systems | [Link](https://arxiv.org/abs/2611.36547) | — |
 | **Canonical** | **LLM Compression by Block Removal with Constrained Binary Optimization** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2602.00161) | — |
 | **Canonical** | **LRMoE: Demand-Side Load Re-Calibration for Efficient MoE Training on Memory-Constrained Nodes** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.37720) | — |
 | **Canonical** | **MailRail: Mitigating Incast Congestion with User-Space, Node-Based Flow Control** | arXiv 2026 | Distributed training / MoE networking | [Link](https://arxiv.org/abs/2610.22890) | — |
@@ -244,6 +200,7 @@
 | **Canonical** | **MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference** | arXiv 2026 | MoE;quantization;LLM inference | [Link](https://arxiv.org/abs/2611.01704) | — |
 | **Canonical** | **MegaFlux: Skew-Resilient MoE Megakernels via Pipelined Expert Replication** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2610.00671) | — |
 | **Canonical** | **Memory-Efficient Expert Routing for Distributed MoE Training** | arXiv 2026 | MoE systems / distributed training | [Link](https://arxiv.org/abs/2610.07333) | — |
+| **Canonical** | **MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices** | arXiv 2026 | quant,moe,edge | [Link](https://arxiv.org/abs/2611.33981) | — |
 | **Canonical** | **Mixture-of-Experts Language Models Can Be Strong and Efficient Retrievers** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2609.13486) | — |
 | **Canonical** | **Mixture-of-Kittens: MoE Megakernel for NVL72s** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36070) | — |
 | **Canonical** | **MobileMoE: Scaling On-Device Mixture of Experts** | arXiv 2026 | quant,sparse,moe,edge | [Link](https://arxiv.org/abs/2605.27358) | — |
@@ -251,35 +208,48 @@
 | **Canonical** | **MoE-CORE: Coordinated Expert Offloading and Residency for Memory-Constrained MoE Inference** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2610.01950) | — |
 | **Canonical** | **MoE-SpAc: Efficient MoE Inference Based on Speculative Activation Utility in Heterogeneous Edge Scenarios** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2603.09983) | — |
 | **Canonical** | **MoEless: Efficient MoE LLM Serving with Serverless Experts** | arXiv 2026 | llm_serving,moe | [Link](https://arxiv.org/abs/2603.06350) | — |
+| **Canonical** | **MoMoVL: Modality-Aware Adaptive Compression for On-Device Sparsely-Activated Vision-Language Models** | arXiv 2026 | multimodal serving; MoE quantization; edge AI | [Link](https://arxiv.org/abs/2611.23695) | — |
 | **Canonical** | **MONA: Muon Optimizer with Nesterov Acceleration for Scalable Language Model Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2605.26842) | — |
 | **Canonical** | **Monkey Jump : MoE-Style PEFT for Efficient Multi-Task Learning** | arXiv 2026 | quantization; sparsity/pruning; distributed training/inference | [Link](https://arxiv.org/abs/2601.06356) | — |
 | **Canonical** | **MoRA: MoE Pruning via Router Bias Learning and Expert Approximation** | arXiv 2026 | MoE systems/accelerators | [Link](https://arxiv.org/abs/2610.00367) | — |
 | **Canonical** | **MoRE: Scaling mixture of experts with hardware-aware low-rank routing** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36301) | — |
+| **Canonical** | **Multi-GPU MoE Inference with Adaptive Expert Offloading** | arXiv 2026 | MoE serving / multi-GPU CPU-GPU expert offloading | [Link](https://arxiv.org/abs/2611.10219) | — |
+| **Canonical** | **Muon-LoGo: Local Orthogonalization with On-Demand Global Corrections** | arXiv 2026 | communication_efficient_moe_optimizer | [Link](https://arxiv.org/abs/2611.39929) | — |
 | **Canonical** | **NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads** | arXiv 2026 | llm_serving,kv,moe,dist | [Link](https://arxiv.org/abs/2605.21100) | — |
 | **Canonical** | **Nemotron 3.5 Super and Lightning: Open, Efficient Mixture-of-Experts Hybrid Mamba-Transformer Models for Agentic AI** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.38095) | — |
 | **Canonical** | **OLED-MoE: Accelerating MoE-Based dLLM Inference via Inter-Iteration Locality-Aware Expert Offloading** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33385) | — |
 | **Canonical** | **OMP-MoE: Efficient Expert Pruning for Mixture-of-Experts LLMs via Orthogonal Matching Pursuit** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.31631) | — |
+| **Canonical** | **One Million Tokens in 20GB: Calibration-Free 2-Bit SRFT KV-Cache Compression for Looped MoE Inference on Apple Silicon** | arXiv 2026 | quantization;kv_cache_long_context;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.29092) | — |
+| **Canonical** | **OOM: Offload-Optimized Full-Parameter MoE Training via Memory-Execution Co-Design** | arXiv 2026 | Distributed MoE training / host-GPU memory-execution co-design | [Link](https://arxiv.org/abs/2611.11364) | — |
 | **Canonical** | **PagedMoE: Cross-Precision Expert Caching for Token-Level Dynamic Precision in SSD-Resident MoE Inference** | arXiv 2026 | MoE inference / SSD expert cache / quantization | [Link](https://arxiv.org/abs/2611.03173) | — |
 | **Canonical** | **Paging the Experts: A Reproducible Characterization of Flash-Backed MoE Inference on iPhone** | arXiv 2026 | MoE systems/accelerators | [Link](https://arxiv.org/abs/2609.29032) | — |
 | **Canonical** | **PALS: Power-Aware LLM Serving for Mixture-of-Experts Models** | arXiv 2026 | LLM serving; MoE systems; energy-efficient serving; power-aware runtime; QoS | [Link](https://arxiv.org/abs/2605.21427) | — |
 | **Canonical** | **PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.39216) | — |
 | **Canonical** | **Physically Partitioned KVCache Format for CPU--GPU Load Balancing in MoE Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.14507) | — |
+| **Canonical** | **PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving** | arXiv 2026 | llm_serving,kv,quant,moe,kernel,dist,edge | [Link](https://arxiv.org/abs/2611.34615) | — |
+| **Canonical** | **PMR: MoE Routing with Shared Prototypes and Congestion Pricing** | arXiv 2026 | MoE routing and load balancing | [Link](https://arxiv.org/abs/2611.19413) | — |
 | **Canonical** | **Prefetch-Steered Routing: Deterministic Cache-Aware Expert Selection for Offloaded Mixture-of-Experts Decoding** | arXiv 2026 | llm_serving,spec,moe | [Link](https://arxiv.org/abs/2610.34721) | — |
 | **Canonical** | **PrefixFlow: Training-Time KV Caching for Schedule-Level Prefix Reuse in LLM RL Training** | arXiv 2026 | kv,moe,dist | [Link](https://arxiv.org/abs/2606.01143) | — |
 | **Canonical** | **PRIME: Frequency-Aware Unified Pruning and Merging for MoE Compression** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.13982) | — |
 | **Canonical** | **ProQuant: Preserving Expert Quality over Quantity in Ultra-Low-Bit Quantization of Mixture-of-Experts Models** | arXiv 2026 | quant,sparse,moe | [Link](https://arxiv.org/abs/2610.30779) | — |
+| **Canonical** | **ProSE: Probing Reconstruction Error for Semantic-guided Expert Skipping in MoE-MLLMs** | arXiv 2026 | moe_mllm_expert_skipping | [Link](https://arxiv.org/abs/2611.20885) | — |
 | **Canonical** | **Pruning and Distilling Mixture-of-Experts into Dense Language Models** | arXiv 2026 | MoE-to-dense compression | [Link](https://arxiv.org/abs/2605.28207) | — |
+| **Canonical** | **QDA: Closed-Loop LLM Quantization Design with Agents** | arXiv 2026 | LLM quantization; MoE inference | [Link](https://arxiv.org/abs/2611.23388) | — |
 | **Canonical** | **RailWave: Adaptive Spatial and Temporal Scheduling for Expert-Parallel Communication** | arXiv 2026 | MoE systems/accelerators | [Link](https://arxiv.org/abs/2610.03415) | — |
 | **Canonical** | **RaMP: Runtime-Aware Megakernel Polymorphism for Mixture-of-Experts** | arXiv 2026 | GPU kernel;MoE systems;serving | [Link](https://arxiv.org/abs/2604.26039) | — |
+| **Canonical** | **RankCast: Phase-Aware Rank Balancing in MoE Serving** | arXiv 2026 | moe_serving | [Link](https://arxiv.org/abs/2611.33542) | — |
 | **Canonical** | **RankLane: Efficient MoE Prefill on Accelerators with Ranked Expert Capacities** | arXiv 2026 | MoE systems;accelerator prefill | [Link](https://arxiv.org/abs/2611.00421) | — |
+| **Canonical** | **RankServe: Rank-Aware CPU-GPU Scheduling for Memory-Constrained MoE Serving** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2611.31869) | — |
 | **Canonical** | **RapidMoE: Exploiting Cross-Asymmetry via Adaptive Residual Offloading for Large-Scale MoE Inference** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2610.01265) | — |
 | **Canonical** | **ReaLB: Real-Time Load Balancing for Multimodal MoE Inference without Expert Replication** | arXiv 2026 | MoE systems/accelerators | [Link](https://arxiv.org/abs/2604.19503) | — |
 | **Canonical** | **Redundancy Meets Synergy: Dependency-aware Expert Selection for MoE via Submodular Optimization** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.00558) | — |
 | **Canonical** | **Rethinking Network Topologies for Cost-Effective Mixture-of-Experts LLM Serving** | arXiv 2026 | MoE systems / LLM serving / interconnect topology / cost efficiency | [Link](https://arxiv.org/abs/2605.00254) | — |
 | **Canonical** | **Rimuru: Unified Memory Management for Modern LLM Serving via Elastic Expert Offloading** | arXiv 2026 | llm_serving,moe,edge | [Link](https://arxiv.org/abs/2610.40305) | — |
 | **Canonical** | **RoutePack: Replay-Guided Expert Placement and Rollout Trajectory Scheduling for MoE Reinforcement Learning** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2608.12146) | — |
+| **Canonical** | **RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures** | arXiv 2026 | LLM quantization and MoE inference | [Link](https://arxiv.org/abs/2611.37751) | — |
 | **Canonical** | **S2-MoE: Enabling Efficient Self-Speculative Decoding for Mixture-of-Experts on Edge Devices** | arXiv 2026 | speculative decoding / MoE systems / edge inference / llama.cpp | [Link](https://arxiv.org/abs/2608.15018) | [Repo](https://github.com/angerybob/S2-MoE) |
 | **Canonical** | **SafeStart: Mitigating the Overlooked Safety Cost of Active Expert Reduction in MoE LLM Serving** | arXiv 2026 | llm_serving;moe | [Link](https://arxiv.org/abs/2611.06147) | — |
+| **Canonical** | **Scaling Mixture-of-Experts Image Generators with Better Representations** | arXiv 2026 | MoE systems/accelerators | [Link](https://arxiv.org/abs/2611.41781) | — |
 | **Canonical** | **SemBridge: Compiling Consumer Observations into Cross-Stack Communication Plans** | arXiv 2026 | distributed training/inference / compiler / heterogeneous communication | [Link](https://arxiv.org/abs/2609.08231) | — |
 | **Canonical** | **SeqMoE: Toward Full-Load Performance via Predictive and Graph-Compatible MoE Offloading** | arXiv 2026 | MoE systems/accelerators / LLM serving / offloading | [Link](https://arxiv.org/abs/2609.12978) | — |
 | **Canonical** | **SlimWise: Decoupling Expert Pruning Across Prefill and Decode for Efficient MoE Serving** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34117) | — |
@@ -291,8 +261,13 @@
 | **Canonical** | **Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading** | arXiv 2026 | llm_serving,spec,quant,moe,edge | [Link](https://arxiv.org/abs/2511.14102) | — |
 | **Canonical** | **SPIMOE: Exploiting Hybrid Sparsity for Reasoning MoE Inference on Heterogeneous PIM Architectures** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34612) | — |
 | **Canonical** | **SSD-LLaMA: SSD-Native Inference for Trillion-Parameter MoE at 1+ Token/s on a Consumer PC** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.18110) | — |
+| **Canonical** | **Supercharging Olmo-core for Efficient and Scalable MoE Training** | arXiv 2026 | Large-scale MoE training systems | [Link](https://arxiv.org/abs/2611.18956) | — |
+| **Canonical** | **Synapse: An HBM-Coordinated HBF Near-Memory Computing Architecture for Pipelined Agentic AI Execution** | arXiv 2026 | moe_systems_accelerators;efficient_reasoning_agent_systems;hardware_architecture | [Link](https://arxiv.org/abs/2611.29901) | — |
 | **Canonical** | **Systolic Linear Attention: Co-Designing Tile-Grouped Gated Delta Attention for TPUs** | arXiv 2026 | attn;moe;kernel | [Link](https://arxiv.org/abs/2611.06828) | — |
 | **Canonical** | **TempoMoE: Identifying and Steering Fast-Slow Thinking Experts for Efficient Multimodal Reasoning** | arXiv 2026 | llm_serving,sparse,moe | [Link](https://arxiv.org/abs/2610.25999) | — |
+| **Canonical** | **Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models** | arXiv 2026 | Diffusion-language-model and MoE serving | [Link](https://arxiv.org/abs/2611.36634) | — |
+| **Canonical** | **Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management** | arXiv 2026 | gpu_pim_reasoning_inference | [Link](https://arxiv.org/abs/2611.38943) | — |
+| **Canonical** | **The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler** | arXiv 2026 | Diffusion acceleration; MoE systems; quantized decoding; edge inference | [Link](https://arxiv.org/abs/2611.21852) | — |
 | **Canonical** | **TokenGate: Adapting LLMs for Fast and Memory-Efficient Prefill with Learned Token Pruning** | arXiv 2026 | llm_serving,kv,sparse,moe | [Link](https://arxiv.org/abs/2610.26754) | — |
 | **Canonical** | **TopoCompress: Topology Aware Token Compression Algorithm for Distributed Edge MoE Inference** | arXiv 2026 | moe,dist,edge | [Link](https://arxiv.org/abs/2609.26061) | — |
 | **Canonical** | **TopoEP: Topology-Aware Load Balancing for Expert-Parallel MoE Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.35481) | — |
@@ -302,7 +277,9 @@
 | **Canonical** | **TRANSIT: Transparent Scale-in for Multi-Node LLM Training** | arXiv 2026 | distributed training / memory offload | [Link](https://arxiv.org/abs/2610.07593) | — |
 | **Canonical** | **Trillion-Parameter MoE in a Box: Decoupling Memory Provisioning with High-Bandwidth Flash** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.15636) | — |
 | **Canonical** | **vExpert: Virtualizing Expert Storage for Adaptive Load Balancing in Distributed MoE Inference** | arXiv 2026 | llm_serving;moe;dist | [Link](https://arxiv.org/abs/2611.06057) | — |
+| **Canonical** | **VR-SparseQuant: Accurate FP4 Quantization with 2:4 Sparsity on Vera Rubin** | arXiv 2026 | fp4_sparse_moe_acceleration | [Link](https://arxiv.org/abs/2611.25717) | — |
 | **Canonical** | **Weave: Fine-Grained Dynamic SM Scheduling in an MoE Megakernel for Compute-Communication Overlap** | arXiv 2026 | MoE systems/accelerators / GPU scheduling | [Link](https://arxiv.org/abs/2609.21483) | — |
+| **Canonical** | **Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels** | arXiv 2026 | routing-adaptive warp scheduling for MoE megakernels | [Link](https://arxiv.org/abs/2611.27765) | — |
 | **Canonical** | **When Load-Balancing Goes Too Far: Expert Pruning in Over-Dispersed Mixture-of-Experts Models** | arXiv 2026 | MoE systems / expert pruning / inference memory reduction / routing dispersion | [Link](https://arxiv.org/abs/2609.04453) | — |
 | **Canonical** | **When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization** | arXiv 2026 | quant,moe,edge | [Link](https://arxiv.org/abs/2610.11226) | — |
 | **Canonical** | **When the KV Cache Is Slower Than the GPU: Scaling Remote KV Tiers for Context-Parallel Prefill** | arXiv 2026 | llm_serving,kv,moe | [Link](https://arxiv.org/abs/2610.21500) | — |
@@ -418,6 +395,7 @@
 | **Canonical** | **SERE: Similarity-based Expert Re-routing for Efficient Batch Decoding in MoE Models** | ICLR 2026 | MoE batch-decoding and expert activation efficiency | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/5d07eb2335d88b1dfcefcc3d2da2a230-Abstract-Conference.html) | — |
 | **Canonical** | **TD-MoE: Tensor Decomposition for MoE Models** | ICLR 2026 | Cross-expert tensor decomposition for MoE compression | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/fc8ee7c7ab5b5f6b1615045dfb617ed6-Abstract-Conference.html) | — |
 | **Canonical** | **Towards Greater Leverage: Scaling Laws for Efficient Mixture-of-Experts Language Models** | ICLR 2026 | MoE compute-efficiency scaling laws | [Link](https://proceedings.iclr.cc/paper_files/paper/2026/hash/32b640528f5b67975562210f00c131ed-Abstract-Conference.html) | — |
+| **Canonical** | **MoEQuant: Enhancing Quantization for Mixture-of-Experts Large Language Models via Expert-Balanced Sampling and Affinity Guidance** | ICML 2025 | MoE systems; LLM quantization | [Link](https://proceedings.mlr.press/v267/chen25aa.html) | — |
 | **Canonical** | **Attribution-Guided and Coverage-Maximized Pruning for Structural MoE Compression** | ICML 2026 | MoE compression / structured pruning / quantization / deployment memory | [Link](https://arxiv.org/abs/2606.18304) | [Repo](https://github.com/yifu-ding/MoE-Slimming) |
 | **Canonical** | **Beyond Sunk Costs: Boosting LLM Pre-training Efficiency via Orthogonal Growth of Mixture-of-Experts** | ICML 2026 | LLM training efficiency / MoE / checkpoint reuse / pretraining compute efficiency / model scaling | [Link](https://arxiv.org/abs/2510.08008) | — |
 | **Canonical** | **ConceptMoE: Adaptive Token-to-Concept Compression for Implicit Compute Allocation** | ICML 2026 | MoE / adaptive token compression / KV-cache reduction / long-context inference / multimodal efficiency | [Link](https://arxiv.org/abs/2601.21420) | [Repo](https://github.com/ZihaoHuang-notabot/ConceptMoE) |

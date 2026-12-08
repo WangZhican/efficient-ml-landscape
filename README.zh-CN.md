@@ -23,8 +23,8 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Papers-9491-7c3aed?style=for-the-badge" alt="9491 papers" />
-  <img src="https://img.shields.io/badge/Primary%20Links-9462-059669?style=for-the-badge" alt="9462 primary links" />
+  <img src="https://img.shields.io/badge/Papers-9562-7c3aed?style=for-the-badge" alt="9562 papers" />
+  <img src="https://img.shields.io/badge/Primary%20Links-9533-059669?style=for-the-badge" alt="9533 primary links" />
   <img src="https://img.shields.io/badge/Research%20Tracks-15-2563eb?style=for-the-badge" alt="15 research tracks" />
   <img src="https://img.shields.io/badge/Physical%20AI-Protected-f59e0b?style=for-the-badge" alt="Physical AI protected" />
 </p>
@@ -53,13 +53,13 @@
 
 | 指标 | 当前公开版本 |
 |---|---:|
-| **质量门控后的唯一论文** | **9491** |
-| **最近 30 天追踪总数** | **5168** |
-| **最近 30 天质量门控论文** | **1092** |
-| **最近 30 天 Watchlist** | **726** |
-| **最近 30 天低优先级相关论文** | **3350** |
-| **经典 / 历史论文** | **8399** |
-| **已有可信一手论文链接** | **9462** |
+| **质量门控后的唯一论文** | **9562** |
+| **最近 30 天追踪总数** | **1756** |
+| **最近 30 天质量门控论文** | **362** |
+| **最近 30 天 Watchlist** | **242** |
+| **最近 30 天低优先级相关论文** | **1152** |
+| **经典 / 历史论文** | **9200** |
+| **已有可信一手论文链接** | **9533** |
 | **最新 Strong 论文** | **45** |
 | **研究方向** | **15** |
 | **已出现的 Venue/Source 标签** | **46** |
