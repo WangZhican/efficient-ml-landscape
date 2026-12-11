@@ -1,88 +1,144 @@
 # 12 · Diffusion / Flow Acceleration
 
-> **1270 canonical papers** mapped here, plus a broader **127-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1316 canonical papers** mapped here, plus a broader **180-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 127 tracked
+## 🆕 Latest 30 Days · 180 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
-| **P0 · Strong** | **Sprint3D: Accelerating End-to-End 3D Asset Generation through Pipeline Optimization** | arXiv 2026 | 3D generation; flow and pipeline acceleration | [Link](https://arxiv.org/abs/2611.16701) | — |
-| **P2 · Relevant** | **VBot Exo2Ego Policy: Lightweight Data Collection and Exocentric-to-Egocentric Video Generation** | arXiv 2026 | video generation; Physical-AI data | [Link](https://arxiv.org/abs/2611.16417) | — |
-| **P0 · Strong** | **DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models** | arXiv 2026 | multimodal diffusion acceleration; attention sparsity | [Link](https://arxiv.org/abs/2611.16345) | — |
-| **P2 · Relevant** | **Selective Generative Restoration for Video Deraining via Uncertainty-Aware Diffusion** | arXiv 2026 | video diffusion | [Link](https://arxiv.org/abs/2611.16310) | — |
-| **P2 · Relevant** | **CupOFMoCA: Coupled Objective-Guided Discrete Flows for Molecular Conjugate Assembly** | arXiv 2026 | Diffusion and flow generation | [Link](https://arxiv.org/abs/2611.16099) | — |
-| **P0 · Strong** | **TRACE: Trajectory Synchronization for Training-Free Resolution Extension in Video Generation** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15983) | [Repo](https://github.com/libozhu03/TRACE) |
-| **P2 · Relevant** | **Marginal-Preserving Coupled Diffusion Composition for Long-Horizon Planning** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15585) | — |
-| **P2 · Relevant** | **WaveFlow-UIE: A Single-Pipeline Wavelet-Domain Flow Model for Efficient Underwater Image Restoration** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15457) | — |
-| **P2 · Relevant** | **DroneDiffusion: Uncertainty-Guided Diffusion Path Planner for UAV Navigation** | arXiv 2026 | VLA / WAM / Physical AI serving | [Link](https://arxiv.org/abs/2611.15277) | — |
-| **P2 · Relevant** | **Dual Representation Enhanced Diffusion Policy for Flexible Job Shop Scheduling** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15246) | — |
-| **P2 · Relevant** | **Towards Robust Vision-Language Reasoning: A Multi-Stage Optimization Pipeline with Masked Diffusion Model** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15238) | — |
-| **P2 · Relevant** | **Reframing Video Inverse Tone Mapping as Blind Posterior Inference via Latent Luminance Supervision** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15146) | — |
-| **P2 · Relevant** | **From Seeing to Remembering: Brain-Informed Agentic Text-to-Video Generation for Enhancing Memorability** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15107) | — |
-| **P2 · Relevant** | **CFGComposer: Compositional Audio-Text-to-Motion Generation via Copula Score Correction** | arXiv 2026 | edge / cloud / heterogeneous AI systems | [Link](https://arxiv.org/abs/2611.15101) | — |
-| **P1 · Watch** | **SAVE: Less is More in Agentic Video Reasoning** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15079) | — |
-| **P2 · Relevant** | **BirdDreams: Joint Perspective and BEV Video Generation for a Plausible, Reactive Driving World Model** | arXiv 26 | Physical AI / autonomous-driving world models / video diffusion | [Link](https://arxiv.org/abs/2611.14815) | — |
-| **P2 · Relevant** | **UniPipe: Unified Inference Serving and Fine-Tuning for Deadline-Constrained DNN Surrogate Workflows** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.14748) | — |
-| **P0 · Strong** | **Blurring the Block Boundaries: Overlapping Block Denoising for Efficient Diffusion Language Models** | arXiv 2026 | core efficient-ML mechanism | [Link](https://arxiv.org/abs/2611.14387) | — |
-| **P2 · Relevant** | **An Energy-Based Perspective on Machine Learning** | arXiv 2026 | Energy-based machine-learning tutorial | [Link](https://arxiv.org/abs/2611.14383) | — |
-| **P1 · Watch** | **Elastic-WAM: Adaptive Spatiotemporal Imagination for Efficient Robot Control** | arXiv 2026 | protected Physical-AI / efficient-ML systems | [Link](https://arxiv.org/abs/2611.14257) | — |
-| **P2 · Relevant** | **Location Matters: Sparse Latent-Variance Attacks for Face Privacy against Diffusion Personalization** | arXiv 2026 | diffusion personalization privacy | [Link](https://arxiv.org/abs/2611.14254) | — |
-| **P2 · Relevant** | **Parallel Broyden Methods for Efficiently Evaluating Nonlinear State Space Models** | arXiv 2026 | Parallel quasi-Newton evaluation of nonlinear state-space models | [Link](https://arxiv.org/abs/2611.13523) | — |
-| **P1 · Watch** | **AdjointFlow: Accelerating Scientific Inverse Problems with Physics-Based Transport** | arXiv 2026 | Physics-informed flow transport for faster scientific inverse-problem inference | [Link](https://arxiv.org/abs/2611.13389) | — |
-| **P1 · Watch** | **Discrete Model-Based Diffusion for Combinatorial Optimization in Multi-Robot Task Allocation** | arXiv 2026 | Training-free discrete diffusion for multi-robot action allocation | [Link](https://arxiv.org/abs/2611.13382) | — |
-| **P1 · Watch** | **One Trajectory, Two Requirements: Accuracy and Local Stability in Euler Sampling for Flow Matching Policies** | arXiv 2026 | Flow-matching action-policy sampling and local stability for robot inference | [Link](https://arxiv.org/abs/2611.13311) | — |
-| **P1 · Watch** | **Latent Fusion: Channel Stacking for Structure-Preserving Image Editing** | arXiv 2026 | diffusion_image_editing_acceleration | [Link](https://arxiv.org/abs/2611.18727) | — |
-| **P2 · Relevant** | **Plant Orbiter: 3D Plant Reconstruction and Generation with Video Diffusion Orbit Cameras and 3D Gaussian Splatting** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2611.12739) | — |
-| **P2 · Relevant** | **Two-Phase Rapid Simulation-Based Inference with Differentiable Simulators** | arXiv 2026 | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2611.12422) | — |
-| **P0 · Strong** | **DForkTree: Accelerating Speculative Decoding with Fork-Aware Block Diffusion Draft Trees** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2611.12356) | — |
-| **P2 · Relevant** | **The balance between feature learning and collapse in dynamical systems-based generative models** | arXiv 2026 | diffusion_flow_training_dynamics | [Link](https://arxiv.org/abs/2611.12156) | — |
-| **P0 · Strong** | **MPEG-Diffusion: Mixed-Resolution Video Generation** | arXiv 2026 | video_diffusion_acceleration | [Link](https://arxiv.org/abs/2611.12069) | — |
-| **P1 · Watch** | **Four-Step Text-Bearing Image Generation via Distillation with Local Response Regularization and Teacher-Guided Training** | arXiv 2026 | image_generation_acceleration;DiT;distillation | [Link](https://arxiv.org/abs/2611.12042) | — |
-| **P2 · Relevant** | **DPGS-SLAM: Diffusion-Prior and Provenance-Aware Monocular Gaussian Splatting SLAM for Dynamic Visual Sensing** | arXiv 2026 | visual_SLAM;diffusion;3D_Gaussian_splatting | [Link](https://arxiv.org/abs/2611.12038) | — |
-| **P1 · Watch** | **How Many Candidates Does a One-Step World Model Need? A Random-Codebook Account of Nearest-of-m Training on Frozen DINO Tokens** | arXiv 2026 | world_model;flow_matching;action_generation;physical_ai | [Link](https://arxiv.org/abs/2611.11887) | — |
-| **P0 · Strong** | **Direct Trajectory Optimization for Inference-Time Alignment of Text-to-Image Diffusion Models** | arXiv 2026 | diffusion_inference_trajectory_optimization | [Link](https://arxiv.org/abs/2611.11821) | — |
-| **P2 · Relevant** | **PAIR: Proprioception-Aligned Image-Ray Representations for Viewpoint-Robust Manipulation** | arXiv 2026 | physical_ai_vla_representation | [Link](https://arxiv.org/abs/2611.11798) | — |
-| **P2 · Relevant** | **GenISys: Integrated Ship Systems Design Using Subsystem-Conditional Tabular Diffusion** | arXiv 2026 | conditional diffusion for engineering design | [Link](https://arxiv.org/abs/2611.11622) | — |
+| **P0 · Strong** | **Dynamic-USP: Breaking the EP-Aware Compute-Memory-Communication Impossibility in Variable-Length Multimodal DiT Training** | arXiv 2026 | distributed_training_inference;diffusion_flow_acceleration;moe_systems_accelerators | [Link](https://arxiv.org/abs/2612.15211) | — |
+| **P1 · Watch** | **RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing** | arXiv 2026 | video_image_generation_acceleration;kv_cache_long_context | [Link](https://arxiv.org/abs/2612.15158) | — |
+| **P1 · Watch** | **DIFFSCHED: Closed-Loop Semantic Computation Scheduling for Efficient Compositional Text-to-Image Generation** | arXiv 2026 | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2612.14925) | — |
+| **P1 · Watch** | **PAD-WAM: Predict As Needed in World Action Model** | arXiv 2026 | vla_wam_serving;diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2612.14844) | — |
+| **P2 · Relevant** | **Latent Motion Alignment for Video Diffusion** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.14631) | — |
+| **P1 · Watch** | **DipMem: Hour-Scale Narrative Video Generation via Text-Guided Retrieval of Diversity-Preserving Memory** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.14514) | — |
+| **P0 · Strong** | **StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models** | arXiv 2026 | diffusion_flow_video | [Link](https://arxiv.org/abs/2612.14373) | — |
+| **P0 · Strong** | **Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward** | arXiv 2026 | diffusion_inference/test_time_compute_allocation | [Link](https://arxiv.org/abs/2612.14244) | — |
+| **P2 · Relevant** | **DiGAConv: Diffusion-driven Guidance-modulated Adaptive Convolution for Pansharpening** | arXiv 2026 | image_restoration/diffusion_guided_convolution | [Link](https://arxiv.org/abs/2612.14232) | — |
+| **P0 · Strong** | **QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation** | arXiv 2026 | efficient_attention/video_diffusion_acceleration | [Link](https://arxiv.org/abs/2612.14231) | — |
+| **P0 · Strong** | **From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models** | arXiv 2026 | diffusion_language_model_decoding_efficiency | [Link](https://arxiv.org/abs/2612.14222) | — |
+| **P2 · Relevant** | **Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation** | arXiv 2026 | Video generation control | [Link](https://arxiv.org/abs/2612.13678) | — |
+| **P0 · Strong** | **dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving** | arXiv 2026 | Diffusion LLM serving / GPU scheduling | [Link](https://arxiv.org/abs/2612.13541) | — |
+| **P1 · Watch** | **Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation** | arXiv 2026 | Physical-AI / world-action models | [Link](https://arxiv.org/abs/2612.13532) | — |
+| **P1 · Watch** | **The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse** | arXiv 2026 | Diffusion LLM / KV-cache behavior | [Link](https://arxiv.org/abs/2612.13531) | — |
+| **P2 · Relevant** | **Approximate Bayesian inversion of geophysical data using flow maps** | arXiv 2026 | Flow-map generative modeling | [Link](https://arxiv.org/abs/2612.13490) | — |
+| **P2 · Relevant** | **Identifiability of counterfactual physical responses under partial observation** | arXiv 2026 | Physics-informed diffusion models | [Link](https://arxiv.org/abs/2612.13403) | — |
+| **P2 · Relevant** | **JanusWorld: Your World Generator is Also a World Memorizer** | arXiv 2026 | Video world-model memory efficiency | [Link](https://arxiv.org/abs/2612.13205) | — |
+| **P0 · Strong** | **Trajectory-Aware Precision Scheduling for FP4 Attention in Video Diffusion Transformers** | arXiv 2026 | Video diffusion acceleration and mixed-precision attention | [Link](https://arxiv.org/abs/2612.13017) | — |
+| **P0 · Strong** | **AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation** | arXiv 2026 | VLA/WAM serving and edge pruning | [Link](https://arxiv.org/abs/2612.12981) | — |
+| **P2 · Relevant** | **What Really Matters in Zero-Shot Image Captioning?** | arXiv 2026 | Single-pass multimodal inference | [Link](https://arxiv.org/abs/2612.12973) | — |
+| **P2 · Relevant** | **Time reversal of Volterra generative diffusion models** | arXiv 2026 | diffusion_flow_video | [Link](https://arxiv.org/abs/2612.12799) | — |
+| **P1 · Watch** | **Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.12794) | — |
+| **P1 · Watch** | **Loxi-Edit: Real-Time Reference-Guided Character Replacement for Live Video Streams** | arXiv 2026 | llm_serving,multimodal | [Link](https://arxiv.org/abs/2612.12697) | — |
+| **P1 · Watch** | **WaDi: Weight Direction-aware Distillation for Few-step Visual Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.12549) | — |
+| **P2 · Relevant** | **Efficient 3D Human Mesh Recovery via Shortcut Score-Guided Diffusion** | arXiv 2026 | Diffusion-based 3D reconstruction inference | [Link](https://arxiv.org/abs/2612.12390) | — |
+| **P0 · Strong** | **StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation** | arXiv 2026 | Efficient attention and joint audio-video generation | [Link](https://arxiv.org/abs/2612.12344) | — |
+| **P2 · Relevant** | **ARMem: Autoregressive Latent Memory for Streaming Video Generation** | arXiv 2026 | Autoregressive video-generation memory | [Link](https://arxiv.org/abs/2612.12341) | — |
+| **P2 · Relevant** | **RAPID: Route-Conditioned Diffusion for Controllable Motion Generation** | arXiv 2026 | Diffusion-based physical-world motion generation | [Link](https://arxiv.org/abs/2612.12293) | — |
+| **P0 · Strong** | **DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer** | arXiv 2026 | On-device diffusion generation and mobile inference | [Link](https://arxiv.org/abs/2612.12225) | — |
+| **P1 · Watch** | **BasisFlow: Accelerating Flow Matching Model via Global Temporal-Basis Distillation** | arXiv 2026 | Flow-matching generation acceleration | [Link](https://arxiv.org/abs/2612.12152) | — |
+| **P1 · Watch** | **Kinodynamic Motion Diffusion via Temporal-Difference Learning** | arXiv 2026 | Physical-AI motion diffusion and planning latency | [Link](https://arxiv.org/abs/2612.12040) | — |
+| **P1 · Watch** | **Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models** | arXiv 2026 | Diffusion/flow inference and cross-step computation reuse | [Link](https://arxiv.org/abs/2612.11920) | — |
+| **P1 · Watch** | **Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation** | arXiv 2026 | sparse,gen,physical | [Link](https://arxiv.org/abs/2612.11706) | — |
+| **P2 · Relevant** | **WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.11702) | — |
+| **P0 · Strong** | **Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps** | arXiv 2026 | sparsity_pruning | [Link](https://arxiv.org/abs/2612.11698) | — |
+| **P0 · Strong** | **Inference-Time Self-Aligned Drift for Few-Step Flow Matching** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.11580) | — |
+| **P1 · Watch** | **ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2612.11458) | — |
+| **P0 · Strong** | **AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation** | arXiv 2026 | llm_serving,gen,physical | [Link](https://arxiv.org/abs/2612.11383) | — |
+| **P0 · Strong** | **Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers** | arXiv 2026 | attn,gen | [Link](https://arxiv.org/abs/2612.11251) | — |
+| **P2 · Relevant** | **Generative Modeling via Nonparametric Kernel Score Matching** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.11087) | — |
+| **P1 · Watch** | **LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction** | arXiv 2026 | llm_serving,gen,agent | [Link](https://arxiv.org/abs/2612.11071) | — |
+| **P1 · Watch** | **A2CFlow: Range-Aware Rectified Flow for Efficient Adverse-Weather LiDAR Restoration** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.10841) | — |
+| **P1 · Watch** | **TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs** | arXiv 2026 | sparse,gen | [Link](https://arxiv.org/abs/2612.10823) | — |
+| **P2 · Relevant** | **RegGraft: Region-Aware Block Reuse in Diffusion Transformers** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2612.10774) | — |
+| **P2 · Relevant** | **LE-Filter: Reimagining 3D Point Cloud Denoising through Bijective Latent Evolution** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.10681) | — |
+| **P2 · Relevant** | **MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification** | arXiv 2026 | moe | [Link](https://arxiv.org/abs/2612.10672) | — |
+| **P2 · Relevant** | **TRACE: Training-Free Activation-Steered Concept Erasure for Single-Stream Diffusion Transformers** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.10653) | — |
+| **P1 · Watch** | **Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2612.10646) | — |
+| **P0 · Strong** | **StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration** | arXiv 2026 | llm_serving,sparse,attn,gen,physical | [Link](https://arxiv.org/abs/2612.10628) | — |
+| **P1 · Watch** | **Factor Forcing: Distillation Beyond Teacher Matching for Streaming Talking Avatars** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.10571) | — |
+| **P0 · Strong** | **DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation** | arXiv 2026 | flow_matching_bimanual_action_model_parameter_efficiency | [Link](https://arxiv.org/abs/2612.10500) | — |
+| **P0 · Strong** | **Sillage: Fast Serving of Block-Diffusion Mixture-of-Experts Language Models** | arXiv 2026 | diffusion_moe_llm_serving | [Link](https://arxiv.org/abs/2612.10463) | — |
+| **P2 · Relevant** | **MXI-PhysICL: Adapting Robotic Manipulation to Unseen Physics from Routine Interactions** | arXiv 2026 | robot_manipulation_physics_in_context_adaptation | [Link](https://arxiv.org/abs/2612.10457) | — |
+| **P0 · Strong** | **CleanGuide: Clean-Action-Aligned Guidance for Deployment-Time Adaptation of Diffusion Policies** | arXiv 2026 | diffusion_policy_action_inference | [Link](https://arxiv.org/abs/2612.10453) | — |
+| **P0 · Strong** | **Coarse-to-Sparse Diffusion for Efficient Image and Video Generation** | arXiv 2026 | image_video_diffusion_acceleration | [Link](https://arxiv.org/abs/2612.10446) | — |
+| **P1 · Watch** | **DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove** | arXiv 2026 | robotic_diffusion_policy_force_and_energy_efficiency | [Link](https://arxiv.org/abs/2612.10136) | — |
+| **P2 · Relevant** | **Learning to Intervene: Execution-Grounded Policies for Counterfactual Traffic Video Editing** | arXiv 2026 | execution_grounded_video_diffusion_editing | [Link](https://arxiv.org/abs/2612.10094) | — |
+| **P1 · Watch** | **DiffOps: Efficiently Solving Diffusion Inverse Problems with Operator-Aware Optimization** | arXiv 2026 | diffusion_inverse_problem_operator_aware_sampling | [Link](https://arxiv.org/abs/2612.10004) | — |
+| **P1 · Watch** | **Finite-Round Theory of Discrete Diffusion: Dependency Depth and Space-Time Information Bounds** | arXiv 2026 | discrete_diffusion_parallel_denoising_round_complexity | [Link](https://arxiv.org/abs/2612.09773) | — |
+| **P1 · Watch** | **ViPFixer: View-Aware Video Diffusion with Anchored Photographic Memory for Repairing 3D Gaussian Splatting Renders** | arXiv 2026 | 3dgs_video_diffusion_render_repair | [Link](https://arxiv.org/abs/2612.09748) | — |
+| **P2 · Relevant** | **TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models** | arXiv 2026 | tactile_world_action_model | [Link](https://arxiv.org/abs/2612.09653) | — |
+| **P2 · Relevant** | **BRIM: Beyond Reference for Identity-Preserving Makeup Synthesis** | arXiv 2026 | identity_preserving_diffusion_makeup_synthesis | [Link](https://arxiv.org/abs/2612.09539) | — |
+| **P2 · Relevant** | **EXPO2: Performant Expressive Policy RL That Works Out of the Box** | arXiv 2026 | sample_efficient_diffusion_flow_policies | [Link](https://arxiv.org/abs/2612.09497) | — |
+| **P0 · Strong** | **RIPPLE: Exploiting Token Stability Propagation for Efficient Diffusion LLM Decoding** | arXiv 2026 | diffusion_llm_parallel_decoding | [Link](https://arxiv.org/abs/2612.09434) | — |
+| **P2 · Relevant** | **Positive-only geospatial discovery through conditional generative modeling of mineral occurrences and geological structures** | arXiv 2026 | flow_matching_geospatial_generation | [Link](https://arxiv.org/abs/2612.09411) | — |
+| **P0 · Strong** | **TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets** | arXiv 2026 | video_diffusion_sparse_attention | [Link](https://arxiv.org/abs/2612.09221) | — |
+| **P1 · Watch** | **LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation** | arXiv 2026 | high_resolution_diffusion_generation | [Link](https://arxiv.org/abs/2612.09152) | — |
+| **P0 · Strong** | **JELLO: Learning to Loop Diffusion Transformers for Reward Alignment** | arXiv 2026 | diffusion_transformer_learned_block_loop_compute | [Link](https://arxiv.org/abs/2612.09015) | — |
+| **P0 · Strong** | **GlanceAttn: Glance-Compensated Sparse Attention for Fast and Accurate Video Diffusion** | arXiv 2026 | video_diffusion_sparse_attention | [Link](https://arxiv.org/abs/2612.08952) | — |
+| **P2 · Relevant** | **SwarmEQA: Multi-UAV Embodied Question Answering** | arXiv 2026 | multi_uav_embodied_question_answering | [Link](https://arxiv.org/abs/2612.08833) | — |
+| **P2 · Relevant** | **Beyond Missing Modalities: A Dynamic Target-Evidence Degradation Benchmark and Observability-Tempered State Innovation Diffusion for RGB-T Tracking** | arXiv 2026 | multimodal token selection for RGB-thermal tracking | [Link](https://arxiv.org/abs/2612.08791) | — |
+| **P0 · Strong** | **FRESH: Keeping Residual Caches Fresh to Track Full Attention in Sparse Diffusion Transformers** | arXiv 2026 | video_diffusion_sparse_attention_residual_reuse | [Link](https://arxiv.org/abs/2612.08694) | — |
+| **P0 · Strong** | **EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation** | arXiv 2026 | edge_wam_one_step_action_inference | [Link](https://arxiv.org/abs/2612.08581) | — |
+| **P2 · Relevant** | **PhySpark: Physics-Aligned Post-Training for Video World Models** | arXiv 2026 | physics_aligned_video_world_models | [Link](https://arxiv.org/abs/2612.08573) | — |
+| **P1 · Watch** | **Moment-Preserving Score-Smoothed Sequential Tempering for Asymptotically Exact Training-Free Conditional Generation** | arXiv 2026 | training_free_conditional_diffusion_sampling | [Link](https://arxiv.org/abs/2612.08542) | — |
+| **P2 · Relevant** | **GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion** | arXiv 2026 | 3dgs_diffusion_render_refinement | [Link](https://arxiv.org/abs/2612.08438) | — |
+| **P1 · Watch** | **Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models** | arXiv 2026 | diffusion_language_model_parallel_decoding | [Link](https://arxiv.org/abs/2612.08309) | — |
+| **P2 · Relevant** | **SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy** | arXiv 2026 | robotic_colonoscopy_diffusion_world_model | [Link](https://arxiv.org/abs/2612.08226) | — |
+| **P1 · Watch** | **WireDiT: A Vertex-Slot Diffusion Transformer for 3D Wireframe Reconstruction** | arXiv 2026 | slot_budgeted_3d_wireframe_diffusion | [Link](https://arxiv.org/abs/2612.08223) | — |
+| **P0 · Strong** | **A Simple World Action Model** | arXiv 2026 | Physical AI; WAM/VLA serving; action-head efficiency; hardware acceleration | [Link](https://arxiv.org/abs/2612.07966) | [Repo](https://haodong2000.github.io/FAR/) |
+| **P1 · Watch** | **Denoising Predictive Coding: End-to-End Generative World Models** | arXiv 2026 | Physical AI; WAM; generative world models; parameter efficiency | [Link](https://arxiv.org/abs/2612.07941) | — |
+| **P0 · Strong** | **Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models** | arXiv 2026 | diffusion/flow acceleration; diffusion-language-model decoding; KV cache reuse | [Link](https://arxiv.org/abs/2612.07680) | — |
+| **P1 · Watch** | **MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders** | arXiv 2026 | streaming motion generation; diffusion acceleration; low-latency generation | [Link](https://arxiv.org/abs/2612.07664) | — |
+| **P0 · Strong** | **REVE: Region-Aware Velocity Extrapolation for Accelerated Image Editing** | arXiv 2026 | diffusion_image_editing_acceleration | [Link](https://arxiv.org/abs/2612.07412) | — |
+| **P2 · Relevant** | **Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications** | arXiv 2026 | flow-aware latent diffusion for temporal medical-image generation | [Link](https://arxiv.org/abs/2612.08180) | — |
+| **P1 · Watch** | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction** | arXiv 2026 | driving_scene_flow_token_routing | [Link](https://arxiv.org/abs/2612.07278) | — |
+| **P2 · Relevant** | **PLID: Pixel-Latent Integration for High-Fidelity Image Motion Deblurring with One-Step Diffusion** | arXiv 2026 | one_step_diffusion_restoration | [Link](https://arxiv.org/abs/2612.07246) | — |
+| **P1 · Watch** | **Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning** | arXiv 2026 | physical_ai_wam_action_generation | [Link](https://arxiv.org/abs/2612.07087) | — |
+| **P2 · Relevant** | **RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion** | arXiv 2026 | diffusion/flow models; computational imaging; one-step diffusion prior | [Link](https://arxiv.org/abs/2612.06717) | — |
+| **P2 · Relevant** | **Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal** | arXiv 2026 | neural representation; diffusion MRI; compact latent modeling | [Link](https://arxiv.org/abs/2612.06669) | — |
+| **P2 · Relevant** | **CRPS-Var: Variational data assimilation of noisy and extremely sparse observations** | arXiv 2026 | generative_model_scientific_data_assimilation | [Link](https://arxiv.org/abs/2612.06593) | — |
+| **P0 · Strong** | **Few-shot Task Learning via Compositional Concept Inference** | arXiv 2026 | Physical AI; diffusion/flow acceleration; compact action policies; few-shot learning | [Link](https://arxiv.org/abs/2612.06459) | [Repo](https://compositional-concepts.github.io/) |
+| **P0 · Strong** | **LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.06318) | — |
+| **P0 · Strong** | **Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.06312) | — |
+| **P0 · Strong** | **DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator** | arXiv 2026 | llm_serving,gen,physical | [Link](https://arxiv.org/abs/2612.06298) | — |
+| **P2 · Relevant** | **Diffusion-Based View Synthesis Revisited** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.06207) | — |
+| **P2 · Relevant** | **RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model** | arXiv 2026 | physical_ai_action_generation,diffusion_flow | [Link](https://arxiv.org/abs/2612.06159) | — |
+| **P1 · Watch** | **SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning** | arXiv 2026 | vla_wam_serving,diffusion_flow | [Link](https://arxiv.org/abs/2612.06090) | — |
 | **P2 · Relevant** | **Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.05187) | — |
 | **P2 · Relevant** | **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.05650) | — |
 | **P0 · Strong** | **Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models** | arXiv 2026 | video_image_generation,diffusion_flow_acceleration,streaming_runtime | [Link](https://arxiv.org/abs/2612.01206) | — |
+| **P2 · Relevant** | **Vicinal Diffusion Policy: Learning Diverse Robot Trajectories with Noise-Gated Action Neighborhoods** | arXiv 2026 | diffusion_policy_training_data_efficiency | [Link](https://arxiv.org/abs/2612.09979) | — |
 | **P1 · Watch** | **Unified Continuous Diffusion for Multimodal Modeling** | arXiv 2026 | multimodal/MLLM generation; continuous diffusion language models; image generation | [Link](https://arxiv.org/abs/2612.06732) | — |
 | **P2 · Relevant** | **Trivialized Generative Models on Lie Groups** | arXiv 2026 | flow / diffusion models | [Link](https://arxiv.org/abs/2612.00609) | — |
 | **P2 · Relevant** | **TransLayers: Video Layered Depth Recovery in Transparent Scenes** | arXiv 2026 | video_diffusion_feature_reuse | [Link](https://arxiv.org/abs/2612.01792) | — |
 | **P1 · Watch** | **Trajectory Drift Guides Dynamic Inference for Image Restoration** | arXiv 2026 | Image generation / diffusion acceleration; adaptive inference | [Link](https://arxiv.org/abs/2612.02943) | — |
-| **P0 · Strong** | **Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.06312) | — |
 | **P2 · Relevant** | **TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics** | arXiv 2026 | diffusion_flow_video | [Link](https://arxiv.org/abs/2612.03404) | — |
-| **P1 · Watch** | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction** | arXiv 2026 | driving_scene_flow_token_routing | [Link](https://arxiv.org/abs/2612.07278) | — |
 | **P2 · Relevant** | **STORK: STeps Or Reduced-precision Kernels?** | arXiv 2026 | quant,sparse,gen | [Link](https://arxiv.org/abs/2612.02199) | — |
 | **P0 · Strong** | **SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching** | arXiv 2026 | vla_physical_ai,action_head,flow_matching,spiking_acceleration | [Link](https://arxiv.org/abs/2612.00997) | — |
 | **P0 · Strong** | **Semantic Token Ordering for Faithful Video Diffusion Acceleration** | arXiv 2026 | diffusion_flow_acceleration,video_image_generation_acceleration | [Link](https://arxiv.org/abs/2612.05158) | — |
+| **P0 · Strong** | **SCOPE: Support-Conditioned Planning for Efficient Image Editing** | arXiv 2026 | diffusion_image_editing_region_acceleration | [Link](https://arxiv.org/abs/2612.08148) | — |
 | **P0 · Strong** | **SCOPE: Subspace Clustering with Online Per-Head Top-K Estimation for Sparse Video Attention** | Fresh / preprint | sparse video attention / DiT inference | [Link](https://arxiv.org/abs/2608.12780) | — |
-| **P1 · Watch** | **SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning** | arXiv 2026 | vla_wam_serving,diffusion_flow | [Link](https://arxiv.org/abs/2612.06090) | — |
+| **P0 · Strong** | **SARCache: Controlling Forecast Age in Diffusion Transformers** | arXiv 2026 | diffusion_transformer_cache_acceleration | [Link](https://arxiv.org/abs/2612.11769) | — |
+| **P2 · Relevant** | **Robust Post-Quantum Watermarking for Diffusion Models Using Tree-Ring Latent Embedding** | arXiv 2026 | diffusion_image_generation_watermarking | [Link](https://arxiv.org/abs/2612.06380) | — |
 | **P2 · Relevant** | **RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.03019) | — |
-| **P2 · Relevant** | **RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model** | arXiv 2026 | physical_ai_action_generation,diffusion_flow | [Link](https://arxiv.org/abs/2612.06159) | — |
-| **P0 · Strong** | **Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models** | arXiv 2026 | diffusion/flow acceleration; diffusion-language-model decoding; KV cache reuse | [Link](https://arxiv.org/abs/2612.07680) | — |
-| **P0 · Strong** | **REVE: Region-Aware Velocity Extrapolation for Accelerated Image Editing** | arXiv 2026 | diffusion_image_editing_acceleration | [Link](https://arxiv.org/abs/2612.07412) | — |
 | **P2 · Relevant** | **ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models** | arXiv 2026 | diffusion language models; hybrid AR-diffusion post-training; RL | [Link](https://arxiv.org/abs/2612.06768) | — |
 | **P2 · Relevant** | **Relate2Act: A Relationship-Conditioned Policy for Long-Horizon Manipulation** | arXiv 2026 | robot manipulation and diffusion action generation | [Link](https://arxiv.org/abs/2612.02433) | — |
-| **P2 · Relevant** | **RealCASSI: Bridging the Simulation-to-Real Gap in Spectral Snapshot Compressive Imaging with Physics-Guided One-Step Diffusion** | arXiv 2026 | diffusion/flow models; computational imaging; one-step diffusion prior | [Link](https://arxiv.org/abs/2612.06717) | — |
 | **P0 · Strong** | **Praxis-1: From Video Pretraining to Robot Control** | arXiv 2026 | Physical AI / WAM serving and video-action generation | [Link](https://arxiv.org/abs/2612.04352) | — |
 | **P1 · Watch** | **Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation** | arXiv 2026 | kv,gen,physical | [Link](https://arxiv.org/abs/2612.03240) | — |
-| **P2 · Relevant** | **PLID: Pixel-Latent Integration for High-Fidelity Image Motion Deblurring with One-Step Diffusion** | arXiv 2026 | one_step_diffusion_restoration | [Link](https://arxiv.org/abs/2612.07246) | — |
 | **P2 · Relevant** | **PaRDi: Learning to Preserve and Revise with Discrete Diffusion** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.03638) | — |
 | **P0 · Strong** | **Optimize Your Sampling: Tuned Diffusion Sampling with Bayesian Optimization** | Fresh / preprint | diffusion sampling acceleration | [Link](https://arxiv.org/abs/2608.18040) | — |
 | **P2 · Relevant** | **One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models** | arXiv 2026 | sparse_feature_intervention_for_diffusion_models | [Link](https://arxiv.org/abs/2612.00112) | — |
+| **P2 · Relevant** | **Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models** | arXiv 2026 | diffusion_llm_trajectory_search | [Link](https://arxiv.org/abs/2612.13589) | — |
 | **P2 · Relevant** | **Nostos: Towards Place Permanence in Interactive World Generation** | arXiv 2026 | streaming_world_model_memory | [Link](https://arxiv.org/abs/2612.04759) | — |
-| **P2 · Relevant** | **Neural Parametric Connectome: An Anatomically Grounded Auto-Decoder for Diffusion MRI Signal** | arXiv 2026 | neural representation; diffusion MRI; compact latent modeling | [Link](https://arxiv.org/abs/2612.06669) | — |
 | **P0 · Strong** | **Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs** | arXiv 2026 | diffusion_llm_parallel_decoding,efficient_reasoning | [Link](https://arxiv.org/abs/2612.06029) | — |
-| **P1 · Watch** | **MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders** | arXiv 2026 | streaming motion generation; diffusion acceleration; low-latency generation | [Link](https://arxiv.org/abs/2612.07664) | — |
 | **P2 · Relevant** | **MoBack: End-to-End Video Background Replacement with Versatile Guidance** | arXiv 2026 | MLLM-guided video diffusion editing | [Link](https://arxiv.org/abs/2612.03507) | — |
 | **P2 · Relevant** | **Mixture-of-Hierarchical Experts: Optimized Mamba Architecture for Vision Diffusion** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.01271) | — |
 | **P1 · Watch** | **MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering** | arXiv 2026 | vla_inference; diffusion_flow_action_generation; embodied_cache | [Link](https://arxiv.org/abs/2612.00519) | — |
 | **P0 · Strong** | **Magnitude-Direction Decoupling for Fast Video Generation with Flow Matching Models** | Fresh / preprint | video generation acceleration / flow matching | [Link](https://arxiv.org/abs/2608.17695) | — |
 | **P0 · Strong** | **LoopD: Diffusion Drafting for Looped Language Models** | arXiv 2026 | llm_serving,spec | [Link](https://arxiv.org/abs/2612.03418) | — |
-| **P0 · Strong** | **LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.06318) | — |
 | **P2 · Relevant** | **Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human** | arXiv 2026 | Latent-diffusion lip-sync generation | [Link](https://arxiv.org/abs/2612.05183) | — |
 | **P0 · Strong** | **LinCa: Accelerating Diffusion Models via Learnable Decomposed Feature Caching** | Fresh / preprint | diffusion/video generation acceleration / feature caching | [Link](https://arxiv.org/abs/2608.17973) | — |
 | **P0 · Strong** | **Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers** | arXiv 2026 | kv,gen | [Link](https://arxiv.org/abs/2612.02451) | — |
@@ -91,6 +147,7 @@
 | **P2 · Relevant** | **Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies** | arXiv 2026 | action_flow; physical_ai_runtime_infrastructure | [Link](https://arxiv.org/abs/2612.02664) | — |
 | **P2 · Relevant** | **Inference-time Steering in Biological Design with Multimodal Meta Flow Maps** | arXiv 2026 | flow / diffusion application | [Link](https://arxiv.org/abs/2612.00791) | — |
 | **P2 · Relevant** | **Inference-time noise as a control axis for frozen diffusion models** | arXiv 2026 | diffusion_flow_video | [Link](https://arxiv.org/abs/2612.01015) | — |
+| **P1 · Watch** | **Improving Obstacle Avoidance in NoMaD: Training-Free and Expert-Guided Fine-Tuning** | arXiv 2026 | physical_ai_diffusion_policy_inference | [Link](https://arxiv.org/abs/2612.14329) | — |
 | **P2 · Relevant** | **Harnessing Intact Semantic Representation for Discrete Visual Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.03282) | — |
 | **P2 · Relevant** | **GRAVITY: Physically Grounded Audio-Visual Object Removal** | arXiv 2026 | multimodal video and diffusion generation | [Link](https://arxiv.org/abs/2612.00215) | — |
 | **P1 · Watch** | **GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization** | arXiv 2026 | diffusion_flow_video | [Link](https://arxiv.org/abs/2612.03474) | — |
@@ -101,7 +158,6 @@
 | **P2 · Relevant** | **Flow Neural Processes: Efficient Probabilistic Inference via Amortized Probability Flows** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.05828) | — |
 | **P2 · Relevant** | **Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours** | arXiv 2026 | gen,scientific_ml_surrogate | [Link](https://arxiv.org/abs/2612.03631) | — |
 | **P2 · Relevant** | **Fixed-Point Smoothing for Group-Wise Quantization** | arXiv 2026 | diffusion_transformer_groupwise_quantization | [Link](https://arxiv.org/abs/2612.05140) | — |
-| **P0 · Strong** | **Few-shot Task Learning via Compositional Concept Inference** | arXiv 2026 | Physical AI; diffusion/flow acceleration; compact action policies; few-shot learning | [Link](https://arxiv.org/abs/2612.06459) | [Repo](https://compositional-concepts.github.io/) |
 | **P2 · Relevant** | **FastDIRE: Accelerating Diffusion-Generated Image Detection with Multi-Level Reconstruction Errors** | arXiv 2026 | diffusion_flow_video | [Link](https://arxiv.org/abs/2612.03220) | — |
 | **P2 · Relevant** | **Eq-WaLa: Equivariant Augmentation and Regularization for Wavelet Latent Flow Matching** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2612.03882) | — |
 | **P2 · Relevant** | **EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding** | arXiv 26 | Physical-AI adjacent; egocentric navigation forecasting; conditional flow matching; streaming temporal prediction | [Link](https://arxiv.org/abs/2612.07645) | — |
@@ -113,20 +169,18 @@
 | **P1 · Watch** | **DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.04169) | — |
 | **P2 · Relevant** | **DQ-Flow: Depth-Supervised Query Flow Matching for Humanoid Whole-Body Loco-Manipulation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.01427) | — |
 | **P2 · Relevant** | **DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?** | arXiv 2026 | physical | [Link](https://arxiv.org/abs/2612.04225) | — |
-| **P2 · Relevant** | **Diffusion-Based View Synthesis Revisited** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.06207) | — |
+| **P0 · Strong** | **Distributional Fidelity Matters: Recovering Low-Bit Diffusion Generators** | arXiv 2026 | low_bit_diffusion_quantization_recovery | [Link](https://arxiv.org/abs/2612.08127) | — |
 | **P2 · Relevant** | **DIAL: Diffusion Post-Training for Inference-Time Adjustable Alignment by Reward Importance and Strength** | arXiv 2026 | diffusion_flow_video | [Link](https://arxiv.org/abs/2612.01075) | — |
 | **P2 · Relevant** | **Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation** | arXiv 2026 | multimodal,physical | [Link](https://arxiv.org/abs/2612.03961) | — |
-| **P1 · Watch** | **Denoising Predictive Coding: End-to-End Generative World Models** | arXiv 2026 | Physical AI; WAM; generative world models; parameter efficiency | [Link](https://arxiv.org/abs/2612.07941) | — |
-| **P0 · Strong** | **DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator** | arXiv 2026 | llm_serving,gen,physical | [Link](https://arxiv.org/abs/2612.06298) | — |
-| **P2 · Relevant** | **CRPS-Var: Variational data assimilation of noisy and extremely sparse observations** | arXiv 2026 | generative_model_scientific_data_assimilation | [Link](https://arxiv.org/abs/2612.06593) | — |
 | **P2 · Relevant** | **Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2612.01879) | — |
 | **P0 · Strong** | **CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion** | arXiv 2026 | video_diffusion_inference_acceleration | [Link](https://arxiv.org/abs/2612.05037) | — |
 | **P0 · Strong** | **CliffStop: How many steps do WAMs need?** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.02072) | — |
 | **P2 · Relevant** | **CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning** | arXiv 2026 | Diffusion / flow; Physical-AI action generation | [Link](https://arxiv.org/abs/2612.02746) | — |
 | **P2 · Relevant** | **Chance-Constrained Flow Optimization** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2612.05770) | — |
+| **P0 · Strong** | **cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.11346) | — |
 | **P0 · Strong** | **CalliCanvas: Geometry-Constrained Full-Page Chinese Calligraphy Generation from Visual References** | arXiv 2026 | diffusion_flow_image_generation_acceleration | [Link](https://arxiv.org/abs/2612.02117) | — |
+| **P0 · Strong** | **BRAID: Band-Gate Routed Attention with Interleaved Detail for Affordable Video Diffusion Transformers** | arXiv 2026 | sparse_linear_video_diffusion_attention | [Link](https://arxiv.org/abs/2612.08121) | — |
 | **P2 · Relevant** | **Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation** | arXiv 2026 | vla_wam_navigation,diffusion_flow | [Link](https://arxiv.org/abs/2612.05977) | — |
-| **P1 · Watch** | **Beyond Generative Modeling: Harnessing Visual Latent Dynamics for Action Learning** | arXiv 2026 | physical_ai_wam_action_generation | [Link](https://arxiv.org/abs/2612.07087) | — |
 | **P0 · Strong** | **AViTS: Adaptive Spatiotemporal Token Selection for Efficient Dynamic-Resolution Generation** | Fresh / preprint | diffusion/image generation acceleration / adaptive token selection | [Link](https://arxiv.org/abs/2608.17995) | — |
 | **P0 · Strong** | **AutoCache: Agent-Designed Caching for Image and Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2612.03856) | — |
 | **P0 · Strong** | **AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k** | arXiv 2026 | efficient_attention,sparse_attention,streaming_topk | [Link](https://arxiv.org/abs/2612.01233) | — |
@@ -134,9 +188,8 @@
 | **P0 · Strong** | **An Empirical Study of Training Pixel-Space Text-to-Image Diffusion Models** | Fresh / preprint | image generation acceleration | [Link](https://arxiv.org/abs/2608.16887) | — |
 | **P0 · Strong** | **AfterMath: Predicting 3D World Motion from Human and Robot Actions** | arXiv 2026 | VLA/WAM/Physical AI; action-conditioned world models; diffusion acceleration | [Link](https://arxiv.org/abs/2612.04328) | — |
 | **P1 · Watch** | **ABot-World-0.5: Reliable Physical Intelligence via Scaling** | arXiv 2026 | world_model_serving,diffusion_flow,physical_ai | [Link](https://arxiv.org/abs/2612.05986) | — |
-| **P0 · Strong** | **A Simple World Action Model** | arXiv 2026 | Physical AI; WAM/VLA serving; action-head efficiency; hardware acceleration | [Link](https://arxiv.org/abs/2612.07966) | [Repo](https://haodong2000.github.io/FAR/) |
 
-## 🏛️ Classical / Historical · 1230 canonical
+## 🏛️ Classical / Historical · 1253 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -272,6 +325,7 @@
 | **Canonical** | **BFMT: Enhancing Search Capabilities of Tree Sampler via Bootstrap Flow-Map Tree** | arXiv 2026 | diffusion_flow | [Link](https://arxiv.org/abs/2607.02915) | — |
 | **Canonical** | **Bidirectional Centered Score Matching for Discrete Diffusion Distillation** | arXiv 2026 | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2611.04279) | — |
 | **Canonical** | **Block Parallelism For Efficient Distributed Long-Context Diffusion Language Model Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19242) | — |
+| **Canonical** | **Blurring the Block Boundaries: Overlapping Block Denoising for Efficient Diffusion Language Models** | arXiv 2026 | core efficient-ML mechanism | [Link](https://arxiv.org/abs/2611.14387) | — |
 | **Canonical** | **BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving** | arXiv 2026 | Physical-AI world models and real-time diffusion acceleration | [Link](https://arxiv.org/abs/2611.36334) | — |
 | **Canonical** | **BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving** | arXiv 2026 | Physical AI / WAM / autonomous driving / asynchronous rectified-flow inference / action-space coordination | [Link](https://arxiv.org/abs/2608.12854) | — |
 | **Canonical** | **BridgeDock: Taming Generative Co-Folding Prior for Molecular Docking with Diffusion Bridge** | arXiv 2026 | Few-step diffusion-bridge docking | [Link](https://arxiv.org/abs/2611.00795) | — |
@@ -300,6 +354,7 @@
 | **Canonical** | **Contextual Flow Matching: Adaptive Step Selection in Flow Models for Efficient Visual Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.03202) | — |
 | **Canonical** | **ContraFM-S2O: Flow Matching-Based One-step SAR-to-Optical Image Translation Model with Contrastive Learning** | arXiv 2026 | diffusion/flow acceleration; video/image generation acceleration | [Link](https://arxiv.org/abs/2609.31378) | — |
 | **Canonical** | **Contrastive Distribution Matching for Amortized Sequential Monte Carlo in Discrete Diffusion** | arXiv 2026 | Diffusion LLM inference / amortized reward-tilted sampling | [Link](https://arxiv.org/abs/2605.23346) | — |
+| **Canonical** | **ControlRef: Efficient Layout-Guided Multi-Instance Generation via Anchored 4D-RoPE** | arXiv 2026 | Efficient image generation and attention layout | [Link](https://arxiv.org/abs/2608.06878) | — |
 | **Canonical** | **CrossDistill: Balancing Quality and Diversity via Trajectory-Level Hybrid Few-Step Distillation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.14725) | — |
 | **Canonical** | **CtrlCache: Accelerating Interactive Video World Models with Control-Aware Caching** | arXiv 2026 | video/image generation acceleration; diffusion/flow acceleration; Physical AI/WAM | [Link](https://arxiv.org/abs/2610.08777) | — |
 | **Canonical** | **CurveTQ: Rotation-Free Trellis Quantization of LLM Weights via Curvature-Weighted Search** | arXiv 2026 | Efficient ML systems | [Link](https://arxiv.org/abs/2610.09212) | — |
@@ -327,6 +382,7 @@
 | **Canonical** | **Denoising Blocks, Not Tokens: Efficient Compressed Continuous Diffusion with Branching Token Realization** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2610.09311) | — |
 | **Canonical** | **Denoising Surface: Modeling and Predicting Inference Cost for Diffusion LLM Serving** | arXiv 2026 | efficient_ml | [Link](https://arxiv.org/abs/2610.00499) | — |
 | **Canonical** | **DensityKV: Density-Guided KV Cache Compression for Long Video Generation** | arXiv 2026 | KV cache / video generation acceleration / efficient attention | [Link](https://arxiv.org/abs/2608.27922) | [Repo](https://github.com/ZhaoWQQ/DensityKV) |
+| **Canonical** | **DForkTree: Accelerating Speculative Decoding with Fork-Aware Block Diffusion Draft Trees** | arXiv 2026 | spec | [Link](https://arxiv.org/abs/2611.12356) | — |
 | **Canonical** | **DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.15570) | — |
 | **Canonical** | **DIET: Deletion-response Expert Trimming for Video Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.37829) | — |
 | **Canonical** | **Diff4Diff: Differential Activation Quantization for Diffusion Transformers** | arXiv 2026 | diffusion transformer quantization | [Link](https://arxiv.org/abs/2611.36272) | — |
@@ -335,8 +391,10 @@
 | **Canonical** | **DiffuPlex: Accelerating Full-Duplex Spoken Dialog Models via Rolling Masked Diffusion** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.12214) | — |
 | **Canonical** | **Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding** | arXiv 2026 | speculative decoding; multimodal serving | [Link](https://arxiv.org/abs/2609.26638) | — |
 | **Canonical** | **Diffusion Probe: Generated Image Result Prediction Using CNN Probes** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2602.23783) | — |
+| **Canonical** | **Diffusion-GR2: Diffusion Generative Reasoning Re-ranker** | arXiv 2026 | Efficient reasoning and parallel decoding | [Link](https://arxiv.org/abs/2607.01170) | — |
 | **Canonical** | **DiffusionRVGE: Reinforcement Learning via Regression-Based Value Gradient Estimation** | arXiv 2026 | diffusion training acceleration | [Link](https://arxiv.org/abs/2610.22973) | — |
 | **Canonical** | **Direct Conditional Transition Sampling for Diffusion Inverse Problems** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.14596) | — |
+| **Canonical** | **Direct Trajectory Optimization for Inference-Time Alignment of Text-to-Image Diffusion Models** | arXiv 2026 | diffusion_inference_trajectory_optimization | [Link](https://arxiv.org/abs/2611.11821) | — |
 | **Canonical** | **DiRotQ: Rotation-Aware Quantization for 4-bit Diffusion Transformers** | arXiv 2026 | Diffusion acceleration / 4-bit DiT quantization and kernels | [Link](https://arxiv.org/abs/2605.16732) | — |
 | **Canonical** | **Discrete Forcing: Infusing Discrete Guidance into Continuous Denoising for Few-Step Action Experts** | arXiv 2026 | physical,vla,flow,diffusion | [Link](https://arxiv.org/abs/2609.39526) | — |
 | **Canonical** | **Distillation for Efficient Multitask Manipulation Policies via Conditional Flow Matching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28107) | — |
@@ -349,6 +407,8 @@
 | **Canonical** | **Draft Forcing: Target-guided Speculative Drafting and Learned Verifier for Autoregressive Video Generation** | arXiv 2026 | spec,gen,physical | [Link](https://arxiv.org/abs/2611.30328) | — |
 | **Canonical** | **DraftAttention2: Fast Video Diffusion with Low-Resolution-Guided Mixed-Precision Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.32628) | — |
 | **Canonical** | **DraftKV: Protecting Persistent Worlds through Hierarchical Streaming Retrieval** | arXiv 2026 | llm_serving,kv,gen,physical | [Link](https://arxiv.org/abs/2611.31944) | — |
+| **Canonical** | **DRAMA: Dissecting Attention Redundancy for Accelerating Multimodal Diffusion Large Language Models** | arXiv 2026 | multimodal diffusion acceleration; attention sparsity | [Link](https://arxiv.org/abs/2611.16345) | — |
+| **Canonical** | **DreamX: Video Diffusion Model is a Universal Latent Action Learner** | arXiv 2026 | efficient video-diffusion action generation | [Link](https://arxiv.org/abs/2611.05377) | — |
 | **Canonical** | **Drift-Based Policy Optimization: Native One-Step Policy Learning for Online Robot Control** | arXiv 2026 | one-step generative action inference | [Link](https://arxiv.org/abs/2604.03540) | — |
 | **Canonical** | **DriftingPlanner: Drifting Generative Models for One-Step Trajectory Planning in End-to-End Autonomous Driving** | arXiv 2026 | One-step generative trajectory planning | [Link](https://arxiv.org/abs/2611.01283) | — |
 | **Canonical** | **DriftWAM: Faster World-Action Models via Action-Aware Video Drifting** | arXiv 2026 | gen,physical | [Link](https://arxiv.org/abs/2611.33797) | — |
@@ -393,6 +453,7 @@
 | **Canonical** | **FACET: Factorized Asymmetric Conditioning for Efficient Transport in High-Fidelity Fluorescence Microscopy Synthesis** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05353) | — |
 | **Canonical** | **Factorization-Guided Training and Inference for Diffusion-Drafted Speculative Decoding** | arXiv 2026 | speculative decoding serving | [Link](https://arxiv.org/abs/2610.23935) | — |
 | **Canonical** | **FASA: Feedback-Aware Sampling Adaptation for Efficient Diffusion-Based VLA Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19475) | — |
+| **Canonical** | **FaST: Factored Synthesis of Transitions for Offline Reinforcement Learning** | arXiv 2026 | fast synthetic-data generation for offline RL | [Link](https://arxiv.org/abs/2611.13013) | — |
 | **Canonical** | **Faster Block-Diffusion Serving with Distribution-Free Risk Guarantees** | arXiv 2026 | diffusion language model serving | [Link](https://arxiv.org/abs/2609.33887) | — |
 | **Canonical** | **FASTER: Fast Adjoint Stochastic Transport for Endpoint Refinement in Reward-Guided Image Editing** | arXiv 2026 | diffusion/flow acceleration | [Link](https://arxiv.org/abs/2610.04538) | — |
 | **Canonical** | **FasterGRN: Reducing the Refinement Redundancy for Accelerating Generative Refinement Networks** | arXiv 2026 | quant,gen | [Link](https://arxiv.org/abs/2611.33982) | — |
@@ -492,6 +553,7 @@
 | **Canonical** | **MORCA: Offline-to-Online Reinforcement Learning for Adaptive Cache Reuse in Video Diffusion Acceleration** | arXiv 2026 | diffusion,video_generation,cache | [Link](https://arxiv.org/abs/2610.10457) | — |
 | **Canonical** | **Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control** | arXiv 2026 | physical_ai_vla_serving;diffusion_flow_acceleration;gpu_kernel_dsl_compilers | [Link](https://arxiv.org/abs/2611.29897) | — |
 | **Canonical** | **MotionRFT: Unified Reinforcement Fine-Tuning for Text-to-Motion Generation** | arXiv 2026 | diffusion_flow | [Link](https://arxiv.org/abs/2603.27185) | — |
+| **Canonical** | **MPEG-Diffusion: Mixed-Resolution Video Generation** | arXiv 2026 | video_diffusion_acceleration | [Link](https://arxiv.org/abs/2611.12069) | — |
 | **Canonical** | **Muon-C: Operator-Aligned Muon for Convolutional Kernels** | arXiv 2026 | distributed training/inference / optimizer / flow matching efficiency | [Link](https://arxiv.org/abs/2609.09676) | — |
 | **Canonical** | **NAMVIS: Next-Scale Autoregressive Multi-View Image Synthesis** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.04722) | — |
 | **Canonical** | **NOVA: Normalization-Aware Output-Guided Attention Acceleration for Video Diffusion Transformers** | arXiv 2026 | video_image_generation_acceleration;diffusion_flow_acceleration;efficient_attention | [Link](https://arxiv.org/abs/2611.28115) | — |
@@ -505,11 +567,13 @@
 | **Canonical** | **One Latent, Many Tokens: Jointly Learning Compressed Embeddings for Efficient Language Diffusion** | arXiv 2026 | diffusion,efficient_generation | [Link](https://arxiv.org/abs/2609.33698) | — |
 | **Canonical** | **One Schedule Does Not Fit All: Adaptive Inference Schedules for Diffusion Language Models** | arXiv 2026 | diffusion_lm_adaptive_schedule | [Link](https://arxiv.org/abs/2611.25895) | — |
 | **Canonical** | **One Threshold Is Not Enough: Prompt-Invariant Caching Schedules for Video Diffusion** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2607.12358) | — |
+| **Canonical** | **One-Step Flow Policy: Self-Distillation for Fast Visuomotor Policies** | arXiv 2026 | low-latency flow-based action generation / visuomotor policy inference | [Link](https://arxiv.org/abs/2603.12480) | — |
 | **Canonical** | **One-Step World Models for Multi-Modal Goal Navigation** | arXiv 2026 | llm_serving,physical | [Link](https://arxiv.org/abs/2601.12277) | — |
 | **Canonical** | **OneFixer: High-Quality and Consistent One-Step Autoregressive 3DGS Refinement for Driving Scenes** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2609.32175) | — |
 | **Canonical** | **Online Temporal Rotations for 2 Bit KV-Cache Quantization in Video Diffusion Transformers** | arXiv 2026 | video_generation_kv_quantization | [Link](https://arxiv.org/abs/2611.26334) | — |
 | **Canonical** | **OOD Generalization as a Bifurcation Problem** | arXiv 2026 | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2609.33562) | — |
 | **Canonical** | **Optimizing Stochastic Policy Geometry for Few-Step Flow Reinforcement Learning** | arXiv 2026 | diffusion/flow acceleration; image/video generation | [Link](https://arxiv.org/abs/2610.41949) | — |
+| **Canonical** | **Orthrus: Memory-Efficient Parallel Token Generation via Dual-View Diffusion** | arXiv 2026 | lossless_parallel_llm_decoding | [Link](https://arxiv.org/abs/2605.12825) | — |
 | **Canonical** | **PACE-dLLM: Elastic Block Decoding via Confidence Cliff Estimation for Diffusion Language Models** | arXiv 2026 | Diffusion LLM serving / adaptive block decoding | [Link](https://arxiv.org/abs/2609.26249) | — |
 | **Canonical** | **ParaAnya: Accelerating Parallel Diffusion Sampling with Plug-and-Play Output Caching** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.36522) | — |
 | **Canonical** | **ParaLin++: Accelerating Parallel Diffusion Integrator via Intrinsic Partially Linear Structure** | arXiv 2026 | abstract_only_screen | [Link](https://arxiv.org/abs/2610.30704) | — |
@@ -541,6 +605,7 @@
 | **Canonical** | **PV-Decoding: Progressive Verification Decoding with Decode Gating for Diffusion Language Models** | arXiv 2026 | Diffusion language-model decoding | [Link](https://arxiv.org/abs/2610.24722) | — |
 | **Canonical** | **Q-ARVD: Quantizing Autoregressive Video Diffusion Models** | arXiv 2026 | video generation acceleration; autoregressive video diffusion; quantization; Triton kernels | [Link](https://arxiv.org/abs/2605.21072) | [Repo](https://github.com/tsa18/Q-ARVD) |
 | **Canonical** | **Q-Drift: Quantization-Aware Drift Correction for Diffusion Model Sampling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.18095) | — |
+| **Canonical** | **QAMM: Adjoint MeanFlow Matching for Few-Step Offline Reinforcement Learning** | arXiv 2026 | two-call MeanFlow policies for fast robot action generation | [Link](https://arxiv.org/abs/2609.34497) | — |
 | **Canonical** | **Quantization-Aware Kalman Estimation for Diffusion Sampling** | arXiv 2026 | diffusion/flow acceleration / quantization | [Link](https://arxiv.org/abs/2609.21407) | — |
 | **Canonical** | **Quantizing Diffusion LLMs under Parallel Decoding: Commitment Risk and the Parallelism Tax** | arXiv 2026 | quant,gen | [Link](https://arxiv.org/abs/2611.30587) | — |
 | **Canonical** | **QuoRem: One Quotient-Remainder Parent for Temporal Precision Switching in Diffusion Transformers** | arXiv 2026 | diffusion transformer mixed precision | [Link](https://arxiv.org/abs/2611.36084) | — |
@@ -583,6 +648,7 @@
 | **Canonical** | **SAKURA: Serving Attention Key-Value State Under Rate Adaptation for Private Image Editing on Phones** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.29733) | — |
 | **Canonical** | **Sangam: Efficiently Serving Diffusion LLMs with the AR Stack** | arXiv 2026 | LLM serving / diffusion language models / scheduling / disaggregated serving | [Link](https://arxiv.org/abs/2607.04206) | [Repo](https://github.com/UT-InfraAI/sangam) |
 | **Canonical** | **Scaffold Then Internalize: Representation Injection for Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.35292) | — |
+| **Canonical** | **Scale Where It Matters: Training-Free Localized Scaling for Diffusion Models** | arXiv 2026 | localized_diffusion_test_time_scaling | [Link](https://arxiv.org/abs/2511.19917) | — |
 | **Canonical** | **Scaling Inherently Interpretable Language Models** | arXiv 2026 | Efficient language-model training / interpretable diffusion LMs | [Link](https://arxiv.org/abs/2608.07594) | — |
 | **Canonical** | **Scene-Adaptive Readout and Decoding in Diffusion Driving VLAs** | arXiv 2026 | Physical AI / diffusion-VLA decoding | [Link](https://arxiv.org/abs/2611.02076) | — |
 | **Canonical** | **Score-Calibrated Flow for Sampling from Unnormalized Densities with Applications to Generative Online Reinforcement Learning** | arXiv 2026 | Efficient ML / systems | [Link](https://arxiv.org/abs/2610.04696) | — |
@@ -610,12 +676,14 @@
 | **Canonical** | **Speculative Forcing for Efficient Autoregressive Video Generation** | arXiv 2026 | gen | [Link](https://arxiv.org/abs/2610.22347) | — |
 | **Canonical** | **Sphinx: Efficiently Serving Novel View Synthesis using Regression-Guided Selective Refinement** | arXiv 2026 | video/image generation serving | [Link](https://arxiv.org/abs/2511.18672) | — |
 | **Canonical** | **SPID: Distilled Protein Backbone Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2510.03095) | — |
+| **Canonical** | **Sprint3D: Accelerating End-to-End 3D Asset Generation through Pipeline Optimization** | arXiv 2026 | 3D generation; flow and pipeline acceleration | [Link](https://arxiv.org/abs/2611.16701) | — |
 | **Canonical** | **SPROUT: Predicting Objective-Grounded Prompt Utility for Efficient Text-to-Image Preference Tuning** | arXiv 2026 | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2611.31163) | — |
 | **Canonical** | **SReWAM: JEPA-Written TTT-Memory for One-Step World-Action Models** | arXiv 2026 | Physical-AI WAM serving and one-step action generation | [Link](https://arxiv.org/abs/2611.36798) | — |
 | **Canonical** | **Stabilizing Camera-Controlled Novel View Synthesis at Inference Time** | arXiv 2026 | video/image generation acceleration;diffusion/flow | [Link](https://arxiv.org/abs/2609.03639) | — |
 | **Canonical** | **StairVLA: Stage-Aware Hierarchical Action Generation for Vision-Language-Action Models** | arXiv 2026 | VLA/WAM/Physical AI serving | [Link](https://arxiv.org/abs/2610.07756) | — |
 | **Canonical** | **Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference** | arXiv 2026 | diffusion/flow acceleration;efficient attention;GPU kernels | [Link](https://arxiv.org/abs/2611.01320) | — |
 | **Canonical** | **Stitched Value Model for Diffusion Alignment** | arXiv 2026 | Diffusion/flow inference acceleration / amortized value estimation | [Link](https://arxiv.org/abs/2605.19804) | — |
+| **Canonical** | **Stochastic Diversity Windows: Diagnosing Noise Influence in Robotic Diffusion Sampling** | arXiv 2026 | adaptive diffusion sampling for robot action generation | [Link](https://arxiv.org/abs/2611.22743) | — |
 | **Canonical** | **StreamFusion: Scalable Sequence Parallelism for Distributed Inference of Diffusion Transformers on GPUs** | arXiv 2026 | video/image generation acceleration; diffusion/flow acceleration; distributed inference; sequence parallelism; GPU communication | [Link](https://arxiv.org/abs/2601.20273) | — |
 | **Canonical** | **Streaming-AAA: Streaming AAA Game Video Generation at High Resolution, High Frame Rate, and Low Latency** | arXiv 2026 | streaming_video_generation | [Link](https://arxiv.org/abs/2611.26040) | — |
 | **Canonical** | **Streaming-Aware Diffusion for Real-Time Video Super-Resolution via Cross-Step Attention** | arXiv 2026 | llm_serving,gen | [Link](https://arxiv.org/abs/2610.11746) | — |
@@ -647,6 +715,7 @@
 | **Canonical** | **Toward Real-Time VLAs: Stage-Aware Two-Step Flow Denoising and System-Level Evaluation** | arXiv 2026 | physical,vla,diffusion | [Link](https://arxiv.org/abs/2609.39822) | — |
 | **Canonical** | **Towards Efficient Reasoning: Learning Causal Shortcuts for Diffusion Language Models** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.28272) | — |
 | **Canonical** | **TRAC: Efficient Diffusion Language Models for Machine Translation via Length-Aware Decoding** | arXiv 2026 | diffusion_lm_decoding | [Link](https://arxiv.org/abs/2611.25643) | — |
+| **Canonical** | **TRACE: Trajectory Synchronization for Training-Free Resolution Extension in Video Generation** | arXiv 2026 | video / image / diffusion acceleration | [Link](https://arxiv.org/abs/2611.15983) | [Repo](https://github.com/libozhu03/TRACE) |
 | **Canonical** | **Trailblazer-F: Speculative Action-Flow Inference for Autonomous Driving** | arXiv 2026 | speculative action-flow inference for autonomous driving | [Link](https://arxiv.org/abs/2611.27226) | — |
 | **Canonical** | **Training-Free Predictive Spatio-Temporal Token Pruning for Few-Step Autoregressive Video Diffusion** | arXiv 2026 | video_diffusion_token_pruning | [Link](https://arxiv.org/abs/2611.07551) | — |
 | **Canonical** | **Triage: Skip, Skim, or Refine Attention Tiles in Video Diffusion Transformers** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.35706) | — |
@@ -854,6 +923,7 @@
 | **Canonical** | **SenCache: Accelerating Diffusion Model Inference via Sensitivity-Aware Caching** | CVPR 2026 | diffusion inference / sensitivity-aware caching | [Link](https://openaccess.thecvf.com/content/CVPR2026/papers/Haghighi_SenCache_Accelerating_Diffusion_Model_Inference_via_Sensitivity-Aware_Caching_CVPR_2026_paper.pdf) | — |
 | **Canonical** | **StreamDiT: Real-Time Streaming Text-to-Video Generation** | CVPR 2026 | video/image generation acceleration / streaming diffusion and flow | [Link](https://openaccess.thecvf.com/content/CVPR2026/html/Kodaira_StreamDiT_Real-Time_Streaming_Text-to-Video_Generation_CVPR_2026_paper.html) | — |
 | **Canonical** | **Test-time Sparsity for Extreme Fast Action Diffusion** | CVPR 2026 | VLA/WAM/Physical AI serving; action-head/flow/diffusion | [Link](https://arxiv.org/abs/2605.13316) | [Repo](https://github.com/ky-ji/Test-time-Sparsity) |
+| **Canonical** | **MHDiff: Memory- and Hardware-Efficient Diffusion Acceleration via Focal Pixel Aware Quantization** | DAC 2025 | diffusion_flow_acceleration | [Link](https://62dac.conference-program.com/presentation/?id=RESEARCH535&sess=sess110) | — |
 | **Canonical** | **RADiT: Redundancy-Aware Diffusion Transformer Acceleration Leveraging Timestep Similarity** | DAC 2025 | diffusion / DiT acceleration / hardware-software co-design | [Link](https://doi.org/10.1109/DAC63849.2025.11133190) | — |
 | **Canonical** | **SQ-DM: Accelerating Diffusion Models with Aggressive Quantization and Temporal Sparsity** | DAC 2025 | diffusion acceleration / low-bit quantization / temporal activation sparsity / accelerator co-design | [Link](https://arxiv.org/abs/2501.15448) | — |
 | **Canonical** | **Accelerating Image Generation with Sub-path Linear Approximation Model** | ECCV 2024 | diffusion and flow acceleration | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7004_ECCV_2024_paper.php) | — |
@@ -1349,6 +1419,7 @@
 | **Canonical** | **KVCache Cache in the Wild** | USENIX ATC 2025 | production KV-cache + quantized-kernel compiler + diffusion workflow serving | [Link](https://www.usenix.org/system/files/atc25-wang-jiahao.pdf) | — |
 | **Canonical** | **QFactory** | USENIX ATC 2025 | production KV-cache + quantized-kernel compiler + diffusion workflow serving | [Link](https://www.usenix.org/system/files/atc25-zhang-qihao.pdf) | — |
 | **Canonical** | **6Bit-Diffusion: Inference-Time Mixed-Precision Quantization for Video Diffusion Models** | Fresh / preprint | quantization | [Link](https://arxiv.org/abs/2603.18742) | — |
+| **Canonical** | **Accelerating Diffusion Transformer via Increment-Calibrated Caching with Channel-Aware Singular Value Decomposition** | Fresh / preprint | Diffusion Transformer computation acceleration | [Link](https://arxiv.org/abs/2505.05829) | — |
 | **Canonical** | **Affix Cache for Diffusion Large Language Models** | Fresh / preprint | diffusion LLM inference / KV cache / serving | [Link](https://arxiv.org/abs/2608.26140) | — |
 | **Canonical** | **AnchorDP3: 3D Affordance Guided Sparse Diffusion Policy for Robotic Manipulation** | Fresh / preprint | VLA/WAM; Physical AI; sparse diffusion policy; action prediction | [Link](https://arxiv.org/abs/2506.19269) | — |
 | **Canonical** | **Bidirectional Sparse Attention for Faster Video Diffusion Training** | Fresh / preprint | sparsity and pruning | [Link](https://arxiv.org/abs/2509.01085) | — |
@@ -1358,15 +1429,20 @@
 | **Canonical** | **ChebBooster: A Training-Free Approach for Efficient Diffusion Transformer Inference via Chebyshev-Inspired Extrapolation** | Fresh / preprint | diffusion/flow acceleration / training-free DiT extrapolation / cache-style compute skipping | [Link](https://arxiv.org/abs/2608.23429) | — |
 | **Canonical** | **Chipmunk: Training-Free Acceleration of Diffusion Transformers with Dynamic Column-Sparse Deltas** | Fresh / preprint | video diffusion acceleration sparse kernels | [Link](https://arxiv.org/abs/2506.03275) | — |
 | **Canonical** | **DeMaVLA: A Vision-Language-Action Foundation Model for Generalizable Deformable Manipulation** | Fresh / preprint | VLA action-head efficiency | [Link](https://arxiv.org/abs/2605.31286) | — |
+| **Canonical** | **Diffusion Language Models Know the Answer Before Decoding** | Fresh / preprint | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2508.19982) | — |
 | **Canonical** | **EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2503.07027) | — |
 | **Canonical** | **Exploring Diffusion Transformer Designs via Grafting** | Fresh / preprint | diffusion architecture efficient inference | [Link](https://arxiv.org/abs/2506.05340) | — |
 | **Canonical** | **Frame Context Packing and Drift Prevention in Next-Frame-Prediction Video Diffusion Models** | Fresh / preprint | Video / Image Generation Acceleration; Diffusion / Flow Acceleration | [Link](https://arxiv.org/abs/2504.12626) | [Repo](https://github.com/lllyasviel/FramePack) |
+| **Canonical** | **Grid Diffusion Models for Text-to-Video Generation** | Fresh / preprint | video_image_generation_acceleration | [Link](https://arxiv.org/abs/2404.00234) | — |
 | **Canonical** | **HybridStitch: Pixel and Timestep Level Model Stitching for Diffusion Acceleration** | Fresh / preprint | diffusion/flow acceleration | [Link](https://arxiv.org/abs/2603.07815) | — |
 | **Canonical** | **Large Scale Diffusion Distillation via Score-Regularized Continuous-Time Consistency** | Fresh / preprint | diffusion/flow acceleration | [Link](https://arxiv.org/abs/2510.08431) | — |
+| **Canonical** | **Leveraging Compute-in-Memory for Efficient Generative Model Inference in TPUs** | Fresh / preprint | Compute-in-memory TPU for generative-model inference | [Link](https://arxiv.org/abs/2503.00461) | — |
 | **Canonical** | **MARS Policy: Multimodality Only When It Matters** | Fresh / preprint | VLA/WAM and Physical AI | [Link](https://arxiv.org/abs/2605.29766) | — |
+| **Canonical** | **Orchestrating Dual-Boundaries: An Arithmetic Intensity Inspired Acceleration Framework for Diffusion Language Models** | Fresh / preprint | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2511.21759) | — |
 | **Canonical** | **SLA2: Sparse-Linear Attention with Learnable Routing and QAT** | Fresh / preprint | efficient attention | [Link](https://arxiv.org/abs/2602.12675) | — |
 | **Canonical** | **SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse-Linear Attention** | Fresh / preprint | efficient attention | [Link](https://arxiv.org/abs/2509.24006) | — |
 | **Canonical** | **SpargeAttention2: Trainable Sparse Attention via Hybrid Top-k+Top-p Masking and Distillation Fine-Tuning** | Fresh / preprint | efficient attention | [Link](https://arxiv.org/abs/2602.13515) | — |
 | **Canonical** | **Speculative Decoding for Autoregressive Video Generation** | Fresh / preprint | speculative decoding | [Link](https://arxiv.org/abs/2604.17397) | — |
+| **Canonical** | **TerDiT: Ternary Diffusion Models with Transformers** | Fresh / preprint | diffusion and flow acceleration | [Link](https://arxiv.org/abs/2405.14854) | — |
 | **Canonical** | **TurboDiffusion: Accelerating Video Diffusion Models by 100-200 Times** | Fresh / preprint | video/image generation acceleration | [Link](https://arxiv.org/abs/2512.16093) | — |
 | **Canonical** | **xDiT: an Inference Engine for Diffusion Transformers (DiTs) with Massive Parallelism** | Fresh / preprint | distributed training and inference | [Link](https://arxiv.org/abs/2411.01738) | — |

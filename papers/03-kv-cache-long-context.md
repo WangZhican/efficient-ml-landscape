@@ -1,110 +1,134 @@
 # 03 · KV Cache / Long Context
 
-> **1290 canonical papers** mapped here, plus a broader **95-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
+> **1336 canonical papers** mapped here, plus a broader **119-paper Latest-30-Day tracker** using P0/P1/P2 tiers. Cross-direction duplication is intentional when a paper has multiple technical roles.
 
 [← Research Map](README.md) · [🆕 Latest 30 Days](LATEST_30D.md) · [🏛️ Classical](CLASSICAL.md) · [Paper Library](ALL_PAPERS.md)
 
-## 🆕 Latest 30 Days · 95 tracked
+## 🆕 Latest 30 Days · 119 tracked
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
-| **P0 · Strong** | **Towards Green Text Generation: Memory-Based Speculative Decoding** | arXiv 2026 | speculative decoding; energy-efficient inference | [Link](https://arxiv.org/abs/2611.16714) | — |
-| **P0 · Strong** | **Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination** | arXiv 2026 | LLM-agent serving; KV cache; scheduling | [Link](https://arxiv.org/abs/2611.16661) | — |
-| **P0 · Strong** | **SPARC: Accurate Photonic Matrix Multiplication via Representative Vectors** | arXiv 2026 | photonic accelerator; matrix multiplication | [Link](https://arxiv.org/abs/2611.16561) | — |
-| **P0 · Strong** | **HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse** | arXiv 2026 | VLA/WAM serving; KV-cache reuse | [Link](https://arxiv.org/abs/2611.16487) | — |
-| **P0 · Strong** | **Beyond Compressing Everything: Contrastive Memory Learning for Selective Context Compression** | arXiv 2026 | long-context; selective context compression | [Link](https://arxiv.org/abs/2611.16384) | — |
-| **P2 · Relevant** | **Does a Self-Learning Migration Agent Learn? An Audited Evaluation of Evidence-Graded Experience Memory for Oracle-to-PostgreSQL Migration** | arXiv 2026 | agent_memory_evaluation | [Link](https://arxiv.org/abs/2611.16143) | — |
-| **P0 · Strong** | **Frame First, Decode Once: Object-Centric Coordinates and Single-Pass Decoding for System-1 World Models** | arXiv 2026 | Single-pass low-latency decoding for action-conditioned world models | [Link](https://arxiv.org/abs/2611.18761) | — |
-| **P2 · Relevant** | **TETHER: Training-Free, Elastic, ToC-Anchored Hierarchy Extraction and Recovery in Design-Driven Long Documents** | arXiv 2026 | Long-document LMM token reduction | [Link](https://arxiv.org/abs/2611.24960) | — |
-| **P1 · Watch** | **Fewer Expert Transfers Without Changing Routing: Expert Eviction for MoE Offloading** | arXiv 2026 | MoE systems / accelerators | [Link](https://arxiv.org/abs/2611.15842) | — |
-| **P0 · Strong** | **TraceKV: Policy-Preserving Low-Rank KV Cache Compression for Reasoning Vision-Language Models** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2611.15569) | [Repo](https://github.com/AK-DREAM/TraceKV) |
-| **P1 · Watch** | **LLMRunner: Closed Workload Model Performance Testing Framework for LLM Servings** | arXiv 2026 | LLM / multimodal serving | [Link](https://arxiv.org/abs/2611.15372) | — |
-| **P0 · Strong** | **MIGRO: A Decoupled and Portable Long-Term Memory System for Language Models** | arXiv 2026 | LLM long-term memory | [Link](https://arxiv.org/abs/2611.15315) | — |
-| **P0 · Strong** | **Recompute or Restore? Host-Tier KV for Multi-Model Agent Workflows on a Static-Graph NPU Serving Stack** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2611.15126) | — |
-| **P2 · Relevant** | **Keep Images in Sight: Visual Position Re-Anchoring for Long-Context MLLMs** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2611.15100) | — |
-| **P2 · Relevant** | **Mobility-Aware Task Offloading in Mobile Edge Computing-Empowered Space-Air-Ground Integrated Internet-of-Things Networks** | arXiv 2026 | efficient-ML technical adjacency | [Link](https://arxiv.org/abs/2611.14102) | — |
-| **P0 · Strong** | **Can KV Cache Be Reused Across Model Updates? A DeepSeek-V4-Flash Case Study** | arXiv 2026 | core efficient-ML mechanism | [Link](https://arxiv.org/abs/2611.14051) | — |
-| **P1 · Watch** | **OpticalRAG: Pixel-Space Compression for Token-Efficient Retrieval-Augmented Generation** | arXiv 2026 | Pixel-space token compression for retrieval-augmented generation | [Link](https://arxiv.org/abs/2611.13675) | — |
-| **P0 · Strong** | **POEM: Output-Relative Block-Sparse Attention for Long-Context Prefilling** | arXiv 2026 | efficient attention / long-context prefill | [Link](https://arxiv.org/abs/2611.13578) | — |
-| **P2 · Relevant** | **BioMem: Agentic Memory for Biomedical LLM Agents** | arXiv 2026 | Agentic memory and retrieval for LLM systems | [Link](https://arxiv.org/abs/2611.13426) | — |
-| **P0 · Strong** | **Looping Deeper Without Growing the KV Cache: Recurrent Depth for Causal Encoder-Decoders** | arXiv 2026 | Long-context LLM serving and recurrent KV-cache sharing | [Link](https://arxiv.org/abs/2611.13378) | — |
-| **P0 · Strong** | **Decode Token Parallelism: Memory-Efficient Distributed Attention Parallelism for Scalable LLM Decoding** | arXiv 2026 | Distributed LLM decoding and request-local attention/KV placement | [Link](https://arxiv.org/abs/2611.13293) | — |
-| **P0 · Strong** | **SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving** | arXiv 2026 | Agentic LLM serving, model routing and cross-model prefix/KV cache reuse | [Link](https://arxiv.org/abs/2611.13176) | — |
-| **P2 · Relevant** | **Activation-Guided Graph Retrieval for Cognitive Memory Reconstruction in Language Model Systems** | arXiv 2026 | Activation-guided graph retrieval for LLM memory | [Link](https://arxiv.org/abs/2611.13127) | — |
-| **P0 · Strong** | **Release Sooner, Expose Less: Offloading MoE Dispatch in NCCL-EP under Dual-Batch Overlap** | arXiv 2026 | llm_serving;moe | [Link](https://arxiv.org/abs/2611.12362) | — |
-| **P0 · Strong** | **Evolving Infra: Agent-Adaptive LLM Serving at Scale** | arXiv 2026 | llm_serving;kv;agent | [Link](https://arxiv.org/abs/2611.12304) | — |
-| **P0 · Strong** | **Translating KV Caches Between Hybrid-Attention Language Models: MLA Latents, Linear-Attention States and Sparse-Attention Indexers** | arXiv 2026 | Hybrid-attention KV-cache translation / long-context handoff | [Link](https://arxiv.org/abs/2611.12062) | — |
-| **P1 · Watch** | **Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization** | arXiv 2026 | AI_infrastructure_agents;KV_cache;runtime | [Link](https://arxiv.org/abs/2611.11995) | — |
-| **P2 · Relevant** | **Two-Tier Task Offloading for Satellite-Assisted Marine Networks: A Hybrid Stackelberg-Bargaining Game Approach** | arXiv 2026 | Physical-AI cloud-edge and heterogeneous task offloading | [Link](https://arxiv.org/abs/2611.13019) | — |
-| **P2 · Relevant** | **Correct Answers from Insufficient Histories: A Controlled Study of Agent Memory Evaluation** | arXiv 2026 | agent_memory_evaluation | [Link](https://arxiv.org/abs/2611.11840) | — |
-| **P0 · Strong** | **BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation** | arXiv 2026 | Prefill-decode disaggregation / KV-cache translation | [Link](https://arxiv.org/abs/2611.11761) | — |
+| **P1 · Watch** | **RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing** | arXiv 2026 | video_image_generation_acceleration;kv_cache_long_context | [Link](https://arxiv.org/abs/2612.15158) | — |
+| **P0 · Strong** | **Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading** | arXiv 2026 | moe_systems_accelerators;llm_serving | [Link](https://arxiv.org/abs/2612.14885) | — |
+| **P0 · Strong** | **Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.14743) | — |
+| **P1 · Watch** | **TRIM: Targeted Refinement of In-Service Mappings for Neuromorphic Processors** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.14652) | — |
+| **P0 · Strong** | **Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU** | arXiv 2026 | llm_serving,kv,sparse | [Link](https://arxiv.org/abs/2612.14543) | — |
+| **P0 · Strong** | **Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration** | arXiv 2026 | llm_serving,kv,sparse,attn | [Link](https://arxiv.org/abs/2612.14422) | — |
+| **P0 · Strong** | **HiDraft: Long Context Speculative Decoding with Hierarchical Drafter KV** | arXiv 2026 | llm_serving,kv,spec | [Link](https://arxiv.org/abs/2612.14420) | — |
+| **P0 · Strong** | **ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2612.14415) | — |
+| **P0 · Strong** | **StateCake: Compiling Versioned Recurrent State for Branched LLM Inference** | arXiv 2026 | kv,kernel | [Link](https://arxiv.org/abs/2612.14411) | — |
+| **P0 · Strong** | **CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving** | arXiv 2026 | llm_serving,kv,agent | [Link](https://arxiv.org/abs/2612.14381) | — |
+| **P1 · Watch** | **AuthorityKV: Preventing Authority Reversals in KV-Cache Compression** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2612.14376) | — |
+| **P1 · Watch** | **AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference** | arXiv 2026 | llm_serving,kv,sparse | [Link](https://arxiv.org/abs/2612.14279) | — |
+| **P0 · Strong** | **Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models** | arXiv 2026 | kv_cache/streaming_foundation_model_inference | [Link](https://arxiv.org/abs/2612.14237) | — |
+| **P1 · Watch** | **KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression** | arXiv 2026 | kv_cache/prompt_cache_compression | [Link](https://arxiv.org/abs/2612.14019) | — |
+| **P2 · Relevant** | **Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving** | arXiv 2026 | llm_serving/resource_aware_routing | [Link](https://arxiv.org/abs/2612.13943) | — |
+| **P0 · Strong** | **TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale** | arXiv 2026 | LLM serving / CXL KV cache | [Link](https://arxiv.org/abs/2612.13607) | — |
+| **P1 · Watch** | **The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse** | arXiv 2026 | Diffusion LLM / KV-cache behavior | [Link](https://arxiv.org/abs/2612.13531) | — |
+| **P1 · Watch** | **Learning to Act from Unified Visual Experience** | arXiv 2026 | VLA/WAM serving, visual experience, and streaming KV cache | [Link](https://arxiv.org/abs/2612.13253) | — |
+| **P0 · Strong** | **BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores** | arXiv 2026 | kv_cache/low_precision_inference | [Link](https://arxiv.org/abs/2612.13790) | — |
+| **P0 · Strong** | **A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs** | arXiv 2026 | kv,sparse | [Link](https://arxiv.org/abs/2612.12722) | — |
+| **P0 · Strong** | **Rearchitecting the KV Cache for On-CPU LLM Serving** | arXiv 2026 | KV cache and CPU LLM serving | [Link](https://arxiv.org/abs/2612.12029) | — |
+| **P0 · Strong** | **LAMP: Efficient Online Video Understanding via Read-While-Write KV Cache** | arXiv 2026 | Streaming multimodal inference and KV-cache reuse | [Link](https://arxiv.org/abs/2612.12010) | — |
+| **P0 · Strong** | **StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.11707) | — |
+| **P0 · Strong** | **Sieve: Adaptive Late Materialization of FP8 KV for Sparse-Attention Prefill** | arXiv 2026 | llm_serving,kv,sparse,attn,agent | [Link](https://arxiv.org/abs/2612.11674) | — |
+| **P1 · Watch** | **What Learned KV-Cache Compensation Actually Repairs** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2612.11620) | — |
+| **P1 · Watch** | **Residency Is Not Enough: Where Agent Prompts Lose the Prefix Cache, and What the Serving Layer Can Recover** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2612.11419) | — |
+| **P2 · Relevant** | **Can AI Migrate Us to the Post-Quantum Era? A Survey of Trustworthy Cryptographic Asset Discovery, Migration, and Security Assurance** | arXiv 2026 | llm_assisted_cryptographic_migration_survey | [Link](https://arxiv.org/abs/2612.11211) | — |
+| **P2 · Relevant** | **MemMESC: An Emotional Schema Memory Framework for Multimodal Emotional Support Conversation** | arXiv 2026 | multimodal long-context agent memory | [Link](https://arxiv.org/abs/2612.10920) | — |
+| **P2 · Relevant** | **Learning-Driven Energy-Latency Trade-off for Task Offloading in IoT-Fog-Cloud Networks** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.10771) | — |
+| **P2 · Relevant** | **HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2612.10718) | — |
+| **P1 · Watch** | **SemWM: Data-Efficient Streaming World Models with Semantic Action Priors** | arXiv 2026 | streaming_world_model_kv_cache | [Link](https://arxiv.org/abs/2612.10366) | — |
+| **P0 · Strong** | **A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference** | arXiv 2026 | multi_turn_kv_cache_compression | [Link](https://arxiv.org/abs/2612.10360) | — |
+| **P1 · Watch** | **Position Matters in the Overlap: Analyzing Chunk Alignment for Long RGB Sequences** | arXiv 2026 | long_sequence_geometry_without_extra_feedforward_inference | [Link](https://arxiv.org/abs/2612.10353) | — |
+| **P0 · Strong** | **GPU-Initiated CPU Expert Offload on Intel GPUs: Device-Side Hand-off Pitfalls and the Exposed CPU Step** | arXiv 2026 | intel_gpu_moe_cpu_expert_offload_sglang | [Link](https://arxiv.org/abs/2612.10247) | — |
+| **P1 · Watch** | **YOYO: Training-Free Revisable Visual Token Compression for Video LLMs** | arXiv 2026 | video_llm_token_compression | [Link](https://arxiv.org/abs/2612.10203) | — |
+| **P0 · Strong** | **GALA: Global Amortized Latent Attention for KV Cache Compression** | arXiv 2026 | kv_cache_compression_moe | [Link](https://arxiv.org/abs/2612.10105) | — |
+| **P0 · Strong** | **Tessera: Composing Structured Sparse Attention with Calibrated Coverage for Long-Context Prefilling** | arXiv 2026 | long_context_sparse_attention | [Link](https://arxiv.org/abs/2612.10092) | — |
+| **P0 · Strong** | **Training at Long Context via an Adaptive-Size Refreshable Memory** | arXiv 2026 | adaptive_kv_cache_memory_training_inference | [Link](https://arxiv.org/abs/2612.10052) | — |
+| **P0 · Strong** | **Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention** | arXiv 2026 | long_context_sparse_attention_tilted_chunk_summaries | [Link](https://arxiv.org/abs/2612.09983) | — |
+| **P2 · Relevant** | **Making Self-Play Generalize for LLM Recursive Self-Improvement** | arXiv 2026 | llm_recursive_self_improvement_kv_cache_meta_gradient | [Link](https://arxiv.org/abs/2612.09570) | — |
+| **P0 · Strong** | **Not All Tokens Deserve Equal Resolution: Score-Adaptive Indexing for Sparse Attention in Long-Context LLMs** | arXiv 2026 | long_context_sparse_attention | [Link](https://arxiv.org/abs/2612.09048) | — |
+| **P1 · Watch** | **QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction** | arXiv 2026 | long_context_kv_cache_eviction | [Link](https://arxiv.org/abs/2612.08713) | — |
+| **P2 · Relevant** | **Universal Neuralese: Cross-Family KV-Cache Communication for Multi-Agent LLM Swarms** | arXiv 2026 | multi_agent_kv_state_transfer | [Link](https://arxiv.org/abs/2612.08683) | — |
+| **P1 · Watch** | **OVGGT++: Stable KV-Cache Retention for Constant-Cost Streaming Visual Geometry** | arXiv 2026 | streaming_geometry_kv_cache_physical_ai | [Link](https://arxiv.org/abs/2612.08657) | — |
+| **P0 · Strong** | **EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices** | arXiv 2026 | collaborative_mobile_llm_inference | [Link](https://arxiv.org/abs/2612.08632) | — |
+| **P1 · Watch** | **DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference** | arXiv 2026 | long_context_prompt_compression | [Link](https://arxiv.org/abs/2612.08622) | — |
+| **P0 · Strong** | **EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization** | arXiv 2026 | multimodal_agent_memory_cache_optimization | [Link](https://arxiv.org/abs/2612.08451) | — |
+| **P1 · Watch** | **Unison: Byzantine Fault Tolerant LLM Inference on Heterogeneous GPUs** | arXiv 2026 | heterogeneous_gpu_verified_llm_inference | [Link](https://arxiv.org/abs/2612.08359) | — |
+| **P0 · Strong** | **CENT$: Cost-Efficient Token Serving at Scale** | arXiv 2026 | LLM serving; KV cache; CXL; heterogeneous memory and data movement | [Link](https://arxiv.org/abs/2612.07902) | — |
+| **P2 · Relevant** | **What a KV-Cache Trace Must Preserve for Replay** | arXiv 2026 | KV cache; serving trace replay; cache identity and memory accounting | [Link](https://arxiv.org/abs/2612.07778) | — |
+| **P0 · Strong** | **Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models** | arXiv 2026 | diffusion/flow acceleration; diffusion-language-model decoding; KV cache reuse | [Link](https://arxiv.org/abs/2612.07680) | — |
+| **P2 · Relevant** | **DriftKaller: Drift-Aware PoC Migration to Downstream Linux Kernels** | arXiv 2026 | agent_runtime_context_efficiency | [Link](https://arxiv.org/abs/2612.07666) | — |
+| **P2 · Relevant** | **Rate, class, and the missing conserved quantity in language models** | arXiv 2026 | llm_long_context_memory_theory | [Link](https://arxiv.org/abs/2612.07486) | — |
+| **P0 · Strong** | **PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents** | arXiv 2026 | agent_kv_cache_compression | [Link](https://arxiv.org/abs/2612.07418) | — |
+| **P0 · Strong** | **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale** | arXiv 2026 | efficient_attention_llm_serving | [Link](https://arxiv.org/abs/2612.07395) | — |
+| **P0 · Strong** | **RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference** | arXiv 2026 | in_memory_kv_llm_inference | [Link](https://arxiv.org/abs/2612.07388) | — |
+| **P2 · Relevant** | **EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization** | arXiv 2026 | multimodal_long_video_reasoning | [Link](https://arxiv.org/abs/2612.07317) | — |
+| **P1 · Watch** | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction** | arXiv 2026 | driving_scene_flow_token_routing | [Link](https://arxiv.org/abs/2612.07278) | — |
+| **P0 · Strong** | **CED-Loop: Depth Looping for Memory-Bound Decoder Inference** | arXiv 2026 | llm_decoder_weight_and_kv_memory | [Link](https://arxiv.org/abs/2612.07005) | — |
+| **P0 · Strong** | **How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation** | arXiv 2026 | physical_ai_vla_visual_kv_compression | [Link](https://arxiv.org/abs/2612.06975) | — |
+| **P0 · Strong** | **Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam** | arXiv 2026 | 3dgs_training_and_memory_optimization | [Link](https://arxiv.org/abs/2612.06914) | — |
+| **P0 · Strong** | **DeltaFlow: Extending Systolic Arrays from GEMM to Gated DeltaNet Attention** | arXiv 2026 | efficient_attention_accelerators | [Link](https://arxiv.org/abs/2612.06791) | — |
+| **P0 · Strong** | **Phase-Aware Orchestration for Generative AI Serving at the Wireless Edge** | arXiv 2026 | wireless_edge_generative_ai_serving | [Link](https://arxiv.org/abs/2612.06571) | — |
+| **P0 · Strong** | **Not Every Token Deserves Softmax** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2612.06276) | — |
+| **P0 · Strong** | **Async Attention** | arXiv 2026 | efficient_attention/long_context_decoding | [Link](https://arxiv.org/abs/2612.13771) | — |
+| **P2 · Relevant** | **PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?** | arXiv 2026 | llm_agentic_cryptographic_migration_benchmark | [Link](https://arxiv.org/abs/2612.06106) | — |
 | **P0 · Strong** | **Write, Return, Reserve: KV Memory for Multi-User CPU LLM Servers under a Memory Budget** | arXiv 2026 | LLM serving; KV cache; CPU inference | [Link](https://arxiv.org/abs/2612.02487) | — |
 | **P0 · Strong** | **Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization** | arXiv 2026 | KV cache/long-context; multimodal serving; quantization | [Link](https://arxiv.org/abs/2612.04275) | — |
 | **P1 · Watch** | **What to Cache for Consistent Autoregressive Video Generation** | arXiv 2026 | autoregressive_video_kv_cache | [Link](https://arxiv.org/abs/2612.04959) | — |
-| **P2 · Relevant** | **What a KV-Cache Trace Must Preserve for Replay** | arXiv 2026 | KV cache; serving trace replay; cache identity and memory accounting | [Link](https://arxiv.org/abs/2612.07778) | — |
 | **P0 · Strong** | **VP-OBS: Visual Token Pruning with Multi-Objective Optimal Brain Surgeon** | arXiv 2026 | sparse | [Link](https://arxiv.org/abs/2612.03959) | — |
 | **P2 · Relevant** | **Unwrite: Deleting Records from Linear Attention Memory without Replay** | arXiv 2026 | efficient reasoning/agent systems; linear-attention memory | [Link](https://arxiv.org/abs/2612.04321) | — |
 | **P0 · Strong** | **TileMix: Tile-Centric Mixed-Precision Attention for LLM Inference Acceleration** | Fresh / preprint | mixed-precision attention kernel / long-context inference | [Link](https://arxiv.org/abs/2608.17336) | — |
-| **P1 · Watch** | **SwiftCrafter: Convergence-Aware Token Routing for Efficient LiDAR-Guided Driving Scene Reconstruction** | arXiv 2026 | driving_scene_flow_token_routing | [Link](https://arxiv.org/abs/2612.07278) | — |
 | **P1 · Watch** | **STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory** | arXiv 2026 | kv,agent | [Link](https://arxiv.org/abs/2612.03803) | — |
 | **P0 · Strong** | **SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching** | arXiv 2026 | vla_physical_ai,action_head,flow_matching,spiking_acceleration | [Link](https://arxiv.org/abs/2612.00997) | — |
 | **P0 · Strong** | **SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention** | arXiv 2026 | Sparsity / pruning; efficient attention; agent serving | [Link](https://arxiv.org/abs/2612.02762) | — |
 | **P0 · Strong** | **Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.02368) | — |
 | **P0 · Strong** | **SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference** | arXiv 2026 | llm_serving,kv,quant,attn,agent | [Link](https://arxiv.org/abs/2612.02036) | — |
-| **P0 · Strong** | **RIHA: An RRAM-in-HBM Architecture for Capacity and Bandwidth Scaling in Long-Context LLM Inference** | arXiv 2026 | in_memory_kv_llm_inference | [Link](https://arxiv.org/abs/2612.07388) | — |
-| **P0 · Strong** | **Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models** | arXiv 2026 | diffusion/flow acceleration; diffusion-language-model decoding; KV cache reuse | [Link](https://arxiv.org/abs/2612.07680) | — |
 | **P0 · Strong** | **Regularized Online Residual RL for High-Dimensional Action Chunks** | arXiv 2026 | vla_physical_ai,action_chunk_inference,async_runtime,cache | [Link](https://arxiv.org/abs/2612.01035) | — |
 | **P0 · Strong** | **ReCache: Efficient KV Cache Reuse and Compression for Tool-Augmented LLM Agents** | Fresh / preprint | agent serving / KV cache reuse / compression | [Link](https://arxiv.org/abs/2608.19662) | [Repo](https://github.com/EIT-NLP/ReCache) |
-| **P2 · Relevant** | **Rate, class, and the missing conserved quantity in language models** | arXiv 2026 | llm_long_context_memory_theory | [Link](https://arxiv.org/abs/2612.07486) | — |
 | **P1 · Watch** | **Preserving Optimizer Updates When Experts Move in MoE Training** | arXiv 2026 | moe_systems,distributed_training,optimizer_migration | [Link](https://arxiv.org/abs/2612.01222) | — |
 | **P1 · Watch** | **Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation** | arXiv 2026 | kv,gen,physical | [Link](https://arxiv.org/abs/2612.03240) | — |
 | **P2 · Relevant** | **Pok\'eWorld: Training Video World Models for an Hours-Long Role-Playing Game** | arXiv 2026 | long-context video world models; stateful training; persistent memory | [Link](https://arxiv.org/abs/2612.07628) | — |
 | **P0 · Strong** | **PickPack: Scaling Context Extension To Millions Of Tokens With Sparse Attention** | arXiv 2026 | kv,sparse,attn,agent | [Link](https://arxiv.org/abs/2612.01902) | — |
-| **P0 · Strong** | **Phase-Aware Orchestration for Generative AI Serving at the Wireless Edge** | arXiv 2026 | wireless_edge_generative_ai_serving | [Link](https://arxiv.org/abs/2612.06571) | — |
 | **P0 · Strong** | **Pallas: A Proactive KV Cache Migration Framework for LLM Inference in AI-RAN** | Fresh / preprint | LLM serving / KV cache / edge | [Link](https://arxiv.org/abs/2608.16477) | — |
-| **P0 · Strong** | **PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents** | arXiv 2026 | agent_kv_cache_compression | [Link](https://arxiv.org/abs/2612.07418) | — |
 | **P0 · Strong** | **P\'ePITE: Position-Preserving Image Token Exclusion for Efficient GUI Grounding** | arXiv 2026 | llm_serving,sparse | [Link](https://arxiv.org/abs/2612.01720) | — |
 | **P2 · Relevant** | **Offloading Scientific Workflow Jobs Across Multi-Cluster Environments via Prediction-Based Makespan Simulation** | arXiv 2026 | multi-cluster workflow scheduling | [Link](https://arxiv.org/abs/2612.05917) | — |
-| **P0 · Strong** | **Not Every Token Deserves Softmax** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2612.06276) | — |
 | **P1 · Watch** | **Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents** | arXiv 2026 | llm_agent_sparse_dense_memory | [Link](https://arxiv.org/abs/2612.06375) | — |
 | **P0 · Strong** | **Native Compressed Attention: Trainable Attention with Non-Uniform KV Compression** | arXiv 2026 | KV cache / long-context serving | [Link](https://arxiv.org/abs/2612.00550) | — |
 | **P0 · Strong** | **MoNe: Modular Neural Memory for Efficient Long Context Inference** | Fresh / preprint | long-context inference / neural memory | [Link](https://arxiv.org/abs/2608.17616) | — |
-| **P0 · Strong** | **MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale** | arXiv 2026 | efficient_attention_llm_serving | [Link](https://arxiv.org/abs/2612.07395) | — |
+| **P1 · Watch** | **Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache** | arXiv 2026 | hybrid_vlm_visual_memory_and_cache_efficiency | [Link](https://arxiv.org/abs/2612.08134) | — |
 | **P0 · Strong** | **Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error** | arXiv 2026 | kv,quant | [Link](https://arxiv.org/abs/2612.03029) | — |
 | **P0 · Strong** | **LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models** | arXiv 2026 | Speculative decoding; long-context; multimodal serving | [Link](https://arxiv.org/abs/2612.02985) | — |
 | **P0 · Strong** | **LFM3 Technical Report** | arXiv 2026 | multimodal edge AI / efficient inference | [Link](https://arxiv.org/abs/2612.00514) | — |
 | **P0 · Strong** | **Level of Detail Attention: Allocating Resolution Instead of Sparsity** | Fresh / preprint | Efficient attention and KV-cache/long-context inference | [Link](https://arxiv.org/abs/2612.06330) | — |
 | **P0 · Strong** | **Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix** | arXiv 2026 | kv_cache_long_context,llm_serving,heterogeneous_inference | [Link](https://arxiv.org/abs/2612.05370) | — |
 | **P0 · Strong** | **Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models** | arXiv 2026 | dist,multimodal,physical | [Link](https://arxiv.org/abs/2612.03186) | — |
-| **P0 · Strong** | **How Far Can We Compress? On the Limits of KV Caching for Vision-and-Language Navigation** | arXiv 2026 | physical_ai_vla_visual_kv_compression | [Link](https://arxiv.org/abs/2612.06975) | — |
+| **P2 · Relevant** | **Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization** | arXiv 2026 | llm_agent_assisted_distributed_sql_migration | [Link](https://arxiv.org/abs/2612.04651) | — |
 | **P0 · Strong** | **GraniKV: Asymmetric Granularity KV-Cache Paging for Multi-Agent Systems with Long Shared Prefix** | Fresh / preprint | KV-cache paging / multi-agent serving | [Link](https://arxiv.org/abs/2608.15584) | — |
-| **P0 · Strong** | **Frugal-GS: Democratizing Large-Scale 3DGS Training via Locality-Diversity Aware Image Reordering and Attribute-wise Sparse Adam** | arXiv 2026 | 3dgs_training_and_memory_optimization | [Link](https://arxiv.org/abs/2612.06914) | — |
 | **P0 · Strong** | **From Local Mismatch to Global Impact: Optimizing Cache Reuse Policy for Efficient Diffusion** | Fresh / preprint | diffusion cache policy / video-image generation acceleration | [Link](https://arxiv.org/abs/2608.13043) | — |
 | **P0 · Strong** | **From LLM Inference to Agentic Workloads: Characterization and Implications for Serving Systems** | Fresh / preprint | agentic serving characterization / systems benchmark | [Link](https://arxiv.org/abs/2608.15127) | — |
 | **P0 · Strong** | **FlashPrefill V2: Block-Sparse Prefill Attention for Long-Context LLM Serving** | Fresh / preprint | long-context LLM serving / block-sparse prefill attention / GPU kernel | [Link](https://arxiv.org/abs/2608.19758) | — |
 | **P0 · Strong** | **Fast and Adaptive Visual Memory for Video and World Models** | arXiv 2026 | kv,gen,physical | [Link](https://arxiv.org/abs/2612.04174) | — |
 | **P1 · Watch** | **Far, Not Just Long: What Limits Long-Context Speculative Decoding** | arXiv 2026 | kv,spec | [Link](https://arxiv.org/abs/2612.03576) | — |
 | **P1 · Watch** | **Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt** | arXiv 2026 | llm_serving,kv_cache,agent_memory | [Link](https://arxiv.org/abs/2612.00909) | — |
-| **P2 · Relevant** | **EpiSelect: Episodic Memory-Based Selection for Long Video Moment Localization** | arXiv 2026 | multimodal_long_video_reasoning | [Link](https://arxiv.org/abs/2612.07317) | — |
 | **P0 · Strong** | **EcoVLA: Energy-Efficient Device-Edge Co-Inference for Vision-Language-Action Models under Real-Time Constraints** | Fresh / preprint | VLA device-edge co-inference / energy-aware runtime | [Link](https://arxiv.org/abs/2608.15502) | — |
 | **P0 · Strong** | **E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries** | arXiv 2026 | efficient_reasoning,agent_memory,kv_cache_long_context | [Link](https://arxiv.org/abs/2612.05645) | — |
 | **P2 · Relevant** | **Dynamic Processing During Generation: Quality Checking and Rewind in the LLM Inference Server** | arXiv 2026 | LLM inference server / quality control | [Link](https://arxiv.org/abs/2612.00779) | — |
 | **P2 · Relevant** | **DRONE: Diffractive Optical Neural Networks for Ultra-Light-Weight Medical Image Segmentation** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.01070) | — |
 | **P0 · Strong** | **Dovetail: Enabling FP4 KV Cache for Efficient LLM Serving on FP8-Capable GPUs** | arXiv 2026 | llm_serving_kv_quantization | [Link](https://arxiv.org/abs/2612.04377) | — |
 | **P0 · Strong** | **DLA: Decomposed Latent Attention for Looped Language Models** | arXiv 2026 | KV cache / long-context inference | [Link](https://arxiv.org/abs/2612.02990) | — |
-| **P0 · Strong** | **DeltaFlow: Extending Systolic Arrays from GEMM to Gated DeltaNet Attention** | arXiv 2026 | efficient_attention_accelerators | [Link](https://arxiv.org/abs/2612.06791) | — |
 | **P0 · Strong** | **CoTAC: Codec-Prior-Guided Token Triage and Compression for Streaming Video Understanding** | arXiv 2026 | multimodal_serving,kv_cache_long_context,streaming_agent | [Link](https://arxiv.org/abs/2612.05248) | — |
 | **P2 · Relevant** | **Characterizing Latent Reasoning Dynamics in LLMs** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2612.02425) | — |
-| **P0 · Strong** | **CENT$: Cost-Efficient Token Serving at Scale** | arXiv 2026 | LLM serving; KV cache; CXL; heterogeneous memory and data movement | [Link](https://arxiv.org/abs/2612.07902) | — |
-| **P0 · Strong** | **CED-Loop: Depth Looping for Memory-Bound Decoder Inference** | arXiv 2026 | llm_decoder_weight_and_kv_memory | [Link](https://arxiv.org/abs/2612.07005) | — |
 | **P2 · Relevant** | **CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation** | arXiv 2026 | vla_safety_critic | [Link](https://arxiv.org/abs/2612.04466) | — |
 | **P0 · Strong** | **Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths** | Fresh / preprint | MoE serving / high-bandwidth flash architecture | [Link](https://arxiv.org/abs/2608.14333) | — |
 | **P0 · Strong** | **AutoCache: Agentic Search for LLM Prefix Cache Compression** | arXiv 2026 | llm_serving,kv,quant,agent | [Link](https://arxiv.org/abs/2612.03651) | — |
 | **P2 · Relevant** | **Anchored and Aging: A Deep Dive into What Attention Sinks Do in Next-Scale Visual Autoregression** | arXiv 2026 | llm_serving,kv,gen | [Link](https://arxiv.org/abs/2612.01437) | — |
 | **P0 · Strong** | **Anchor: Amortized KV-Cache Compaction for Procedural Skills** | arXiv 2026 | agent | [Link](https://arxiv.org/abs/2612.02283) | — |
 | **P0 · Strong** | **AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2612.01782) | — |
+| **P1 · Watch** | **A Large-Scale Characterization of Human-Driven Agentic Workloads** | arXiv 2026 | agentic_serving_workload_and_kv_cache | [Link](https://arxiv.org/abs/2612.11778) | — |
 
-## 🏛️ Classical / Historical · 1226 canonical
+## 🏛️ Classical / Historical · 1264 canonical
 
 | Priority | Paper | Venue | Topic | Paper | Code |
 |---|---|---|---|---|---|
@@ -267,6 +291,7 @@
 | **Canonical** | **BasisKV: Value Latents for Communication and Key Routing** | arXiv 2026 | LLM serving / KV-cache compression and routing | [Link](https://arxiv.org/abs/2611.02583) | — |
 | **Canonical** | **BASP: Communication-Efficient Batch-Aware Sequence Parallelism for LLM Training** | arXiv 2026 | distributed training/inference / long-context training / sequence parallelism | [Link](https://arxiv.org/abs/2609.03151) | — |
 | **Canonical** | **BELT : BEhavior-Aligned Low-Rank KV Cache Compression with Learned Top-k Rank Allocation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17966) | — |
+| **Canonical** | **Beyond Compressing Everything: Contrastive Memory Learning for Selective Context Compression** | arXiv 2026 | long-context; selective context compression | [Link](https://arxiv.org/abs/2611.16384) | — |
 | **Canonical** | **Beyond Query Similarity: Safety-Conditioned Cache Routing for LLM Response Reuse** | arXiv 2026 | llm_serving_semantic_response_cache | [Link](https://arxiv.org/abs/2611.10418) | — |
 | **Canonical** | **Beyond the Context Window: An Adaptive Entropy-Based Routing Framework for Hybrid Retrieval and Long-Context Language Models** | arXiv 2026 | KV cache/long-context | [Link](https://arxiv.org/abs/2609.35831) | — |
 | **Canonical** | **BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.14643) | — |
@@ -275,6 +300,7 @@
 | **Canonical** | **Block Parallelism For Efficient Distributed Long-Context Diffusion Language Model Training** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19242) | — |
 | **Canonical** | **Block-GTQ: RoPE-Block Rate Allocation for KV-Cache Quantization** | arXiv 2026 | llm_serving,kv,quant | [Link](https://arxiv.org/abs/2606.24033) | — |
 | **Canonical** | **Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents** | arXiv 2026 | kv_cache_compression | [Link](https://arxiv.org/abs/2611.39694) | — |
+| **Canonical** | **BridgeKV: Large-Model Prefill and Small-Model Decoding for LLM Inference via KV Cache Translation** | arXiv 2026 | Prefill-decode disaggregation / KV-cache translation | [Link](https://arxiv.org/abs/2611.11761) | — |
 | **Canonical** | **Bridging LLM Serving and CXL-SSDs with Chunk-Aware KV Cache Management** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.26828) | — |
 | **Canonical** | **Budgeted KV-Cache Repair for Evolving Contexts** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17338) | — |
 | **Canonical** | **Building py-kvcache: A Performance Characterization of External KV Caching for vLLM with NVMe SSDs** | arXiv 2026 | LLM serving / KV cache / NVMe offload | [Link](https://arxiv.org/abs/2609.11744) | — |
@@ -286,7 +312,9 @@
 | **Canonical** | **CacheReforge: Bounded Recovery for Stale KV Caches under Evolving Adapters** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.30884) | — |
 | **Canonical** | **CacheRepair: Learning to Repair Cross-Chunk Context in RAG for KV Cache Fusion** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.35139) | — |
 | **Canonical** | **CacheWeave: Learning to Recompute for Efficient Position-Independent KV Caching** | arXiv 2026 | KV cache;LLM serving;long-context | [Link](https://arxiv.org/abs/2611.01735) | — |
+| **Canonical** | **Can KV Cache Be Reused Across Model Updates? A DeepSeek-V4-Flash Case Study** | arXiv 2026 | core efficient-ML mechanism | [Link](https://arxiv.org/abs/2611.14051) | — |
 | **Canonical** | **CarrierKV: An Edge LLM Accelerator with Positional Carrier Decomposition for Low-Bit KV Cache** | arXiv 2026 | edge LLM KV-cache quantization and accelerator datapath | [Link](https://arxiv.org/abs/2611.26857) | — |
+| **Canonical** | **Cartridges at Scale: Training Modular KV Caches over Large Document Collections** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2606.04557) | — |
 | **Canonical** | **Cartridges++: KV Cache Compression without Off-Context Derailment** | arXiv 2026 | llm_serving,kv | [Link](https://arxiv.org/abs/2609.35621) | — |
 | **Canonical** | **Cascadia: Resident 975B MoE Inference on Eleven AI PCs** | arXiv 2026 | MoE systems/accelerators; edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2610.07219) | — |
 | **Canonical** | **CCAMoE: Cache-Conditioned Adaptive Inference for Offloaded MoE** | arXiv 2026 | moe_systems_accelerators;speculative_decoding | [Link](https://arxiv.org/abs/2611.28550) | — |
@@ -311,9 +339,11 @@
 | **Canonical** | **CORAL-KV: Compact Cross-Layer Prediction and Residual Coding for Autoregressive Video KV Caches** | arXiv 2026 | video_image_generation_acceleration | [Link](https://arxiv.org/abs/2610.12514) | — |
 | **Canonical** | **Coverage-Verified Sparse Attention: Closed-Loop Quality Control for Long-Context LLM Decoding** | arXiv 2026 | Long-context sparse attention / verified decoding | [Link](https://arxiv.org/abs/2611.10634) | — |
 | **Canonical** | **Custom Forcing: Training-Free Subject Customization for Autoregressive Video Generation** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2610.02914) | — |
+| **Canonical** | **DanceMoE: Collaborative MoE Inference at the Edge via Activation-Aware Expert Placement** | arXiv 2026 | moe_edge_inference | [Link](https://arxiv.org/abs/2508.12851) | — |
 | **Canonical** | **DARIC: A Position-Independent KV Cache Reuse System with Distribution-Aware Recomputation** | arXiv 2026 | position_independent_kv_cache_reuse | [Link](https://arxiv.org/abs/2611.09109) | — |
 | **Canonical** | **DCKV: Learned Transform Coding of the Prompt KV Cache in Hybrid Language Models** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2610.36950) | — |
 | **Canonical** | **Deadline-Aware Adaptive Prefill Chunking for Efficient Large Language Model Serving** | arXiv 2026 | LLM serving / chunked prefill / SLO scheduling / goodput | [Link](https://arxiv.org/abs/2609.07883) | — |
+| **Canonical** | **Decode Token Parallelism: Memory-Efficient Distributed Attention Parallelism for Scalable LLM Decoding** | arXiv 2026 | Distributed LLM decoding and request-local attention/KV placement | [Link](https://arxiv.org/abs/2611.13293) | — |
 | **Canonical** | **DeCoPrune: Efficient KV-Cache Pruning for Autoregressive Video Diffusion via Denoising Consistency** | arXiv 2026 | video_generation,kv,diffusion,physical | [Link](https://arxiv.org/abs/2609.39096) | — |
 | **Canonical** | **DeltaS: Reading the Gated Linear Attention State for KV Cache Eviction in Streaming Video** | arXiv 2026 | kv,attn,edge | [Link](https://arxiv.org/abs/2609.27470) | — |
 | **Canonical** | **DensityKV: Density-Guided KV Cache Compression for Long Video Generation** | arXiv 2026 | KV cache / video generation acceleration / efficient attention | [Link](https://arxiv.org/abs/2608.27922) | [Repo](https://github.com/ZhaoWQQ/DensityKV) |
@@ -354,6 +384,7 @@
 | **Canonical** | **EpiKV: Epiphany-Aware KV Cache Eviction Without the Attention Matrix** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2606.26472) | — |
 | **Canonical** | **EviCast: Forecasting Retrieval Gains Through Shared Response Calibration** | arXiv 2026 | RAG / retrieval-efficient inference | [Link](https://arxiv.org/abs/2611.02387) | — |
 | **Canonical** | **EviCastKV: Query-Conditioned Multimodal KV Cache Compression** | arXiv 2026 | Multimodal serving and KV-cache compression | [Link](https://arxiv.org/abs/2611.36649) | — |
+| **Canonical** | **Evolving Infra: Agent-Adaptive LLM Serving at Scale** | arXiv 2026 | llm_serving;kv;agent | [Link](https://arxiv.org/abs/2611.12304) | — |
 | **Canonical** | **Exstill: The Most Efficient Single-Chip Processor for the Next Token** | arXiv 2026 | llm_decode_specialized_hardware | [Link](https://arxiv.org/abs/2611.18859) | — |
 | **Canonical** | **Fairway: Load-Aware KV Cache Reuse for LLM Prefill Scheduling** | arXiv 2026 | LLM serving / KV-cache prefill scheduling | [Link](https://arxiv.org/abs/2611.02082) | — |
 | **Canonical** | **Fast 4-bit KV-Cache Decoding on Hopper GPUs: Why Existing Kernels Are Slow and How to Fix Them** | arXiv 2026 | kv_cache_long_context;quantization;gpu_kernel_dsl_compilers | [Link](https://arxiv.org/abs/2611.30027) | — |
@@ -380,6 +411,7 @@
 | **Canonical** | **Folding Attention Biases into Keys Makes Compacted KV Caches Run on Standard Kernels** | arXiv 2026 | kv,attn | [Link](https://arxiv.org/abs/2610.36520) | — |
 | **Canonical** | **Forgetting Without Restarting: Execution-State Unlearning for Stateful LLM Agents** | arXiv 2026 | efficient reasoning/agent systems / stateful agent runtime / KV cache / selective replay | [Link](https://arxiv.org/abs/2609.04875) | — |
 | **Canonical** | **FOSCAR: Accelerating Decode Attention over 2- and 4-Bit KV Caches through Affine Folding** | arXiv 2026 | kv_cache_low_bit_decode_attention | [Link](https://arxiv.org/abs/2611.09722) | — |
+| **Canonical** | **Frame First, Decode Once: Object-Centric Coordinates and Single-Pass Decoding for System-1 World Models** | arXiv 2026 | Single-pass low-latency decoding for action-conditioned world models | [Link](https://arxiv.org/abs/2611.18761) | — |
 | **Canonical** | **FrameFold: Response-Guided KV Cache Consolidation for Autoregressive Long Video Generation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.14568) | — |
 | **Canonical** | **FreeSolo: Linear-time Sparse Attention with Zero-Shot Length Extrapolation** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.17191) | — |
 | **Canonical** | **From Lookups to Lessons: Turning Retrieved Knowledge into Parametric Memory** | arXiv 2026 | efficient reasoning/agent systems;KV cache;LLM serving | [Link](https://arxiv.org/abs/2611.00450) | — |
@@ -398,6 +430,7 @@
 | **Canonical** | **HBF Sucks? A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving** | arXiv 2026 | LLM serving / KV cache / heterogeneous memory and storage | [Link](https://arxiv.org/abs/2608.11668) | — |
 | **Canonical** | **HeadMem: Turning an LLM's Retrieval Heads into a Compact Memory for Later Question** | arXiv 2026 | kv | [Link](https://arxiv.org/abs/2611.41395) | — |
 | **Canonical** | **HeatKV: Head-tuned KV-cache Compression for Visual Autoregressive Modeling** | arXiv 2026 | KV cache/long-context; video/image generation acceleration | [Link](https://arxiv.org/abs/2605.14877) | — |
+| **Canonical** | **HeMeR: Heterogeneous Memory Reconciliation for Embodied Agents via Structured KV Reuse** | arXiv 2026 | VLA/WAM serving; KV-cache reuse | [Link](https://arxiv.org/abs/2611.16487) | — |
 | **Canonical** | **HiKV: Hierarchical Importance-Aware KV Cache with Hardware Acceleration for LLM Decoding** | arXiv 2026 | KV cache compression; LLM decoding; algorithm-hardware co-design; long context | [Link](https://arxiv.org/abs/2607.22389) | — |
 | **Canonical** | **HiPerfCC-KVCache: Accelerating Confidential LLM Serving with Hierarchical KV Caching** | arXiv 2026 | llm_serving;kv_cache_long_context;edge_cloud_heterogeneous_ai | [Link](https://arxiv.org/abs/2611.28702) | — |
 | **Canonical** | **HLA-WM: Hybrid Linear Attention for Long-Horizon Video World Models** | arXiv 2026 | video/image generation acceleration | [Link](https://arxiv.org/abs/2610.05739) | — |
@@ -462,6 +495,7 @@
 | **Canonical** | **LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving** | arXiv 2026 | llm_serving,kv,attn | [Link](https://arxiv.org/abs/2611.32954) | — |
 | **Canonical** | **Loop-Count Schedules in Looped Transformers: An Empirical Study** | arXiv 2026 | llm_serving;kv_cache_long_context;efficient_attention;model_compression | [Link](https://arxiv.org/abs/2611.29704) | — |
 | **Canonical** | **LoopCache: Accelerating Long-Context Self-Speculative Decoding for Looped Transformers** | arXiv 2026 | kv;spec | [Link](https://arxiv.org/abs/2611.24301) | — |
+| **Canonical** | **Looping Deeper Without Growing the KV Cache: Recurrent Depth for Causal Encoder-Decoders** | arXiv 2026 | Long-context LLM serving and recurrent KV-cache sharing | [Link](https://arxiv.org/abs/2611.13378) | — |
 | **Canonical** | **LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers** | arXiv 2026 | looped-transformer KV-cache compression and serving | [Link](https://arxiv.org/abs/2611.04137) | — |
 | **Canonical** | **LoopVQ: Sub 1-bit KV Cache Quantization for Looped Transformers** | arXiv 2026 | kv_cache_quantization | [Link](https://arxiv.org/abs/2611.05304) | — |
 | **Canonical** | **Low-Bit GDN Recurrent-State Quantization: Global Gradient-aware Allocation and Pure-Write Sliding Windows** | arXiv 2026 | kv,quant,attn | [Link](https://arxiv.org/abs/2610.39931) | — |
@@ -480,6 +514,7 @@
 | **Canonical** | **Memory-Efficient Speculative Decoding with Quantized Draft KV Cache** | arXiv 2026 | Speculative-decoding memory | [Link](https://arxiv.org/abs/2611.20565) | — |
 | **Canonical** | **MeshKV: A Network-on-Chip KV Cache Fabric for Scalable Transformer Decoding Accelerators** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.19207) | — |
 | **Canonical** | **METTA: Memory-Enhanced Test-Time Adaptation for Meta-Reinforcement Learning** | arXiv 2026 | efficient-long-context-meta-rl | [Link](https://arxiv.org/abs/2610.31656) | — |
+| **Canonical** | **MIGRO: A Decoupled and Portable Long-Term Memory System for Language Models** | arXiv 2026 | LLM long-term memory | [Link](https://arxiv.org/abs/2611.15315) | — |
 | **Canonical** | **MILO: Efficient Many-shot In-Context Learning with Block-wise Low-rank Compression** | arXiv 2026 | KV cache/long-context | [Link](https://arxiv.org/abs/2609.29913) | — |
 | **Canonical** | **MiSTiQ: MicroScaling Trellis Quantization for Extreme KV Cache Compression** | arXiv 2026 | Extreme KV-cache quantization | [Link](https://arxiv.org/abs/2611.21216) | — |
 | **Canonical** | **MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices** | arXiv 2026 | quant,moe,edge | [Link](https://arxiv.org/abs/2611.33981) | — |
@@ -509,6 +544,7 @@
 | **Canonical** | **NOSA: Native and Offloadable Sparse Attention** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2510.13602) | — |
 | **Canonical** | **NVFP4-MLA: Unified FP4 KV-Cache Storage and Attention Computation for Multi-Head Latent Attention** | arXiv 2026 | FP4 MLA attention and KV storage | [Link](https://arxiv.org/abs/2611.18972) | — |
 | **Canonical** | **Octopus: One Brain, Many Branches for Latent-KV Multi-Agent Reinforcement Learning** | arXiv 2026 | Multi-agent LLM systems / shared KV cache / training efficiency | [Link](https://arxiv.org/abs/2611.06956) | — |
+| **Canonical** | **Octopus: Unlocking SSD Parallelism for Sparse KVCache Retrieval** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2603.17803) | — |
 | **Canonical** | **OLED-MoE: Accelerating MoE-Based dLLM Inference via Inter-Iteration Locality-Aware Expert Offloading** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33385) | — |
 | **Canonical** | **Omni-Flow: A Unified Workflow Orchestration and Distributed KV Cache Sharing Framework for Multimodal Inference** | arXiv 2026 | multimodal/MLLM serving | [Link](https://arxiv.org/abs/2606.31093) | — |
 | **Canonical** | **OmniCast: Interaction-Aware Serving for Real-Time Omni-Modal LLMs** | arXiv 2026 | multimodal/MLLM serving;KV cache | [Link](https://arxiv.org/abs/2606.22983) | — |
@@ -520,6 +556,7 @@
 | **Canonical** | **OrigaMIG: MIG-Aware VM Placement with a Neighborhood-Restricted BILP and Live Migration** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.06646) | — |
 | **Canonical** | **Orla: A Library for Serving LLM-Based Multi-Agent Systems** | arXiv 2026 | efficient reasoning/agent systems; LLM serving; multi-agent runtime; workflow scheduling; KV cache management | [Link](https://arxiv.org/abs/2603.13605) | [Repo](https://orlaserver.github.io/) |
 | **Canonical** | **Orthros: Phase-Aware Heterogeneous Attention for Efficient Transformers** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2610.13735) | — |
+| **Canonical** | **Orthrus: Memory-Efficient Parallel Token Generation via Dual-View Diffusion** | arXiv 2026 | lossless_parallel_llm_decoding | [Link](https://arxiv.org/abs/2605.12825) | — |
 | **Canonical** | **OxyGen: Unified KV Cache Management for VLA Inference under Multi-Task Parallelism** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2603.14371) | — |
 | **Canonical** | **PACE: Keeping the Right Tokens in the KV Cache Is Not Enough for Long-Horizon LLM Agents** | arXiv 2026 | Long-horizon LLM agents / KV-cache runtime and position management | [Link](https://arxiv.org/abs/2611.10240) | — |
 | **Canonical** | **Page-EntroKV: Hardware-Aligned, Entropy-Weighted KV-Cache Eviction under Grouped-Query Attention** | arXiv 2026 | KV cache / long-context / LLM serving | [Link](https://arxiv.org/abs/2610.03135) | — |
@@ -535,6 +572,7 @@
 | **Canonical** | **Physically Partitioned KVCache Format for CPU--GPU Load Balancing in MoE Inference** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.14507) | — |
 | **Canonical** | **PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving** | arXiv 2026 | llm_serving,kv,quant,moe,kernel,dist,edge | [Link](https://arxiv.org/abs/2611.34615) | — |
 | **Canonical** | **PlaneZip: Lossless Bit-Plane Compression of Training Activations Offloaded over PCIe** | arXiv 2026 | Lossless training-activation compression over PCIe | [Link](https://arxiv.org/abs/2610.25033) | — |
+| **Canonical** | **POEM: Output-Relative Block-Sparse Attention for Long-Context Prefilling** | arXiv 2026 | efficient attention / long-context prefill | [Link](https://arxiv.org/abs/2611.13578) | — |
 | **Canonical** | **PORTER: Edge-Cloud Residency for Persistent 3D Scene Graph Memory** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33258) | — |
 | **Canonical** | **Positional task conditioning for scalable defect detection across product families in large product catalogs** | arXiv 2026 | LLM serving / distillation / production inference cost | [Link](https://arxiv.org/abs/2609.09567) | — |
 | **Canonical** | **Post-Boundary Bridge: Must Local Attention Go Global Between Global Layers?** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2606.02680) | — |
@@ -554,13 +592,17 @@
 | **Canonical** | **RBS-Attention: Radius-Bounded Sparse Prefill for Long-Context Large Language Models** | arXiv 2026 | efficient attention / KV cache/long-context | [Link](https://arxiv.org/abs/2609.20971) | — |
 | **Canonical** | **Read What Matters: Query-Adaptive Quantization for KV Caches** | arXiv 2026 | llm_serving,kv,quant,gen | [Link](https://arxiv.org/abs/2610.11245) | — |
 | **Canonical** | **RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment** | arXiv 2026 | Multi-agent LLM serving and KV-cache reuse | [Link](https://arxiv.org/abs/2611.35764) | — |
+| **Canonical** | **Recall Before You Rank: Similarity-Guided Top-$K$ Reuse for Efficient Long-Context Attention** | arXiv 2026 | kv,sparse | [Link](https://arxiv.org/abs/2607.27692) | — |
+| **Canonical** | **Recompute or Restore? Host-Tier KV for Multi-Model Agent Workflows on a Static-Graph NPU Serving Stack** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2611.15126) | — |
 | **Canonical** | **RedKnot-MLA: Multi-Head Offline-Online Reuse for DeepSeek-V4 Long-Context Serving** | arXiv 2026 | LLM serving / KV cache reuse / MLA / long context | [Link](https://arxiv.org/abs/2609.07008) | — |
 | **Canonical** | **RedKnot: Efficient Long-Context LLM Serving with Head-Aware KV Reuse and SegPagedAttention** | arXiv 2026 | KV cache/long-context; LLM serving | [Link](https://arxiv.org/abs/2606.06256) | — |
+| **Canonical** | **Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination** | arXiv 2026 | LLM-agent serving; KV cache; scheduling | [Link](https://arxiv.org/abs/2611.16661) | — |
 | **Canonical** | **ReelCache: An Efficient KV Cache Compression and Management System for Multi-Round Video Generation** | arXiv 2026 | video generation acceleration / KV cache | [Link](https://arxiv.org/abs/2611.09973) | — |
 | **Canonical** | **RefineKV: Query-Adaptive KV Cache Compression via Attention-Error Bounds** | arXiv 2026 | kv_cache_long_context;llm_serving | [Link](https://arxiv.org/abs/2611.28171) | — |
 | **Canonical** | **ReFold: Training-Free Reversible Inter-Turn Context Folding for Long-Horizon Agents** | arXiv 2026 | agent serving / KV cache / long context | [Link](https://arxiv.org/abs/2610.07863) | — |
 | **Canonical** | **Reformulating KV Cache Eviction Problem for Long-Context LLM Inference** | arXiv 2026 | KV cache eviction / long-context LLM inference | [Link](https://arxiv.org/abs/2605.07234) | — |
 | **Canonical** | **RelaxKV: Recomputation Guided by the Query with Sparse Context Attention for Efficient KV Cache Reuse** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.33503) | — |
+| **Canonical** | **Release Sooner, Expose Less: Offloading MoE Dispatch in NCCL-EP under Dual-Batch Overlap** | arXiv 2026 | llm_serving;moe | [Link](https://arxiv.org/abs/2611.12362) | — |
 | **Canonical** | **Reproducible LoRA Inference Through Deterministic Split-K Reduction** | arXiv 2026 | LLM inference kernels / deterministic Split-K LoRA reduction | [Link](https://arxiv.org/abs/2611.10334) | — |
 | **Canonical** | **Request Order Matters: Cache-History Sensitivity in Selective KV-Cache Reuse for Rolling Agents** | arXiv 2026 | Efficient ML / Physical AI | [Link](https://arxiv.org/abs/2610.05833) | — |
 | **Canonical** | **ResidualKV: Residual-Based KV Cache Compression for Efficient Long-Context Inference** | arXiv 2026 | kv,long_context,quant,sparse | [Link](https://arxiv.org/abs/2602.08005) | — |
@@ -597,6 +639,7 @@
 | **Canonical** | **SeqMoE: Toward Full-Load Performance via Predictive and Graph-Compatible MoE Offloading** | arXiv 2026 | MoE systems/accelerators / LLM serving / offloading | [Link](https://arxiv.org/abs/2609.12978) | — |
 | **Canonical** | **Service-Induced Congestion in Memory-Constrained LLM Serving** | arXiv 2026 | LLM serving / KV-cache scheduling | [Link](https://arxiv.org/abs/2606.15555) | — |
 | **Canonical** | **Serving Agentic Robot Fleets: Workload Characterization, KV-Cache Thrashing, and Admission Control** | arXiv 2026 | Physical AI;VLA serving;KV cache;admission control | [Link](https://arxiv.org/abs/2611.01404) | — |
+| **Canonical** | **SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving** | arXiv 2026 | Agentic LLM serving, model routing and cross-model prefix/KV cache reuse | [Link](https://arxiv.org/abs/2611.13176) | — |
 | **Canonical** | **SharpDraft: Accelerating Long-Context Speculative Decoding with Cardinality-Aware Query Scaling** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.05106) | — |
 | **Canonical** | **Shift-Accumulate Attention: Multiplier-Free Query--Key Products for Transformer Decoding** | arXiv 2026 | quantization / efficient attention / KV cache / GPU kernels | [Link](https://arxiv.org/abs/2609.09208) | — |
 | **Canonical** | **Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation** | arXiv 2026 | llm_serving;kv_cache_long_context;edge_cloud_heterogeneous_ai;runtime_infrastructure | [Link](https://arxiv.org/abs/2611.28502) | — |
@@ -607,6 +650,7 @@
 | **Canonical** | **SoloQ: Calibration-Free Quantization for Diffusion Language Models** | arXiv 2026 | quantization; diffusion language model inference; KV cache | [Link](https://arxiv.org/abs/2610.07121) | — |
 | **Canonical** | **SOMA: Transactional Migration of Live Python Sessions Across Heterogeneous Runtimes** | arXiv 2026 | Heterogeneous AI runtime and GPU resource utilization | [Link](https://arxiv.org/abs/2611.35142) | — |
 | **Canonical** | **SP-MoE: Speculative Decoding and Prefetching for Accelerating MoE-based Model Inference** | arXiv 2026 | moe_speculative_decoding_and_expert_offloading | [Link](https://arxiv.org/abs/2510.10302) | — |
+| **Canonical** | **SPARC: Accurate Photonic Matrix Multiplication via Representative Vectors** | arXiv 2026 | photonic accelerator; matrix multiplication | [Link](https://arxiv.org/abs/2611.16561) | — |
 | **Canonical** | **SparKV: Overhead-Aware KV Cache Loading for Efficient On-Device LLM Inference** | arXiv 2026 | llm_serving,kv,edge | [Link](https://arxiv.org/abs/2604.21231) | — |
 | **Canonical** | **SparPR: Runtime KV-Cache Recovery for Resource-Constrained LLM Inference on Consumer Hardware** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2610.18140) | — |
 | **Canonical** | **Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models** | arXiv 2026 | efficient reasoning / RL training systems / sparse attention / long-context rollout | [Link](https://arxiv.org/abs/2606.08446) | [Repo](https://github.com/Infini-AI-Lab/Sparrow) |
@@ -652,11 +696,14 @@
 | **Canonical** | **Torch-PIM: Automated Profile-Guided PIM Offloading for PyTorch** | arXiv 2026 |  | [Link](https://arxiv.org/abs/2609.34657) | — |
 | **Canonical** | **Toward Intelligent Networks via AI-Aware GPU-Native Packet Processing** | arXiv 2026 | llm_serving | [Link](https://arxiv.org/abs/2610.12139) | — |
 | **Canonical** | **Towards Generalization of Block Attention via Automatic Segmentation and Block Distillation** | arXiv 2026 | kv_long_context | [Link](https://arxiv.org/abs/2605.15913) | — |
+| **Canonical** | **Towards Green Text Generation: Memory-Based Speculative Decoding** | arXiv 2026 | speculative decoding; energy-efficient inference | [Link](https://arxiv.org/abs/2611.16714) | — |
 | **Canonical** | **TRACE: Tool-Relevance-Aware Cache Eviction with Conformal Guarantees for Agentic Inference** | arXiv 2026 | agentic_tool_schema_kv_eviction | [Link](https://arxiv.org/abs/2611.34954) | — |
+| **Canonical** | **TraceKV: Policy-Preserving Low-Rank KV Cache Compression for Reasoning Vision-Language Models** | arXiv 2026 | KV cache / long-context | [Link](https://arxiv.org/abs/2611.15569) | [Repo](https://github.com/AK-DREAM/TraceKV) |
 | **Canonical** | **TrafficFab: An Autonomic Edge-Cloud Testbed Fabric forAI-Driven Traffic Management** | arXiv 2026 | edge/cloud/heterogeneous AI systems | [Link](https://arxiv.org/abs/2609.29223) | — |
 | **Canonical** | **Transfer Once, Ask Locally: Compact Audio-Visual Memory for On-Device Question Answering** | arXiv 2026 | llm_serving;sparse;edge | [Link](https://arxiv.org/abs/2611.23085) | — |
 | **Canonical** | **Transformer-FSQ: Discrete Latents for Extreme KV-Cache Compression** | arXiv 2026 | kv_cache_extreme_quantization | [Link](https://arxiv.org/abs/2611.09598) | — |
 | **Canonical** | **TRANSIT: Transparent Scale-in for Multi-Node LLM Training** | arXiv 2026 | distributed training / memory offload | [Link](https://arxiv.org/abs/2610.07593) | — |
+| **Canonical** | **Translating KV Caches Between Hybrid-Attention Language Models: MLA Latents, Linear-Attention States and Sparse-Attention Indexers** | arXiv 2026 | Hybrid-attention KV-cache translation / long-context handoff | [Link](https://arxiv.org/abs/2611.12062) | — |
 | **Canonical** | **Triadic Linear Attention: Three-Dimensional Recurrent States for Long-Context Sequence Modeling** | arXiv 2026 | efficient_attention | [Link](https://arxiv.org/abs/2609.36529) | — |
 | **Canonical** | **TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks** | arXiv 2026 | agentic_kv_quantization | [Link](https://arxiv.org/abs/2605.17170) | — |
 | **Canonical** | **TripleKV: Predict, Prefetch, Protect -- KV Cache Management for AI Agents** | arXiv 2026 | agentic_kv_tiering | [Link](https://arxiv.org/abs/2611.25112) | — |
@@ -817,10 +864,13 @@
 | **Canonical** | **Hardware-Efficient Attention for Fast Decoding** | COLM 2025 | efficient attention / KV-cache bandwidth / serving | [Link](https://arxiv.org/abs/2505.21487) | — |
 | **Canonical** | **KVSink: Understanding and Enhancing the Preservation of Attention Sinks in KV Cache Quantization for LLMs** | COLM 2025 | KV cache quantization / attention sinks | [Link](https://arxiv.org/abs/2508.04257) | — |
 | **Canonical** | **Mixture of Attention Spans: Optimizing LLM Inference Efficiency with Heterogeneous Sliding-Window Lengths** | COLM 2025 | sparse attention / long-context inference / KV cache compression | [Link](https://arxiv.org/abs/2406.14909) | [Repo](https://github.com/thu-nics/MoA) |
+| **Canonical** | **Overflow Prevention Enhances Long-Context Recurrent LLMs** | COLM 2025 | kv_cache_long_context | [Link](https://proceedings.colm.cc/paper_files/paper/2025/hash/dcb38c6ad7911842ab31081be9540b89-Abstract-Conference.html) | — |
 | **Canonical** | **PyramidKV: Dynamic KV Cache Compression based on Pyramidal Information Funneling** | COLM 2025 | KV cache compression / long-context inference | [Link](https://arxiv.org/abs/2406.02069) | — |
 | **Canonical** | **RADLADS: Rapid Attention Distillation to Linear Attention Decoders at Scale** | COLM 2025 | linear attention / efficient long-context inference | [Link](https://arxiv.org/abs/2505.03005) | [Repo](https://github.com/recursal/RADLADS-paper) |
+| **Canonical** | **Scalable Zeroth-Order Fine-Tuning for Extremely Large Language Models with Limited GPU Memory** | COLM 2025 | quantization | [Link](https://proceedings.colm.cc/paper_files/paper/2025/hash/08050f40fff41616ccfc3080e60a301a-Abstract-Conference.html) | [Repo](https://github.com/liangyuwang/zo2) |
 | **Canonical** | **SentenceKV: Efficient LLM Inference via Sentence-Level Semantic KV Caching** | COLM 2025 | KV cache / long-context inference | [Link](https://arxiv.org/abs/2504.00970) | [Repo](https://github.com/zzbright1998/SentenceKV) |
 | **Canonical** | **SQuat: Subspace-orthogonal KV Cache Quantization** | COLM 2025 | KV cache quantization | [Link](https://arxiv.org/abs/2503.24358) | — |
+| **Canonical** | **Towards Compute-Optimal Many-Shot In-Context Learning** | COLM 2025 | kv_cache_long_context | [Link](https://proceedings.colm.cc/paper_files/paper/2025/hash/cc621611576a326ae3b48ff28a42d20f-Abstract-Conference.html) | — |
 | **Canonical** | **X-EcoMLA: Upcycling Pre-Trained Attention into MLA for Efficient and Extreme KV Compression** | COLM 2025 | KV cache compression / efficient attention architecture | [Link](https://arxiv.org/abs/2503.11132) | — |
 | **Canonical** | **CDP: Towards Robust Autoregressive Visuomotor Policy Learning via Causal Diffusion** | CoRL 2025 | VLA/WAM/Physical AI efficiency | [Link](https://proceedings.mlr.press/v305/ma25c.html) | — |
 | **Canonical** | **Learning Long-Context Diffusion Policies via Past-Token Prediction** | CoRL 2025 | VLA/WAM/Physical AI efficiency | [Link](https://proceedings.mlr.press/v305/villasevil25a.html) | — |
@@ -851,9 +901,14 @@
 | **Canonical** | **Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models** | CVPR 2026 | multimodal/MLLM serving; video/long-context token reduction | [Link](https://arxiv.org/abs/2603.01400) | [Repo](https://tyroneli.github.io/AOT) |
 | **Canonical** | **VecAttention: Vector-wise Sparse Attention for Accelerating Long Context Inference** | CVPR 2026 | KV cache and long context | [Link](https://arxiv.org/abs/2603.29494) | — |
 | **Canonical** | **A Memory-Efficient LLM Accelerator with Q-K Correlation Prediction using Cluster-Based Associative Array for Selective KV Accessing** | DAC 2025 | KV cache / selective attention / LLM accelerator | [Link](https://62dac.conference-program.com/presentation/?id=RESEARCH1279&sess=sess111) | — |
+| **Canonical** | **BlockPIM: Optimizing Memory Management for PIM-enabled Long-Context LLM Inference** | DAC 2025 | kv_cache_long_context | [Link](https://62dac.conference-program.com/presentation/?id=RESEARCH1912&sess=sess162) | — |
 | **Canonical** | **ClusterKV: Manipulating LLM KV Cache in Semantic Space for Recallable Compression** | DAC 2025 | KV cache / long-context inference / recallable semantic-cluster compression | [Link](https://arxiv.org/abs/2412.03213) | [Repo](https://github.com/sjtu-zhao-lab/ClusterKV) |
+| **Canonical** | **Efficient Edge Vision Transformer Accelerator with Decoupled Chunk Attention and Hybrid Computing-In-Memory** | DAC 2025 | efficient_attention | [Link](https://62dac.conference-program.com/presentation/?id=RESEARCH1920&sess=sess162) | — |
 | **Canonical** | **KVO-LLM: Boosting Long-Context Generation Throughput for Batched LLM Inference** | DAC 2025 | long-context LLM serving / batched inference / KV optimization | [Link](https://doi.org/10.1109/DAC63849.2025.11132542) | — |
 | **Canonical** | **MILLION: Mastering Long-Context LLM Inference Via Outlier-Immunized KV Product Quantization** | DAC 2025 | KV cache quantization / long-context LLM inference / GPU attention kernel | [Link](https://arxiv.org/abs/2504.03661) | [Repo](https://github.com/ZongwuWang/MILLION) |
+| **Canonical** | **PIMoE: Towards Efficient MoE Transformer Deployment on NPU-PIM System through Throttle-Aware Task Offloading** | DAC 2025 | moe_systems_accelerators | [Link](https://62dac.conference-program.com/presentation/?id=RESEARCH475&sess=sess132) | — |
+| **Canonical** | **UniCAIM: A Unified CAM/CIM Architecture with Static-Dynamic KV Cache Pruning for Efficient Long-Context LLM Inference** | DAC 2025 | kv_cache_long_context | [Link](https://62dac.conference-program.com/presentation/?id=RESEARCH768&sess=sess120) | — |
+| **Canonical** | **VEDA: Efficient LLM Generation Through Voting-based KV Cache Eviction and Dataflow-flexible Accelerator** | DAC 2025 | llm_serving | [Link](https://arxiv.org/abs/2507.00797) | — |
 | **Canonical** | **An Efficient and Effective Transformer Decoder-Based Framework for Multi-Task Visual Grounding** | ECCV 2024 | efficient multimodal inference/visual grounding | [Link](https://arxiv.org/abs/2408.01120) | — |
 | **Canonical** | **Efficient Inference of Vision Instruction-Following Models with Elastic Cache** | ECCV 2024 | KV cache / multimodal inference | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/2528_ECCV_2024_paper.php) | — |
 | **Canonical** | **Goldfish: Vision-Language Understanding of Arbitrarily Long Videos** | ECCV 2024 | long-video memory and compute efficiency | [Link](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/4213_ECCV_2024_paper.php) | [Repo](https://vision-cair.github.io/Goldfish_website/) |
@@ -1298,24 +1353,29 @@
 | **Canonical** | **A 122.2μJ/Token Reasoning LLM Accelerator with Reinforcement Fine-Tune Featuring Two-Level KV-Cache Compression and Spike-Driven Predictive Update** | VLSI Symposium 2026 | reasoning LLM accelerator / KV compression / RL fine-tuning | [Link](https://doi.org/10.1109/VLSITechnologyandCir65830.2026.11577555) | — |
 | **Canonical** | **A$^2$ATS: Retrieval-Based KV Cache Reduction via Windowed Rotary Position Embedding and Query-Aware Vector Quantization** | Fresh / preprint | KV-cache compression and efficient LLM serving | [Link](https://arxiv.org/abs/2502.12665) | — |
 | **Canonical** | **AB-Sparse: Sparse Attention with Adaptive Block Size for Accurate and Efficient Long-Context Inference** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2605.12110) | — |
+| **Canonical** | **Accelerating Prefilling for Long-Context LLMs via Sparse Pattern Sharing** | Fresh / preprint | efficient_attention | [Link](https://arxiv.org/abs/2505.19578) | — |
 | **Canonical** | **Affix Cache for Diffusion Large Language Models** | Fresh / preprint | diffusion LLM inference / KV cache / serving | [Link](https://arxiv.org/abs/2608.26140) | — |
 | **Canonical** | **AGENTSERVESIM: A Hardware-aware Simulator for Multi-Turn LLM Agent Serving** | Fresh / preprint | LLM serving / agentic serving / KV-cache management / hardware-aware simulation | [Link](https://arxiv.org/abs/2606.09613) | — |
 | **Canonical** | **Apple Intelligence Foundation Language Models: Tech Report 2025** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2507.13575) | — |
 | **Canonical** | **Arctic Long Sequence Training: Scalable And Efficient Training For Multi-Million Token Sequences** | Fresh / preprint | long-context distributed training | [Link](https://arxiv.org/abs/2506.13996) | — |
 | **Canonical** | **Compressed Convolutional Attention: Efficient Attention in a Compressed Latent Space** | Fresh / preprint | Efficient attention and long-context serving | [Link](https://arxiv.org/abs/2510.04476) | — |
 | **Canonical** | **Compute Only Once: UG-Separation for Efficient Large Recommendation Models** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2602.10455) | — |
+| **Canonical** | **DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs** | Fresh / preprint | moe_systems_accelerators | [Link](https://arxiv.org/abs/2602.03495) | — |
 | **Canonical** | **DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model** | Fresh / preprint | MoE systems/accelerators | [Link](https://arxiv.org/abs/2405.04434) | — |
 | **Canonical** | **DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models** | Fresh / preprint | Efficient attention and sparsity | [Link](https://arxiv.org/abs/2512.02556) | — |
 | **Canonical** | **DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2606.19348) | — |
 | **Canonical** | **EasyControl: Adding Efficient and Flexible Control for Diffusion Transformer** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2503.07027) | — |
 | **Canonical** | **EliteKV: Scalable KV Cache Compression via RoPE Frequency Selection and Joint Low-Rank Projection** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2503.01586) | — |
+| **Canonical** | **FFN-SkipLLM: A Hidden Gem for Autoregressive Decoding with Adaptive Feed Forward Skipping** | Fresh / preprint | sparsity_pruning | [Link](https://arxiv.org/abs/2404.03865) | — |
 | **Canonical** | **Gecko: An Efficient Neural Architecture Inherently Processing Sequences with Arbitrary Lengths** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2601.06463) | — |
+| **Canonical** | **H2EAL: Hybrid-Bonding Architecture with Hybrid Sparse Attention for Efficient Long-Context LLM Inference** | Fresh / preprint | LLM long-context inference accelerator | [Link](https://arxiv.org/abs/2508.16653) | — |
 | **Canonical** | **How Sparse Attention Approximates Exact Attention? Your Attention is Naturally $n^C$-Sparse** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2404.02690) | — |
 | **Canonical** | **HyMCache: A KV Cache Framework for Multi-Turn LLM Serving with CXL-Hybrid Memory** | Fresh / preprint | LLM serving / KV cache / CXL-hybrid memory / disaggregated inference | [Link](https://arxiv.org/abs/2607.18141) | — |
 | **Canonical** | **In-context KV-Cache Eviction for LLMs via Attention-Gate** | Fresh / preprint | LLM serving | [Link](https://arxiv.org/abs/2410.12876) | — |
 | **Canonical** | **InfLLM: Training-Free Long-Context Extrapolation for LLMs with an Efficient Context Memory** | Fresh / preprint | KV cache/long-context | [Link](https://arxiv.org/abs/2402.04617) | — |
 | **Canonical** | **MiniKV: Pushing the Limits of LLM Inference via 2-Bit Layer-Discriminative KV Cache** | Fresh / preprint | LLM serving | [Link](https://arxiv.org/abs/2411.18077) | — |
 | **Canonical** | **Multi-Segment Attention: Enabling Efficient KV-Cache Management for Faster Large Language Model Serving** | Fresh / preprint | LLM serving / KV cache / efficient attention / agentic serving | [Link](https://arxiv.org/abs/2606.02964) | — |
+| **Canonical** | **Orchestrating Dual-Boundaries: An Arithmetic Intensity Inspired Acceleration Framework for Diffusion Language Models** | Fresh / preprint | diffusion_flow_acceleration | [Link](https://arxiv.org/abs/2511.21759) | — |
 | **Canonical** | **OWL: Overcoming Window Length-Dependence in Speculative Decoding for Long-Context Inputs** | Fresh / preprint | Speculative decoding | [Link](https://arxiv.org/abs/2510.07535) | — |
 | **Canonical** | **Parallel Loop Transformer for Efficient Test-Time Computation Scaling** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2510.24824) | — |
 | **Canonical** | **PQCache: Product Quantization-based KVCache for Long Context LLM Inference** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2407.12820) | — |
@@ -1323,6 +1383,7 @@
 | **Canonical** | **SampleAttention: Near-Lossless Acceleration of Long Context LLM Inference with Adaptive Structured Sparse Attention** | Fresh / preprint | LLM serving | [Link](https://arxiv.org/abs/2406.15486) | — |
 | **Canonical** | **SAW-INT4: System-Aware 4-Bit KV-Cache Quantization for Real-World LLM Serving** | Fresh / preprint | KV cache/long-context; LLM serving; quantization | [Link](https://arxiv.org/abs/2604.19157) | — |
 | **Canonical** | **Scaling Context Requires Rethinking Attention** | Fresh / preprint | efficient attention / long-context modeling / GPU kernels / FLOP efficiency | [Link](https://arxiv.org/abs/2507.04239) | — |
+| **Canonical** | **See What I See, Know What I Think: Dense Latent Communication Across Heterogeneous Agents** | Fresh / preprint | Heterogeneous-agent KV-cache communication and FLOP reduction | [Link](https://arxiv.org/abs/2606.13594) | — |
 | **Canonical** | **SepLRM: A Foundation Model Paradigm for Recommendation** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2611.10356) | — |
 | **Canonical** | **SKVQ: Sliding-window Key and Value Cache Quantization for Large Language Models** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2405.06219) | — |
 | **Canonical** | **Smooth Reading: Bridging the Gap of Recurrent LLM to Self-Attention LLM on Long-Context Tasks** | Fresh / preprint | recurrent LLM; long-context inference; chunk-wise context processing; efficiency | [Link](https://arxiv.org/abs/2507.19353) | — |
@@ -1330,6 +1391,7 @@
 | **Canonical** | **SpecOffload: Unlocking Latent GPU Capacity for LLM Inference on Resource-Constrained Devices** | Fresh / preprint | LLM serving | [Link](https://arxiv.org/abs/2505.10259) | — |
 | **Canonical** | **SPICE: Speculative Prefetching with Low-Rank Expert Surrogates and Heterogeneous Orchestration for MoE Inference Acceleration** | Fresh / preprint | MoE systems / expert offload / heterogeneous inference | [Link](https://arxiv.org/abs/2608.21240) | — |
 | **Canonical** | **SpikingBrain: Spiking Brain-inspired Large Models** | Fresh / preprint | Efficient long-context LLMs and sparsity | [Link](https://arxiv.org/abs/2509.05276) | — |
+| **Canonical** | **STS: Efficient Sparse Attention with Speculative Token Sparsity** | Fresh / preprint | efficient_attention | [Link](https://arxiv.org/abs/2605.15508) | — |
 | **Canonical** | **SwiftCache: Efficient LLM Serving for Multi-turn Conversations with Heterogeneous KV Cache Sharing** | Fresh / preprint | LLM serving / KV cache / multi-turn agents / NVLink memory sharing | [Link](https://arxiv.org/abs/2606.16135) | — |
 | **Canonical** | **Time and Memory Trade-off of KV-Cache Compression in Tensor Transformer Decoding** | Fresh / preprint | KV cache and long context | [Link](https://arxiv.org/abs/2503.11108) | — |
 | **Canonical** | **Unified Lookup-Table Inference with Signed-Digit K/V Caches for Ternary LLMs** | Fresh / preprint | Ternary LLM inference and KV cache | [Link](https://arxiv.org/abs/2608.03229) | — |

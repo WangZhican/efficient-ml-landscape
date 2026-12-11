@@ -1,10 +1,10 @@
 # 🧭 Research Map
 
-> **9562 quality-gated papers · 15 research directions · primary paper links · official code links when verified**
+> **10006 quality-gated papers · 15 research directions · primary paper links · official code links when verified**
 
 <div align="center">
 
-[**🆕 Latest 30 Days · 1756 tracked**](LATEST_30D.md) · [**🏛️ Classical · 9200**](CLASSICAL.md) · [**📚 Paper Library**](ALL_PAPERS.md) · [**🧩 JSON**](../data/papers.json)
+[**🆕 Latest 30 Days · 2197 tracked**](LATEST_30D.md) · [**🏛️ Classical · 9504**](CLASSICAL.md) · [**📚 Paper Library**](ALL_PAPERS.md) · [**🧩 JSON**](../data/papers.json)
 
 </div>
 
@@ -12,21 +12,21 @@
 
 | # | Research direction | Canonical | Latest 30d tracked |
 |---:|---|---:|---:|
-| 01 | [**LLM Serving**](01-llm-serving.md) | **3390** | **780** |
-| 02 | [**Speculative Decoding**](02-speculative-decoding.md) | **632** | **38** |
-| 03 | [**KV Cache / Long Context**](03-kv-cache-long-context.md) | **1290** | **95** |
-| 04 | [**Quantization**](04-quantization.md) | **1441** | **237** |
-| 05 | [**Sparsity / Pruning**](05-sparsity-pruning.md) | **1414** | **168** |
-| 06 | [**Efficient Attention**](06-efficient-attention.md) | **1101** | **95** |
-| 07 | [**MoE Systems / Accelerators**](07-moe-systems.md) | **476** | **46** |
-| 08 | [**GPU Kernel / DSL / Compiler**](08-gpu-kernel-compiler.md) | **1797** | **219** |
-| 09 | [**Distributed Training / Inference**](09-distributed-training-inference.md) | **1239** | **132** |
-| 10 | [**Multimodal / MLLM Serving**](10-multimodal-mllm-serving.md) | **1135** | **268** |
-| 11 | [**Video / Image Generation**](11-video-image-generation.md) | **700** | **87** |
-| 12 | [**Diffusion / Flow Acceleration**](12-diffusion-flow.md) | **1270** | **127** |
-| 13 | [**Efficient Reasoning / Agents**](13-efficient-reasoning-agents.md) | **2042** | **552** |
-| 14 | [**VLA / WAM / Physical AI**](14-physical-ai-vla-wam.md) | **1264** | **514** |
-| 15 | [**Edge / Cloud / Heterogeneous AI**](15-edge-cloud-heterogeneous.md) | **2036** | **415** |
+| 01 | [**LLM Serving**](01-llm-serving.md) | **3554** | **860** |
+| 02 | [**Speculative Decoding**](02-speculative-decoding.md) | **662** | **58** |
+| 03 | [**KV Cache / Long Context**](03-kv-cache-long-context.md) | **1336** | **119** |
+| 04 | [**Quantization**](04-quantization.md) | **1521** | **308** |
+| 05 | [**Sparsity / Pruning**](05-sparsity-pruning.md) | **1508** | **236** |
+| 06 | [**Efficient Attention**](06-efficient-attention.md) | **1164** | **149** |
+| 07 | [**MoE Systems / Accelerators**](07-moe-systems.md) | **506** | **62** |
+| 08 | [**GPU Kernel / DSL / Compiler**](08-gpu-kernel-compiler.md) | **1893** | **264** |
+| 09 | [**Distributed Training / Inference**](09-distributed-training-inference.md) | **1288** | **159** |
+| 10 | [**Multimodal / MLLM Serving**](10-multimodal-mllm-serving.md) | **1179** | **372** |
+| 11 | [**Video / Image Generation**](11-video-image-generation.md) | **725** | **121** |
+| 12 | [**Diffusion / Flow Acceleration**](12-diffusion-flow.md) | **1316** | **180** |
+| 13 | [**Efficient Reasoning / Agents**](13-efficient-reasoning-agents.md) | **2129** | **657** |
+| 14 | [**VLA / WAM / Physical AI**](14-physical-ai-vla-wam.md) | **1334** | **677** |
+| 15 | [**Edge / Cloud / Heterogeneous AI**](15-edge-cloud-heterogeneous.md) | **2158** | **440** |
 
 > Counts are multi-label and therefore do not sum to the unique-paper total. A canonical paper can intentionally appear in several directions.
 
